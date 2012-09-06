@@ -1,1 +1,2 @@
-Welcome to the component wiki!
+
+ - [[F.A.Q]]
