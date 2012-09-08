@@ -64,6 +64,7 @@ If you see a component without a description, feel free to edit the page and add
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
 
+* [component/event](https://github.com/component/event) — Low-level DOM event binding
 * [component/dom](https://github.com/component/dom) — jQuery inspired DOM traversal / manipulation component
 * [component/matches-selector](https://github.com/component/matches-selector) — Check if an element matches a given selector
 * [component/domify](https://github.com/component/domify) — Turn HTML into DOM elements x-browser
@@ -75,7 +76,6 @@ If you see a component without a description, feel free to edit the page and add
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
 
-* [component/event](https://github.com/component/event) — Low-level event delegation
 * [component/emitter](https://github.com/component/emitter) — An event emitter, similar to the one built into node
 * [component/bus](https://github.com/component/bus) — Application-wide event bus component (a Singleton Emitter).
 
