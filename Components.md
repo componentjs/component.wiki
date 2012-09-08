@@ -6,6 +6,7 @@ If you see a component without a description, feel free to edit the page and add
 
 # Table of contents
 
+* [Frameworks](#frameworks)
 * [Routing](#routing)
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
@@ -15,6 +16,15 @@ If you see a component without a description, feel free to edit the page and add
 <a name="wiki-components"></a>
 # [Components](#components)
 
+<a name="wiki-frameworks"></a>
+## [Frameworks](#frameworks)
+
+**Please don't depend on these when writing public components, but you may want to when writing an application**
+
+* [component/underscore](https://github.com/component/underscore) — Helpers for writing functional JavaScript
+* [component/jquery](https://github.com/component/jquery) — Provides methods for a huge variety of tasks from DOM manipulation to AJAX
+* [component/zepto](https://github.com/component/zepto) — Smaller faster jQuery without compatibility with older browsers
+
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
 
@@ -22,6 +32,7 @@ If you see a component without a description, feel free to edit the page and add
 * [component/query-string](https://github.com/component/query-string) — Simple key / value pair query-string parser and formatter
 * [component/mime](https://github.com/component/mime) — Mime type lookup utility
 * [component/path](https://github.com/component/path) — File path utilities
+* [component/path-to-regexp](https://github.com/component/path-to-regexp) — Turn an Express-style path string such as `/user/:name` into a regular expression.
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
@@ -37,8 +48,12 @@ If you see a component without a description, feel free to edit the page and add
 * [component/popover](https://github.com/component/popover) — popover component built on top of Tip.
 * [component/sketch](https://github.com/component/sketch) — turn a canvas into a sketch pad
 * [component/notification](https://github.com/component/notification) — Simple, style-able toast notifications
-* [component/dropdown](https://github.com/component/dropdown) — Dropdown menu component with structural styling
+* [component/dropdown](https://github.com/component/dropdown) — Drop-down menu component with structural styling
+* [component/menu](https://github.com/component/dropdown) — Menu component with structural styling
 * [component/counter](https://github.com/component/counter) — A counter, great for displaying number of downloads etc.
+* [component/grow](https://github.com/component/grow) — grow textareas as the user types
+* [component/overlay](https://github.com/component/overlay) — page overlay, perfect for putting behind a dialog
+* [component/confirmation](https://github.com/component/confirmation) — A dialogue with OK/Cancel buttons.
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
@@ -48,12 +63,15 @@ If you see a component without a description, feel free to edit the page and add
 * [component/domify](https://github.com/component/domify) — Turn HTML into DOM elements x-browser
 * [component/escape-html](https://github.com/component/escape-html) — Escape HTML entities in a string
 * [component/classes](https://github.com/component/classes) — Cross-browser element class manipulation, utilizing the native `.classList` when possible.
+* [component/style](https://github.com/component/style) — Style Canvas renders using CSS
+* [component/zest](https://github.com/component/zest) — a fast, lightweight, and extensible CSS selector engine
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
 
 * [component/event](https://github.com/component/event) — Low-level event delegation
 * [component/emitter](https://github.com/component/emitter) — An event emitter, similar to the one built into node
+* [component/bus](https://github.com/component/bus) — Application-wide event bus component (a Singleton Emitter).
 
 <a name="wiki-other"></a>
 ## [Other](#other)
@@ -76,3 +94,8 @@ If you see a component without a description, feel free to edit the page and add
 * [component/thumb](https://github.com/component/thumb) — Scale an image or data uri within the given dimensions
 * [component/bind](https://github.com/component/bind) — Function binding like `function.bind(self)`
 * [component/trim](https://github.com/component/trim) — Trims string whitespace
+* [component/file](https://github.com/component/file) — File component wrapping the native File and FileReader objects with a higher level API
+* [component/moment](https://github.com/component/moment) — Parse, manipulate, and display dates
+* [component/string](https://github.com/component/string) — String manipulation
+* [component/suggest-email](https://github.com/component/suggest-email) — Email suggestion script
+* [component/mousetrap](https://github.com/component/mousetrap) — Handle keyboard events in JavaScript
