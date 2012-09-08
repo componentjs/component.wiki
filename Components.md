@@ -7,6 +7,7 @@ If you see a component without a description, feel free to edit the page and add
 # Table of contents
 
 * [Frameworks](#frameworks)
+* [AJAX](#ajax)
 * [Routing](#routing)
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
@@ -24,6 +25,11 @@ If you see a component without a description, feel free to edit the page and add
 * [component/underscore](https://github.com/component/underscore) — Helpers for writing functional JavaScript
 * [component/jquery](https://github.com/component/jquery) — Provides methods for a huge variety of tasks from DOM manipulation to AJAX
 * [component/zepto](https://github.com/component/zepto) — Smaller faster jQuery without compatibility with older browsers
+
+<a name="wiki-ajax"></a>
+## [Routing](#ajax)
+
+* [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies.
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
