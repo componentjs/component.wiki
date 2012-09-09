@@ -12,6 +12,7 @@ If you see a component without a description, feel free to edit the page and add
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
+* [Utilities](#utilities)
 * [Other](#other)
 
 <a name="wiki-components"></a>
@@ -20,7 +21,7 @@ If you see a component without a description, feel free to edit the page and add
 <a name="wiki-frameworks"></a>
 ## [Frameworks](#frameworks)
 
-**Please don't depend on these when writing public components, but you may want to when writing an application**
+**Please don't depend on these when writing public components, but you may want to when writing an application. The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery. However if you must use them for now, design your APIs in such a way that these are merely implementation details.**
 
 * [component/underscore](https://github.com/component/underscore) — Helpers for writing functional JavaScript
 * [component/jquery](https://github.com/component/jquery) — Provides methods for a huge variety of tasks from DOM manipulation to AJAX
@@ -30,6 +31,7 @@ If you see a component without a description, feel free to edit the page and add
 ## [AJAX](#ajax)
 
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies.
+* [visionmedia/superagent](https://github.com/visionmedia/superagent) — simple fluent HTTP client
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
