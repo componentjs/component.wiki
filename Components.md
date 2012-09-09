@@ -1,23 +1,11 @@
+**The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery or underscore. However if you must use them for now, design your APIs in such a way that these are merely implementation details, for example `$(selector).mylibrary()` is _not_ a good choice.**
 
-* [Frameworks](#frameworks)
 * [AJAX](#ajax)
 * [Routing](#routing)
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
 * [Other](#other)
-
-<a name="wiki-components"></a>
-# [Components](#components)
-
-<a name="wiki-frameworks"></a>
-## [Frameworks](#frameworks)
-
-**Please don't depend on these when writing public components, but you may want to when writing an application. The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery. However if you must use them for now, design your APIs in such a way that these are merely implementation details.**
-
-* [component/underscore](https://github.com/component/underscore) — Helpers for writing functional JavaScript
-* [component/jquery](https://github.com/component/jquery) — Provides methods for a huge variety of tasks from DOM manipulation to AJAX
-* [component/zepto](https://github.com/component/zepto) — Smaller faster jQuery without compatibility with older browsers
 
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
@@ -63,6 +51,8 @@
 * [component/classes](https://github.com/component/classes) — Cross-browser element class manipulation, utilizing the native `.classList` when possible.
 * [component/style](https://github.com/component/style) — Style Canvas renders using CSS
 * [component/zest](https://github.com/component/zest) — a fast, lightweight, and extensible CSS selector engine
+* [component/jquery](https://github.com/component/jquery) — Provides methods for a huge variety of tasks from DOM manipulation to AJAX
+* [component/zepto](https://github.com/component/zepto) — Smaller faster jQuery without compatibility with older browsers
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
@@ -100,3 +90,4 @@
 * [component/string](https://github.com/component/string) — String manipulation
 * [component/suggest-email](https://github.com/component/suggest-email) — Email suggestion script
 * [component/mousetrap](https://github.com/component/mousetrap) — Handle keyboard events in JavaScript
+* [component/underscore](https://github.com/component/underscore) — Helpers for writing functional JavaScript
