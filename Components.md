@@ -27,7 +27,7 @@ If you see a component without a description, feel free to edit the page and add
 * [component/zepto](https://github.com/component/zepto) — Smaller faster jQuery without compatibility with older browsers
 
 <a name="wiki-ajax"></a>
-## [Routing](#ajax)
+## [AJAX](#ajax)
 
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies.
 
