@@ -62,7 +62,8 @@
 
 <a name="wiki-other"></a>
 ## [Other](#other)
-* [guille/ms](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
+* [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
+* [visionmedia/bytes.js])(https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
 * [component/url](https://github.com/component/url) — a simple module for parsing urls
 * [component/query-string](https://github.com/component/query-string) — simple key / value pair query-string parser and formatter
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
