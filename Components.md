@@ -39,6 +39,7 @@ If you see a component without a description, feel free to edit the page and add
 * [component/mime](https://github.com/component/mime) — Mime type lookup utility
 * [component/path](https://github.com/component/path) — File path utilities
 * [component/path-to-regexp](https://github.com/component/path-to-regexp) — Turn an Express-style path string such as `/user/:name` into a regular expression.
+* [visionmedia/page.js](https://github.com/visionmedia/page.js) - tiny Express inspired router
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
