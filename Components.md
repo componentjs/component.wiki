@@ -78,6 +78,7 @@
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
 * [component/path](https://github.com/component/path) — file path utilities (basename, dirname, extname)
 * [component/cookie](https://github.com/component/cookie) — get, set and clear cookies on the client
