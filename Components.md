@@ -37,6 +37,7 @@
 * [component/notification](https://github.com/component/notification) — growl-style notifications
 * [component/dropdown](https://github.com/component/dropdown) — drop-down menu component with structural styling
 * [component/menu](https://github.com/component/menu) — generic menu component (context menu, autocomplete, etc)
+* [colinf/listbox-menu](https://github.com/colinf/listbox-menu) — a listbox menu component built on top of component/menu
 * [component/counter](https://github.com/component/counter) — a counter, great for displaying number of downloads etc.
 * [component/grow](https://github.com/component/grow) — grow textareas as the user types
 * [component/overlay](https://github.com/component/overlay) — page overlay, perfect for putting behind a dialog
@@ -78,7 +79,6 @@
 <a name="wiki-other"></a>
 ## [Other](#other)
 
-* [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
 * [component/path](https://github.com/component/path) — file path utilities (basename, dirname, extname)
 * [component/cookie](https://github.com/component/cookie) — get, set and clear cookies on the client
@@ -101,6 +101,7 @@
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
 * [component/file](https://github.com/component/file) — file component wrapping the native File and FileReader objects with a higher level API
 * [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
+* [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
 * [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
