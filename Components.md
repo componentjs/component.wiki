@@ -5,7 +5,7 @@
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
-* [Conversion Utilities)(#converstion-utilities)
+* [Conversion Utilities)(#conversion-utilities)
 * [String Utilities)(#string-utilities)
 * [Other](#other)
 
