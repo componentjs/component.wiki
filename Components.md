@@ -5,6 +5,8 @@
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
+* [Conversion Utilities)(#converstion-utilities)
+* [String Utilities)(#string-utilities)
 * [Other](#other)
 
 <a name="wiki-ajax"></a>
@@ -60,12 +62,22 @@
 * [component/emitter](https://github.com/component/emitter) — an event emitter, similar to the one built into node
 * [component/bus](https://github.com/component/bus) — application-wide event bus component (a singleton `Emitter`).
 
-<a name="wiki-other"></a>
-## [Other](#other)
+<a name="wiki-conversion-utilities"></a>
+## [Conversion Utilities](#conversion-utilities)
+
 * [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
 * [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
-* [component/url](https://github.com/component/url) — a simple module for parsing urls
+
+<a name="wiki-string-utilities"></a>
+## [String Utilities](#string-utilities)
+
+* [component/url](https://github.com/component/url) — url parser
 * [component/query-string](https://github.com/component/query-string) — simple key / value pair query-string parser and formatter
+* [component/trim](https://github.com/component/trim) — string trimming utilities
+
+<a name="wiki-other"></a>
+## [Other](#other)
+
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
 * [component/path](https://github.com/component/path) — file path utilities (basename, dirname, extname)
 * [component/cookie](https://github.com/component/cookie) — get, set and clear cookies on the client
@@ -86,7 +98,6 @@
 * [component/escape-regexp](https://github.com/component/escape-regexp) — escape regular expression special characters
 * [component/thumb](https://github.com/component/thumb) — scale an image or data uri within the given dimensions
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
-* [component/trim](https://github.com/component/trim) — string trimming utilities
 * [component/file](https://github.com/component/file) — file component wrapping the native File and FileReader objects with a higher level API
 * [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
 * [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
