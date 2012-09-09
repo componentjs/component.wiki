@@ -87,6 +87,6 @@
 * [component/trim](https://github.com/component/trim) — string trimming utilities
 * [component/file](https://github.com/component/file) — file component wrapping the native File and FileReader objects with a higher level API
 * [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
-* [component/suggest-email](https://github.com/component/suggest-email) — email suggestion script
+* [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
