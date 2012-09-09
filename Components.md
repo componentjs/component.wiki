@@ -1,10 +1,3 @@
-## Adding to this page
-
-When you add a component to this page, have a look at how others have done so, it should be a single item, with a link to the project's source code, and a short description (one line after formatting has been applied).
-
-If you see a component without a description, feel free to edit the page and add it in, any contributions are appreciated.
-
-# Table of contents
 
 * [Frameworks](#frameworks)
 * [AJAX](#ajax)
@@ -12,7 +5,6 @@ If you see a component without a description, feel free to edit the page and add
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
-* [Utilities](#utilities)
 * [Other](#other)
 
 <a name="wiki-components"></a>
@@ -36,10 +28,6 @@ If you see a component without a description, feel free to edit the page and add
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
 
-* [component/url](https://github.com/component/url) — A simple module for parsing urls
-* [component/query-string](https://github.com/component/query-string) — Simple key / value pair query-string parser and formatter
-* [component/mime](https://github.com/component/mime) — Mime type lookup utility
-* [component/path](https://github.com/component/path) — File path utilities
 * [component/path-to-regexp](https://github.com/component/path-to-regexp) — Turn an Express-style path string such as `/user/:name` into a regular expression.
 * [visionmedia/page.js](https://github.com/visionmedia/page.js) - tiny Express inspired router
 
@@ -84,6 +72,10 @@ If you see a component without a description, feel free to edit the page and add
 
 <a name="wiki-other"></a>
 ## [Other](#other)
+* [component/url](https://github.com/component/url) — A simple module for parsing urls
+* [component/query-string](https://github.com/component/query-string) — Simple key / value pair query-string parser and formatter
+* [component/mime](https://github.com/component/mime) — Mime type lookup utility
+* [component/path](https://github.com/component/path) — File path utilities
 * [component/cookie](https://github.com/component/cookie) — get, set and clear cookies on the client
 * [component/clipboard](https://github.com/component/clipboard) — clipboard library
 * [component/clipboard-dom](https://github.com/component/clipboard-dom) — make a `<button>` write to the system clipboard
