@@ -1,3 +1,7 @@
+## Why component.json?
+
+  While this is not set in stone, going with component.json instead of package.json removes the ambiguity of which packages may or not actually support "components". package.json has been twisted and changed to suit specific needs of npm as well as other javascript environments, though it could be "fixed" we see the clear separation as a clean break. component.json requirements are detailed [here](https://github.com/component/spec/wiki).
+
 ## Why Github style namespacing?
 
   Some may view this as a "bad" feature, however it comes with a few nice benefits. The
