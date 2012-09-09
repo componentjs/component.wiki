@@ -5,8 +5,8 @@
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
-* [Conversion Utilities)(#conversion-utilities)
-* [String Utilities)(#string-utilities)
+* [Conversion Utilities](#conversion-utilities)
+* [String Utilities](#string-utilities)
 * [Other](#other)
 
 <a name="wiki-ajax"></a>
