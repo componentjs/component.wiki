@@ -106,3 +106,4 @@
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
 * [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js - evented models
+* [solutionio/async](https://github.com/solutionio/async) — async patterns, ready made
