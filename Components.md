@@ -105,3 +105,4 @@
 * [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
+* [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js - evented models
