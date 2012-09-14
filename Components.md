@@ -112,3 +112,4 @@
 * [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js - evented models
 * [solutionio/async](https://github.com/solutionio/async) — higher-order functions and common patterns for asynchronous code
 * [solutionio/countdown](https://github.com/solutionio/countdown) — evented countdown timer
+* [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
