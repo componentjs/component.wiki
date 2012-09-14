@@ -42,6 +42,7 @@
 * [component/grow](https://github.com/component/grow) — grow textareas as the user types
 * [component/overlay](https://github.com/component/overlay) — page overlay, perfect for putting behind a dialog
 * [component/confirmation](https://github.com/component/confirmation) — a confirmation dialog
+* [component/more](https://github.com/component/more) — expand and collapse lists
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
