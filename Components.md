@@ -14,6 +14,7 @@
 
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies.
 * [visionmedia/superagent](https://github.com/visionmedia/superagent) — simple fluent HTTP client
+* [component/upload](https://github.com/component/upload) — upload file as multi-part form
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
@@ -43,6 +44,7 @@
 * [component/overlay](https://github.com/component/overlay) — page overlay, perfect for putting behind a dialog
 * [component/confirmation](https://github.com/component/confirmation) — a confirmation dialog
 * [component/more](https://github.com/component/more) — expand and collapse lists
+* [component/dropload](https://github.com/component/dropload) — drag and drop uploading of files
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
@@ -113,3 +115,6 @@
 * [solutionio/async](https://github.com/solutionio/async) — higher-order functions and common patterns for asynchronous code
 * [solutionio/countdown](https://github.com/solutionio/countdown) — evented countdown timer
 * [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
+* [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
+* [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
+* [component/t](https://github.com/component/t) — translation of UI strings
