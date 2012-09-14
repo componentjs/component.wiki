@@ -58,7 +58,7 @@
 * [component/jquery](https://github.com/component/jquery) — the jQuery you already know
 * [component/zepto](https://github.com/component/zepto) — the smaller webkit-only jQuery
 * [component/removed](https://github.com/component/removed) — invoke a callback when the element is removed from the dom
-* [component/removed](https://github.com/component/inserted) — invoke a callback when the element is inserted into the dom
+* [component/inserted](https://github.com/component/inserted) — invoke a callback when the element is inserted into the dom
 * [component/within-document](https://github.com/component/within-document) — check if an element is within the document
 
 <a name="wiki-control-flow"></a>
