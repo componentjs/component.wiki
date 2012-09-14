@@ -1,4 +1,4 @@
-**The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery or underscore. However if you must use them for now, design your APIs in such a way that these are merely implementation details, for example `$(selector).mylibrary(options)` is _not_ a good choice.**
+The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery or underscore. However if you must use them for now, design your APIs in such a way that these are merely implementation details, for example `$(selector).mylibrary(options)` is _not_ a good choice.
 
 * [AJAX](#ajax)
 * [Routing](#routing)
