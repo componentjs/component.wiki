@@ -1,3 +1,5 @@
+This page acts as our "registry". When you add a component to this list it becomes automatically available to `component-search(1)`.
+
 The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery or underscore. However if you must use them for now, design your APIs in such a way that these are merely implementation details, for example `$(selector).mylibrary(options)` is _not_ a good choice.
 
 * [AJAX](#ajax)
