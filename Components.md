@@ -10,6 +10,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Conversion Utilities](#conversion-utilities)
 * [String Utilities](#string-utilities)
 * [Other](#other)
+* [Themes](#themes)
 
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
@@ -123,3 +124,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
 * [component/t](https://github.com/component/t) — translation of UI strings
+
+<a name="wiki-themes"></a>
+## [Themes](#themes)
+
+ * [component/aurora-calendar](https://github.com/component/aurora-calendar) — Aurora calendar theme
