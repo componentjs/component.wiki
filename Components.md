@@ -8,6 +8,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
 * [Conversion Utilities](#conversion-utilities)
+* [Array Utilities](#array-utilities)
 * [String Utilities](#string-utilities)
 * [Other](#other)
 * [Themes](#themes)
@@ -82,6 +83,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
 * [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
+
+<a name="wiki-array-utilities"></a>
+## [Array Utilities](#array-utilities)
+
+* [component/select](https://github.com/component/select) — array filtering
+* [component/map](https://github.com/component/map) — array mapping
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
