@@ -10,6 +10,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Conversion Utilities](#conversion-utilities)
 * [Array Utilities](#array-utilities)
 * [String Utilities](#string-utilities)
+* [Canvas](#canvas)
 * [Other](#other)
 * [Themes](#themes)
 
@@ -40,7 +41,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/tip](https://github.com/component/tip) — tool-tip component, inspired by tipsy
 * [component/pager](https://github.com/component/pager) — pagination ui component
 * [component/popover](https://github.com/component/popover) — popover component built on top of tip
-* [component/sketch](https://github.com/component/sketch) — turn a canvas into a sketch pad
 * [component/notification](https://github.com/component/notification) — growl-style notifications
 * [component/dropdown](https://github.com/component/dropdown) — drop-down menu component with structural styling
 * [component/menu](https://github.com/component/menu) — generic menu component (context menu, autocomplete, etc)
@@ -96,6 +96,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/url](https://github.com/component/url) — url parser
 * [component/query-string](https://github.com/component/query-string) — simple key / value pair query-string parser and formatter
 * [component/trim](https://github.com/component/trim) — string trimming utilities
+
+<a name="wiki-canvas"></a>
+## [Canvas](#canvas)
+
+* [component/pie](https://github.com/component/pie) — pie charts for favicons
+* [component/sketch](https://github.com/component/sketch) — turn a canvas into a sketch pad
 
 <a name="wiki-other"></a>
 ## [Other](#other)
