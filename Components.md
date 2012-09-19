@@ -51,6 +51,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/more](https://github.com/component/more) — expand and collapse lists
 * [component/dropload](https://github.com/component/dropload) — drag and drop uploading of files
 * [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) — make nav-bar stick to top when you scroll down
+* [component/buttonset](https://github.com/component/buttonset) — buttonset menu component
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
