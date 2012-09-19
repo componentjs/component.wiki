@@ -36,7 +36,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/confirmation-popover](https://github.com/component/confirmation-popover) — a popover for inline confirmation
 * [component/confirmation-notification](https://github.com/component/confirmation-notification) — a confirmation notification (accepting friend request for ex)
 * [component/dialog](https://github.com/component/dialog) — a generic dialog with optional overlay, close, modal etc
-* [component/tip](https://github.com/component/tip) — tool-tip component, inspired by [tipsy](https://github.com/jaz303/tipsy)
+* [component/tip](https://github.com/component/tip) — tool-tip component, inspired by tipsy
 * [component/pager](https://github.com/component/pager) — pagination ui component
 * [component/popover](https://github.com/component/popover) — popover component built on top of tip
 * [component/sketch](https://github.com/component/sketch) — turn a canvas into a sketch pad
