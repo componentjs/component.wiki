@@ -1,4 +1,4 @@
-This page acts as our "registry". When you add a component to this list it becomes __automatically__ available to `component-search(1)`.
+This page acts as our "registry". When you add a component to this list it becomes __automatically__ available to `component-search(1)` (refreshed every 30 minutes).
 
 The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery or underscore. However if you must use them for now, design your APIs in such a way that these are merely implementation details, for example `$(selector).mylibrary(options)` is _not_ a good choice.
 
