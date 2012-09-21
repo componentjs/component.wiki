@@ -101,7 +101,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
-* [component/pie](https://github.com/component/pie) — pie charts for favicons
+* [component/pie](https://github.com/component/pie) — pie charts
+* [component/piecon](https://github.com/component/piecon) — pie charts for favicons
+* [component/noticon](https://github.com/component/noticon) — favicon notification bubbles
 * [component/sketch](https://github.com/component/sketch) — turn a canvas into a sketch pad
 
 <a name="wiki-other"></a>
