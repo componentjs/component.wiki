@@ -110,6 +110,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Other](#other)
 
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
+* [component/preloader](https://github.com/component/preloader) — image preloader with progress events
 * [component/path](https://github.com/component/path) — file path utilities (basename, dirname, extname)
 * [component/cookie](https://github.com/component/cookie) — get, set and clear cookies on the client
 * [component/clipboard](https://github.com/component/clipboard) — clipboard library
