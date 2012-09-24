@@ -128,6 +128,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/object](https://github.com/component/object) — object utilities (keys, values, etc)
 * [component/escape-regexp](https://github.com/component/escape-regexp) — escape regular expression special characters
 * [component/thumb](https://github.com/component/thumb) — scale an image or data uri within the given dimensions
+* [component/batch](https://github.com/component/batch) — async task batching with progress events
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
 * [component/file](https://github.com/component/file) — file component wrapping the native File and FileReader objects with a higher level API
 * [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
