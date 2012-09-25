@@ -51,7 +51,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/confirmation](https://github.com/component/confirmation) — a confirmation dialog
 * [component/more](https://github.com/component/more) — expand and collapse lists
 * [component/dropload](https://github.com/component/dropload) — drag and drop uploading of files
-* [component/buttonset](https://github.com/component/buttonset) — buttonset menu component
+* [retrofox/buttonset](https://github.com/RetroFOX/buttonset) — buttonset menu component
 * [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) — make nav-bar stick to top when you scroll down
 
 <a name="wiki-dom-manipulation"></a>
