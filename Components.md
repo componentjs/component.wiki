@@ -144,6 +144,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
 * [component/t](https://github.com/component/t) — translation of UI strings
+* [component/json](https://github.com/component/json) — JSON parser / stringifier
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
