@@ -91,6 +91,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Date Utilities](#date-utilities)
 
 * [component/relative-date](https://github.com/component/relative-date) — relative date in words
+* [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
+* [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
@@ -140,8 +142,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/batch](https://github.com/component/batch) — async task batching with progress events
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
 * [component/file](https://github.com/component/file) — file component wrapping the native File and FileReader objects with a higher level API
-* [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
-* [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
 * [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
