@@ -8,6 +8,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
 * [Conversion Utilities](#conversion-utilities)
+* [Date Utilities](#date-utilities)
 * [Array Utilities](#array-utilities)
 * [String Utilities](#string-utilities)
 * [Canvas](#canvas)
@@ -85,6 +86,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
 * [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
 * [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 m') => 266400000`
+
+<a name="wiki-date-utilities"></a>
+## [Date Utilities](#date-utilities)
+
+* [component/relative-date](https://github.com/component/relative-date) — relative date in words
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
