@@ -77,6 +77,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/emitter](https://github.com/component/emitter) — an event emitter, similar to the one built into node
 * [component/bus](https://github.com/component/bus) — application-wide event bus component (a singleton `Emitter`).
+* [juliangruber/stream](https://github.com/juliangruber/stream) — the stream module from node core, using `Emitter`
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
