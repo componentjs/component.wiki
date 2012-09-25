@@ -106,6 +106,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/piecon](https://github.com/component/piecon) — pie charts for favicons
 * [component/noticon](https://github.com/component/noticon) — favicon notification bubbles
 * [component/sketch](https://github.com/component/sketch) — turn a canvas into a sketch pad
+* [component/convolve](https://github.com/component/convolve) — canvas convolution filter (sharpen, blur, emboss etc) 
 
 <a name="wiki-other"></a>
 ## [Other](#other)
