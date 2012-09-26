@@ -156,6 +156,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
 * [component/t](https://github.com/component/t) — translation of UI strings
 * [component/json](https://github.com/component/json) — JSON parser / stringifier
+* [retrofox/toolkit](https://github.com/retrofox/toolkit) — toolkit component builder
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
