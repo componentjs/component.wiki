@@ -107,7 +107,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/url](https://github.com/component/url) — url parser
 * [component/query-string](https://github.com/component/query-string) — simple key / value pair query-string parser and formatter
 * [component/trim](https://github.com/component/trim) — string trimming utilities
-* [jprichardson/string.js](https://github.com/jprichardson/string.js) - string library to strip tags, escape HTML, and decode HTML entities
+* [jprichardson/string.js](https://github.com/jprichardson/string.js) — string library to strip tags, escape HTML, and decode HTML entities
+* [componitable/format-number](https://github.com/componitable/format-number) — Format numbers as strings with ',' separators and currency etc.
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
