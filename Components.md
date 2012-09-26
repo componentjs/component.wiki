@@ -104,6 +104,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
 
+* [component/pad](https://github.com/component/pad) — string padding utility, left / right / center
 * [component/url](https://github.com/component/url) — url parser
 * [component/query-string](https://github.com/component/query-string) — simple key / value pair query-string parser and formatter
 * [component/trim](https://github.com/component/trim) — string trimming utilities
