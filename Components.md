@@ -46,6 +46,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/dropdown](https://github.com/component/dropdown) — drop-down menu component with structural styling
 * [component/menu](https://github.com/component/menu) — generic menu component (context menu, autocomplete, etc)
 * [colinf/listbox-menu](https://github.com/colinf/listbox-menu) — a listbox menu component built on top of component/menu
+* [colinf/datepicker](https://github.com/colinf/datepicker) — a datepicker component built on top of component/calendar and popover
 * [component/counter](https://github.com/component/counter) — a counter, great for displaying number of downloads etc.
 * [component/grow](https://github.com/component/grow) — grow textareas as the user types
 * [component/overlay](https://github.com/component/overlay) — page overlay, perfect for putting behind a dialog
