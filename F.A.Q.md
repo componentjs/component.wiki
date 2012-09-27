@@ -12,7 +12,7 @@
   first being that you automatically know where docs can be found because you know where
   the repository lives!
 
-  Another benefit is that there is no name squatting, anyone can use whatever name the like.
+  Another benefit is that there is no name squatting, anyone can use whatever name they like.
   For example `component/dialog`, `visionmedia/dialog`, and `tootallnate/dialog` all use the
   name "dialog", however you could use all three as dependencies in various components within
   your application, and still `require('dialog')`.
