@@ -100,6 +100,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/select](https://github.com/component/select) — array filtering
 * [component/map](https://github.com/component/map) — array mapping
+* [component/sum](https://github.com/component/sum) — sum utility
 * [retrofox/to-object](https://github.com/retrofox/to-object) — convert to object
 
 <a name="wiki-string-utilities"></a>
