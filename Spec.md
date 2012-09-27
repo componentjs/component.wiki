@@ -1,0 +1,129 @@
+  Home of the component spec-ish. If you're new to components perhaps read this blog [post](http://tjholowaychuk.com/post/27984551477/components). The following "spec" is very much in flux
+as we try things out and see what works best. Feel free to open up issues for any changes you would suggest. The motiviation behind this document is to encourage other communities (Ruby, Python, etc) to develop similar tools in their native language if desired.
+
+# component.json
+
+  Components __MUST__ provide a "component.json" file to describe the component's functionality and contents. Component developers __MUST__ explicitly state the relevant file(s) via `scripts`, `styles` and others. This makes it easy for consumers to work with packages and reduces I/O. Another added benefit of this is that component installation tools may skip tarballs and fetch these files directly if desired, which can drastically improve installation times. Below is an example of a tooltip component:
+
+```js
+{
+  "name": "tip",
+  "repo": "component/tip",
+  "description": "Tip component",
+  "version": "0.0.1",
+  "keywords": ["tooltip", "tip", "ui"],
+  "dependencies": {
+    "component/emitter": "*",
+    "component/jquery": "*"
+  },
+  "scripts": ["index.js", "template.js"],
+  "styles": ["tip.css"]
+}
+```
+
+## .name
+
+  The component __MUST__ have a "name", this is what will be passed to `require()`.
+
+## .repo
+
+  The component __MUST__ have a "repo" property, this is registry end-point consisting of `<username>/<project>`, for example "visionmedia/page.js" or "component/dialog".
+
+## .main
+
+  It is recommended that you use "index.js" for the main component file, however if you use
+another filename, you __MUST__ define a "main" field for that. A component __MUST__
+have only one "main" file specified, and it __MUST__ still be listed in the "scripts" array.
+
+## .scripts
+
+  The `scripts` field explicitly specifies the JavaScript files that this component relies on. These __MUST__ be regular JavaScript, not CoffeeScript, LiveScript or similar compiled languages. You may of course develop in these languages and compile to native JavaScript, however it is highly recommended that _public_ components are written using JavaScript.
+
+## .styles
+
+  The `styles` field explicitly specifies the stylesheets for this component, and follow the same rules as `scripts`, compilers such as Stylus or SASS may be used to compile down to regular CSS, however it is not recommended. Keeping components small and focused also greatly reduces the need for such tools. Opinionated styling unless tightly integrated with the component __SHOULD__ be left out. For example [Calendar](https://github.com/component/calendar) has very minimal structural styling only, while the [Aurora Calendar](https://github.com/component/aurora-calendar) theme provides more opinionated styles.
+
+## .files
+
+  In the future we will classify more file types, however for those which are not treated uniquely such as fonts may be placed in a `files` array to aid build and installation tools.
+
+## .templates
+
+  Templates __MUST__ be compiled down to regular JavaScript and added to the `scripts` array before publishing a release to Github. For example: Jade, Hogan and many other template engines allow templates to be compiled to a self-contained executable function; they do not require the entire library itself. When possible it is strongly suggested that you use raw HTML and intrinsic DOM manipulation for public components so that contributors feel comfortable. This is often easily possible, as components are focused, for example a tooltip or dialog has very little markup.
+
+## .dependencies
+
+  Runtime dependencies. For example:
+
+```json
+{
+  "dependencies": {
+    "component/emitter": "*",
+    "visionmedia/page.js": "1.3.0"
+  }
+}
+```
+
+## .development
+
+  Development dependencies. For example:
+
+```json
+{
+  "development": {
+    "component/assert": "*",
+    "visionmedia/mocha": "*"
+  }
+}
+```
+
+## .bundled
+
+  Bundled dependencies are already located on disk, are not installed, but _are_ however included in the builds, thus no versions need to be defined. For example:
+
+```json
+{
+  "bundled": ["my-emitter"]
+}
+```
+
+__TODO__: this name sucks... `local`?
+
+## Custom properties
+
+  Custom properties may of course be used to facilitate custom build steps. For example if you're a fan of CoffeeScript and you wish to skip manual compilation for custom app-specific components, you could simply add a property named `coffee: ["foo.coffee"]` and handle the translation in the build step. Custom properties __SHOULD__ be namespaced to prevent future collisions.
+
+### Vendor-specific styling
+
+  TODO: we should be doing this sort of thing at build-time, so consumers can opt out of unsupported vendors etc... aka we should write prefix-less CSS as much as possible.
+
+# Installation
+
+  Tools such as the JavaScript [component(1)](https://github.com/component/component) implementation allow consumers to install, search, and build components. These tools may vary from community to community, however they __SHOULD__:
+
+  - allow installation via `<user>/<project>` for example "component/tip"
+  - default installation to the `./component` directory
+  - allow building of the component(s) for development
+  - allow searching components
+
+  The installation tool __MUST__ install the component to a directory using the `<user>` / `<project>` combo, with the `/` replaced by a hypen `-`. For example `$ component install visionmedia/page` would install the files to `./components/visionmedia-page`. The following snippet further illustrates this for a "popover" component:
+
+```
+$ ls -1 components
+component-emitter
+component-jquery
+component-tip
+```
+
+## Registry
+
+  Components are currently fetched from Github, however in the future we may allow for completely swapping out the registry, as well as multiple registry support. This means alternative registries __MUST__ comply with the Github-style urls following:
+
+  - `GET /:user/:project/master/:file` to fetch files for `*`, otherwise the same as below
+  - `GET /:user/:project/:version/:file` to fetch a file's contents (`GET /component/tip/0.0.1/component.json`)
+
+## Building
+
+  TODO: detail...
+
+  For reference view the [JavaScript builder implementation](https://github.com/component/builder.js).
