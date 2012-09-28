@@ -163,6 +163,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/t](https://github.com/component/t) — translation of UI strings
 * [component/json](https://github.com/component/json) — JSON parser / stringifier
 * [retrofox/toolkit](https://github.com/retrofox/toolkit) — toolkit component builder
+* [component/gesture](https://github.com/component/gesture) — multi-touch gestures
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
