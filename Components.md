@@ -164,6 +164,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/json](https://github.com/component/json) — JSON parser / stringifier
 * [retrofox/toolkit](https://github.com/retrofox/toolkit) — toolkit component builder
 * [component/gesture](https://github.com/component/gesture) — multi-touch gestures
+* [component/hammer.js](https://github.com/component/hammer.js) — hammerjs gestures
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
