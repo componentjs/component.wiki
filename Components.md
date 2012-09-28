@@ -66,7 +66,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/domify](https://github.com/component/domify) — turn HTML into DOM elements
 * [component/escape-html](https://github.com/component/escape-html) — escape HTML entities in a string
 * [component/classes](https://github.com/component/classes) — cross-browser element class manipulation (add, remove, toggle, etc)
-* [component/style](https://github.com/component/style) — style canvas renders using CSS
 * [component/zest](https://github.com/component/zest) — a fast, lightweight, and extensible CSS selector engine
 * [component/jquery](https://github.com/component/jquery) — the jQuery you already know
 * [component/zepto](https://github.com/component/zepto) — the smaller webkit-only jQuery
@@ -127,6 +126,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/convolve](https://github.com/component/convolve) — canvas convolution filter (sharpen, blur, emboss etc) 
 * [danzajdband/zelig](https://github.com/danzajdband/zelig) — classic convolution filters on top of component/convolve
 * [component/focus](https://github.com/component/focus) — image focal point detection
+* [component/style](https://github.com/component/style) — style canvas renders using CSS
 
 <a name="wiki-other"></a>
 ## [Other](#other)
