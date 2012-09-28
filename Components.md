@@ -125,7 +125,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/noticon](https://github.com/component/noticon) — favicon notification bubbles
 * [component/sketch](https://github.com/component/sketch) — turn a canvas into a sketch pad
 * [component/convolve](https://github.com/component/convolve) — canvas convolution filter (sharpen, blur, emboss etc) 
-* [danzajdband/zelig](https://github.com/danzajdband/zelig) — Classic convolution filters on top of component/convolve
+* [danzajdband/zelig](https://github.com/danzajdband/zelig) — classic convolution filters on top of component/convolve
+* [component/focus](https://github.com/component/focus) — image focal point detection
 
 <a name="wiki-other"></a>
 ## [Other](#other)
