@@ -165,6 +165,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/toolkit](https://github.com/retrofox/toolkit) — toolkit component builder
 * [component/gesture](https://github.com/component/gesture) — multi-touch gestures
 * [component/hammer.js](https://github.com/component/hammer.js) — hammerjs gestures
+* [necolas/normalize.css](https://github.com/necolas/normalize.css — a modern, html5-ready alternative to css resets
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
