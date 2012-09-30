@@ -131,6 +131,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/vector](https://github.com/component/vector) — vector
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
 * [component/preloader](https://github.com/component/preloader) — image preloader with progress events
 * [component/path](https://github.com/component/path) — file path utilities (basename, dirname, extname)
