@@ -13,6 +13,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [String Utilities](#string-utilities)
 * [Number Utilities](#number-utilities)
 * [Canvas](#canvas)
+* [Shims](#shims)
 * [Other](#other)
 * [Themes](#themes)
 
@@ -134,6 +135,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danzajdband/zelig](https://github.com/danzajdband/zelig) — classic convolution filters on top of component/convolve
 * [component/focus](https://github.com/component/focus) — image focal point detection
 * [component/style](https://github.com/component/style) — style canvas renders using CSS
+
+<a name="wiki-shims"></a>
+## [Shims](#shims)
+
+* [paulmillr/es6-shim](https://github.com/paulmillr/es6-shim) — ECMAScript 6 (Harmony) compatibility shims for legacy JavaScript engines
 
 <a name="wiki-other"></a>
 ## [Other](#other)
