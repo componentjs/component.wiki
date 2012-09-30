@@ -11,6 +11,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Date Utilities](#date-utilities)
 * [Array Utilities](#array-utilities)
 * [String Utilities](#string-utilities)
+* [Number Utilities](#number-utilities)
 * [Canvas](#canvas)
 * [Other](#other)
 * [Themes](#themes)
@@ -114,7 +115,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/query-string](https://github.com/component/query-string) — simple key / value pair query-string parser and formatter
 * [component/trim](https://github.com/component/trim) — string trimming utilities
 * [jprichardson/string.js](https://github.com/jprichardson/string.js) — string library to strip tags, escape HTML, and decode HTML entities
-* [componitable/format-number](https://github.com/componitable/format-number) — Format numbers as strings with ',' separators and currency etc.
+
+
+<a name="wiki-number-utilities"></a>
+## [Number Utilities](#number-utilities)
+
+* [component/humanize-number](https://github.com/component/humanize-number) — humanize numbers (`1000 -> 1,000`)
+* [componitable/format-number](https://github.com/componitable/format-number) — format numbers as strings with ',' separators and currency etc.
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
