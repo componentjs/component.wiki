@@ -180,7 +180,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
 * [component/t](https://github.com/component/t) — translation of UI strings
 * [component/json](https://github.com/component/json) — JSON parser / stringifier
-* [retrofox/toolkit](https://github.com/retrofox/toolkit) — toolkit component builder
+* [retrofox/collection](https://github.com/retrofox/collection) — collection component builder
 * [component/gesture](https://github.com/component/gesture) — multi-touch gestures
 * [component/hammer.js](https://github.com/component/hammer.js) — hammerjs gestures
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
