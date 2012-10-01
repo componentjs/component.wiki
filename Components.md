@@ -155,6 +155,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/inherit](https://github.com/component/inherit) — prototype inheritance utility
 * [component/touchit](https://github.com/component/touchit) — multi-touch event simulation for your browser
 * [component/type](https://github.com/component/type) — a less broken `typeof` (supports date, regexp, arguments and array)
+* [manuelstofer/is](https://github.com/manuelstofer/is) — type checking functions (is.array, is.string, is.function etc)
 * [component/favicon](https://github.com/component/favicon) — dynamically change a favicon using a data uri string, typically from `canvas.toDataURL()`
 * [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
 * [component/assert](https://github.com/component/assert) — assertion library
