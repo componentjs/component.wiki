@@ -85,6 +85,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/stream](https://github.com/juliangruber/stream) — the stream module from node core, using `Emitter`
 * [juliangruber/fwd](https://github.com/juliangruber/fwd) — Forward one (emitter|stream)'s events to another. Filter with rules and functions on-the-fly.
 * [juliangruber/streamback](https://github.com/juliangruber/streamback) — Turn repeatedly called callbacks into streams. Pass a streamback!
+* [juliangruber/events](https://github.com/juliangruber/events) — node's events module as a wrapper around `component/emitter`
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
