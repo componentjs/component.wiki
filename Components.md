@@ -58,7 +58,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/buttonset](https://github.com/RetroFOX/buttonset) — buttonset menu component
 * [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) — make nav-bar stick to top when you scroll down
 * [jamesarosen/ember-progressbars](https://github.com/jamesarosen/ember-progressbars) - Twitter-Bootstrap-compatible progress bars for Ember.js
-* [juliangruber/insert-list](https://github.com/juliangruber/insert-list) — Minimal list UI that is a writable Stream and supports sorting by predefined keys
+* [juliangruber/sorta](https://github.com/juliangruber/sorta) — preserve the ordering of html elements in the browser as updates stream in
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
