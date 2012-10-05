@@ -86,6 +86,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/fwd](https://github.com/juliangruber/fwd) — Forward one (emitter|stream)'s events to another. Filter with rules and functions on-the-fly.
 * [juliangruber/streamback](https://github.com/juliangruber/streamback) — Turn repeatedly called callbacks into streams. Pass a streamback!
 * [juliangruber/events](https://github.com/juliangruber/events) — node's events module as a wrapper around `component/emitter`
+* [juliangruber/through](https://github.com/juliangruber/through) — simple way to create a ReadableWritable stream that works
+* [juliangruber/duplexer](https://github.com/juliangruber/duplexer) — Creates a duplex stream
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
