@@ -140,6 +140,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danzajdband/zelig](https://github.com/danzajdband/zelig) — classic convolution filters on top of component/convolve
 * [component/focus](https://github.com/component/focus) — image focal point detection
 * [component/style](https://github.com/component/style) — style canvas renders using CSS
+* [component/simplify](https://github.com/component/simplify) — path simplification utility
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
