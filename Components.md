@@ -194,4 +194,5 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Themes](#themes)
 
  * [component/aurora-calendar](https://github.com/component/aurora-calendar) — Aurora calendar theme
+ * [colinf/celtic-calendar](https://github.com/colinf/celtic-calendar) — Celtic calendar theme
  * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — Darktone calendar theme
