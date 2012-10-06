@@ -64,7 +64,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
 
-* [component/event](https://github.com/component/event) — low-level DOM event binding
+* [component/event](https://github.com/component/event) — low-level event binding
+* [component/delegate](https://github.com/component/delegate) — low-level event delegation
 * [component/dom](https://github.com/component/dom) — jQuery inspired DOM traversal / manipulation component
 * [component/matches-selector](https://github.com/component/matches-selector) — Check if an element matches a given selector
 * [component/domify](https://github.com/component/domify) — turn HTML into DOM elements
