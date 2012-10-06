@@ -112,6 +112,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/sum](https://github.com/component/sum) — sum utility
 * [component/find](https://github.com/component/find) — find the first matching value
 * [component/in-groups-of](https://github.com/component/in-groups-of) — return an array in groups of N
+* [component/group-by](https://github.com/component/group-by) — group an array by prop or function
 * [retrofox/to-object](https://github.com/retrofox/to-object) — convert to object
 
 <a name="wiki-string-utilities"></a>
