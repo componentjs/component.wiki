@@ -97,7 +97,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
 * [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
-* [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 m') => 266400000`
+* [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
