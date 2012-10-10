@@ -14,6 +14,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Number Utilities](#number-utilities)
 * [Canvas](#canvas)
 * [Shims](#shims)
+* [Testing](#testing)
 * [Other](#other)
 * [Themes](#themes)
 
@@ -152,6 +153,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [paulmillr/es6-shim](https://github.com/paulmillr/es6-shim) — ECMAScript 6 (Harmony) compatibility shims for legacy JavaScript engines
 
+<a name="wiki-testing"></a>
+## [Testing](#testing)
+
+* [component/assert](https://github.com/component/assert) — assertion library
+
 <a name="wiki-other"></a>
 ## [Other](#other)
 
@@ -169,7 +175,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
 * [component/favicon](https://github.com/component/favicon) — dynamically change a favicon using a data uri string, typically from `canvas.toDataURL()`
 * [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
-* [component/assert](https://github.com/component/assert) — assertion library
 * [component/states](https://github.com/component/states) — an object containing states
 * [component/countries](https://github.com/component/countries) — an object containing countries
 * [component/regexps](https://github.com/component/regexps) — a collection of regular expressions
@@ -195,7 +200,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/gesture](https://github.com/component/gesture) — multi-touch gestures
 * [component/hammer.js](https://github.com/component/hammer.js) — hammerjs gestures
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
-* [component/raf](https://github.com/component/raf — `requestAnimationFrame()` and fallback
+* [component/raf](https://github.com/component/raf) — `requestAnimationFrame()` and fallback
+* [component/stack](https://github.com/component/stack) — array of `CallSite` objects
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
