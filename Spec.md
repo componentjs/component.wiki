@@ -89,6 +89,19 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
 __TODO__: this name sucks... `local`?
 
+## .auth
+
+  The "auth" property __MAY__ be supported to authenticate with the remote via [Basic Auth](http://en.wikipedia.org/wiki/Basic_access_authentication):
+
+```json
+{
+  "auth": {
+    "user": "tobi",
+    "pass": "imaferret"
+  }
+}
+```
+
 ## Custom properties
 
   Custom properties may of course be used to facilitate custom build steps. For example if you're a fan of CoffeeScript and you wish to skip manual compilation for custom app-specific components, you could simply add a property named `coffee: ["foo.coffee"]` and handle the translation in the build step. Custom properties __SHOULD__ be namespaced to prevent future collisions.
