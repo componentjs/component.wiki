@@ -93,6 +93,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/through](https://github.com/juliangruber/through) — simple way to create a ReadableWritable stream that works
 * [juliangruber/duplexer](https://github.com/juliangruber/duplexer) — Creates a duplex stream
 * [juliangruber/min-wait](https://github.com/juliangruber/min-wait) — Through stream that buffers data for at least x milliseconds
+* [juliangruber/mux](https://github.com/juliangruber/mux) — Multiplex streams
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
