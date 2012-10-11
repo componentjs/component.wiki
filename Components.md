@@ -212,7 +212,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 ### Aurora
 
- * [component/aurora](https://github.com/component/aurora) — Aurora bundled of all sub-themes
+ * [component/aurora](https://github.com/component/aurora) — Aurora bundle of all sub-themes
  * [component/aurora-tip](https://github.com/component/aurora-tip) — tooltip theme
  * [component/aurora-calendar](https://github.com/component/aurora-calendar) — calendar theme
  * [component/aurora-popover](https://github.com/component/aurora-popover) — popover theme
