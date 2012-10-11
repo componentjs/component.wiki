@@ -63,6 +63,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/sorta](https://github.com/juliangruber/sorta) — preserve the ordering of html elements in the browser as updates stream in
 * [necolas/suit-button](https://github.com/necolas/suit-button) - a CSS template for UI buttons
 * [tomerdmnt/tag-input](https://github.com/tomerdmnt/tag-input) - an Evernote like tags input
+
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
 
