@@ -130,6 +130,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/trim](https://github.com/component/trim) — string trimming utilities
 * [jprichardson/string.js](https://github.com/jprichardson/string.js) — string library to strip tags, escape HTML, and decode HTML entities
 * [component/truncate](https://github.com/component/truncate) — String truncation utility ...
+* [timoxley/diff](https://github.com/timoxley/diff) — String diff + patch/apply
 
 
 <a name="wiki-number-utilities"></a>
