@@ -81,6 +81,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/inserted](https://github.com/component/inserted) — invoke a callback when the element is inserted into the dom
 * [component/within-document](https://github.com/component/within-document) — check if an element is within the document
 * [componitable/editable](https://github.com/componitable/editable) — provides an API for developing in-line editing controls (click to edit, blur to save).
+* [timoxley/mouse-select](https://github.com/timoxley/mouse-select) — Use mouse to highlight and select html elements.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
