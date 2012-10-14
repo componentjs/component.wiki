@@ -81,7 +81,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/inserted](https://github.com/component/inserted) — invoke a callback when the element is inserted into the dom
 * [component/within-document](https://github.com/component/within-document) — check if an element is within the document
 * [componitable/editable](https://github.com/componitable/editable) — provides an API for developing in-line editing controls (click to edit, blur to save).
-* [timoxley/element-selector](https://github.com/timoxley/element-selector) — Select/highlight DOM elements with the mouse.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
@@ -209,6 +208,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
 * [component/raf](https://github.com/component/raf) — `requestAnimationFrame()` and fallback
 * [component/stack](https://github.com/component/stack) — array of `CallSite` objects
+* [timoxley/element-selector](https://github.com/timoxley/element-selector) — Select/highlight DOM elements with the mouse.
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
