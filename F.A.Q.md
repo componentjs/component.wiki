@@ -29,6 +29,10 @@
 
   The upcoming web components spec wants you to write styles, templates, and scripts in a single .html file that can be loaded by the browser. This is a great step towards reusable components, and ridding the world of framework-specific implementations, however at the end of the day you _still_ want clean code. When web components become standard I would propose that we write our components in stand-alone .css, .js, and .html files like we do today, and simply compile them to .html that a browser can consume.
 
+## Why explicitly list all assets in component.json?
+
+  Some expect component(1) to auto-discover scripts via parsing `require()`s, personally I find this an unnecessary hack, for several reasons. The first being that if your component has enough scripts that it's inconvenient to list a few in an array, then that's a sure sign your component is too large. Secondly this adds additional needless complication to implementations of component, and lastly the explicit listing of assets is what makes `component install` so much faster than similar tools, we can download binaries directly from the remote instead of git clones, or fetching and unpacking tarballs.
+
 ## Do I have to manually build all the time?
 
   No, the `component build` command is one method of performing a build, however you may use a builder within your application (builder.js for example), to re-build on request. The `component build` command is great for development of individual components because it's already available to you and requires no setup. I recommend using a "watcher" (https://github.com/visionmedia/watch) and backgrounding this while you work on a component, then it's as if there was no build step at all, you'll just be able to work on the component's assets freely. For example `$ watch make &`, then `fg` to bring that job back as the foreground job in your shell. 
