@@ -140,6 +140,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jprichardson/string.js](https://github.com/jprichardson/string.js) — string library to strip tags, escape HTML, and decode HTML entities
 * [component/truncate](https://github.com/component/truncate) — String truncation utility ...
 * [timoxley/diff](https://github.com/timoxley/diff) — String diff + patch/apply
+* [component/directionality](https://github.com/component/directionality) — RTL and LTR language detection
 
 
 <a name="wiki-number-utilities"></a>
