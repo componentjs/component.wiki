@@ -89,16 +89,16 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
 __TODO__: this name sucks... `local`?
 
-## .auth
+## .remotes
 
-  The "auth" property __MAY__ be supported to authenticate with the remote via [Basic Auth](http://en.wikipedia.org/wiki/Basic_access_authentication):
+  The "remotes" property __MAY__ be supported to support additional component servers, where github is implied. When supported installation attempts __MUST__ be made in the order defined by the array.
 
 ```json
 {
-  "auth": {
-    "user": "tobi",
-    "pass": "imaferret"
-  }
+  "remotes": [
+    "http://localhost:3000",
+    "http://user:pass@private"
+  ]
 }
 ```
 
