@@ -212,7 +212,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
 * [component/raf](https://github.com/component/raf) — `requestAnimationFrame()` and fallback
 * [component/stack](https://github.com/component/stack) — array of `CallSite` objects
-* [timoxley/element-selector](https://github.com/timoxley/element-selector) — Select/highlight DOM elements with the mouse.
+* [timoxley/element-selector](https://github.com/timoxley/element-selector) — select/highlight DOM elements with the mouse.
+* [timoxley/backbone-events](https://github.com/timoxley/backbone-events) — Backbone.Events component
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
