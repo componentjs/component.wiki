@@ -164,7 +164,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
 
-* [component/assert](https://github.com/component/assert) — assertion library
+* [component/assert](https://github.com/component/assert) — C-style assertion library
+* [timoxley/assert](https://github.com/timoxley/assert) — node-style assertion library
 
 <a name="wiki-other"></a>
 ## [Other](#other)
