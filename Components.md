@@ -4,6 +4,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [AJAX](#ajax)
 * [Routing](#routing)
+* [Data Modelling](#data-modelling)
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
@@ -30,6 +31,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/path-to-regexp](https://github.com/component/path-to-regexp) — turn an Express-style path string such as `/user/:name` into a regular expression.
 * [visionmedia/page.js](https://github.com/visionmedia/page.js) - tiny Express inspired router
+
+<a name="data-modelling"></a>
+## [Data Modelling](#data-modelling)
+
+* [component/model](https://github.com/component/model) - tiny, flexible, extensibly data models
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
