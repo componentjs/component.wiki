@@ -226,6 +226,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/element-selector](https://github.com/timoxley/element-selector) — select/highlight DOM elements with the mouse.
 * [timoxley/backbone-events](https://github.com/timoxley/backbone-events) — Backbone.Events component
 * [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
+* [timoxley/backbone-mediator](https://github.com/chalbert/Backbone-Mediator) — Backbone.Mediator component
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
