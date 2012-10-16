@@ -141,6 +141,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/truncate](https://github.com/component/truncate) — String truncation utility ...
 * [timoxley/diff](https://github.com/timoxley/diff) — String diff + patch/apply
 * [component/directionality](https://github.com/component/directionality) — RTL and LTR language detection
+* [retrofox/standarize](https://github.com/retrofox/standarize) — String standarize utility
+* [retrofox/namize](https://github.com/retrofox/namize) — String namize utility
+* [retrofox/slugize](https://github.com/retrofox/slugize) — String slugize utility
 
 
 <a name="wiki-number-utilities"></a>
