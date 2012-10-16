@@ -210,7 +210,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
-* [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js - evented models
 * [solutionio/async](https://github.com/solutionio/async) — higher-order functions and common patterns for asynchronous code
 * [solutionio/countdown](https://github.com/solutionio/countdown) — evented countdown timer
 * [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
@@ -224,12 +223,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/raf](https://github.com/component/raf) — `requestAnimationFrame()` and fallback
 * [component/stack](https://github.com/component/stack) — array of `CallSite` objects
 * [timoxley/element-selector](https://github.com/timoxley/element-selector) — select/highlight DOM elements with the mouse.
-* [timoxley/backbone-events](https://github.com/timoxley/backbone-events) — Backbone.Events component
-* [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
-* [timoxley/backbone-mediator](https://github.com/chalbert/Backbone-Mediator) — Backbone.Mediator component
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
+
+### Backbone
+* [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js - evented models
+* [timoxley/backbone-events](https://github.com/timoxley/backbone-events) — Backbone.Events component
+* [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
+* [chalbert/backbone-mediator](https://github.com/chalbert/Backbone-Mediator) — Backbone.Mediator component
 
 ### Aurora
 
