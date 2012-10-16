@@ -224,14 +224,16 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/stack](https://github.com/component/stack) — array of `CallSite` objects
 * [timoxley/element-selector](https://github.com/timoxley/element-selector) — select/highlight DOM elements with the mouse.
 
-<a name="wiki-themes"></a>
-## [Themes](#themes)
+<a name="wiki-backbone"></a>
+## [Backbone](#backbone)
 
-### Backbone
 * [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js - evented models
 * [timoxley/backbone-events](https://github.com/timoxley/backbone-events) — Backbone.Events component
 * [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
 * [chalbert/backbone-mediator](https://github.com/chalbert/Backbone-Mediator) — Backbone.Mediator component
+
+<a name="wiki-themes"></a>
+## [Themes](#themes)
 
 ### Aurora
 
