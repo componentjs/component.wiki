@@ -16,6 +16,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Canvas](#canvas)
 * [Shims](#shims)
 * [Testing](#testing)
+* [Styling](#styling)
 * [Other](#other)
 * [Backbone](#backbone)
 * [Themes](#themes)
@@ -182,6 +183,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/assert](https://github.com/component/assert) — C-style assertion library
 * [timoxley/assert](https://github.com/timoxley/assert) — node-style assertion library
 
+<a name="wiki-styling"></a>
+## [Styling](#styling)
+
+* [component/simple-grid](https://github.com/component/simple-grid) — simple responsive css grids
+* [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css 
+
 <a name="wiki-other"></a>
 ## [Other](#other)
 
@@ -223,7 +230,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/json](https://github.com/component/json) — JSON parser / stringifier
 * [component/gesture](https://github.com/component/gesture) — multi-touch gestures
 * [component/hammer.js](https://github.com/component/hammer.js) — hammerjs gestures
-* [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
+resets
 * [component/raf](https://github.com/component/raf) — `requestAnimationFrame()` and fallback
 * [component/stack](https://github.com/component/stack) — array of `CallSite` objects
 * [timoxley/element-selector](https://github.com/timoxley/element-selector) — select/highlight DOM elements with the mouse.
