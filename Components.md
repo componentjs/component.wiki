@@ -118,6 +118,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
 
+* [component/date-range](https://github.com/component/date-range) — normalized object representation of a date range
 * [component/relative-date](https://github.com/component/relative-date) — relative date in words
 * [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
 * [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
