@@ -217,6 +217,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/history](https://github.com/component/history) — keep track of and cycle through capped history (chat messages, REPL command-lines etc).
 * [component/indexof](https://github.com/component/indexof) — find the index of an element in an array because ie-sucks
 * [component/object](https://github.com/component/object) — object utilities (keys, values, etc)
+* [component/clone](https://github.com/component/clone) — object clone utility
 * [component/escape-regexp](https://github.com/component/escape-regexp) — escape regular expression special characters
 * [component/thumb](https://github.com/component/thumb) — scale an image or data uri within the given dimensions
 * [component/batch](https://github.com/component/batch) — async task batching with progress events
