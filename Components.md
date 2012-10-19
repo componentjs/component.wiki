@@ -145,6 +145,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/pad](https://github.com/component/pad) — string padding utility, left / right / center
 * [component/url](https://github.com/component/url) — url parser
 * [component/query-string](https://github.com/component/query-string) — simple key / value pair query-string parser and formatter
+* [retrofox/deromanize](https://github.com/retrofox/deromanize) — Convert the number in roman numerical format to a number
 * [component/trim](https://github.com/component/trim) — string trimming utilities
 * [jprichardson/string.js](https://github.com/jprichardson/string.js) — string library to strip tags, escape HTML, and decode HTML entities
 * [component/truncate](https://github.com/component/truncate) — String truncation utility ...
@@ -152,7 +153,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/directionality](https://github.com/component/directionality) — RTL and LTR language detection
 * [retrofox/standarize](https://github.com/retrofox/standarize) — String standarize utility
 * [retrofox/namize](https://github.com/retrofox/namize) — String namize utility
-* [retrofox/slugize](https://github.com/retrofox/slugize) — String slugize utility
+
+https://github.com/RetroFOX/deromanize
 
 
 <a name="wiki-number-utilities"></a>
@@ -161,6 +163,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/humanize-number](https://github.com/component/humanize-number) — humanize numbers (`1000 -> 1,000`)
 * [componitable/format-number](https://github.com/componitable/format-number) — format numbers as strings with ',' separators and currency etc.
 * [danzajdband/random](https://github.com/danzajdband/random) - Generate random numbers.
+* [retrofox/romanize](https://github.com/retrofox/deromanize) — Convert a number to number in roman numerical format (string)
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
