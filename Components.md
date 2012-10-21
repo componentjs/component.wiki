@@ -194,6 +194,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/simple-grid](https://github.com/component/simple-grid) — simple responsive css grids
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
 
+<a name="wiki-templating"></a>
+## [Templating](#templating)
+
+* [visionmedia/minstache](https://github.com/visionmedia/minstache) - minimal mustache templating
+* [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) - hogan.js as a component
+
 <a name="wiki-other"></a>
 ## [Other](#other)
 
