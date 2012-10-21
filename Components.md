@@ -17,6 +17,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Shims](#shims)
 * [Testing](#testing)
 * [Styling](#styling)
+* [Templating](#templating)
 * [Other](#other)
 * [Backbone](#backbone)
 * [Themes](#themes)
