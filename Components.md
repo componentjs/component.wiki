@@ -74,6 +74,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tomerdmnt/carousel](https://github.com/tomerdmnt/carousel) - Simple carousel component
 * [tomerdmnt/carousel-slide](https://github.com/tomerdmnt/carousel-slide) - Slide transition for tomerdmnt/carousel component
 * [tomerdmnt/offcanvas](https://github.com/tomerdmnt/offcanvas) - OffCanvas component as [described here](http://jasonweaver.name/lab/offcanvas/)
+* [matthewmueller/list](https://github.com/MatthewMueller/list) - Generic list component, based off of [component/menu](https://github.com/component/menu)
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
