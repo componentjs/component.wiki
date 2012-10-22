@@ -36,3 +36,7 @@
 ## Do I have to manually build all the time?
 
   No, the `component build` command is one method of performing a build, however you may use a builder within your application (builder.js for example), to re-build on request. The `component build` command is great for development of individual components because it's already available to you and requires no setup. I recommend using a "watcher" (https://github.com/visionmedia/watch) and backgrounding this while you work on a component, then it's as if there was no build step at all, you'll just be able to work on the component's assets freely. For example `$ watch make &`, then `fg` to bring that job back as the foreground job in your shell. 
+
+## Why not use npm?
+
+  The first reason being the same as the "component.json" answer above, secondly that npm has nothing to do with client-side assets, nor does node, they should not be coupled. npm conveniences only node users. With the component spec users may use the component(1) I've created (using node), or implement their own to match the spec.
