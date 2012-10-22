@@ -247,6 +247,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/stack](https://github.com/component/stack) — array of `CallSite` objects
 * [timoxley/element-selector](https://github.com/timoxley/element-selector) — select/highlight DOM elements with the mouse.
 * [timoxley/three.js](https://github.com/timoxley/three.js) — 3D Library
+* [alexlawrence/typed](https://github.com/alexlawrence/typed) — Static typing
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
