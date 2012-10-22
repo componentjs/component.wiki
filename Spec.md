@@ -77,17 +77,15 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 }
 ```
 
-## .bundled
+## .local
 
-  Bundled dependencies are already located on disk, are not installed, but _are_ however included in the builds, thus no versions need to be defined. For example:
+  Local dependencies are already located on disk, these are not installed, but _are_ however included in the builds, thus no versions need to be defined. For example:
 
 ```json
 {
-  "bundled": ["my-emitter"]
+  "local": ["my-emitter"]
 }
 ```
-
-__TODO__: this name sucks... `local`?
 
 ## .remotes
 
