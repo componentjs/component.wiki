@@ -77,6 +77,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tomerdmnt/offcanvas](https://github.com/tomerdmnt/offcanvas) - OffCanvas component as [described here](http://jasonweaver.name/lab/offcanvas/)
 * [matthewmueller/list](https://github.com/MatthewMueller/list) - Generic list component, based off of [component/menu](https://github.com/component/menu)
 * [cbou/jquery-mobile](https://github.com/cbou/jquery-mobile) - jQuery Mobile Framework
+* [danzajdband/vanilla-masonry](https://github.com/danzajdband/vanilla-masonry) - Masonry layouts without any framework.
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
