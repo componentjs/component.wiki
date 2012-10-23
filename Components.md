@@ -167,6 +167,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [componitable/format-number](https://github.com/componitable/format-number) — format numbers as strings with ',' separators and currency etc.
 * [danzajdband/random](https://github.com/danzajdband/random) - generate random numbers.
 * [retrofox/romanize](https://github.com/retrofox/romanize) — convert a number to a roman number string
+* [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) — descriptive statistics for the browser
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
