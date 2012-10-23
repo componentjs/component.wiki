@@ -251,6 +251,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/three.js](https://github.com/timoxley/three.js) — 3D Library
 * [alexlawrence/typed](https://github.com/alexlawrence/typed) — Static typing
 * [visionmedia/configurable.js](https://github.com/visionmedia/configurable.js) — configurable mixin (`.get()`, `.set()`, `.enable()` etc)
+* [godmodelabs/statsc](https://github.com/godmodelabs/statsc) — Push stats to StatsD from the browser!
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
