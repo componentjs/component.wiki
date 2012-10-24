@@ -123,6 +123,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
 * [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
 * [timoxley/keycode](https://github.com/timoxley/keycode) — `keycode(13) => "Enter"` & `keycode('Esc') => 27`
+* [superjoe30/diacritics](https://github.com/superjoe30/diacritics) — `removeDiacritics("Iлｔèｒｎåｔïｏｎɑｌíƶａｔï߀ԉ") => "iлternationalizati߀ԉ"`
+
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
