@@ -1,3 +1,7 @@
+## Why components?
+
+  Client-side development currently suffers from a lack of structure, more importantly this lack of structure and fundamental sharing of assets makes it difficult to abstract libraries into smaller subsets. Normally you would think twice about separating your library into several parts, because telling end-users to install several pieces is tedious, error-prone, and frankly annoying. Component makes this extremely easy, and we may all benefit from creating smaller lego-blocks for the web.
+
 ## What is a component?
 
   As mentioned in my original [blog post](http://tjholowaychuk.com/post/27984551477/components) components are packages containing any combination of assets. For example a component may be javascript and css, fonts and images, only css, or only javascript. Components may also have server portions as well, however for (most) public components this is not recommended, as server components written in different languages are obviously difficult to share among communities. Components are _not_ related to node in any way, however the implementation of the `component(1)` executable that I have created was written with node.
@@ -40,3 +44,7 @@
 ## Why not use npm?
 
   The first reason being the same as the "component.json" answer above, secondly that npm has nothing to do with client-side assets, nor does node, they should not be coupled. npm conveniences only node users. With the component spec users may use the component(1) I've created (using node), or implement their own to match the spec.
+
+## Can I use component as a build tool for my larger framework?
+
+  Yes! Large frameworks like Angular, Ember, or even smaller ones like Backbone may still benefit from utilizing components. By separating these behemoths into smaller pieces not only does it decrease coupling for the authors, you get all of the development environment benefits that components provide, while still being able to produce a "stand-alone" build for distribution to users via `component build --standalone`. Additionally this allows users who _do_ use component to access your framework through it, as well as all the subcomponents, it's a win-win for both parties.
