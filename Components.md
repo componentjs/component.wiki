@@ -100,6 +100,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/xpath](https://github.com/timoxley/xpath) — generate xpaths from dom elements
 * [timoxley/xpath2css](https://github.com/timoxley/xpath2css) — convert simple xpaths to css selectors
 * [tmcw/happen](https://github.com/tmcw/happen) — native browser mouse and key events with optional jQuery bindings
+* [tomerdmnt/offset](https://github.com/tomerdmnt/offset) - Get element's offset in the document.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
