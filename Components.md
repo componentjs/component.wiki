@@ -115,6 +115,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/min-wait](https://github.com/juliangruber/min-wait) — Through stream that buffers data for at least x milliseconds
 * [juliangruber/mux](https://github.com/juliangruber/mux) — Multiplex streams
 * [matthewmueller/events](http://github.com/matthewmueller/events) — Stand-alone event bindings, based on how Backbone's views handle events.
+* [gorillatron/Mediator](https://github.com/gorillatron/Mediator) — mediator that does namespaced pub-sub
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
