@@ -1,3 +1,4 @@
+
 # Retina support
 
   Any component that uses `Canvas` should utilize [autoscale-canvas](github.com/component/autoscale-canvas)
