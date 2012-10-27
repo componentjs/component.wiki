@@ -48,10 +48,6 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
   In the future we will classify more file types, however for those which are not treated uniquely such as fonts may be placed in a `files` array to aid build and installation tools.
 
-## .templates
-
-  Templates __MUST__ be compiled down to regular JavaScript and added to the `scripts` array before publishing a release to Github. For example: Jade, Hogan and many other template engines allow templates to be compiled to a self-contained executable function; they do not require the entire library itself. When possible it is strongly suggested that you use raw HTML and intrinsic DOM manipulation for public components so that contributors feel comfortable. This is often easily possible, as components are focused, for example a tooltip or dialog has very little markup.
-
 ## .dependencies
 
   Runtime dependencies. For example:
@@ -108,6 +104,10 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 ## Custom properties
 
   Custom properties may of course be used to facilitate custom build steps. For example if you're a fan of CoffeeScript and you wish to skip manual compilation for custom app-specific components, you could simply add a property named `coffee: ["foo.coffee"]` and handle the translation in the build step. Custom properties __SHOULD__ be namespaced to prevent future collisions.
+
+## Templates
+
+  Templates __MUST__ be compiled down to regular JavaScript and added to the `scripts` array before publishing a release to Github. For example: Jade, Hogan and many other template engines allow templates to be compiled to a self-contained executable function; they do not require the entire library itself. When possible it is strongly suggested that you use raw HTML and intrinsic DOM manipulation for public components so that contributors feel comfortable. This is often easily possible, as components are focused, for example a tooltip or dialog has very little markup. Your private application may utilize custom properties to auto-compile templates as part of the build, public components must use pre-built templates.
 
 ### Vendor-specific styling
 
