@@ -1,3 +1,6 @@
+
+  This page is dedicated to small tips and tricks for building better components.
+
 ## Retina support
 
   Any component that uses `Canvas` should utilize [autoscale-canvas](github.com/component/autoscale-canvas)
