@@ -7,7 +7,7 @@
 
 ## Modularity
 
-  When an aspect of a component may be useful to others, consider writing _that_ as a component as well. If it requires reasonable effort to write the code in the first place, changes are someone else could use it too. For example both the popular "piecon" and "tinycon" favicon manipulation libraries have their own code for changing the favicon dynamically via canvas (and more specifically a data uri). I've re-written these libraries as [piecon](https://github.com/component/piecon) and [noticon](https://github.com/component/noticon), both sharing [favicon](https://github.com/component/favicon) to perform the change.
+  When an aspect of a component may be useful to others, consider writing _that_ as a component as well. If it requires reasonable effort to write the code in the first place, chances are someone else could use it too. For example both the popular "piecon" and "tinycon" favicon manipulation libraries have their own code for changing the favicon dynamically via canvas (and more specifically a data uri). I've re-written these libraries as [piecon](https://github.com/component/piecon) and [noticon](https://github.com/component/noticon), both sharing [favicon](https://github.com/component/favicon) to perform the change.
 
 ## Use only what's necessary
 
