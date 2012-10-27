@@ -1,14 +1,13 @@
-
-# Retina support
+## Retina support
 
   Any component that uses `Canvas` should utilize [autoscale-canvas](github.com/component/autoscale-canvas)
   for retina support without the user doing this manually. However if the _user_ is in charge of the canvas, and you are simply drawing to it, delegate this task to the user. An example of this is the canvas [progress indicator](https://github.com/component/progress) component.
 
-# Modularity
+## Modularity
 
   When an aspect of a component may be useful to others, consider writing _that_ as a component as well. If it requires reasonable effort to write the code in the first place, changes are someone else could use it too. For example both the popular "piecon" and "tinycon" favicon manipulation libraries have their own code for changing the favicon dynamically via canvas (and more specifically a data uri). I've re-written these libraries as [piecon](https://github.com/component/piecon) and [noticon](https://github.com/component/noticon), both sharing [favicon](https://github.com/component/favicon) to perform the change.
 
-# Use only what's necessary
+## Use only what's necessary
 
   Using bloated libraries and frameworks for your application may be fine, that is completely up to you, if it improves your development process then by all means continue. This includes libraries such as "underscore", which is certainly not large, however forcing it upon someone who wants to use your component may be unnecessary unless you actually use a reasonable portion of underscore in that component. For example if you used underscore simply to produce a sum, then consider using (or writing) smaller components such as [sum](https://github.com/component/sum). In your application this may be incredibly redundant and frustrating to many several dozen dependencies, in which case, use underscore.
 
