@@ -17,7 +17,8 @@ as we try things out and see what works best. Feel free to open up issues for an
     "component/jquery": "*"
   },
   "scripts": ["index.js", "template.js"],
-  "styles": ["tip.css"]
+  "styles": ["tip.css"],
+  "license": "MIT"
 }
 ```
 
@@ -99,6 +100,10 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
   ]
 }
 ```
+
+## .license
+
+  The license string such as "MIT" may be used for search output and other reporting, developers __SHOULD__ specify this field
 
 ## Custom properties
 
