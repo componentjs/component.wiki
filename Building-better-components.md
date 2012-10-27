@@ -5,4 +5,14 @@
 
 # Modularity
 
-  When an aspect of a component may be useful to others, consider writing _that_ as a component as well. For example both the popular "piecon" and "tinycon" favicon manipulation libraries have their own code for changing the favicon dynamically via canvas (and more specifically a data uri). I've re-written these libraries as [piecon](https://github.com/component/piecon) and [noticon](https://github.com/component/noticon), both sharing [favicon](https://github.com/component/favicon) to perform the change.
+  When an aspect of a component may be useful to others, consider writing _that_ as a component as well. If it requires reasonable effort to write the code in the first place, changes are someone else could use it too. For example both the popular "piecon" and "tinycon" favicon manipulation libraries have their own code for changing the favicon dynamically via canvas (and more specifically a data uri). I've re-written these libraries as [piecon](https://github.com/component/piecon) and [noticon](https://github.com/component/noticon), both sharing [favicon](https://github.com/component/favicon) to perform the change.
+
+# Use only what's necessary
+
+  Using bloated libraries and frameworks for your application may be fine, that is completely up to you, if it improves your development process then by all means continue. This includes libraries such as "underscore", which is certainly not large, however forcing it upon someone who wants to use your component may be unnecessary unless you actually use a reasonable portion of underscore in that component. For example if you used underscore simply to produce a sum, then consider using (or writing) smaller components such as [sum](https://github.com/component/sum). In your application this may be incredibly redundant and frustrating to many several dozen dependencies, in which case, use underscore.
+
+  The point is that this fragmentation does not have to exist, we do not have to write "jquery plugins", "ember plugins" and so on, we _can_ write "javascript components" that everyone can share. If you wish to use jquery in your application, that is completely acceptable, but if we build a strong foundation of cross-browser components our eco-system will flourish like never before, with drastically reduced duplicate effort.
+
+## Better abstractions
+
+  Components should have very specific goals in mind, and attempt to provide the most flexible solution they can, after which higher-level and potentially more user-friendly abstractions may be built upon. This helps form a solid foundation, as higher-level abstractions may prove leaky, you'll always have a lower-level component to fall back on.
