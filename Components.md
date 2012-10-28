@@ -165,6 +165,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/directionality](https://github.com/component/directionality) — RTL and LTR language detection
 * [retrofox/standarize](https://github.com/retrofox/standarize) — string standarize utility
 * [retrofox/namize](https://github.com/retrofox/namize) — string namize utility
+* [heavyk/format](https://github.com/heavyk/format) — printf-like formatting for JavaScript
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
