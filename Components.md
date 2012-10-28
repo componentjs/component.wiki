@@ -44,6 +44,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
 
+* [component/ease](https://github.com/component/ease)  — easing functions
 * [component/popup](https://github.com/component/popup) — component to create a native popup window via window.open()
 * [component/progress](https://github.com/component/progress) — a circular progress indicator using canvas
 * [component/progress-notification](https://github.com/component/progress-notification) — a progress notification (upload progress for ex)
