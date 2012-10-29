@@ -167,6 +167,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/standarize](https://github.com/retrofox/standarize) — string standarize utility
 * [retrofox/namize](https://github.com/retrofox/namize) — string namize utility
 * [heavyk/format](https://github.com/heavyk/format) — printf-like formatting for JavaScript
+* [DamonOehlman/wildcard](https://github.com/DamonOehlman/wildcard) - wildcard string matching helper
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
