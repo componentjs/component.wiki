@@ -212,6 +212,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
 * [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) - Cross browser CSS manipulation
 * [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) - CSS3 Transforms Parser and Manipulator
+* [DamonOehlman/bedazzle](https://github.com/DamonOehlman/bedazzle) - Manage elaborate CSS3 Transitions using JS
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
