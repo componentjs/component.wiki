@@ -274,6 +274,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/geojs](https://github.com/DamonOehlman/geojs) - Simple Geospatial Types and Tools for Javascript
 * [DamonOehlman/addressit](https://github.com/DamonOehlman/addressit) - Freeform Street Address Parser 
 * [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) - Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
+* [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) - Isometric Math Helpers
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
