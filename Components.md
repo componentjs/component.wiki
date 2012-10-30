@@ -138,6 +138,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/relative-date](https://github.com/component/relative-date) — relative date in words
 * [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
 * [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
+* [DamonOehlman/timelord](https://github.com/DamonOehlman/timelord) - JS duration functions and parser, focused on ISO8601 format
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
