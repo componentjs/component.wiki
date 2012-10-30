@@ -221,6 +221,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/reactive](https://github.com/component/reactive) - tiny reactive template engine
 * [visionmedia/minstache](https://github.com/visionmedia/minstache) - minimal mustache templating
 * [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) - hogan.js as a component
+* [btknorr/ejs](https://github.com/btknorr/ejs) - visionmedia/ejs as a Component
 
 <a name="wiki-other"></a>
 ## [Other](#other)
