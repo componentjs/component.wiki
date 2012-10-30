@@ -120,6 +120,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/mux](https://github.com/juliangruber/mux) — Multiplex streams
 * [matthewmueller/events](http://github.com/matthewmueller/events) — Stand-alone event bindings, based on how Backbone's views handle events.
 * [gorillatron/Mediator](https://github.com/gorillatron/Mediator) — mediator that does namespaced pub-sub
+* [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) - Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
