@@ -303,4 +303,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 ### Darktone
 
- * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — calendar theme
+ * [colinf/darktone](https://github.com/colinf/darktone) — darktone bundle of all individual component themes
+ * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) — darktone tip theme
+ * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) — darktone popover theme
+ * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — darktone calendar theme
