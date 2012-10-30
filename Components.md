@@ -278,6 +278,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) - Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
 * [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) - Isometric Math Helpers
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) - Simple Object Query Language
+* [btknorr/component-bootstrap](https://github.com/btknorr/component-bootstrap) - Component version of the full twitter bootstrap framework
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
