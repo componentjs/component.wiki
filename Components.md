@@ -269,7 +269,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [godmodelabs/statsc](https://github.com/godmodelabs/statsc) — Push stats to StatsD from the browser!
 * [elving/wait](https://github.com/elving/wait) - Syntactic sugar for setTimeout and setInterval.
 * [DamonOehlman/geojs](https://github.com/DamonOehlman/geojs) - Simple Geospatial Types and Tools for Javascript
-* [DamonOehlman/unistroke)(https://github.com/DamonOehlman/unistroke) - Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
+* [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) - Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
