@@ -210,6 +210,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/simple-grid](https://github.com/component/simple-grid) — simple responsive css grids
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
+* [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) - Cross browser CSS manipulation
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
