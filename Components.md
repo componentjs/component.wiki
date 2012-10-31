@@ -81,7 +81,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/list](https://github.com/MatthewMueller/list) - Generic list component, based off of [component/menu](https://github.com/component/menu)
 * [cbou/jquery-mobile](https://github.com/cbou/jquery-mobile) - jQuery Mobile Framework
 * [danzajdband/vanilla-masonry](https://github.com/danzajdband/vanilla-masonry) - Masonry layouts without any framework.
-* [retrofox/datatable](https://github.com/RetroFOX/datatable) Data table UI component
+* [retrofox/datatable](https://github.com/RetroFOX/datatable) - Data table UI component
+* [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) - Display the time anywhere on your web-page.
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
