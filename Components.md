@@ -122,6 +122,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/events](http://github.com/matthewmueller/events) — Stand-alone event bindings, based on how Backbone's views handle events.
 * [gorillatron/mediator](https://github.com/gorillatron/mediator) — mediator that does namespaced pub-sub. For loosely coupled communication between modules/widgets.
 * [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) - Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
+* [ForbesLindesay/promises-a](https://github.com/ForbesLindesay/promises-a) - A bare bones promises implementation to build off.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
