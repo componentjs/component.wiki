@@ -53,3 +53,9 @@
 
  Yes! The spec was designed in such a way to maximize simplicity so that
 other communities could write similar tool-chains in their own native language. Nothing about component is coupled with node.js, however the current set of "official" tools is written with node. Eventually we may ship binaries to make this even easier.
+
+## How do I use local private dependencies?
+
+  Add a `"locals"` of component names, these will not be installed from any of the remote(s),
+  however `component(1)` will traverse them and install _their_ dependencies. Often `./components`
+  will be `.gitignore`d, and local deps may be kept in a directory such as `./lib` or similar. To facilitate this we have the __COMPONENT_PATH__ environment variable which acts much like the __PATH__ you're all used to. By setting this environment variable to `lib` in this case it will allow component to install their deps and include them in the builds.
