@@ -83,6 +83,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danzajdband/vanilla-masonry](https://github.com/danzajdband/vanilla-masonry) - Masonry layouts without any framework.
 * [retrofox/datatable](https://github.com/RetroFOX/datatable) - Data table UI component
 * [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) - Display the time anywhere on your web-page.
+* [btknorr/bootbox](https://github.com/btknorr/bootbox) - Twitter Bootstrap powered alert, confirm and flexible dialog boxes.
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
