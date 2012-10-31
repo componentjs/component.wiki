@@ -32,7 +32,7 @@ as we try things out and see what works best. Feel free to open up issues for an
 
 ## .description
 
-  The component __MUST__ have a "description" property, this helps people find and understand your component.
+  The component __SHOULD__ have a "description" property, this helps people find and understand your component.
 
 ## .version
 
