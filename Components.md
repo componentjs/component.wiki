@@ -283,6 +283,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) - Isometric Math Helpers
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) - Simple Object Query Language
 * [btknorr/component-bootstrap](https://github.com/btknorr/component-bootstrap) - Component version of the full twitter bootstrap framework
+* [component/d3](https://github.com/component/d3) A JavaScript visualization library for HTML and SVG
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
