@@ -30,6 +30,18 @@ as we try things out and see what works best. Feel free to open up issues for an
 
   The component __MUST__ have a "repo" property, this is registry end-point consisting of `<username>/<project>`, for example "visionmedia/page.js" or "component/dialog".
 
+## .description
+
+  The component __MUST__ have a "description" property, this helps people find and understand your component.
+
+## .version
+
+  The component __MUST__ include a version, this allows other scripts to depend on specific releases of the component.
+
+## .keywords
+
+  Keywords are used when searching for a component.  A component __SHOULD__ list a few keywords.
+
 ## .main
 
   It is recommended that you use "index.js" for the main component file, however if you use
