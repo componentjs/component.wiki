@@ -56,6 +56,5 @@ other communities could write similar tool-chains in their own native language. 
 
 ## How do I use local private dependencies?
 
-  Add a `"locals"` of component names, these will not be installed from any of the remote(s),
-  however `component(1)` will traverse them and install _their_ dependencies. Often `./components`
+  Add a `"locals"` of component names, these will not be installed from any of the remote(s)—e.g add to your app's `component.json` `"local": ["foo", "bar"]`—however `component(1)` will traverse them and install _their_ dependencies. Often `./components`
   will be `.gitignore`d, and local deps may be kept in a directory such as `./lib` or similar. To facilitate this we have the __COMPONENT_PATH__ environment variable which acts much like the __PATH__ you're all used to. By setting this environment variable to `lib` in this case it will allow component to install their deps and include them in the builds.
