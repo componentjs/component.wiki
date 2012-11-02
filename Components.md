@@ -287,6 +287,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) - Component version of the full twitter bootstrap framework
 * [component/d3](https://github.com/component/d3) A JavaScript visualization library for HTML and SVG
 * [jsantell/allen](https://github.com/jsantell/allen) Utilities for the Web Audio API
+* [timoxley/is-collection](https://github.com/timoxley/is-collection) test whether an object is array-like, e.g arguments or NodeList
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
