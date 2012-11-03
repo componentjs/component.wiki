@@ -59,6 +59,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/pager](https://github.com/component/pager) — pagination ui component
 * [component/popover](https://github.com/component/popover) — popover component built on top of tip
 * [component/notification](https://github.com/component/notification) — growl-style notifications
+* [component/pillbox](https://github.com/component/pillbox) — tokenized or "tag" input
 * [component/dropdown](https://github.com/component/dropdown) — drop-down menu component with structural styling
 * [component/menu](https://github.com/component/menu) — generic menu component (context menu, autocomplete, etc)
 * [colinf/listbox-menu](https://github.com/colinf/listbox-menu) — a listbox menu component built on top of component/menu
