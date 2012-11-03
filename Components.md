@@ -13,6 +13,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Array Utilities](#array-utilities)
 * [String Utilities](#string-utilities)
 * [Number Utilities](#number-utilities)
+* [Object Utilities](#object-utilities)
 * [Canvas](#canvas)
 * [Shims](#shims)
 * [Testing](#testing)
@@ -191,6 +192,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danzajdband/random](https://github.com/danzajdband/random) - generate random numbers.
 * [retrofox/romanize](https://github.com/retrofox/romanize) — convert a number to a roman number string
 * [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) — descriptive statistics for the browser
+
+<a name="wiki-object-utilities"></a>
+## [Object Utilities](#number-utilities)
+
+* [yields/merge](https://github.com/yields/merge) - merge two objects.
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
