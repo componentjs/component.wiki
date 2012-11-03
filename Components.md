@@ -156,6 +156,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/select](https://github.com/component/select) — array filtering
 * [component/map](https://github.com/component/map) — array mapping
 * [component/sum](https://github.com/component/sum) — sum utility
+* [component/max](https://github.com/component/max) — max value utility
 * [component/find](https://github.com/component/find) — find the first matching value
 * [component/in-groups-of](https://github.com/component/in-groups-of) — return an array in groups of N
 * [component/group-by](https://github.com/component/group-by) — group an array by prop or function
