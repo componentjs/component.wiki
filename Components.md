@@ -193,6 +193,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Canvas](#canvas)
 
 * [component/rounded-rect](https://github.com/component/rounded-rect) — rounded rectangles
+* [component/sparkline](https://github.com/component/sparkline) — tiny spark line graphs
 * [component/pie](https://github.com/component/pie) — pie charts
 * [component/piecon](https://github.com/component/piecon) — pie charts for favicons
 * [component/noticon](https://github.com/component/noticon) — favicon notification bubbles
