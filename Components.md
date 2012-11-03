@@ -39,6 +39,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
 
+* [component/collection](https://github.com/component/collection) - enumerable data models
 * [component/model](https://github.com/component/model) - tiny, flexible, extensibly data models
 
 <a name="wiki-ui"></a>
