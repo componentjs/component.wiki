@@ -292,6 +292,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/d3](https://github.com/component/d3) A JavaScript visualization library for HTML and SVG
 * [jsantell/allen](https://github.com/jsantell/allen) Utilities for the Web Audio API
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) test whether an object is array-like, e.g arguments or NodeList
+* [timoxley/scroll-position](https://github.com/timoxley/scroll-position) trigger events when scrolling over specific dom elements
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
