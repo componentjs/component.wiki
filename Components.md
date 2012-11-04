@@ -214,6 +214,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/focus](https://github.com/component/focus) — image focal point detection
 * [component/style](https://github.com/component/style) — style canvas renders using CSS
 * [component/simplify](https://github.com/component/simplify) — path simplification utility
+* [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
@@ -260,7 +261,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/is](https://github.com/manuelstofer/is) — type checking functions (is.array, is.string, is.function etc)
 * [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
 * [component/favicon](https://github.com/component/favicon) — dynamically change a favicon using a data uri string, typically from `canvas.toDataURL()`
-* [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
 * [component/states](https://github.com/component/states) — an object containing states
 * [component/countries](https://github.com/component/countries) — an object containing countries
 * [component/regexps](https://github.com/component/regexps) — a collection of regular expressions
