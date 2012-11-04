@@ -166,6 +166,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/group-by](https://github.com/component/group-by) — group an array by prop or function
 * [retrofox/to-object](https://github.com/retrofox/to-object) — convert to object
 * [yields/uniq](https://github.com/yields/uniq.js) — produce duplicate free array from array
+* [timoxley/to-array](https://github.com/timoxley/to-array)  — convert an array-like (e.g. arguments) to an array
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
