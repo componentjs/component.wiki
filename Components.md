@@ -332,3 +332,7 @@ The eventual goal of components is that you use only the pieces that you need, n
  * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) — darktone tip theme
  * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) — darktone popover theme
  * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — darktone calendar theme
+
+### TopCoat
+
+ * [adobe/topcoat](https://github.com/adobe/topcoat) — TopCoat theme
