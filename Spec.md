@@ -56,6 +56,14 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
   The `styles` field explicitly specifies the stylesheets for this component, and follow the same rules as `scripts`, compilers such as Stylus or SASS may be used to compile down to regular CSS, however it is not recommended. Keeping components small and focused also greatly reduces the need for such tools. Opinionated styling unless tightly integrated with the component __SHOULD__ be left out. For example [Calendar](https://github.com/component/calendar) has very minimal structural styling only, while the [Aurora Calendar](https://github.com/component/aurora-calendar) theme provides more opinionated styles.
 
+## .images
+
+  The `images` field __MUST__ be supported and fetched upon installation, this allows component build tools to rewrite stylesheet `url()`s in order to accomodate various file serving techniques.
+
+## .fonts
+
+  The `fonts` field __MUST__ be supported and fetched upon installation, this allows component build tools to rewrite stylesheet `url()`s in order to accomodate various file serving techniques.
+
 ## .files
 
   In the future we will classify more file types, however for those which are not treated uniquely such as fonts may be placed in a `files` array to aid build and installation tools.
