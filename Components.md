@@ -3,6 +3,7 @@ This page acts as our "registry". When you add a component to this list it becom
 The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery or underscore, these should be application-level dependencies, if used at all. However if you must use them for now, design your APIs in such a way that these are merely implementation details, for example `$(selector).mylibrary(options)` is _not_ a good choice, so that they can be phased out. Try your best to create components _everyone_ may use, _then_ create `backbone-<name>` based on that code when possible, otherwise the community will remain fragmented.
 
 * [AJAX](#ajax)
+* [WebSocket](#websocket)
 * [Routing](#routing)
 * [Data Modelling](#data-modelling)
 * [UI Elements](#ui)
@@ -29,6 +30,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies.
 * [visionmedia/superagent](https://github.com/visionmedia/superagent) — simple fluent HTTP client
 * [component/upload](https://github.com/component/upload) — upload file as multi-part form
+
+<a name="wiki-websocket"></a>
+## [WebSocket](#websocket)
+
+* [juliangruber/shoe](https://github.com/juliangruber/shoe) — streaming sockjs for node and the browser
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
