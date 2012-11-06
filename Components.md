@@ -158,6 +158,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](http://underscorejs.org/#debounce) function as a component
 * [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
+* [timoxley/get](https://github.com/timoxley/get) — use map/reduce/etc with properties without anonymous function wrappers
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
