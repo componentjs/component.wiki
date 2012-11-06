@@ -323,6 +323,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [redventures/pixel](https://github.com/redventures/pixel) Send "pixel" requests over scripts, images and iframes
 * [carlmw/widget-init](http://github.com/carlmw/widget-init) Initialise widgets through the DOM
 * [adobe/topcoat](https://github.com/adobe/topcoat) — TopCoat theme
+* [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) Font-Awesome Icon font by Fort Awesome. 
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
