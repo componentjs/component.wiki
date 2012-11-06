@@ -319,6 +319,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) test whether an object is array-like, e.g arguments or NodeList
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) trigger events when scrolling over specific dom elements
 * [redventures/pixel](https://github.com/redventures/pixel) Send "pixel" requests over scripts, images and iframes
+* [carlmw/widget-init](http://github.com/carlmw/widget-init) Initialise widgets through the DOM
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
