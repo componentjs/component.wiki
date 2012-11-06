@@ -97,6 +97,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) - Display the time anywhere on your web-page.
 * [btknorr/bootbox](https://github.com/btknorr/bootbox) - Twitter Bootstrap powered alert, confirm and flexible dialog boxes.
 * [matthewmueller/autocomplete](https://github.com/matthewmueller/autocomplete) - Flexible autocomplete component
+* [pazguille/editable](https://github.com/pazguille/editable) - Simple and tiny in-place Editor
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
