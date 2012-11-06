@@ -8,9 +8,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Data Modelling](#data-modelling)
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
+* [Conversion Utilities](#conversion-utilities)
 * [Control Flow](#control-flow)
 * [Function Utilities](#function-utilities)
-* [Conversion Utilities](#conversion-utilities)
 * [Date Utilities](#date-utilities)
 * [Array Utilities](#array-utilities)
 * [String Utilities](#string-utilities)
@@ -123,6 +123,14 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [rvagg/traversty](https://github.com/rvagg/traversty) — comprehensive DOM collection management and traversal with a jQuery inspired interface
 * [yields/data](https://github.com/yields/data) — attach data to elements, think `$.data()`.
 
+<a name="wiki-conversion-utilities"></a>
+## [Conversion Utilities](#conversion-utilities)
+* [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
+* [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
+* [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
+* [timoxley/keycode](https://github.com/timoxley/keycode) — `keycode(13) => "Enter"` & `keycode('Esc') => 27`
+* [superjoe30/diacritics](https://github.com/superjoe30/diacritics) — `removeDiacritics("Iлｔèｒｎåｔïｏｎɑｌíƶａｔï߀ԉ") => "internationalization"`
+
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
 
@@ -148,15 +156,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](http://underscorejs.org/#debounce) function as a component
 * [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
-
-<a name="wiki-conversion-utilities"></a>
-## [Conversion Utilities](#conversion-utilities)
-* [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
-* [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
-* [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
-* [timoxley/keycode](https://github.com/timoxley/keycode) — `keycode(13) => "Enter"` & `keycode('Esc') => 27`
-* [superjoe30/diacritics](https://github.com/superjoe30/diacritics) — `removeDiacritics("Iлｔèｒｎåｔïｏｎɑｌíƶａｔï߀ԉ") => "internationalization"`
-
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
