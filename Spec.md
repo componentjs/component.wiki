@@ -121,6 +121,10 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
   The license string such as "MIT" may be used for search output and other reporting, developers __SHOULD__ specify this field
 
+## .paths
+
+  The root component __SHOULD__ be able to utilize an array of lookup paths, allowing users to separate private and installed components.
+
 ## Custom properties
 
   Custom properties may of course be used to facilitate custom build steps. For example if you're a fan of CoffeeScript and you wish to skip manual compilation for custom app-specific components, you could simply add a property named `coffee: ["foo.coffee"]` and handle the translation in the build step. Custom properties __SHOULD__ be namespaced to prevent future collisions.
