@@ -185,6 +185,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/to-object](https://github.com/retrofox/to-object) — convert to object
 * [yields/uniq](https://github.com/yields/uniq) — produce duplicate free array from array
 * [timoxley/to-array](https://github.com/timoxley/to-array)  — convert an array-like (e.g. arguments) to an array
+* [yields/take](https://github.com/yields/take) — `take([1, 2, 3], 2)` > `[1, 2]`
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
