@@ -192,7 +192,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [heavyk/format](https://github.com/heavyk/format) — printf-like formatting for JavaScript
 * [DamonOehlman/wildcard](https://github.com/DamonOehlman/wildcard) - wildcard string matching helper
 * [DamonOehlman/formatter](https://github.com/DamonOehlman/formatter) - Simple String Variable Replacement Formatter
-* [yields/wordwrap](https://github.com/yields/wordwrap.js) - Word wrap utility
+* [yields/wordwrap](https://github.com/yields/wordwrap) - Word wrap utility
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
