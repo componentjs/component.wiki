@@ -311,8 +311,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jsantell/allen](https://github.com/jsantell/allen) Utilities for the Web Audio API
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) test whether an object is array-like, e.g arguments or NodeList
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) trigger events when scrolling over specific dom elements
-* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](underscorejs.org/#debounce) function as a component
-* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](underscorejs.org/#throttle) function as a component
+* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](http://underscorejs.org/#debounce) function as a component
+* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
