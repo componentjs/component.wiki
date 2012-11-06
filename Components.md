@@ -9,6 +9,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Control Flow](#control-flow)
+* [Function Utilities](#function-utilities)
 * [Conversion Utilities](#conversion-utilities)
 * [Date Utilities](#date-utilities)
 * [Array Utilities](#array-utilities)
@@ -140,9 +141,16 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) - Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
 * [ForbesLindesay/promises-a](https://github.com/ForbesLindesay/promises-a) - A bare bones promises implementation to build off.
 
+<a name="wiki-function-utilities"></a>
+## [Function Utilities](#function-utilities)
+* [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
+* [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
+* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](http://underscorejs.org/#debounce) function as a component
+* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](http://underscorejs.org/#throttle) function as a component
+* [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
+
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
-
 * [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
 * [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
 * [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
@@ -254,7 +262,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-other"></a>
 ## [Other](#other)
-
 * [component/keyname](https://github.com/component/keyname) — keyboard event key name map
 * [component/vector](https://github.com/component/vector) — vector
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
@@ -267,7 +274,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/touchit](https://github.com/component/touchit) — multi-touch event simulation for your browser
 * [component/type](https://github.com/component/type) — a less broken `typeof` (supports date, regexp, arguments and array)
 * [manuelstofer/is](https://github.com/manuelstofer/is) — type checking functions (is.array, is.string, is.function etc)
-* [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
 * [component/favicon](https://github.com/component/favicon) — dynamically change a favicon using a data uri string, typically from `canvas.toDataURL()`
 * [component/states](https://github.com/component/states) — an object containing states
 * [component/countries](https://github.com/component/countries) — an object containing countries
@@ -280,11 +286,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/escape-regexp](https://github.com/component/escape-regexp) — escape regular expression special characters
 * [component/thumb](https://github.com/component/thumb) — scale an image or data uri within the given dimensions
 * [component/batch](https://github.com/component/batch) — async task batching with progress events
-* [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
 * [component/file](https://github.com/component/file) — file component wrapping the native File and FileReader objects with a higher level API
 * [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
-* [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
 * [solutionio/async](https://github.com/solutionio/async) — higher-order functions and common patterns for asynchronous code
 * [solutionio/countdown](https://github.com/solutionio/countdown) — evented countdown timer
 * [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
@@ -312,8 +316,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jsantell/allen](https://github.com/jsantell/allen) Utilities for the Web Audio API
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) test whether an object is array-like, e.g arguments or NodeList
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) trigger events when scrolling over specific dom elements
-* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](http://underscorejs.org/#debounce) function as a component
-* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 * [redventures/pixel](https://github.com/redventures/pixel) Send "pixel" requests over scripts, images and iframes
 
 <a name="wiki-backbone"></a>
