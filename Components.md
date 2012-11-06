@@ -41,15 +41,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Routing](#routing)
 
 * [component/path-to-regexp](https://github.com/component/path-to-regexp) — turn an Express-style path string such as `/user/:name` into a regular expression.
-* [visionmedia/page.js](https://github.com/visionmedia/page.js) - tiny Express inspired router
-* [btknorr/davis.js](https://github.com/btknorr/davis.js) - a small JavaScript library using HTML5 history.pushState that allows simple Sinatra style routing for your JavaScript apps.
+* [visionmedia/page.js](https://github.com/visionmedia/page.js) — tiny Express inspired router
+* [btknorr/davis.js](https://github.com/btknorr/davis.js) — a small JavaScript library using HTML5 history.pushState that allows simple Sinatra style routing for your JavaScript apps.
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
 
-* [component/collection](https://github.com/component/collection) - enumerable data models
-* [component/model](https://github.com/component/model) - tiny, flexible, extensibly data models
-* [component/model-timestamps](https://github.com/component/model-timestamps) - `created_at` / `updated_at` for model
+* [component/collection](https://github.com/component/collection) — enumerable data models
+* [component/model](https://github.com/component/model) — tiny, flexible, extensibly data models
+* [component/model-timestamps](https://github.com/component/model-timestamps) — `created_at` / `updated_at` for model
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
@@ -83,21 +83,21 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [adamsanderson/inline-edit](https://github.com/adamsanderson/inline-edit) — simple inline editing
 * [retrofox/buttonset](https://github.com/RetroFOX/buttonset) — buttonset menu component
 * [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) — make nav-bar stick to top when you scroll down
-* [jamesarosen/ember-progressbars](https://github.com/jamesarosen/ember-progressbars) - Twitter-Bootstrap-compatible progress bars for Ember.js
+* [jamesarosen/ember-progressbars](https://github.com/jamesarosen/ember-progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
 * [juliangruber/sorta](https://github.com/juliangruber/sorta) — preserve the ordering of html elements in the browser as updates stream in
-* [necolas/suit-button](https://github.com/necolas/suit-button) - a CSS template for UI buttons
-* [tomerdmnt/tag-input](https://github.com/tomerdmnt/tag-input) - an Evernote like tags input
-* [tomerdmnt/carousel](https://github.com/tomerdmnt/carousel) - Simple carousel component
-* [tomerdmnt/carousel-slide](https://github.com/tomerdmnt/carousel-slide) - Slide transition for tomerdmnt/carousel component
-* [tomerdmnt/offcanvas](https://github.com/tomerdmnt/offcanvas) - OffCanvas component as [described here](http://jasonweaver.name/lab/offcanvas/)
-* [matthewmueller/list](https://github.com/MatthewMueller/list) - Generic list component, based off of [component/menu](https://github.com/component/menu)
-* [cbou/jquery-mobile](https://github.com/cbou/jquery-mobile) - jQuery Mobile Framework
-* [danzajdband/vanilla-masonry](https://github.com/danzajdband/vanilla-masonry) - Masonry layouts without any framework.
-* [retrofox/datatable](https://github.com/RetroFOX/datatable) - Data table UI component
-* [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) - Display the time anywhere on your web-page.
-* [btknorr/bootbox](https://github.com/btknorr/bootbox) - Twitter Bootstrap powered alert, confirm and flexible dialog boxes.
-* [matthewmueller/autocomplete](https://github.com/matthewmueller/autocomplete) - Flexible autocomplete component
-* [pazguille/editable](https://github.com/pazguille/editable) - Simple and tiny in-place Editor
+* [necolas/suit-button](https://github.com/necolas/suit-button) — a CSS template for UI buttons
+* [tomerdmnt/tag-input](https://github.com/tomerdmnt/tag-input) — an Evernote like tags input
+* [tomerdmnt/carousel](https://github.com/tomerdmnt/carousel) — Simple carousel component
+* [tomerdmnt/carousel-slide](https://github.com/tomerdmnt/carousel-slide) — Slide transition for tomerdmnt/carousel component
+* [tomerdmnt/offcanvas](https://github.com/tomerdmnt/offcanvas) — OffCanvas component as [described here](http://jasonweaver.name/lab/offcanvas/)
+* [matthewmueller/list](https://github.com/MatthewMueller/list) — Generic list component, based off of [component/menu](https://github.com/component/menu)
+* [cbou/jquery-mobile](https://github.com/cbou/jquery-mobile) — jQuery Mobile Framework
+* [danzajdband/vanilla-masonry](https://github.com/danzajdband/vanilla-masonry) — Masonry layouts without any framework.
+* [retrofox/datatable](https://github.com/RetroFOX/datatable) — Data table UI component
+* [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) — Display the time anywhere on your web-page.
+* [btknorr/bootbox](https://github.com/btknorr/bootbox) — Twitter Bootstrap powered alert, confirm and flexible dialog boxes.
+* [matthewmueller/autocomplete](https://github.com/matthewmueller/autocomplete) — Flexible autocomplete component
+* [pazguille/editable](https://github.com/pazguille/editable) — Simple and tiny in-place Editor
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
@@ -120,7 +120,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/xpath](https://github.com/timoxley/xpath) — generate xpaths from dom elements
 * [timoxley/xpath2css](https://github.com/timoxley/xpath2css) — convert simple xpaths to css selectors
 * [tmcw/happen](https://github.com/tmcw/happen) — native browser mouse and key events with optional jQuery bindings
-* [tomerdmnt/offset](https://github.com/tomerdmnt/offset) - get element's offset in the document.
+* [tomerdmnt/offset](https://github.com/tomerdmnt/offset) — get element's offset in the document.
 * [rvagg/traversty](https://github.com/rvagg/traversty) — comprehensive DOM collection management and traversal with a jQuery inspired interface
 * [yields/data](https://github.com/yields/data) — attach data to elements, think `$.data()`.
 
@@ -148,8 +148,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [godmodelabs/tee](https://github.com/godmodelabs/tee) — tee(1) for javascript
 * [matthewmueller/events](http://github.com/matthewmueller/events) — Stand-alone event bindings, based on how Backbone's views handle events.
 * [gorillatron/mediator](https://github.com/gorillatron/mediator) — mediator that does namespaced pub-sub. For loosely coupled communication between modules/widgets.
-* [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) - Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
-* [ForbesLindesay/promises-a](https://github.com/ForbesLindesay/promises-a) - A bare bones promises implementation to build off.
+* [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) — Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
+* [ForbesLindesay/promises-a](https://github.com/ForbesLindesay/promises-a) — A bare bones promises implementation to build off.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
@@ -168,7 +168,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/relative-date](https://github.com/component/relative-date) — relative date in words
 * [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
 * [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
-* [DamonOehlman/timelord](https://github.com/DamonOehlman/timelord) - JS duration functions and parser, focused on ISO8601 format
+* [DamonOehlman/timelord](https://github.com/DamonOehlman/timelord) — JS duration functions and parser, focused on ISO8601 format
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
@@ -202,23 +202,23 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/standarize](https://github.com/retrofox/standarize) — string standarize utility
 * [retrofox/namize](https://github.com/retrofox/namize) — string namize utility
 * [heavyk/format](https://github.com/heavyk/format) — printf-like formatting for JavaScript
-* [DamonOehlman/wildcard](https://github.com/DamonOehlman/wildcard) - wildcard string matching helper
-* [DamonOehlman/formatter](https://github.com/DamonOehlman/formatter) - Simple String Variable Replacement Formatter
-* [yields/wordwrap](https://github.com/yields/wordwrap) - Word wrap utility
+* [DamonOehlman/wildcard](https://github.com/DamonOehlman/wildcard) — wildcard string matching helper
+* [DamonOehlman/formatter](https://github.com/DamonOehlman/formatter) — Simple String Variable Replacement Formatter
+* [yields/wordwrap](https://github.com/yields/wordwrap) — Word wrap utility
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
 
 * [component/humanize-number](https://github.com/component/humanize-number) — humanize numbers (`1000 -> 1,000`)
 * [componitable/format-number](https://github.com/componitable/format-number) — format numbers as strings with ',' separators and currency etc.
-* [danzajdband/random](https://github.com/danzajdband/random) - generate random numbers.
+* [danzajdband/random](https://github.com/danzajdband/random) — generate random numbers.
 * [retrofox/romanize](https://github.com/retrofox/romanize) — convert a number to a roman number string
 * [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) — descriptive statistics for the browser
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
 
-* [yields/merge](https://github.com/yields/merge) - merge two objects.
+* [yields/merge](https://github.com/yields/merge) — merge two objects.
 * [gorillatron/extend](https://github.com/gorillatron/extend) — extending/merging objects
 * [component/object](https://github.com/component/object) — object utilities (keys, values, etc)
 * [component/clone](https://github.com/component/clone) — object clone utility
@@ -255,17 +255,17 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/simple-grid](https://github.com/component/simple-grid) — simple responsive css grids
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
-* [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) - Cross browser CSS manipulation
-* [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) - CSS3 Transforms Parser and Manipulator
-* [DamonOehlman/bedazzle](https://github.com/DamonOehlman/bedazzle) - Manage elaborate CSS3 Transitions using JS
+* [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) — Cross browser CSS manipulation
+* [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) — CSS3 Transforms Parser and Manipulator
+* [DamonOehlman/bedazzle](https://github.com/DamonOehlman/bedazzle) — Manage elaborate CSS3 Transitions using JS
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
 
-* [component/reactive](https://github.com/component/reactive) - tiny reactive template engine
-* [visionmedia/minstache](https://github.com/visionmedia/minstache) - minimal mustache templating
-* [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) - hogan.js as a component
-* [btknorr/ejs](https://github.com/btknorr/ejs) - visionmedia/ejs as a Component
+* [component/reactive](https://github.com/component/reactive) — tiny reactive template engine
+* [visionmedia/minstache](https://github.com/visionmedia/minstache) — minimal mustache templating
+* [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) — hogan.js as a component
+* [btknorr/ejs](https://github.com/btknorr/ejs) — visionmedia/ejs as a Component
 
 <a name="wiki-other"></a>
 ## [Other](#other)
@@ -309,13 +309,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [alexlawrence/typed](https://github.com/alexlawrence/typed) — Static typing
 * [visionmedia/configurable.js](https://github.com/visionmedia/configurable.js) — configurable mixin (`.get()`, `.set()`, `.enable()` etc)
 * [godmodelabs/statsc](https://github.com/godmodelabs/statsc) — Push stats to StatsD from the browser!
-* [elving/wait](https://github.com/elving/wait) - Syntactic sugar for setTimeout and setInterval.
-* [DamonOehlman/geojs](https://github.com/DamonOehlman/geojs) - Simple Geospatial Types and Tools for Javascript
-* [DamonOehlman/addressit](https://github.com/DamonOehlman/addressit) - Freeform Street Address Parser 
-* [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) - Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
-* [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) - Isometric Math Helpers
-* [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) - Simple Object Query Language
-* [btknorr/bootstrap](https://github.com/btknorr/bootstrap) - Component version of the full twitter bootstrap framework
+* [elving/wait](https://github.com/elving/wait) — Syntactic sugar for setTimeout and setInterval.
+* [DamonOehlman/geojs](https://github.com/DamonOehlman/geojs) — Simple Geospatial Types and Tools for Javascript
+* [DamonOehlman/addressit](https://github.com/DamonOehlman/addressit) — Freeform Street Address Parser 
+* [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) — Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
+* [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) — Isometric Math Helpers
+* [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
+* [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
 * [component/d3](https://github.com/component/d3) A JavaScript visualization library for HTML and SVG
 * [jsantell/allen](https://github.com/jsantell/allen) Utilities for the Web Audio API
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) test whether an object is array-like, e.g arguments or NodeList
@@ -328,7 +328,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
 
-* [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js - evented models
+* [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js — evented models
 * [timoxley/backbone-events](https://github.com/timoxley/backbone-events) — Backbone.Events component
 * [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
 * [chalbert/backbone-mediator](https://github.com/chalbert/Backbone-Mediator) — Mediator design pattern implementation for Backbone
