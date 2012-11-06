@@ -215,7 +215,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) — descriptive statistics for the browser
 
 <a name="wiki-object-utilities"></a>
-## [Object Utilities](#number-utilities)
+## [Object Utilities](#object-utilities)
 
 * [yields/merge](https://github.com/yields/merge) - merge two objects.
 * [gorillatron/extend](https://github.com/gorillatron/extend) — extending/merging objects
