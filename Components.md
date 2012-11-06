@@ -313,6 +313,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) trigger events when scrolling over specific dom elements
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](http://underscorejs.org/#debounce) function as a component
 * [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](http://underscorejs.org/#throttle) function as a component
+* [redventures/pixel](https://github.com/redventures/pixel) Send "pixel" requests over scripts, images and iframes
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
