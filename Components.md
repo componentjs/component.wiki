@@ -259,6 +259,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) — Cross browser CSS manipulation
 * [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) — CSS3 Transforms Parser and Manipulator
 * [DamonOehlman/bedazzle](https://github.com/DamonOehlman/bedazzle) — Manage elaborate CSS3 Transitions using JS
+* [ForbesLindesay/comic-sans](https://github.com/ForbesLindesay/comic-sans) - Make all your pages Comic Sans... Inspired by http://youtu.be/OBibXwwLBts (P.S. intended as a joke)
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
