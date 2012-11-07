@@ -335,6 +335,14 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
 * [chalbert/backbone-mediator](https://github.com/chalbert/Backbone-Mediator) — Mediator design pattern implementation for Backbone
 
+<a name="wiki-ember"></a>
+## [Ember](#ember)
+
+* [ember-components/ember](https://github.com/ember-components/ember) — A JavaScript framework for creating ambitious web applications.
+* [ember-components/data](https://github.com/ember-components/data) — A data persistence library for Ember.js.
+* [ember-components/handlebars](https://github.com/ember-components/handlebars) — Handlebars provides the power necessary to let you build semantic templates effectively with no frustration.
+
+
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
 
