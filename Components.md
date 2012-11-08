@@ -37,6 +37,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [WebSocket](#websocket)
 
 * [juliangruber/shoe](https://github.com/juliangruber/shoe) — streaming sockjs for node and the browser
+* [matthewmueller/io](https://github.com/matthewmueller/io) - event-emitter built on top of engine.io
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
@@ -188,6 +189,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/to-array](https://github.com/timoxley/to-array)  — convert an array-like (e.g. arguments) to an array
 * [yields/take](https://github.com/yields/take) — `take([1, 2, 3], 2)` > `[1, 2]`
 * [redventures/reduce](https://github.com/redventures/reduce) - array reduce
+* [matthewmueller/array](https://github.com/matthewmueller/array) - a more vocal array
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
