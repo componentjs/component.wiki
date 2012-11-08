@@ -23,6 +23,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Templating](#templating)
 * [Other](#other)
 * [Backbone](#backbone)
+* [Ember](#ember)
 * [Themes](#themes)
 
 <a name="wiki-ajax"></a>
@@ -83,7 +84,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [adamsanderson/inline-edit](https://github.com/adamsanderson/inline-edit) — simple inline editing
 * [retrofox/buttonset](https://github.com/RetroFOX/buttonset) — buttonset menu component
 * [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) — make nav-bar stick to top when you scroll down
-* [jamesarosen/ember-progressbars](https://github.com/jamesarosen/ember-progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
 * [juliangruber/sorta](https://github.com/juliangruber/sorta) — preserve the ordering of html elements in the browser as updates stream in
 * [necolas/suit-button](https://github.com/necolas/suit-button) — a CSS template for UI buttons
 * [tomerdmnt/tag-input](https://github.com/tomerdmnt/tag-input) — an Evernote like tags input
@@ -342,6 +342,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ember-components/ember](https://github.com/ember-components/ember) — A JavaScript framework for creating ambitious web applications.
 * [ember-components/data](https://github.com/ember-components/data) — A data persistence library for Ember.js.
 * [ember-components/handlebars](https://github.com/ember-components/handlebars) — Handlebars provides the power necessary to let you build semantic templates effectively with no frustration.
+* [jamesarosen/ember-progressbars](https://github.com/jamesarosen/ember-progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
 
 
 <a name="wiki-themes"></a>
