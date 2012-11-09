@@ -254,6 +254,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/assert](https://github.com/component/assert) — C-style assertion library
 * [timoxley/assert](https://github.com/timoxley/assert) — node-style assertion library
+* [bestander/jasmine-component](https://github.com/bestander/jasmine-component/) - a standalone [jasmine](http://pivotal.github.com/jasmine/) package 
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
