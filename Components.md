@@ -340,6 +340,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) Font-Awesome Icon font by Fort Awesome. 
 * [pazguille/viewport](https://github.com/pazguille/viewport/) Gets the dimensions of the Viewport and beyond.
 * [gjohnson/uuid](https://github.com/gjohnson/uuid) - Generates a v4 uuid.
+* [yields/visibility](https://github.com/yields/visibility) - Sane page visibility API
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
