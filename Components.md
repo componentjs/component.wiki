@@ -194,6 +194,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/take](https://github.com/yields/take) — `take([1, 2, 3], 2)` > `[1, 2]`
 * [redventures/reduce](https://github.com/redventures/reduce) - array reduce
 * [matthewmueller/array](https://github.com/matthewmueller/array) - a more vocal array
+* [yields/some](https://github.com/yields/some) - es5 some
+* [yields/every](https://github.com/yields/every) - es5 every
+
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
@@ -213,6 +216,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/wildcard](https://github.com/DamonOehlman/wildcard) — wildcard string matching helper
 * [DamonOehlman/formatter](https://github.com/DamonOehlman/formatter) — Simple String Variable Replacement Formatter
 * [yields/wordwrap](https://github.com/yields/wordwrap) — Word wrap utility
+* [yields/capitalize](https://github.com/yields/capitalize) - Capitalize
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
