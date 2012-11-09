@@ -62,8 +62,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/progress](https://github.com/component/progress) — a circular progress indicator using canvas
 * [component/progress-notification](https://github.com/component/progress-notification) — a progress notification (upload progress for ex)
 * [godmodelabs/spinner](https://github.com/godmodelabs/spinner) — a flexible spinner using canvas
-* [component/calendar](https://github.com/component/calendar) — flexible calendar ui component
 * [esundahl/spin.js](https://github.com/esundahl/spin.js) — An animated CSS3 loading spinner with VML fallback for IE.
+* [component/calendar](https://github.com/component/calendar) — flexible calendar ui component
 * [component/color-picker](https://github.com/component/color-picker) — simple colour picker component
 * [component/confirmation-popover](https://github.com/component/confirmation-popover) — a popover for inline confirmation
 * [component/confirmation-notification](https://github.com/component/confirmation-notification) — a confirmation notification (accepting friend request for ex)
