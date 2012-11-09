@@ -99,6 +99,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [btknorr/bootbox](https://github.com/btknorr/bootbox) — Twitter Bootstrap powered alert, confirm and flexible dialog boxes.
 * [matthewmueller/autocomplete](https://github.com/matthewmueller/autocomplete) — Flexible autocomplete component
 * [pazguille/editable](https://github.com/pazguille/editable) — Simple and tiny in-place Editor
+* [shaunxcode/marquee](https://github.com/shaunxcode/marquee) - Marquee tool for selecting dom elements
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
