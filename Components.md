@@ -196,6 +196,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/array](https://github.com/matthewmueller/array) - a more vocal array
 * [yields/some](https://github.com/yields/some) - es5 some
 * [yields/every](https://github.com/yields/every) - es5 every
+* [yields/isArray](https://github.com/yields/isArray) - isArray
 
 
 <a name="wiki-string-utilities"></a>
