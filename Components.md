@@ -256,6 +256,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Shims](#shims)
 
 * [paulmillr/es6-shim](https://github.com/paulmillr/es6-shim) — ECMAScript 6 (Harmony) compatibility shims for legacy JavaScript engines
+* [eriwen/smap.js](https://github.com/eriwen/smap.js) - A forward polyfill for ES6 Maps
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
