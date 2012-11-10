@@ -236,6 +236,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [gorillatron/extend](https://github.com/gorillatron/extend) — extending/merging objects
 * [component/object](https://github.com/component/object) — object utilities (keys, values, etc)
 * [component/clone](https://github.com/component/clone) — object clone utility
+* [logicalparadox/goodwin](https://github.com/logicalparadox/goodwin) - deep object inspection and modification given a stringed path
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
