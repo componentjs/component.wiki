@@ -155,6 +155,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [gorillatron/mediator](https://github.com/gorillatron/mediator) — mediator that does namespaced pub-sub. For loosely coupled communication between modules/widgets.
 * [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) — Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
 * [ForbesLindesay/promises-a](https://github.com/ForbesLindesay/promises-a) — A bare bones promises implementation to build off.
+* [jkroso/Laissez-faire](https://github.com/jkroso/Laissez-faire) — A Promise class. Handles errors a little differently than other promise libraries but should be fairly compatible. Simple, Fast, and user friendly.
 * [pazguille/jvent](https://github.com/pazguille/jvent) — Event Emitter Class for the browser based on NodeJS EventEmitter.
 * [superjoe30/throttled](https://github.com/superjoe30/throttled) — create functions which only run once per event loop.
 
