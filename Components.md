@@ -127,7 +127,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tomerdmnt/offset](https://github.com/tomerdmnt/offset) — get element's offset in the document.
 * [rvagg/traversty](https://github.com/rvagg/traversty) — comprehensive DOM collection management and traversal with a jQuery inspired interface
 * [yields/data](https://github.com/yields/data) — attach data to elements, think `$.data()`.
-* [shaunxcode/elementsOverlap](https://github.com/shaunxcode/elementsOverlap) - determine if two dom elements overlap.
+* [shaunxcode/elements-overlap](https://github.com/shaunxcode/elements-overlap) - determine if two dom elements overlap.
 * [timoxley/element-collection](https://github.com/timoxley/element-collection) Simple Enumerable DOM Element Collection
 
 <a name="wiki-conversion-utilities"></a>
