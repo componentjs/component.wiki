@@ -1,5 +1,9 @@
   This page is dedicated to small tips and tricks for building better components.
 
+## Naming conventions
+
+  Component names _should_ be lower-cased, and hyphenated when multiple words are used. For example `model-timestamps`, instead of `Model-Timetamps` or `model_timestamps`.
+
 ## Retina support
 
   Any component that uses `Canvas` should utilize [autoscale-canvas](https://github.com/component/autoscale-canvas)
