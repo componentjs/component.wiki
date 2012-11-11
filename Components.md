@@ -198,8 +198,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/take](https://github.com/yields/take) — `take([1, 2, 3], 2)` > `[1, 2]`
 * [redventures/reduce](https://github.com/redventures/reduce) - array reduce
 * [matthewmueller/array](https://github.com/matthewmueller/array) - a more vocal array
-* [yields/some](https://github.com/yields/some) - es5 some
-* [yields/every](https://github.com/yields/every) - es5 every
+* [yields/some](https://github.com/yields/some) - Array some utility.
+* [yields/every](https://github.com/yields/every) - Array every utility
 * [yields/isArray](https://github.com/yields/isArray) - isArray
 
 
