@@ -140,6 +140,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
 * [timoxley/keycode](https://github.com/timoxley/keycode) — `keycode(13) => "Enter"` & `keycode('Esc') => 27`
 * [superjoe30/diacritics](https://github.com/superjoe30/diacritics) — `removeDiacritics("Iлｔèｒｎåｔïｏｎɑｌíƶａｔï߀ԉ") => "internationalization"`
+* [juliangruber/ts](https://github.com/juliangruber/ts) — `ts(1352700000) => 'Mon Nov 12 2012 07:00:00 GMT+0100 (CET) (6h 45m 24s ago)'`
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
