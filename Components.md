@@ -140,6 +140,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
 * [timoxley/keycode](https://github.com/timoxley/keycode) — `keycode(13) => "Enter"` & `keycode('Esc') => 27`
 * [superjoe30/diacritics](https://github.com/superjoe30/diacritics) — `removeDiacritics("Iлｔèｒｎåｔïｏｎɑｌíƶａｔï߀ԉ") => "internationalization"`
+* [juliangruber/ts](https://github.com/juliangruber/ts) — `ts(1352700000) => 'Mon Nov 12 2012 07:00:00 GMT+0100 (CET) (6h 45m 24s ago)'`
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
@@ -167,8 +168,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
-* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](http://underscorejs.org/#debounce) function as a component
-* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](http://underscorejs.org/#throttle) function as a component
+* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) - underscore's [debounce](http://underscorejs.org/#debounce) function as a component
+* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) - underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
 * [timoxley/get](https://github.com/timoxley/get) — use map/reduce/etc with properties without anonymous function wrappers
 
@@ -352,6 +353,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/visibility](https://github.com/yields/visibility) - Sane page visibility API
 * [apily/request](https://github.com/apily/request) - HTTP request library
 * [apily/dropbox](https://github.com/apily/dropbox) - Apily client for Dropbox API
+* [enyo/md5](https://github.com/enyo/md5) - MD5 algorithm written by Paul Johnston. (Also supports HMAC)
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
