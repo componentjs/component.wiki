@@ -81,13 +81,13 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 }
 ```
 
-## .development
+## .devDependencies
 
   Development dependencies. For example:
 
 ```json
 {
-  "development": {
+  "devDependencies": {
     "component/assert": "*",
     "visionmedia/mocha": "*"
   }
