@@ -340,15 +340,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) — Isometric Math Helpers
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
-* [component/d3](https://github.com/component/d3) A JavaScript visualization library for HTML and SVG
-* [jsantell/allen](https://github.com/jsantell/allen) Utilities for the Web Audio API
-* [timoxley/is-collection](https://github.com/timoxley/is-collection) test whether an object is array-like, e.g arguments or NodeList
-* [timoxley/scroll-position](https://github.com/timoxley/scroll-position) trigger events when scrolling over specific dom elements
-* [redventures/pixel](https://github.com/redventures/pixel) Send "pixel" requests over scripts, images and iframes
-* [carlmw/widget-init](http://github.com/carlmw/widget-init) Initialise widgets through the DOM
+* [component/d3](https://github.com/component/d3) - A JavaScript visualization library for HTML and SVG
+* [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
+* [timoxley/is-collection](https://github.com/timoxley/is-collection) - test whether an object is array-like, e.g arguments or NodeList
+* [timoxley/scroll-position](https://github.com/timoxley/scroll-position) - trigger events when scrolling over specific dom elements
+* [redventures/pixel](https://github.com/redventures/pixel) - Send "pixel" requests over scripts, images and iframes
+* [carlmw/widget-init](http://github.com/carlmw/widget-init) - Initialise widgets through the DOM
 * [adobe/topcoat](https://github.com/adobe/topcoat) — TopCoat theme
-* [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) Font-Awesome Icon font by Fort Awesome. 
-* [pazguille/viewport](https://github.com/pazguille/viewport/) Gets the dimensions of the Viewport and beyond.
+* [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) - Font-Awesome Icon font by Fort Awesome. 
+* [pazguille/viewport](https://github.com/pazguille/viewport/) - Gets the dimensions of the Viewport and beyond.
 * [gjohnson/uuid](https://github.com/gjohnson/uuid) - Generates a v4 uuid.
 * [yields/visibility](https://github.com/yields/visibility) - Sane page visibility API
 * [apily/request](https://github.com/apily/request) - HTTP request library
