@@ -168,8 +168,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
-* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) underscore's [debounce](http://underscorejs.org/#debounce) function as a component
-* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) underscore's [throttle](http://underscorejs.org/#throttle) function as a component
+* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) - underscore's [debounce](http://underscorejs.org/#debounce) function as a component
+* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) - underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
 * [timoxley/get](https://github.com/timoxley/get) — use map/reduce/etc with properties without anonymous function wrappers
 
