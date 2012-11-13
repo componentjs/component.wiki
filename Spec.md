@@ -1,6 +1,8 @@
   Home of the component spec-ish. If you're new to components perhaps read this blog [post](http://tjholowaychuk.com/post/27984551477/components). The following "spec" is very much in flux
 as we try things out and see what works best. Feel free to open up issues for any changes you would suggest. The motiviation behind this document is to encourage other communities (Ruby, Python, etc) to develop similar tools in their native language if desired.
 
+__WARNING__: please do not edit this page without discussing changes.
+
 # component.json
 
   Components __MUST__ provide a "component.json" file to describe the component's functionality and contents. Component developers __MUST__ explicitly state the relevant file(s) via `scripts`, `styles` and others. This makes it easy for consumers to work with packages and reduces I/O. Another added benefit of this is that component installation tools may skip tarballs and fetch these files directly if desired, which can drastically improve installation times. Below is an example of a tooltip component:
