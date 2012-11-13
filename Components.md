@@ -355,7 +355,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/request](https://github.com/apily/request) - HTTP request library
 * [apily/dropbox](https://github.com/apily/dropbox) - Apily client for Dropbox API
 * [enyo/md5](https://github.com/enyo/md5) - MD5 algorithm written by Paul Johnston. (Also supports HMAC)
-
+* [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
 
