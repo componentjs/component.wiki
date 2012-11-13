@@ -369,6 +369,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Ember](#ember)
 
 * [jamesarosen/ember-progressbars](https://github.com/jamesarosen/ember-progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
+* [ember-components/jquery](https://github.com/ember-components/jquery) — jQuery for ember.
+* [ember-components/ember](https://github.com/ember-components/ember) — A JavaScript framework for creating ambitious web applications.
+* [ember-components/data](https://github.com/ember-components/data) — A data persistence library for Ember.js.
+* [ember-components/handlebars](https://github.com/ember-components/handlebars) — Handlebars provides the power necessary to let you build semantic templates effectively with no frustration.
+
+### Rest Adapters
+
+* [ember-components/gae](https://github.com/ember-components/gae) — Google App Engine.
+* [ember-components/tastypie](https://github.com/ember-components/tastypie) — Django Tastypie.
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
