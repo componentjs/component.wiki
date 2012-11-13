@@ -67,6 +67,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/color-picker](https://github.com/component/color-picker) — simple colour picker component
 * [component/confirmation-popover](https://github.com/component/confirmation-popover) — a popover for inline confirmation
 * [component/confirmation-notification](https://github.com/component/confirmation-notification) — a confirmation notification (accepting friend request for ex)
+* [joshrtay/confirmation-notification](https://github.com/component/confirmation-notification) — a confirmation notification with html messages
 * [component/dialog](https://github.com/component/dialog) — a generic dialog with optional overlay, close, modal etc
 * [component/tip](https://github.com/component/tip) — tool-tip component, inspired by tipsy
 * [component/pager](https://github.com/component/pager) — pagination ui component
