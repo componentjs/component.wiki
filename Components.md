@@ -360,6 +360,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/dropbox](https://github.com/apily/dropbox) - Apily client for Dropbox API
 * [enyo/md5](https://github.com/enyo/md5) - MD5 algorithm written by Paul Johnston. (Also supports HMAC)
 * [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
+* [ftlabs/fastclick](https://github.com/ftlabs/fastclick) - Polyfill to remove click delays on browsers with touch UIs
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
