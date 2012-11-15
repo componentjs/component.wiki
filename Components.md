@@ -377,6 +377,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ember-components/handlebars](https://github.com/ember-components/handlebars) — Handlebars provides the power necessary to let you build semantic templates effectively with no frustration.
 * [ember-components/minispade](https://github.com/ember-components/minispade) —Require minispade modules.
 * [ember-components/validate](https://github.com/ember-components/validate) — An attempt at ember data validations.
+
 ### Rest Adapters
 
 * [ember-components/gae](https://github.com/ember-components/gae) — Google App Engine.
