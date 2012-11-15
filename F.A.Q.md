@@ -72,3 +72,9 @@ other communities could write similar tool-chains in their own native language. 
 ```
 
   Alternatively you may serve private components without Github using any web server that uses the same urls as Github. See Julian Gruber's [contre](https://github.com/godmodelabs/contre) as one example of this with git integration, or the [component/server](https://github.com/component/server) example which serves from components disk.
+
+## How should I structure my application?
+
+  This is a heated debate, with no real answer. The sample [Todo list](github.com/component/todo) application has several branches, each implementing a different application structure to demonstrate various ways to approach the task. Some prefer structuring their application linearly by "resource", as in a single flat-listed directory containing all client / server components in one. Others prefer traditional Rails-style MVC directory structure focusing on domain-specific tasks, and splitting associated resource files into directories such as "models", "controllers" and "views. There are pros and cons of each approach, it's your call.
+
+
