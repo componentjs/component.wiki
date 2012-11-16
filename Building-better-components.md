@@ -30,3 +30,7 @@
 ## Module patterns
 
   Avoid "module" patterns, for example wrapper functions like `(function(){ ... })();`, these are unnecessary with components, the commonjs modules are wrapper in a function for you, the scope is yours to play with.
+
+## Versioning
+ 
+  Use the `<major>.<minor>.<patch>` convention with [semver](http://semver.org/), for example "1.2.0", not "v1.2.0" etc. Bump `<patch>` when only fixes are applied, bump `<minor>` when fixes and/or features are added, and bump `<major>` for any combination of the former and changes that break compatibility with previous releases.
