@@ -15,7 +15,7 @@
 
 ## Use only what's necessary
 
-  Using bloated libraries and frameworks for your application may be fine, that is completely up to you, if it improves your development process then by all means continue. This includes libraries such as "underscore", which is certainly not large, however forcing it upon someone who wants to use your component may be unnecessary unless you actually use a reasonable portion of underscore in that component. For example if you used underscore simply to produce a sum, then consider using (or writing) smaller components such as [sum](https://github.com/component/sum). In your application this may be incredibly redundant and frustrating to many several dozen dependencies, in which case, use underscore.
+  Using bloated libraries and frameworks for your application may be fine, that is completely up to you, if it improves your development process then by all means continue. This includes libraries such as "underscore", which is certainly not large, however forcing it upon someone who wants to use your component may be unnecessary unless you actually use a reasonable portion of underscore in that component. For example if you used underscore simply to produce a sum, then consider using (or writing) smaller components such as [sum](https://github.com/component/sum). In your application it may be incredibly redundant and frustrating to manage several dozen dependencies, in which case, use underscore.
 
   The point is that this fragmentation does not have to exist, we do not have to write "jquery plugins", "ember plugins" and so on, we _can_ write "javascript components" that everyone can share. If you wish to use jquery in your application, that is completely acceptable, but if we build a strong foundation of cross-browser components our eco-system will flourish like never before, with drastically reduced duplicate effort.
 
@@ -29,7 +29,7 @@
 
 ## Module patterns
 
-  Avoid "module" patterns, for example wrapper functions like `(function(){ ... })();`, these are unnecessary with components, the commonjs modules are wrapper in a function for you, the scope is yours to play with.
+  Avoid "module" patterns, for example wrapper functions like `(function(){ ... })();`, these are unnecessary with components, the commonjs module adds a wrapper function for you, the scope is yours to play with.
 
 ## Versioning
  
