@@ -131,6 +131,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [rvagg/traversty](https://github.com/rvagg/traversty) — comprehensive DOM collection management and traversal with a jQuery inspired interface
 * [yields/data](https://github.com/yields/data) — attach data to elements, think `$.data()`.
 * [shaunxcode/elements-overlap](https://github.com/shaunxcode/elements-overlap) - determine if two dom elements overlap.
+* [ForbesLindesay/to-element-array](https://github.com/ForbesLindesay/to-element-array) - Turn a string, element, or collection of elements into a real array.
 * [timoxley/element-collection](https://github.com/timoxley/element-collection) - Simple Enumerable DOM Element Collection
 * [shaunxcode/bounding-dimensions](https://github.com/shaunxcode/bounding-dimensions) - get bounding dimensions for elements.
  
