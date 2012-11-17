@@ -229,6 +229,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/formatter](https://github.com/DamonOehlman/formatter) — Simple String Variable Replacement Formatter
 * [yields/wordwrap](https://github.com/yields/wordwrap) — Word wrap utility
 * [yields/capitalize](https://github.com/yields/capitalize) - Capitalize
+* [ForbesLindesay/utf8-encode](https://github.com/ForbesLindesay/utf8-encode) - Encode strings in UTF8
+* [ForbesLindesay/utf8-decode](https://github.com/ForbesLindesay/utf8-decode) - Decode strings from UTF8
+* [ForbesLindesay/base64-encode](https://github.com/ForbesLindesay/base64-encode) - base-64 encode strings
+* [ForbesLindesay/base64-decode](https://github.com/ForbesLindesay/base64-decode) - decode base-64 strings
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
