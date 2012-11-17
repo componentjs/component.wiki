@@ -247,6 +247,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/clone](https://github.com/component/clone) — object clone utility
 * [logicalparadox/goodwin](https://github.com/logicalparadox/goodwin) - deep object inspection and modification given a stringed path
 * [avetisk/defaults](https://github.com/avetisk/defaults) — merge properties of an object to another if they're undefined
+* [brynbellomy/watch](https://github.com/brynbellomy/watch) - Object.watch polyfill for binding callbacks to changes on objects.
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
