@@ -289,6 +289,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/bedazzle](https://github.com/DamonOehlman/bedazzle) — Manage elaborate CSS3 Transitions using JS
 * [ForbesLindesay/comic-sans](https://github.com/ForbesLindesay/comic-sans) - Make all your pages Comic Sans... Inspired by http://youtu.be/OBibXwwLBts (P.S. intended as a joke)
 * [brynbellomy/less.js](https://github.com/brynbellomy/less.js) - [cloudhead](https://github.com/cloudhead)'s [LESS.js](https://github.com/cloudhead/less.js) as a component.
+* [brynbellomy/foresight.js](https://github.com/brynbellomy/foresight.js) - [adamdbradley](https://github.com/adamdbradley)'s little library for "retina" and "non-retina" capability detection and automatic image replacement.
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
