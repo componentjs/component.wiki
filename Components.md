@@ -208,7 +208,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/some](https://github.com/yields/some) - Array some utility.
 * [yields/every](https://github.com/yields/every) - Array every utility
 * [yields/isArray](https://github.com/yields/isArray) - isArray
-
+* [ForbesLindesay/queue](https://github.com/ForbesLindesay/queue) - A queue built from two stacks
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
