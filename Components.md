@@ -237,6 +237,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/utf8-decode](https://github.com/ForbesLindesay/utf8-decode) - Decode strings from UTF8
 * [ForbesLindesay/base64-encode](https://github.com/ForbesLindesay/base64-encode) - base-64 encode strings
 * [ForbesLindesay/base64-decode](https://github.com/ForbesLindesay/base64-decode) - decode base-64 strings
+* [jjclark1982/markdown](https://github.com/jjclark1982/markdown) - Markdown parser
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
