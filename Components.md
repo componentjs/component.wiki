@@ -106,6 +106,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [shaunxcode/marquee](https://github.com/shaunxcode/marquee) - Marquee tool for selecting dom elements
 * [shaunxcode/draggable](https://github.com/shaunxcode/draggable) - Draggable element
 * [shaunxcode/resizable](https://github.com/shaunxcode/resizable) - Resizable element
+* [matthewmueller/form](https://github.com/matthewmueller/form) - Create forms
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
