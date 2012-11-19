@@ -89,6 +89,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/buttonset](https://github.com/RetroFOX/buttonset) — buttonset menu component
 * [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) — make nav-bar stick to top when you scroll down
 * [juliangruber/sorta](https://github.com/juliangruber/sorta) — preserve the ordering of html elements in the browser as updates stream in
+* [ForbesLindesay/sorter](https://github.com/ForbesLindesay/sorter) - A simple up down ui-element for indicating sort direction in column headings
 * [necolas/suit-button](https://github.com/necolas/suit-button) — a CSS template for UI buttons
 * [tomerdmnt/tag-input](https://github.com/tomerdmnt/tag-input) — an Evernote like tags input
 * [tomerdmnt/carousel](https://github.com/tomerdmnt/carousel) — Simple carousel component
