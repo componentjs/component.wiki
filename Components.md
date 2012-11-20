@@ -179,6 +179,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/get](https://github.com/timoxley/get) — use map/reduce/etc with properties without anonymous function wrappers
 * [ForbesLindesay/curry](https://github.com/ForbesLindesay/curry) - Curry a function in JavaScript
 * [ForbesLindesay/to-bool-function](https://github.com/ForbesLindesay/to-bool-function) - Convert things to functions for use in some/filter/every etc.
+* [timoxley/next-tick](https://github.com/timoxley/next-tick) — faster setTimeout(fn, 0)
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
