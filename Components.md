@@ -380,6 +380,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) - Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) - Animated typing
+* [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
