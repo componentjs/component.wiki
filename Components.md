@@ -390,7 +390,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) - Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) - Animated typing
 * [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
-* [ember-components/foundation-icons](github.com/ember-components/foundation-icons) - Foundation icon font sets.
+* [ember-components/foundation-icons](https://github.com/ember-components/foundation-icons) - Foundation icon font sets.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
