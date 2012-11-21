@@ -283,6 +283,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/style](https://github.com/component/style) — style canvas renders using CSS
 * [component/simplify](https://github.com/component/simplify) — path simplification utility
 * [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
+* [timoxley/canvas-noise](https://github.com/timoxley/canvas-noise) — generate noise
+
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
