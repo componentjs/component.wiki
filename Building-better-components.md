@@ -31,6 +31,10 @@
 
   Avoid "module" patterns, for example wrapper functions like `(function(){ ... })();`, these are unnecessary with components, the commonjs module adds a wrapper function for you, the scope is yours to play with.
 
+## CSS urls
+
+  CSS should be written with relative `url()`s. For example if you have a file named `./images/logos/large.png`, and css within `./style.css`, you would use `url(images/logos/large.png)`. By not making assumptions of url prefixes, consumers of components such as `component-build(1)` can rewrite these as needed. Absolute urls will remain untouched.
+
 ## Versioning
  
   Use the `<major>.<minor>.<patch>` convention with [semver](http://semver.org/), for example "1.2.0", not "v1.2.0" etc. Bump `<patch>` when only fixes are applied, bump `<minor>` when fixes and/or features are added, and bump `<major>` for any combination of the former and changes that break compatibility with previous releases.
