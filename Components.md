@@ -375,6 +375,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/visibility](https://github.com/yields/visibility) - Sane page visibility API
 * [apily/request](https://github.com/apily/request) - HTTP request library
 * [apily/component-sha1](https://github.com/apily/component-sha1) - Apily Component SHA1
+* [apily/component-user](https://github.com/apily/component-user) - Apily Component User
 * [enyo/md5](https://github.com/enyo/md5) - MD5 algorithm written by Paul Johnston. (Also supports HMAC)
 * [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) - Polyfill to remove click delays on browsers with touch UIs
