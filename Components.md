@@ -15,6 +15,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Array Utilities](#array-utilities)
 * [String Utilities](#string-utilities)
 * [Number Utilities](#number-utilities)
+* [Math Utilities](#math-utilities)
 * [Object Utilities](#object-utilities)
 * [Canvas](#canvas)
 * [Shims](#shims)
@@ -261,6 +262,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [logicalparadox/goodwin](https://github.com/logicalparadox/goodwin) - deep object inspection and modification given a stringed path
 * [avetisk/defaults](https://github.com/avetisk/defaults) — merge properties of an object to another if they're undefined
 * [brynbellomy/watch](https://github.com/brynbellomy/watch) - Object.watch polyfill for binding callbacks to changes on objects.
+
+<a name="wiki-math-utilities"></a>
+## [Math Utilities](#math-utilities)
+
+* [component/ellipse](https://github.com/component/ellipse) - Generates an array of the coordinate points into the given area along ellipse.
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
