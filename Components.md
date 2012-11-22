@@ -266,6 +266,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
 
+* [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) — Isometric Math Helpers
 * [component/ellipse](https://github.com/component/ellipse) - Generates an array of the coordinate points into the given area along ellipse.
 
 <a name="wiki-canvas"></a>
@@ -373,7 +374,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/geojs](https://github.com/DamonOehlman/geojs) — Simple Geospatial Types and Tools for Javascript
 * [DamonOehlman/addressit](https://github.com/DamonOehlman/addressit) — Freeform Street Address Parser 
 * [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) — Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
-* [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) — Isometric Math Helpers
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
 * [component/d3](https://github.com/component/d3) - A JavaScript visualization library for HTML and SVG
