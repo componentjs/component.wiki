@@ -303,6 +303,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
 
+* [component/live-css](https://github.com/component/live-css) — see css changes as then happen in development
 * [visionmedia/css-parse](https://github.com/visionmedia/css-parse) — css parser
 * [visionmedia/css-stringify](https://github.com/visionmedia/css-stringify) — css compiler
 * [visionmedia/css](https://github.com/visionmedia/css) — css parser / stringifier
