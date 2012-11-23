@@ -33,6 +33,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies.
 * [visionmedia/superagent](https://github.com/visionmedia/superagent) — simple fluent HTTP client
 * [component/upload](https://github.com/component/upload) — upload file as multi-part form
+* [yields/xhr](https://github.com/yields/xhr) - Get XMLHttpRequest with fallback to ActiveXObject
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
