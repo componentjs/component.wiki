@@ -119,6 +119,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/dom](https://github.com/component/dom) — jQuery inspired DOM traversal / manipulation component
 * [component/matches-selector](https://github.com/component/matches-selector) — Check if an element matches a given selector
 * [component/domify](https://github.com/component/domify) — turn HTML into DOM elements
+* [microjs/DOMinate](https://github.com/microjs/DOMinate) - parse json to create DOM elements
 * [component/escape-html](https://github.com/component/escape-html) — escape HTML entities in a string
 * [component/classes](https://github.com/component/classes) — cross-browser element class manipulation (add, remove, toggle, etc)
 * [component/zest](https://github.com/component/zest) — a fast, lightweight, and extensible CSS selector engine
