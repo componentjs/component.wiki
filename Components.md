@@ -245,6 +245,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/base64-decode](https://github.com/ForbesLindesay/base64-decode) - decode base-64 strings
 * [jjclark1982/markdown](https://github.com/jjclark1982/markdown) - Markdown parser
 * [timoxley/sift](https://github.com/timoxley/sift) — fast string distance (SIFT) algorithm
+* [danzajdband/tokenizer](https://github.com/danzajdband/tokenizer) — Base tokenizer
+* [danzajdband/aggressive-tokenizer](https://github.com/danzajdband/aggressive-tokenizer) — Aggressive tokenizer
+* [danzajdband/regexp-tokenizer](https://github.com/danzajdband/regexp-tokenizer) — Regexp tokenizer
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
