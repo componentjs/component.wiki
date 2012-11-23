@@ -77,7 +77,7 @@ other communities could write similar tool-chains in their own native language. 
 
   This is a heated debate, with no real answer. The sample [Todo list](https://github.com/component/todo) application has several branches, each implementing a different application structure to demonstrate various ways to approach the task. Some prefer structuring their application linearly by "resource", as in a single flat-listed directory containing all client / server components in one. Others prefer traditional Rails-style MVC directory structure focusing on domain-specific tasks, and splitting associated resource files into directories such as "models", "controllers" and "views. There are pros and cons of each approach, it's your call.
 
-## Can I use components without component(1)
+## Can I use components without component(1)?
 
   Any component can built to produce a "standalone" version. This build wraps all the dependencies in a function and exposes only a single global variable that you specify, allowing _any_ component to work in _any_ application. To do this simply execute the following in a component directory:
 
