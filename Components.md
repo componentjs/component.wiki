@@ -289,6 +289,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danzajdband/zelig](https://github.com/danzajdband/zelig) — classic convolution filters on top of component/convolve
 * [component/focus](https://github.com/component/focus) — image focal point detection
 * [component/style](https://github.com/component/style) — style canvas renders using CSS
+* [microjs/simplify](https://github.com/microjs/simplify) - polyline simplification utility
+* [microjs/simplify-2D](https://github.com/microjs/simplify-2D) - 2D polyline simplification utility
+* [microjs/simplify-3D](https://github.com/microjs/simplify-3D) - 3D polyline simplification utility
 * [component/simplify](https://github.com/component/simplify) — path simplification utility
 * [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
 * [timoxley/canvas-noise](https://github.com/timoxley/canvas-noise) — generate noise
