@@ -394,6 +394,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) - Font-Awesome Icon font by Fort Awesome. 
 * [pazguille/viewport](https://github.com/pazguille/viewport/) - Gets the dimensions of the Viewport and beyond.
 * [gjohnson/uuid](https://github.com/gjohnson/uuid) - Generates a v4 uuid.
+* [matthewmueller/uid](https://github.com/matthewmueller/uuid) - Generates a uid of any length.
 * [yields/visibility](https://github.com/yields/visibility) - Sane page visibility API
 * [apily/request](https://github.com/apily/request) - HTTP request library
 * [apily/client-sha1](https://github.com/apily/client-sha1) - Apily Client SHA1
