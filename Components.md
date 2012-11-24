@@ -218,6 +218,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/every](https://github.com/yields/every) - Array every utility
 * [yields/isArray](https://github.com/yields/isArray) - isArray
 * [ForbesLindesay/queue](https://github.com/ForbesLindesay/queue) - A queue built from two stacks
+* [microjs/bitarray](https://github.com/microjs/bitarray) - A simple bit array/bit field library in pure JavaScript
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
