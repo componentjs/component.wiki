@@ -43,7 +43,7 @@
 
 ## Why not use npm?
 
-  The first reason being the same as the "component.json" answer above, secondly that npm has nothing to do with client-side assets, nor does node, they should not be coupled. npm conveniences only node users. With the component spec users may use the component(1) I've created (using node), or implement their own to match the spec.
+  The first reason being the same as the "component.json" answer above, secondly that npm has nothing to do with client-side assets, nor does node, they should not be coupled. npm conveniences only node users. With the component spec users may use the component(1) I've created (using node), or implement their own to match the spec. The same goes for "why not use gem(1)?" or other existing package managers.
 
 ## Can I use component as a build tool for my larger framework?
 
