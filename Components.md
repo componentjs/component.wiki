@@ -391,6 +391,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) — Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
+* [ember-components/bootstrap](https://github.com/ember-components/bootstrap) — Twitter bootstrap "with" less.
 * [component/d3](https://github.com/component/d3) - A JavaScript visualization library for HTML and SVG
 * [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) - test whether an object is array-like, e.g arguments or NodeList
