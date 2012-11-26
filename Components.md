@@ -177,6 +177,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
 
+* [component/to-function](https://github.com/component/to-function) — convert various inputs to a callback function
 * [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) - underscore's [debounce](http://underscorejs.org/#debounce) function as a component
