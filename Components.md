@@ -415,6 +415,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
 * [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
 * [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
+* [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
