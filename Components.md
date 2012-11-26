@@ -414,6 +414,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
 * [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
 * [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
+* [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
