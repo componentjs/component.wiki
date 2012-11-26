@@ -299,7 +299,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
 * [timoxley/canvas-noise](https://github.com/timoxley/canvas-noise) — generate noise
 
-
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
 
@@ -372,8 +371,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [solutionio/async](https://github.com/solutionio/async) — higher-order functions and common patterns for asynchronous code
 * [solutionio/countdown](https://github.com/solutionio/countdown) — evented countdown timer
 * [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
-* [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
-* [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
 * [component/t](https://github.com/component/t) — translation of UI strings
 * [component/json](https://github.com/component/json) — JSON parser / stringifier
 * [component/gesture](https://github.com/component/gesture) — multi-touch gestures
@@ -408,13 +405,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/client-sha1](https://github.com/apily/client-sha1) - Apily Client SHA1
 * [apily/client-user](https://github.com/apily/client-user) - Apily Client User
 * [enyo/md5](https://github.com/enyo/md5) - MD5 algorithm written by Paul Johnston. (Also supports HMAC)
-* [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) - Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) - Animated typing
-* [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
 * [kelonye/foundation-icons](https://github.com/kelonye/foundation-icons) - Foundation icon font sets.
 * [kelonye/Iconic](https://github.com/kelonye/Iconic) - A minimal set of icons in raster, vector and font formats.
 * [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
+* [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
+* [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
+* [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
+* [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
