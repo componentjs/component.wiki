@@ -391,7 +391,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) — Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
-* [ember-components/bootstrap](https://github.com/ember-components/bootstrap) — Twitter bootstrap "with" less.
+* [kelonye/bootstrap](https://github.com/kelonye/bootstrap) — Twitter bootstrap "with" less.
 * [component/d3](https://github.com/component/d3) - A JavaScript visualization library for HTML and SVG
 * [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) - test whether an object is array-like, e.g arguments or NodeList
@@ -412,7 +412,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) - Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) - Animated typing
 * [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
-* [ember-components/foundation-icons](https://github.com/ember-components/foundation-icons) - Foundation icon font sets.
+* [kelonye/foundation-icons](https://github.com/kelonye/foundation-icons) - Foundation icon font sets.
+* [kelonye/Iconic](https://github.com/kelonye/Iconic) - A minimal set of icons in raster, vector and font formats.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
@@ -426,15 +427,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Ember](#ember)
 
 * [jamesarosen/ember-progressbars](https://github.com/jamesarosen/ember-progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
-* [ember-components/ember](https://github.com/ember-components/ember) — A JavaScript framework for creating ambitious web applications.
-* [ember-components/data](https://github.com/ember-components/data) — A data persistence library for Ember.js.
-* [ember-components/handlebars](https://github.com/ember-components/handlebars) — Handlebars helps you build semantic templates effectively with no frustration.
-* [ember-components/validate](https://github.com/ember-components/validate) — An attempt at ember data validations.
+* [kelonye/ember.js](https://github.com/kelonye/ember.js) — A JavaScript framework for creating ambitious web applications.
+* [kelonye/data](https://github.com/kelonye/data) — A data persistence library for Ember.js.
+* [kelonye/handlebars.js](https://github.com/kelonye/handlebars.js) — Handlebars helps you build semantic templates effectively with no frustration.
+* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — An attempt at ember data validations.
 
 ### Rest Adapters
 
-* [ember-components/gae](https://github.com/ember-components/gae) — Google App Engine.
-* [ember-components/tastypie](https://github.com/ember-components/tastypie) — Django Tastypie.
+* [kelonye/ember-gae](https://github.com/kelonye/ember-gae) — Google App Engine.
+* [kelonye/ember-data-tastypie-adapter](https://github.com/kelonye/ember-data-tastypie-adapter) — Django Tastypie.
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
