@@ -414,6 +414,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
 * [kelonye/foundation-icons](https://github.com/kelonye/foundation-icons) - Foundation icon font sets.
 * [kelonye/Iconic](https://github.com/kelonye/Iconic) - A minimal set of icons in raster, vector and font formats.
+* [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
