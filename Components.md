@@ -116,6 +116,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
 
+* [component/filter](https://github.com/component/filter) — dynamic dom filtering via callback (inline search, etc)
 * [component/event](https://github.com/component/event) — low-level event binding
 * [component/delegate](https://github.com/component/delegate) — low-level event delegation
 * [component/dom](https://github.com/component/dom) — jQuery inspired DOM traversal / manipulation component
