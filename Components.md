@@ -302,6 +302,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
 * [timoxley/canvas-noise](https://github.com/timoxley/canvas-noise) — generate noise
 * [cvdlab/three](https://github.com/cvdlab/three) — Three.js component
+* [cvdlab/three-detector](https://github.com/cvdlab/three-detector) — Three.js detector component
+* [cvdlab/three-stats](https://github.com/cvdlab/three-stats) — Three.js stats component
+* [cvdlab/three-trackball](https://github.com/cvdlab/three-trackball) — Three.js trackball component
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
