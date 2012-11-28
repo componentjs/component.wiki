@@ -301,6 +301,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/simplify](https://github.com/component/simplify) — path simplification utility
 * [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
 * [timoxley/canvas-noise](https://github.com/timoxley/canvas-noise) — generate noise
+* [cvdlab/three](https://github.com/cvdlab/three) — Three.js component
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
