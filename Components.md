@@ -254,6 +254,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danzajdband/tokenizer](https://github.com/danzajdband/tokenizer) — Base tokenizer
 * [danzajdband/aggressive-tokenizer](https://github.com/danzajdband/aggressive-tokenizer) — Aggressive tokenizer
 * [danzajdband/regexp-tokenizer](https://github.com/danzajdband/regexp-tokenizer) — Regexp tokenizer
+* [yields/slug](https://github.com/yields/slug) - slug generator
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
