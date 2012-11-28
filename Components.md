@@ -282,6 +282,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) — Isometric Math Helpers
 * [component/ellipse](https://github.com/component/ellipse) - Generates an array of the coordinate points into the given area along ellipse.
 * [cvdlab/simplexn](https://github.com/cvdlab/simplexn) — dimension-independent geometric kernel based on simplicial complex
+* [cvdlab/plasm](https://github.com/cvdlab/plasm) — JavaScript Programming Language for Solid Modeling
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
