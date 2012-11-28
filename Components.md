@@ -189,6 +189,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/to-bool-function](https://github.com/ForbesLindesay/to-bool-function) - Convert things to functions for use in some/filter/every etc.
 * [timoxley/next-tick](https://github.com/timoxley/next-tick) — faster setTimeout(fn, 0)
 * [timoxley/async-compose](https://github.com/timoxley/async-compose) — compose async function chains
+* [cvdlab/f](https://github.com/cvdlab/f) — JavaScript functional library
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
