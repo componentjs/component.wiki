@@ -332,7 +332,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Styling](#styling)
 
 * [microjs/css](https://github.com/microjs/css) - Edit css using JavaScript on the client
-* [component/live-css](https://github.com/component/live-css) — see css changes as then happen in development
+* [component/live-css](https://github.com/component/live-css) — see css changes as they happen in development
 * [visionmedia/css-parse](https://github.com/visionmedia/css-parse) — css parser
 * [visionmedia/css-stringify](https://github.com/visionmedia/css-stringify) — css compiler
 * [visionmedia/css](https://github.com/visionmedia/css) — css parser / stringifier
