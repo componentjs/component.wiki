@@ -433,6 +433,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
 * [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
 * [eldargab/parse-fn-args](https://github.com/eldargab/parse-fn-args) - Parse function arguments
+* [apily/redox](https://github.com/apily/redox) - JavaScript RegExp based Doc generator
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
