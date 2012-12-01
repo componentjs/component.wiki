@@ -446,16 +446,22 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
 
-* [jamesarosen/ember-progressbars](https://github.com/jamesarosen/ember-progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
+### Core
+
 * [kelonye/ember.js](https://github.com/kelonye/ember.js) — A JavaScript framework for creating ambitious web applications.
-* [kelonye/data](https://github.com/kelonye/data) — A data persistence library for Ember.js.
 * [kelonye/handlebars.js](https://github.com/kelonye/handlebars.js) — Handlebars helps you build semantic templates effectively with no frustration.
-* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — An attempt at ember data validations.
+* [kelonye/data](https://github.com/kelonye/data) — A data persistence library for Ember.js.
 
 ### Rest Adapters
 
-* [kelonye/ember-gae](https://github.com/kelonye/ember-gae) — Google App Engine.
-* [kelonye/ember-data-tastypie-adapter](https://github.com/kelonye/ember-data-tastypie-adapter) — Django Tastypie.
+* [kelonye/ember-gae](https://github.com/kelonye/ember-gae) — Ember data adapter for Google App Engine.
+* [kelonye/ember-tastypie](https://github.com/kelonye/ember-tastypie) — Ember data adapter for Django Tastypie.
+* [kelonye/ember-localstorage](https://github.com/kelonye/ember-localstorage) — Ember data adapter for Local Storage.
+
+### Utils
+
+* [jamesarosen/ember-progressbars](https://github.com/jamesarosen/progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
+* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — An attempt at ember data validations.
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
