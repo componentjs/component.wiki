@@ -290,7 +290,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/ellipse](https://github.com/component/ellipse) - Generates an array of the coordinate points into the given area along ellipse.
 * [cvdlab/simplexn](https://github.com/cvdlab/simplexn) — dimension-independent geometric kernel based on simplicial complex
 * [cvdlab/plasm](https://github.com/cvdlab/plasm) — JavaScript Programming Language for Solid Modeling
-* [cvdlab/f-plasm](https://github.com/cvdlab/f-plasm) — JavaScript functional PLaSM
+* [cvdlab/plasm-fun](https://github.com/cvdlab/f-plasm) — JavaScript functional PLaSM
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
