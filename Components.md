@@ -49,6 +49,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/path-to-regexp](https://github.com/component/path-to-regexp) — turn an Express-style path string such as `/user/:name` into a regular expression.
 * [visionmedia/page.js](https://github.com/visionmedia/page.js) — tiny Express inspired router
 * [btknorr/davis.js](https://github.com/btknorr/davis.js) — a small JavaScript library using HTML5 history.pushState that allows simple Sinatra style routing for your JavaScript apps.
+* [microjs/path](https://github.com/microjs/path) - Simple, lightweight routing for web browsers
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
