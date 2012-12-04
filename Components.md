@@ -445,7 +445,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js — evented models
 * [timoxley/backbone-events](https://github.com/timoxley/backbone-events) — Backbone.Events component
 * [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
-* [chalbert/backbone-mediator](https://github.com/chalbert/Backbone-Mediator) — Mediator design pattern implementation for Backbone
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
