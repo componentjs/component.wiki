@@ -58,7 +58,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/model](https://github.com/component/model) — tiny, flexible, extensibly data models
 * [component/model-timestamps](https://github.com/component/model-timestamps) — `created_at` / `updated_at` for model
 * [weepy/attr](https://github.com/weepy/attr) — evented attributes with automatic dependencies
-* [component/model-slug](https://github.com/matthewmueller/model-slug) — automatic `slug` generation for `component/model`
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
