@@ -426,8 +426,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enyo/md5](https://github.com/enyo/md5) - MD5 algorithm written by Paul Johnston. (Also supports HMAC)
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) - Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) - Animated typing
-* [kelonye/foundation-icons](https://github.com/kelonye/foundation-icons) - Foundation icon font sets.
-* [kelonye/Iconic](https://github.com/kelonye/Iconic) - A minimal set of icons in raster, vector and font formats.
+* [kelonye/font-foundation](https://github.com/kelonye/font-foundation) - Foundation icon font sets.
+* [kelonye/font-iconic](https://github.com/kelonye/font-iconic) - A minimal set of icons in raster, vector and font formats.
 * [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
 * [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
