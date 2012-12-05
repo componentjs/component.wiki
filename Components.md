@@ -148,6 +148,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/to-element-array](https://github.com/ForbesLindesay/to-element-array) - Turn a query-string, element, or collection of elements into a real array.
 * [timoxley/element-collection](https://github.com/timoxley/element-collection) - Simple Enumerable DOM Element Collection
 * [shaunxcode/bounding-dimensions](https://github.com/shaunxcode/bounding-dimensions) - get bounding dimensions for elements.
+* [ramitos/iseventsupported](https://github.com/ramitos/iseventsupported) - detect event support in browsers ([kangax/iseventsupported](https://github.com/kangax/iseventsupported) fork)
+ 
  
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
