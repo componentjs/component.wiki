@@ -85,9 +85,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/dropdown](https://github.com/component/dropdown) — drop-down menu component with structural styling
 * [component/menu](https://github.com/component/menu) — generic menu component (context menu, autocomplete, etc)
 * [colinf/listbox-menu](https://github.com/colinf/listbox-menu) — a listbox menu component built on top of component/menu
-* [colinf/datepicker](https://github.com/colinf/datepicker) — a datepicker component built on top of component/calendar and popover
+* [colinf/datepicker](https://github.com/colinf/datepicker) — a date picker component built on top of component/calendar and popover
 * [component/counter](https://github.com/component/counter) — a counter, great for displaying number of downloads etc.
-* [component/grow](https://github.com/component/grow) — grow textareas as the user types
+* [component/grow](https://github.com/component/grow) — grow text areas as the user types
 * [component/overlay](https://github.com/component/overlay) — page overlay, perfect for putting behind a dialog
 * [component/confirmation](https://github.com/component/confirmation) — a confirmation dialog
 * [component/more](https://github.com/component/more) — expand and collapse lists
@@ -114,7 +114,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [shaunxcode/marquee](https://github.com/shaunxcode/marquee) - Marquee tool for selecting dom elements
 * [shaunxcode/draggable](https://github.com/shaunxcode/draggable) - Draggable element
 * [shaunxcode/resizable](https://github.com/shaunxcode/resizable) - Resizable element
-* [matthewmueller/brewster-form](https://github.com/matthewmueller/brewster-form) - Text input form based on the brewster iphone app.
+* [matthewmueller/brewster-form](https://github.com/matthewmueller/brewster-form) - Text input form based on the brewster iPhone app.
 * [matthewmueller/input-group.css](https://github.com/MatthewMueller/input-group.css) - Create custom radio and checkbox inputs
 
 <a name="wiki-dom-manipulation"></a>
@@ -149,8 +149,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/element-collection](https://github.com/timoxley/element-collection) - Simple Enumerable DOM Element Collection
 * [shaunxcode/bounding-dimensions](https://github.com/shaunxcode/bounding-dimensions) - get bounding dimensions for elements.
 * [ramitos/iseventsupported](https://github.com/ramitos/iseventsupported) - detect event support in browsers ([kangax/iseventsupported](https://github.com/kangax/iseventsupported) fork)
- 
- 
+* [ramitos/mousewheel](https://github.com/ramitos/mousewheel) - cross-browser `wheel` event handling based on [Mozilla wheel shim](https://developer.mozilla.org/en-US/docs/Mozilla_event_reference/wheel#Listening_to_this_event_across_browser)
+
+
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
 
@@ -168,7 +169,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/bus](https://github.com/component/bus) — application-wide event bus component (a singleton `Emitter`).
 * [juliangruber/stream](https://github.com/juliangruber/stream) — the stream module from node core, using `Emitter`
 * [juliangruber/fwd](https://github.com/juliangruber/fwd) — Forward one (emitter|stream)'s events to another. Filter with rules and functions on-the-fly.
-* [juliangruber/streamback](https://github.com/juliangruber/streamback) — Turn repeatedly called callbacks into streams. Pass a streamback!
+* [juliangruber/streamback](https://github.com/juliangruber/streamback) — Turn repeatedly called callbacks into streams. Pass a stream back!
 * [juliangruber/events](https://github.com/juliangruber/events) — node's events module as a wrapper around `component/emitter`
 * [juliangruber/through](https://github.com/juliangruber/through) — simple way to create a ReadableWritable stream that works
 * [juliangruber/duplexer](https://github.com/juliangruber/duplexer) — Creates a duplex stream
@@ -486,7 +487,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 ### Darktone
 
- * [colinf/darktone](https://github.com/colinf/darktone) — darktone bundle of all individual component themes
- * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) — darktone tip theme
+ * [colinf/darktone](https://github.com/colinf/darktone) — dark tone bundle of all individual component themes
+ * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) — dark tone tip theme
  * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) — darktone popover theme
- * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — darktone calendar theme
+ * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — dark tone calendar theme
