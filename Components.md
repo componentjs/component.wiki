@@ -265,6 +265,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danzajdband/regexp-tokenizer](https://github.com/danzajdband/regexp-tokenizer) — Regexp tokenizer
 * [yields/slug](https://github.com/yields/slug) - slug generator
 * [chieffancypants/excerpt](https://github.com/chieffancypants/excerpt) - Extract an excerpt of text that matches a given string
+* [ramitos/sgen](https://github.com/ramitos/sgen) - random string generator
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
