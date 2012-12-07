@@ -6,7 +6,7 @@
 
   As mentioned in my original [blog post](http://tjholowaychuk.com/post/27984551477/components) components are packages containing any combination of assets. For example a component may be javascript and css, fonts and images, only css, or only javascript. Components may also have server portions as well, however for (most) public components this is not recommended, as server components written in different languages are obviously difficult to share among communities. Components are _not_ related to node in any way, however the implementation of the `component(1)` executable that I have created was written with node.
 
-## Why component.json?
+## Why component.json and why not use NPM?
 
   While this is not set in stone, going with component.json instead of package.json removes the ambiguity of which packages may or not actually support "components". package.json has been twisted and changed to suit specific needs of npm as well as other javascript environments, though it could be "fixed" we see the clear separation as a clean break, treating components as first class citizens, not an after-thought.
 
@@ -17,6 +17,8 @@ Due to npm's "global" registry namespace even the name field of component.json a
  Another issue with using npm is that packages are ambiguous between environments. Attempts have been made to allow _any_ npm module to work in the browser, regardless of it being designed as such, making discovery and compatibility more difficult.
 
  Yet another drawback of using a single file, especially when paired with npm, is that the installation of a component such as "debug" which may support both the client and server, is instantly ambiguous. Before writing component(1) we used npm, and we found that you would effectively have to duplicate every module in order to resolve this ambiguity. For example "debug-component" and "debug", where a server-side library like Express might use "debug", you certainly wouldn't want it to automatically become part of your client-side code without opting in to this behaviour. 
+
+  Lastly npm conveniences only node users. With the component spec developers may use the component(1) I've created (using node), or implement their own to match the spec. The same goes for "why not use gem(1)?" or other existing package managers, components are a concept not an implementation.
 
  The component.json requirements are detailed in the [[Spec]]
 
@@ -50,10 +52,6 @@ Due to npm's "global" registry namespace even the name field of component.json a
 ## Do I have to manually build all the time?
 
   No, the `component build` command is one method of performing a build, however you may use a builder within your application (builder.js for example), to re-build on request. The `component build` command is great for development of individual components because it's already available to you and requires no setup. I recommend using a "watcher" (https://github.com/visionmedia/watch) and backgrounding this while you work on a component, then it's as if there was no build step at all, you'll just be able to work on the component's assets freely. For example `$ watch make &`, then `fg` to bring that job back as the foreground job in your shell. 
-
-## Why not use npm?
-
-  The first reason being the same as the "component.json" answer above, secondly that npm has nothing to do with client-side assets, nor does node, they should not be coupled. npm conveniences only node users. With the component spec users may use the component(1) I've created (using node), or implement their own to match the spec. The same goes for "why not use gem(1)?" or other existing package managers.
 
 ## Can I use component as a build tool for my larger framework?
 
