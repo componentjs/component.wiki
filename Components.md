@@ -51,6 +51,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [btknorr/davis.js](https://github.com/btknorr/davis.js) — a small JavaScript library using HTML5 history.pushState that allows simple Sinatra style routing for your JavaScript apps.
 * [microjs/path](https://github.com/microjs/path) - Simple, lightweight routing for web browsers
 * [ramitos/match-route](https://github.com/ramitos/match-route) - Match a request against a object of routes
+* [mrmarbles/stringrouter](https://github.com/mrmarbles/stringrouter) - Lightweight string router ideal for restful web service URL and variable binding.
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
