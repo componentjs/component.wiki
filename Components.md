@@ -446,6 +446,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/redox](https://github.com/apily/redox) - JavaScript RegExp based Doc generator
 * [onirame/stick](https://github.com/onirame/stick) - JavaScript MVC view library
 * [uniba/sound-manager-2](https://github.com/uniba/sound-manager-2) - A JavaScript sound API
+* [yields/canplaytype](https://github.com/yields/canplaytype) - Audio canplaytype douchebaggery removed.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
