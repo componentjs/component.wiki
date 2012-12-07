@@ -270,6 +270,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/sgen](https://github.com/ramitos/sgen) - random string generator
 * [ramitos/tld.js](https://github.com/ramitos/tld.js) - get the tld from an url
 * [ramitos/domain.js](https://github.com/ramitos/domain.js) - get the domain from an url
+* [ramitos/subdomain.js](https://github.com/ramitos/subdomain.js) - get the subdomain from an url
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
