@@ -354,6 +354,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/comic-sans](https://github.com/ForbesLindesay/comic-sans) - Make all your pages Comic Sans... Inspired by http://youtu.be/OBibXwwLBts (P.S. intended as a joke)
 * [brynbellomy/less.js](https://github.com/brynbellomy/less.js) - [cloudhead](https://github.com/cloudhead)'s [LESS.js](https://github.com/cloudhead/less.js) as a component.
 * [brynbellomy/foresight.js](https://github.com/brynbellomy/foresight.js) - [adamdbradley](https://github.com/adamdbradley)'s little library for "retina" and "non-retina" capability detection and automatic image replacement.
+* [onirame/foundation](https://github.com/onirame/foundation) — Zurb Foundation CSS framework component
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
