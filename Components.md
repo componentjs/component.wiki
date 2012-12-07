@@ -50,6 +50,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [visionmedia/page.js](https://github.com/visionmedia/page.js) — tiny Express inspired router
 * [btknorr/davis.js](https://github.com/btknorr/davis.js) — a small JavaScript library using HTML5 history.pushState that allows simple Sinatra style routing for your JavaScript apps.
 * [microjs/path](https://github.com/microjs/path) - Simple, lightweight routing for web browsers
+* [ramitos/match-route](https://github.com/ramitos/match-route) - Match a request against a object of routes
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
