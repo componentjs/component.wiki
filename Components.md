@@ -117,6 +117,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [shaunxcode/resizable](https://github.com/shaunxcode/resizable) - Resizable element
 * [matthewmueller/brewster-form](https://github.com/matthewmueller/brewster-form) - Text input form based on the brewster iPhone app.
 * [matthewmueller/input-group.css](https://github.com/MatthewMueller/input-group.css) - Create custom radio and checkbox inputs
+* [ramitos/carousel](https://github.com/ramitos/carousel) - image carousel
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
