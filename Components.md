@@ -295,7 +295,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [avetisk/defaults](https://github.com/avetisk/defaults) — merge properties of an object to another if they're undefined
 * [brynbellomy/watch](https://github.com/brynbellomy/watch) - Object.watch polyfill for binding callbacks to changes on objects.
 * [yields/opts](https://github.com/yields/opts) - a tiny function to create "options" objects for libs that don't use [Configurable](https://github.com/visionmedia/configurable.js).
-
+* [matthewmueller/isObject](https://github.com/matthewmueller/isObject) - check if variable is an object
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
 
