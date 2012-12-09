@@ -121,6 +121,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/input-group.css](https://github.com/MatthewMueller/input-group.css) - Create custom radio and checkbox inputs
 * [ramitos/carousel](https://github.com/ramitos/carousel) - image carousel
 * [ramitos/dots](https://github.com/ramitos/dots) - loading animation with dots
+* [ramitos/rating](https://github.com/ramitos/rating) - rating widget
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
