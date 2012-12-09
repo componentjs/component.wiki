@@ -410,6 +410,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
 * [component/t](https://github.com/component/t) — translation of UI strings
 * [component/json](https://github.com/component/json) — JSON parser / stringifier
+* [ForbesLindesay/jssn](https://github.com/ForbesLindesay/jssn) - JSON style parser/stringifier with support for advanced data structures and circular refrences.
 * [component/gesture](https://github.com/component/gesture) — multi-touch gestures
 * [component/hammer.js](https://github.com/component/hammer.js) — hammerjs gestures
 * [component/raf](https://github.com/component/raf) — `requestAnimationFrame()` and fallback
