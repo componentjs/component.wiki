@@ -208,13 +208,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
 
-* [philbooth/vagueTime.js](https://github.com/philbooth/vagueTime.js) — formats precise time differences as a vague time, e.g. '3 months ago', 'just now' or 'in 2 hours'.
 * [samsonjs/strftime](https://github.com/samsonjs/strftime) — c-style strftime date formatting utility
 * [component/date-range](https://github.com/component/date-range) — normalized object representation of a date range
 * [component/relative-date](https://github.com/component/relative-date) — relative date in words
 * [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
 * [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
 * [DamonOehlman/timelord](https://github.com/DamonOehlman/timelord) — JS duration functions and parser, focused on ISO8601 format
+* [philbooth/vagueTime.js](https://github.com/philbooth/vagueTime.js) — formats precise time differences as a vague time, e.g. '3 months ago', 'just now' or 'in 2 hours'
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
@@ -347,6 +347,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/assert](https://github.com/component/assert) — C-style assertion library
 * [timoxley/assert](https://github.com/timoxley/assert) — node-style assertion library
 * [bestander/jasmine](https://github.com/bestander/jasmine/) - A JavaScript Testing Framework
+* [philbooth/spooks.js](https://github.com/philbooth/spooks.js) - a small and simple library for creating unit test spies and mock objects
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
