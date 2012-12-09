@@ -159,6 +159,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/helix](https://github.com/matthewmueller/helix) - jQuery-like DOM manipulation. Tiny (1kb)
 * [ramitos/resize](https://github.com/ramitos/resize) - resize event for any DOM element with polling
 * [matthewmueller/json-to-dom](https://github.com/matthewmueller/json-to-dom) - fill in DOM nodes with JSON
+* [ramitos/resizable-textarea](https://github.com/ramitos/resizable-textarea) - make a textarea auto resizable
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
