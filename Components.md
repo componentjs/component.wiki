@@ -95,6 +95,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/more](https://github.com/component/more) — expand and collapse lists
 * [component/dropload](https://github.com/component/dropload) — drag and drop uploading of files
 * [adamsanderson/inline-edit](https://github.com/adamsanderson/inline-edit) — simple inline editing
+* [adamsanderson/placeholder](https://github.com/adamsanderson/placeholder) - css image placeholders, great for mockups
 * [retrofox/buttonset](https://github.com/RetroFOX/buttonset) — buttonset menu component
 * [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) — make nav-bar stick to top when you scroll down
 * [juliangruber/sorta](https://github.com/juliangruber/sorta) — preserve the ordering of html elements in the browser as updates stream in
