@@ -251,6 +251,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/pad](https://github.com/component/pad) — string padding utility, left / right / center
 * [component/url](https://github.com/component/url) — url parser
 * [component/querystring](https://github.com/component/querystring) — simple key / value pair query-string parser and formatter
+* [visionmedia/node-querystring](https://github.com/visionmedia/node-querystring) — more advanced nested query-string parser and formatter 
 * [retrofox/deromanize](https://github.com/retrofox/deromanize) — convert a roman number string to a number
 * [component/trim](https://github.com/component/trim) — string trimming utilities
 * [jprichardson/string.js](https://github.com/jprichardson/string.js) — string library to strip tags, escape HTML, and decode HTML entities
