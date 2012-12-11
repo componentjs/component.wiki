@@ -161,6 +161,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/resize](https://github.com/ramitos/resize) - resize event for any DOM element with polling
 * [matthewmueller/json-to-dom](https://github.com/matthewmueller/json-to-dom) - fill in DOM nodes with JSON
 * [ramitos/resizable-textarea](https://github.com/ramitos/resizable-textarea) - make a textarea auto resizable
+* [creationix/dombuilder](https://github.com/creationix/dombuilder) - an easy dombuilder using json-ml style syntax
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
