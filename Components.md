@@ -22,6 +22,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Testing](#testing)
 * [Styling](#styling)
 * [Templating](#templating)
+* [Media](#media)
 * [Other](#other)
 * [Backbone](#backbone)
 * [Ember](#ember)
@@ -385,8 +386,14 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [colinf/distal](https://github.com/colinf/distal) — distal as a component
 * [microjs/plates](https://github.com/microjs/plates) - Light-weight, logic-less, DSL-free, templates for all javascript environments!
 
+<a name="wiki-media"></a>
+## [Media](#media)
+
+* [component/audio](https://github.com/component/audio) — sleek radial audio player with radial progress
+
 <a name="wiki-other"></a>
 ## [Other](#other)
+
 * [component/keyname](https://github.com/component/keyname) — keyboard event key name map
 * [component/vector](https://github.com/component/vector) — vector
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
