@@ -495,7 +495,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 ### Utils
 
 * [jamesarosen/progressbars](https://github.com/jamesarosen/progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
-* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — An attempt at ember data validations.
+* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — Validate ember objects.
+* [kelonye/ember-dots](https://github.com/kelonye/ember-dots) — Dots loader.
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
