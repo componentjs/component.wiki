@@ -476,6 +476,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/canplaytype](https://github.com/yields/canplaytype) - Audio canplaytype douchebaggery removed.
 * [yields/hasflash](https://github.com/yields/hasflash) - Wether or not the browser has flash plugin enabled.
 * [cgarvis/validator](https://github.com/cgarvis/validator) - Lightweight validator utility
+* [rowanmanning/chic](https://github.com/rowanmanning/chic) - simple class-like interface to prototypal inheritance
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
