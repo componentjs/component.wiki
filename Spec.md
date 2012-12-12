@@ -129,7 +129,7 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
 ```json
 {
-  "paths": ["my-comppnents", "path/to/my-other-components"]
+  "paths": ["my-components", "path/to/my-other-components"]
 }
 ```
 
