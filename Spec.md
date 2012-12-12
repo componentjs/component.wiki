@@ -125,7 +125,13 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
 ## .paths
 
-  The root component __SHOULD__ be able to utilize an array of lookup paths, allowing users to separate private and installed components.
+  The root component __SHOULD__ be able to utilize an array of lookup paths, allowing users to separate private and installed components:
+
+```json
+{
+  "paths": ["my-comppnents", "path/to/my-other-components"]
+}
+```
 
 ## Custom properties
 
