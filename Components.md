@@ -231,6 +231,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
 * [DamonOehlman/timelord](https://github.com/DamonOehlman/timelord) — JS duration functions and parser, focused on ISO8601 format
 * [philbooth/vagueTime.js](https://github.com/philbooth/vagueTime.js) — formats precise time differences as a vague time, e.g. '3 months ago', 'just now' or 'in 2 hours'
+* [philbooth/vagueDate.js](https://github.com/philbooth/vagueDate.js) — formats precise time differences as a vague date, e.g. 'yesterday', 'today' or 'next week'
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
