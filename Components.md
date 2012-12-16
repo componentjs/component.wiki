@@ -397,6 +397,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [aaditmshah/clockwork](https://github.com/aaditmshah/clockwork "Clockwork") - An elegant, incremental framework which pushes the envelope of JavaScript technology behind a simple and coherent API. It allows programmers to write reusable, extensible and maintainable code using classical object oriented constructs.
 * [component/keyname](https://github.com/component/keyname) — keyboard event key name map
 * [component/vector](https://github.com/component/vector) — vector
 * [component/mime](https://github.com/component/mime) — mime type lookup utility
