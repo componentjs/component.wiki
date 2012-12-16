@@ -37,6 +37,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/upload](https://github.com/component/upload) — upload file as multi-part form
 * [ForbesLindesay/imgur](https://github.com/ForbesLindesay/imgur) - imgur image uploading api
 * [yields/xhr](https://github.com/yields/xhr) - Get XMLHttpRequest with fallback to ActiveXObject
+* [code42day/jsonp](https://github.com/code42day/jsonp) - fluent API for JSONP requests
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
