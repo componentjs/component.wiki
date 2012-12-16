@@ -6,6 +6,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [WebSocket](#websocket)
 * [Routing](#routing)
 * [Data Modelling](#data-modelling)
+* [Data Structures](#data-structures)
 * [UI Elements](#ui)
 * [DOM Manipulation](#dom-manipulation)
 * [Conversion Utilities](#conversion-utilities)
@@ -64,6 +65,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [weepy/attr](https://github.com/weepy/attr) — evented attributes with automatic dependencies
 * [MatthewMueller/model-slug](https://github.com/MatthewMueller/model-slug) — automatic `slug` generation for `component/model`
 * [apily/attribute](https://github.com/apily/attribute) - attribute setter/getter
+
+<a name="data-structures"></a>
+## [Data Structures](#data-structures)
+
+* [component/set](https://github.com/component/set) - create sets
+* [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) - create frequency lists
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
