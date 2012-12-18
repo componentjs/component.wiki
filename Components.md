@@ -458,7 +458,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) — Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
-* [kelonye/bootstrap](https://github.com/kelonye/bootstrap) — Twitter bootstrap "with" less.
 * [component/d3](https://github.com/component/d3) - A JavaScript visualization library for HTML and SVG
 * [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) - test whether an object is array-like, e.g arguments or NodeList
@@ -477,8 +476,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enyo/md5](https://github.com/enyo/md5) - MD5 algorithm written by Paul Johnston. (Also supports HMAC)
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) - Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) - Animated typing
-* [kelonye/font-foundation](https://github.com/kelonye/font-foundation) - Foundation icon font sets.
-* [kelonye/font-iconic](https://github.com/kelonye/font-iconic) - A minimal set of icons in raster, vector and font formats.
 * [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
 * [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
