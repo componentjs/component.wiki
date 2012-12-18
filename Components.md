@@ -133,6 +133,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/dots](https://github.com/ramitos/dots) - loading animation with dots
 * [ramitos/rating](https://github.com/ramitos/rating) - rating widget
 * [lauramelos/isotope](https://github.com/lauramelos/isotope) - An exquisite jQuery plugin for magical layouts
+* [apily/dragon](https://github.com/apily/dragon) - HTML5 Drag and Drop component
 
 <a name="wiki-dom-manipulation"></a>
 ## [DOM Manipulation](#dom-manipulation)
