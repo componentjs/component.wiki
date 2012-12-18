@@ -71,6 +71,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/set](https://github.com/component/set) - create sets
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) - create frequency lists
+* [publicclass/stash](https://github.com/publicclass/stash) - a dense stash of values
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
