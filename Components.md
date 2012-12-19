@@ -177,6 +177,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/resizable-textarea](https://github.com/ramitos/resizable-textarea) - make a textarea auto resizable
 * [creationix/dombuilder](https://github.com/creationix/dombuilder) - an easy dombuilder using json-ml style syntax
 * [javve/get-by-class](https://github.com/javve/get-by-class) - cross browser implementation of getElementsByClassName
+* [javve/get-attribute](https://github.com/javve/get-attribute) - cross browser and convenient implementation of getAttribute
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
