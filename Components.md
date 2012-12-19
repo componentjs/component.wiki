@@ -141,6 +141,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/filter](https://github.com/component/filter) — dynamic dom filtering via callback (inline search, etc)
 * [component/event](https://github.com/component/event) — low-level event binding
+* [javve/events](https://github.com/javve/events) — bind event to a collection of elements
 * [component/delegate](https://github.com/component/delegate) — low-level event delegation
 * [component/dom](https://github.com/component/dom) — jQuery inspired DOM traversal / manipulation component
 * [component/matches-selector](https://github.com/component/matches-selector) — Check if an element matches a given selector
