@@ -300,6 +300,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/domain.js](https://github.com/ramitos/domain.js) - get the domain from an url
 * [ramitos/subdomain.js](https://github.com/ramitos/subdomain.js) - get the subdomain from an url
 * [publicclass/range](https://github.com/publicclass/range) - parse a range from a string (ex. "0...10")
+* [retrofox/remove](https://github.com/retrofox/remove) - remove items from array
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
