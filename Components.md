@@ -181,7 +181,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [creationix/dombuilder](https://github.com/creationix/dombuilder) - an easy dombuilder using json-ml style syntax
 * [javve/get-by-class](https://github.com/javve/get-by-class) - cross browser implementation of getElementsByClassName
 * [javve/get-attribute](https://github.com/javve/get-attribute) - cross browser and convenient implementation of getAttribute
-*[nickjackson/val](https://github.com/nickjackson/val) - get/set element value - inspired by jQuery .val()
+* [nickjackson/val](https://github.com/nickjackson/val) - get/set element value - inspired by jQuery .val()
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
