@@ -119,6 +119,18 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 }
 ```
 
+  The remote "https://raw.github.com" is implied by default and automatically added to the _end_ of the `remotes` array. To increase performance if most of your components originate from GitHub it is recommended to add it as the _first_ remote so that it is hit before the others:
+
+```json
+{
+  "remotes": [
+    "https://raw.github.com",
+    "http://localhost:3000",
+    "http://user:pass@private"
+  ]
+}
+```
+
 ## .license
 
   The license string such as "MIT" may be used for search output and other reporting, developers __SHOULD__ specify this field
