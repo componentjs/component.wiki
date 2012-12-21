@@ -215,6 +215,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/Laissez-faire](https://github.com/jkroso/Laissez-faire) — A Promise class. Simple, Fast, and user friendly.
 * [pazguille/jvent](https://github.com/pazguille/jvent) — Event Emitter Class for the browser based on NodeJS EventEmitter.
 * [superjoe30/throttled](https://github.com/superjoe30/throttled) — create functions which only run once per event loop.
+* [component/rect](https://github.com/component/rect) — abstract `Rect` prototype for canvas, dom selection rects, etc
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
