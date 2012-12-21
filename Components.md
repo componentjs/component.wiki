@@ -65,6 +65,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [weepy/attr](https://github.com/weepy/attr) — evented attributes with automatic dependencies
 * [MatthewMueller/model-slug](https://github.com/MatthewMueller/model-slug) — automatic `slug` generation for `component/model`
 * [apily/attribute](https://github.com/apily/attribute) - attribute setter/getter
+* [timoxley/model](https://github.com/timoxley/model) – Minimal data model for component/reactive
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
