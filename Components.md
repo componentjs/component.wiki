@@ -8,7 +8,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Data Modelling](#data-modelling)
 * [Data Structures](#data-structures)
 * [UI Elements](#ui)
-* [DOM Manipulation](#dom-manipulation)
+* [DOM Interaction](#dom-interaction)
 * [Conversion Utilities](#conversion-utilities)
 * [Control Flow](#control-flow)
 * [Function Utilities](#function-utilities)
@@ -137,9 +137,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [lauramelos/isotope](https://github.com/lauramelos/isotope) - An exquisite jQuery plugin for magical layouts
 * [apily/dragon](https://github.com/apily/dragon) - HTML5 Drag and Drop component
 
-<a name="wiki-dom-manipulation"></a>
-## [DOM Manipulation](#dom-manipulation)
+<a name="wiki-dom-interaction"></a>
+## [DOM Interaction](#dom-interaction)
 
+* [component/css](https://github.com/component/css) — element css manipulation helper
 * [component/filter](https://github.com/component/filter) — dynamic dom filtering via callback (inline search, etc)
 * [component/event](https://github.com/component/event) — low-level event binding
 * [component/events](https://github.com/component/events) — high level event binding built on `event-manager`
