@@ -479,7 +479,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) - trigger events when scrolling over specific dom elements
 * [redventures/pixel](https://github.com/redventures/pixel) - Send "pixel" requests over scripts, images and iframes
 * [carlmw/widget-init](http://github.com/carlmw/widget-init) - Initialise widgets through the DOM
-* [adobe/topcoat](https://github.com/adobe/topcoat) — TopCoat theme
+* [topcoat/topcoat](https://github.com/topcoat/topcoat) — TopCoat theme
 * [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) - Font-Awesome Icon font by Fort Awesome. 
 * [pazguille/viewport](https://github.com/pazguille/viewport/) - Gets the dimensions of the Viewport and beyond.
 * [gjohnson/uuid](https://github.com/gjohnson/uuid) - Generates a v4 uuid.
