@@ -311,6 +311,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/subdomain.js](https://github.com/ramitos/subdomain.js) - get the subdomain from an url
 * [publicclass/range](https://github.com/publicclass/range) - parse a range from a string (ex. "0...10")
 * [retrofox/remove](https://github.com/retrofox/remove) - remove items from array
+* [hughsk/special-html](https://github.com/hughsk/special-html) - converts special UTF-8 characters in a string to their HTML escape code equivalents.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
