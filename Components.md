@@ -404,6 +404,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [brynbellomy/foresight.js](https://github.com/brynbellomy/foresight.js) - [adamdbradley](https://github.com/adamdbradley)'s little library for "retina" and "non-retina" capability detection and automatic image replacement.
 * [onirame/foundation](https://github.com/onirame/foundation) — Zurb Foundation CSS framework component
 * [jasonkuhrt/pin](https://github.com/jasonkuhrt/pin) — Class-based absolute positioning
+* [jasonkuhrt/uncollapse](https://github.com/jasonkuhrt/uncollapse) — Class utility for undoing css margin collapsing
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
