@@ -546,7 +546,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kelonye/ember-select](https://github.com/kelonye/ember-select) — Selection view.
 * [kelonye/ember-rating](https://github.com/kelonye/ember-rating) — Rating widget.
 * [kelonye/ember-overlay](https://github.com/kelonye/ember-overlay) — Overlay component.
-
+* [kelonye/ember-ckedit](https://github.com/kelonye/ember-ckedit) — Ckeditor component.
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
