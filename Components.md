@@ -511,6 +511,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cgarvis/validator](https://github.com/cgarvis/validator) - Lightweight validator utility
 * [rowanmanning/chic](https://github.com/rowanmanning/chic) - simple class-like interface to prototypal inheritance
 * [code42day/twitter-timeline](https://github.com/code42day/twitter-timeline) - simple style-able twitter timeline
+* [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) - Test whether you're a component in browser or a package in npm
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
