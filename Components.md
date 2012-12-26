@@ -411,6 +411,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [onirame/foundation](https://github.com/onirame/foundation) — Zurb Foundation CSS framework component
 * [jasonkuhrt/pin](https://github.com/jasonkuhrt/pin) — Class-based absolute positioning
 * [jasonkuhrt/uncollapse](https://github.com/jasonkuhrt/uncollapse) — Class utility for undoing css margin collapsing
+* [wilsonpage/sass-import-once](https://github.com/wilsonpage/sass-import-once) — Stops modules being @imported more than once, so that each module can state dependencies.
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
