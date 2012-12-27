@@ -139,7 +139,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [lauramelos/isotope](https://github.com/lauramelos/isotope) - An exquisite jQuery plugin for magical layouts
 * [apily/dragon](https://github.com/apily/dragon) - HTML5 Drag and Drop component
 * [bestander/tween.js](https://github.com/bestander/tween.js) - Super simple, fast and easy to use tweening engine which incorporates optimised Robert Penner's equations.
-* [pinkTurtle/srkollr](https://github.com/pinkTurtle/skrollr) - Stand-alone parallax scrolling library with zero dependencies.
+* [pinkTurtle/skrollr](https://github.com/pinkTurtle/skrollr) - Stand-alone parallax scrolling library with zero dependencies.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
