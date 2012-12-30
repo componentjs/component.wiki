@@ -345,6 +345,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/isObject](https://github.com/matthewmueller/isObject) - check if variable is an object
 * [eldargab/reuse.js](https://github.com/eldargab/reuse.js) - Utility for mixing, extending and configuring objects
 * [pazguille/oops.js](https://github.com/pazguille/oops.js) - Oops! JS is an Object Oriented JavaScript Library.
+* [shannonmoeller/copier.js](https://github.com/shannonmoeller/copier.js) - Copies the enumerable properties of one or more objects to a target object.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
