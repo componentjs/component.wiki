@@ -242,6 +242,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/async-compose](https://github.com/timoxley/async-compose) — compose async function chains
 * [cvdlab/f](https://github.com/cvdlab/f) — JavaScript functional library
 * [bestander/lodash](https://github.com/bestander/lodash) - An alternative to Underscore.js, delivering consistency, customization, performance, and extra features.
+* [shannonmoeller/func.js](https://github.com/shannonmoeller/func.js) - A better JavaScript constructor pattern.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
