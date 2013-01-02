@@ -445,6 +445,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [javascript/augment](https://github.com/javascript/augment "augment") - The world's smallest and fastest classical JavaScript inheritance pattern.
 * [aaditmshah/clockwork](https://github.com/aaditmshah/clockwork "Clockwork") - An elegant, incremental framework which pushes the envelope of JavaScript technology behind a simple and coherent API. It allows programmers to write reusable, extensible and maintainable code using classical object oriented constructs.
+* [tmcw/coords](https://github.com/tmcw/coords) — parse and generate different geographic coordinate formats
 * [aaditmshah/lexer](https://github.com/aaditmshah/lexer "Lexer") - An elegant armor-plated JavaScript lexer modelled after flex. Easily extensible to tailor to your need for perfection.
 * [component/keyname](https://github.com/component/keyname) — keyboard event key name map
 * [component/vector](https://github.com/component/vector) — vector
