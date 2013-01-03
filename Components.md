@@ -533,6 +533,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [code42day/twitter-timeline](https://github.com/code42day/twitter-timeline) - simple style-able twitter timeline
 * [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) - Test whether you're a component in browser or a package in npm
 * [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) - Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API.
+* [nick-thompson/comb](https://github.com/nick-thompson/comb) - Lowpass feedback comb filter effect module for the Web Audio API.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
