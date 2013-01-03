@@ -246,6 +246,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cvdlab/f](https://github.com/cvdlab/f) — JavaScript functional library
 * [bestander/lodash](https://github.com/bestander/lodash) - An alternative to Underscore.js, delivering consistency, customization, performance, and extra features.
 * [shannonmoeller/func.js](https://github.com/shannonmoeller/func.js) - A better JavaScript constructor pattern.
+* [gjohnson/pluck](https://github.com/gjohnson/pluck) — composes a function to pluck property values from arrays or objects.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
