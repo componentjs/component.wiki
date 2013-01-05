@@ -436,6 +436,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) — hogan.js as a component
 * [btknorr/ejs](https://github.com/btknorr/ejs) — visionmedia/ejs as a Component
 * [colinf/distal](https://github.com/colinf/distal) — distal as a component
+* [component/marked](https://github.com/component/marked) — fast markdown parser / compiler
 * [microjs/plates](https://github.com/microjs/plates) - Light-weight, logic-less, DSL-free, templates for all javascript environments!
 * [component/format-parser](https://github.com/component/format-parser) - declarative format string parser (`created_at | date:"%Y %M %d"` etc)
 
