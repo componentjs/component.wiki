@@ -143,6 +143,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bestander/tween.js](https://github.com/bestander/tween.js) - Super simple, fast and easy to use tweening engine which incorporates optimised Robert Penner's equations.
 * [pinkTurtle/skrollr](https://github.com/pinkTurtle/skrollr) - Stand-alone parallax scrolling library with zero dependencies.
 * [vicapow/digital-clock](https://github.com/vicapow/digital-clock) - a simple retro digital clock.
+* [thisishugo/gplus-widget](https://github.com/thisishugo/gplus-widget) - google+ widget similar to Twitter's
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
