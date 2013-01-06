@@ -524,7 +524,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
 * [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
 * [eldargab/parse-fn-args](https://github.com/eldargab/parse-fn-args) - Parse function arguments
-* [apily/redox](https://github.com/apily/redox) - JavaScript RegExp based Doc generator
+* [codedoc/redox](https://github.com/codedoc/redox) - JavaScript RegExp based Doc generator
 * [onirame/stick](https://github.com/onirame/stick) - JavaScript MVC view library
 * [uniba/sound-manager-2](https://github.com/uniba/sound-manager-2) - A JavaScript sound API
 * [yields/canplaytype](https://github.com/yields/canplaytype) - Audio canplaytype douchebaggery removed.
