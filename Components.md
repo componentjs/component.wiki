@@ -550,8 +550,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 ### Core
 
-* [kelonye/ember.js](https://github.com/kelonye/ember.js) — A JavaScript framework for creating ambitious web applications.
-* [kelonye/handlebars.js](https://github.com/kelonye/handlebars.js) — Handlebars helps you build semantic templates effectively with no frustration.
+* [kelonye/ember](https://github.com/kelonye/ember) — A JavaScript framework for creating ambitious web applications.
+* [kelonye/handlebars](https://github.com/kelonye/handlebars) — Handlebars helps you build semantic templates effectively with no frustration.
 * [kelonye/ember-data](https://github.com/kelonye/ember-data) — A data persistence library for Ember.js.
 
 ### Rest Adapters
