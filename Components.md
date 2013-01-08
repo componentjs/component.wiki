@@ -79,11 +79,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) - create frequency lists
 * [publicclass/stash](https://github.com/publicclass/stash) - a dense stash of values
 
-<a name="wiki-web-components"></a>
-## [Web Components](#web-components)
-
-* Pending inclusion of standard W3 Web Components from various sources
-
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
 
