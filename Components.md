@@ -25,6 +25,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Templating](#templating)
 * [Media](#media)
 * [Other](#other)
+* [MVC](#mvc)
 * [Backbone](#backbone)
 * [Ember](#ember)
 * [Themes](#themes)
@@ -538,6 +539,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) - Test whether you're a component in browser or a package in npm
 * [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) - Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API.
 * [nick-thompson/comb](https://github.com/nick-thompson/comb) - Lowpass feedback comb filter effect module for the Web Audio API.
+
+<a name="wiki-mvc"></a>
+## [MVC](#mvc)
+
+* [component-mvc/attribute](https://github.com/component-mvc/attribute) - Attribute component
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
