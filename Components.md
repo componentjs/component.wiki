@@ -81,6 +81,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
 
+* [component/top](https://github.com/component/top) — transient back to top link shown on scroll
 * [component/swipe](https://github.com/component/swipe) — swipe component with touch support (image carousels etc)
 * [component/ease](https://github.com/component/ease) — easing functions
 * [component/tween](https://github.com/component/tween) — motion tween engine using "ease"
