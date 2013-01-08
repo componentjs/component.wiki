@@ -289,6 +289,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/queue](https://github.com/ForbesLindesay/queue) - A queue built from two stacks
 * [microjs/bitarray](https://github.com/microjs/bitarray) - A simple bit array/bit field library in pure JavaScript
 * [retrofox/cloner](https://github.com/retrofox/cloner) - Clone an array/object
+* [aheckmann/sliced](https://github.com/aheckmann/sliced) - A faster alternative to `[].slice.call(arguments)`
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
