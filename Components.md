@@ -109,6 +109,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [colinf/datepicker](https://github.com/colinf/datepicker) — a date picker component built on top of component/calendar and popover
 * [component/counter](https://github.com/component/counter) — a counter, great for displaying number of downloads etc.
 * [component/grow](https://github.com/component/grow) — grow text areas as the user types
+* [matthewmueller/grow](https://github.com/matthewmueller/grow) - grow textareas. Will work with any input, including long lines that don't have spaces.
 * [component/overlay](https://github.com/component/overlay) — page overlay, perfect for putting behind a dialog
 * [component/confirmation](https://github.com/component/confirmation) — a confirmation dialog
 * [component/more](https://github.com/component/more) — expand and collapse lists
