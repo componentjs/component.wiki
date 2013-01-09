@@ -449,6 +449,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Media](#media)
 
 * [component/audio](https://github.com/component/audio) — sleek radial audio player with radial progress
+* [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
+* [yields/canplaytype](https://github.com/yields/canplaytype) - Audio canplaytype douchebaggery removed.
+* [nick-thompson/comb](https://github.com/nick-thompson/comb) - Lowpass feedback comb filter effect module for the Web Audio API.
+* [nick-thompson/sap](https://github.com/nick-thompson/sap) - Schroeder allpass filter implementation for the Web Audio API.
+* [nick-thompson/overdrive](https://github.com/nick-thompson/overdrive) - An overdrive/distortion effect module for the Web Audio API.
+* [nick-thompson/delay](https://github.com/nick-thompson/delay) - Delay effect module for the Web Audio API.
 
 <a name="wiki-other"></a>
 ## [Other](#other)
@@ -504,7 +510,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
 * [component/d3](https://github.com/component/d3) - A JavaScript visualization library for HTML and SVG
-* [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) - test whether an object is array-like, e.g arguments or NodeList
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) - trigger events when scrolling over specific dom elements
 * [redventures/pixel](https://github.com/redventures/pixel) - Send "pixel" requests over scripts, images and iframes
@@ -532,17 +537,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [codedoc/redox](https://github.com/codedoc/redox) - JavaScript RegExp based Doc generator
 * [onirame/stick](https://github.com/onirame/stick) - JavaScript MVC view library
 * [uniba/sound-manager-2](https://github.com/uniba/sound-manager-2) - A JavaScript sound API
-* [yields/canplaytype](https://github.com/yields/canplaytype) - Audio canplaytype douchebaggery removed.
 * [yields/hasflash](https://github.com/yields/hasflash) - Wether or not the browser has flash plugin enabled.
 * [cgarvis/validator](https://github.com/cgarvis/validator) - Lightweight validator utility
 * [rowanmanning/chic](https://github.com/rowanmanning/chic) - simple class-like interface to prototypal inheritance
 * [code42day/twitter-timeline](https://github.com/code42day/twitter-timeline) - simple style-able twitter timeline
 * [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) - Test whether you're a component in browser or a package in npm
 * [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) - Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API.
-* [nick-thompson/comb](https://github.com/nick-thompson/comb) - Lowpass feedback comb filter effect module for the Web Audio API.
-* [nick-thompson/sap](https://github.com/nick-thompson/sap) - Schroeder allpass filter implementation for the Web Audio API.
-* [nick-thompson/overdrive](https://github.com/nick-thompson/overdrive) - An overdrive/distortion effect module for the Web Audio API.
-* [nick-thompson/delay](https://github.com/nick-thompson/delay) - Delay effect module for the Web Audio API.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
