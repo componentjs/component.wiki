@@ -23,7 +23,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Testing](#testing)
 * [Styling](#styling)
 * [Templating](#templating)
-* [Media](#media)
+* [Audio](#audio)
 * [Other](#other)
 * [MVC](#mvc)
 * [Backbone](#backbone)
@@ -445,8 +445,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [microjs/plates](https://github.com/microjs/plates) - Light-weight, logic-less, DSL-free, templates for all javascript environments!
 * [component/format-parser](https://github.com/component/format-parser) - declarative format string parser (`created_at | date:"%Y %M %d"` etc)
 
-<a name="wiki-media"></a>
-## [Media](#media)
+<a name="wiki-audio"></a>
+## [Audio](#audio)
 
 * [component/audio](https://github.com/component/audio) — sleek radial audio player with radial progress
 * [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
