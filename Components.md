@@ -540,6 +540,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) - Test whether you're a component in browser or a package in npm
 * [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) - Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API.
 * [nick-thompson/comb](https://github.com/nick-thompson/comb) - Lowpass feedback comb filter effect module for the Web Audio API.
+* [nick-thompson/sap](https://github.com/nick-thompson/sap) - Schroeder allpass filter implementation for the Web Audio API.
+* [nick-thompson/overdrive](https://github.com/nick-thompson/overdrive) - An overdrive/distortion effect module for the Web Audio API.
+* [nick-thompson/delay](https://github.com/nick-thompson/delay) - Delay effect module for the Web Audio API.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
