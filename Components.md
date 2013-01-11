@@ -28,6 +28,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [MVC](#mvc)
 * [Backbone](#backbone)
 * [Ember](#ember)
+* [Gaming](#gaming)
 * [Themes](#themes)
 
 <a name="wiki-ajax"></a>
@@ -592,6 +593,19 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kelonye/ember-rating](https://github.com/kelonye/ember-rating) — Rating widget.
 * [kelonye/ember-overlay](https://github.com/kelonye/ember-overlay) — Overlay component.
 * [kelonye/ember-ckedit](https://github.com/kelonye/ember-ckedit) — Ckeditor component.
+
+<a name="wiki-gaming"></a>
+## [Gaming](#gaming)
+
+* [entity/manager](https://github.com/entity/manager) — Entity Component Systems manager.
+* [entity/entity](https://github.com/entity/entity) — Entity class.
+* [entity/vector](https://github.com/entity/vector) — Vector class/component.
+* [entity/rect](https://github.com/entity/rect) — Rectangle class/component.
+* [entity/position](https://github.com/entity/position) — Position component/system.
+* [entity/motion](https://github.com/entity/motion) — Motion component/system.
+* [entity/loop](https://github.com/entity/loop) — Loop system.
+* [entity/uid](https://github.com/entity/uid) — Generate unique id component.
+* [entity/mouse](https://github.com/entity/mouse) — Mouse component/system.
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
