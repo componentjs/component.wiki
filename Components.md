@@ -606,6 +606,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [entity/loop](https://github.com/entity/loop) — Loop system
 * [entity/uid](https://github.com/entity/uid) — Generate unique id component
 * [entity/mouse](https://github.com/entity/mouse) — Mouse component/system
+* [entity/dom](https://github.com/entity/dom) — Dom renderer component/system
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
