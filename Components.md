@@ -402,7 +402,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cvdlab/three-detector](https://github.com/cvdlab/three-detector) — Three.js detector component
 * [cvdlab/three-stats](https://github.com/cvdlab/three-stats) — Three.js stats component
 * [cvdlab/three-trackball](https://github.com/cvdlab/three-trackball) — Three.js trackball component
-* [bencevans/canvas-battery](https://github.com/bencevans/canvas-battery) — Battery Charge Indicator
+* [bencevans/canvas-battery](https://github.com/bencevans/canvas-battery) — Battery Charge Gauge
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
