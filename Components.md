@@ -460,8 +460,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/audio](https://github.com/component/audio) — sleek radial audio player with radial progress
 * [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
 * [yields/canplaytype](https://github.com/yields/canplaytype) - Audio canplaytype douchebaggery removed
-* [nick-thompson/comb](https://github.com/nick-thompson/comb) - Lowpass feedback comb filter effect module for the Web Audio API
-* [nick-thompson/sap](https://github.com/nick-thompson/sap) - Schroeder allpass filter implementation for the Web Audio API
 * [nick-thompson/overdrive](https://github.com/nick-thompson/overdrive) - An overdrive/distortion effect module for the Web Audio API
 * [nick-thompson/delay](https://github.com/nick-thompson/delay) - Delay effect module for the Web Audio API
 
