@@ -98,21 +98,11 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
 ## .local
 
-  Local dependencies are already located on disk, these are not installed, but _are_ however included in the builds, thus no versions need to be defined. For example:
+  Local dependencies are already located on disk, these are not installed, but _are_ however included in the builds, thus no versions need to be defined. Local components should located in a directory specified within `.path`.
 
 ```json
 {
   "local": ["my-emitter"]
-}
-```
-
-## .paths
-
-  The root component __SHOULD__ be able to utilize an array of lookup paths, allowing users to separate private and installed components:
-
-```json
-{
-  "paths": ["my-components", "path/to/my-other-components"]
 }
 ```
 
@@ -138,6 +128,16 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
     "http://localhost:3000",
     "http://user:pass@private"
   ]
+}
+```
+
+## .paths
+
+  The root component __SHOULD__ be able to utilize an array of lookup paths, allowing users to separate local and remote components:
+
+```json
+{
+  "paths": ["my-components", "path/to/my-other-components"]
 }
 ```
 
