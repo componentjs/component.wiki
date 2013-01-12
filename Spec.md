@@ -106,6 +106,16 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 }
 ```
 
+## .paths
+
+  The root component __SHOULD__ be able to utilize an array of lookup paths, allowing users to separate private and installed components:
+
+```json
+{
+  "paths": ["my-components", "path/to/my-other-components"]
+}
+```
+
 ## .remotes
 
   The "remotes" property __MAY__ be supported to support additional component servers, where github is implied. When supported installation attempts __MUST__ be made in the order defined by the array.
@@ -134,16 +144,6 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 ## .license
 
   The license string such as "MIT" may be used for search output and other reporting, developers __SHOULD__ specify this field
-
-## .paths
-
-  The root component __SHOULD__ be able to utilize an array of lookup paths, allowing users to separate private and installed components:
-
-```json
-{
-  "paths": ["my-components", "path/to/my-other-components"]
-}
-```
 
 ## Custom properties
 
