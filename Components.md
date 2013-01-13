@@ -149,6 +149,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pinkTurtle/skrollr](https://github.com/pinkTurtle/skrollr) - Stand-alone parallax scrolling library with zero dependencies
 * [vicapow/digital-clock](https://github.com/vicapow/digital-clock) - a simple retro digital clock
 * [thisishugo/gplus-widget](https://github.com/vastandendless/gplus-widget) - google+ widget similar to Twitter's
+* [discore/fluid-modal](https://github.com/discore/fluid-modal) - Facebook inspired fluid-modal that is both vertically and horizontally centered
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -244,6 +245,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) - underscore's [debounce](http://underscorejs.org/#debounce) function as a component
+* [discore/debounce-hashed](https://github.com/discore/debounce-hashed) - debounce a function based on a hash created by its arguments
 * [matthewmueller/throttle](https://github.com/matthewmueller/throttle) - underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
 * [timoxley/get](https://github.com/timoxley/get) — use map/reduce/etc with properties without anonymous function wrappers
@@ -454,6 +456,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/marked](https://github.com/component/marked) — fast markdown parser / compiler
 * [microjs/plates](https://github.com/microjs/plates) - Light-weight, logic-less, DSL-free, templates for all javascript environments!
 * [component/format-parser](https://github.com/component/format-parser) - declarative format string parser (`created_at | date:"%Y %M %d"` etc)
+* [discore/create-element](https://github.com/discore/create-element) - Create HTML strings programatically
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
@@ -463,6 +466,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/canplaytype](https://github.com/yields/canplaytype) - Audio canplaytype douchebaggery removed
 * [nick-thompson/overdrive](https://github.com/nick-thompson/overdrive) - An overdrive/distortion effect module for the Web Audio API
 * [nick-thompson/delay](https://github.com/nick-thompson/delay) - Delay effect module for the Web Audio API
+
+<a name="wiki-video"></a>
+## [Video](#video)
+
+* [discore/fit-video-frame](https://github.com/discore/fit-video-frame) - Fit a video within specified dimensions/container while maintaining 16x9 aspect ratio
 
 <a name="wiki-other"></a>
 ## [Other](#other)
