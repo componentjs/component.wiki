@@ -237,6 +237,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/jvent](https://github.com/pazguille/jvent) — Event Emitter Class for the browser based on NodeJS EventEmitter
 * [superjoe30/throttled](https://github.com/superjoe30/throttled) — create functions which only run once per event loop
 * [component/rect](https://github.com/component/rect) — abstract `Rect` prototype for canvas, dom selection rects, etc
+* [mattcg/tiny-deferred](https://github.com/mattcg/tiny-deferred) - a tiny deferred object constructor
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
