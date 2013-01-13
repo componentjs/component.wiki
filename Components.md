@@ -276,6 +276,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/enumerable](https://github.com/component/enumerable) — enumerable mixin
 * [component/range](https://github.com/component/range) — return a range of integers
+* [js-coder/range.js](https://github.com/js-coder/range.js) — integer, decimal and letter ranges
 * [component/select](https://github.com/component/select) — array filtering
 * [component/map](https://github.com/component/map) — array mapping
 * [component/sum](https://github.com/component/sum) — sum utility
