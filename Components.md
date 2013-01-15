@@ -81,7 +81,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/set](https://github.com/component/set) - create sets
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) - create frequency lists
 * [publicclass/stash](https://github.com/publicclass/stash) - a dense stash of values
-
+* [matthewmueller/index](https://github.com/MatthewMueller/index) - create a simple index for fuzzy search
 
 <a name="dependency-injection"></a>
 ## [Dependency Injection](#dependency-injection)
