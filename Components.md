@@ -239,6 +239,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [superjoe30/throttled](https://github.com/superjoe30/throttled) — create functions which only run once per event loop
 * [component/rect](https://github.com/component/rect) — abstract `Rect` prototype for canvas, dom selection rects, etc
 * [mattcg/tiny-deferred](https://github.com/mattcg/tiny-deferred) - a tiny deferred object constructor
+* [make-flow](https://github.com/eldargab/make-flow) - Make style control flow
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
