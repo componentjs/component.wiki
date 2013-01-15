@@ -7,6 +7,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Routing](#routing)
 * [Data Modelling](#data-modelling)
 * [Data Structures](#data-structures)
+* [Dependency Injection](#dependency-injection)
 * [UI Elements](#ui)
 * [DOM Interaction](#dom-interaction)
 * [Conversion Utilities](#conversion-utilities)
@@ -79,6 +80,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/set](https://github.com/component/set) - create sets
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) - create frequency lists
 * [publicclass/stash](https://github.com/publicclass/stash) - a dense stash of values
+
+
+<a name="dependency-injection"></a>
+## [Dependency Injection](#dependency-injection)
+
+* [eldargab/easy-app](https://github.com/eldargab/easy-app) - simple and powerful container for applications
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
