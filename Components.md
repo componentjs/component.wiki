@@ -487,6 +487,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/title](https://github.com/component/title) - manipulate and reset the document title
 * [javascript/augment](https://github.com/javascript/augment "augment") - The world's smallest and fastest classical JavaScript inheritance pattern
 * [aaditmshah/clockwork](https://github.com/aaditmshah/clockwork "Clockwork") - An elegant, incremental framework which pushes the envelope of JavaScript technology behind a simple and coherent API. It allows programmers to write reusable, extensible and maintainable code using classical object oriented constructs
 * [tmcw/coords](https://github.com/tmcw/coords) — parse and generate different geographic coordinate formats
