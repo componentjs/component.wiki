@@ -41,10 +41,6 @@ Due to npm's "global" registry namespace even the name field of component.json a
 
   Arguably both AMD and build steps are codesmell, however we're aiming to make the development experience a better one by helping to write cleaner modules. How these modules get loaded is purely an implementation detail. With the help of explicit dependencies listed in component.json there's nothing stoping components from being loaded async as needed, or choosing to do a single, or several file build, that choice is yours to make for your application's needs. Many AMD applications compile to single files for production anyway, as 300+ xhrs (at least today) would not be a great idea. AMD vs CJS is mostly just a subjective style debate.
 
-## What about "Web Components"
-
-  The upcoming web components spec wants you to write styles, templates, and scripts in a single .html file that can be loaded by the browser. This is a great step towards reusable components, and ridding the world of framework-specific implementations, however at the end of the day you _still_ want clean code. When web components become standard I would propose that we write our components in stand-alone .css, .js, and .html files like we do today, and simply compile them to .html that a browser can consume.
-
 ## Why explicitly list all assets in component.json?
 
   Some expect component(1) to auto-discover scripts via parsing `require()`s, personally I find this an unnecessary hack, for several reasons. The first being that if your component has enough scripts that it's inconvenient to list a few in an array, then that's a sure sign your component is too large. Secondly this adds additional needless complication to implementations of component, and lastly the explicit listing of assets is what makes `component install` so much faster than similar tools, we can download binaries directly in parallel from the remote instead of git clones, or fetching and unpacking tarballs.
