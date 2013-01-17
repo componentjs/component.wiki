@@ -249,6 +249,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mattcg/tiny-deferred](https://github.com/mattcg/tiny-deferred) - a tiny deferred object constructor
 * [eldargab/make-flow](https://github.com/eldargab/make-flow) - Make style control flow
 * [tcr/composite-eventemitter](https://github.com/tcr/composite-eventemitter) - API compatible port of Node.js' EventEmitter to the browser.
+* [tcr/composite-stream](https://github.com/tcr/composite-stream.git) - API compatible port of Node.js' Stream to the browser.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
