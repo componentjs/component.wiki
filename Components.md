@@ -210,6 +210,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/end-of](http://github.com/matthewmueller/end-of) - Check to see if you're at the end of an input element or textarea. Useful for "drifting" textareas
 * [nathan7/microdata](https://github.com/nathan7/microdata) - a component for extracting HTML5 microdata in the browser
 * [matthewmueller/switcher](http://github.com/matthewmueller/switcher) - Switch between elements using a class. Ensures that you can only select one element at a time
+* [matthewp/text](http://github.com/matthewp/text) - Cross browser DOM inner text manipulation 
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
