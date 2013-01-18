@@ -212,6 +212,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/switcher](http://github.com/matthewmueller/switcher) - Switch between elements using a class. Ensures that you can only select one element at a time
 * [matthewp/text](http://github.com/matthewp/text) - Cross browser DOM inner text manipulation.
 * [matthewp/attr](http://github.com/matthewp/attr) - Cross browser DOM attribute manipulation.
+* [code42day/dataset](https://github.com/code42day/dataset) - Cross browser DOM dataset manipulation.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
