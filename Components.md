@@ -582,6 +582,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) - Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API
 * [matthewp/fs](https://github.com/matthewp/fs) - File system abstraction for the browser in the spirit of Node's [fs module](http://nodejs.org/api/fs.html).
 * [code42day/ga](https://github.com/code42day/ga) - Google Analytics tracking snippet
+* [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
