@@ -583,6 +583,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewp/fs](https://github.com/matthewp/fs) - File system abstraction for the browser in the spirit of Node's [fs module](http://nodejs.org/api/fs.html).
 * [code42day/ga](https://github.com/code42day/ga) - Google Analytics tracking snippet
 * [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
+* [stagas/hover](https://github.com/stagas/hover) - Hover elements
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
