@@ -587,15 +587,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
 
-* [component-mvc/attribute](https://github.com/component-mvc/attribute) - Attribute component
-* [component-mvc/list](https://github.com/component-mvc/list) - List component
-* [component-mvc/model](https://github.com/component-mvc/model) - Model component
-* [component-mvc/collection](https://github.com/component-mvc/collection) - Collection component
+* [apily/model](https://github.com/apily/model) - Model component
+* [apily/collection](https://github.com/apily/collection) - Collection component
+* [apily/event-manager](https://github.com/apily/event-manager) - Event manager
+* [apily/delegate-manager](https://github.com/apily/delegate-manager) - Delegate manager
 * [component-mvc/view](https://github.com/component-mvc/view) - View component
 * [component-mvc/viewmodel](https://github.com/component-mvc/viewmodel) - ViewModel component
 * [component-mvc/viewcollection](https://github.com/component-mvc/viewcollection) - ViewCollection component
-* [component-mvc/event-manager](https://github.com/component-mvc/event-manager) - Event manager
-* [component-mvc/delegate-manager](https://github.com/component-mvc/delegate-manager) - Delegate manager
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
