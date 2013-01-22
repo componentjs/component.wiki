@@ -591,9 +591,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/collection](https://github.com/apily/collection) - Collection component
 * [apily/event-manager](https://github.com/apily/event-manager) - Event manager
 * [apily/delegate-manager](https://github.com/apily/delegate-manager) - Delegate manager
-* [component-mvc/view](https://github.com/component-mvc/view) - View component
-* [component-mvc/viewmodel](https://github.com/component-mvc/viewmodel) - ViewModel component
-* [component-mvc/viewcollection](https://github.com/component-mvc/viewcollection) - ViewCollection component
+* [apily/viewmodel](https://github.com/apily/viewmodel) - ViewModel component
+* [apily/viewcollection](https://github.com/apily/viewcollection) - ViewCollection component
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
