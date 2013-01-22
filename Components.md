@@ -584,6 +584,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [code42day/ga](https://github.com/code42day/ga) - Google Analytics tracking snippet
 * [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
 * [stagas/hover](https://github.com/stagas/hover) - Hover elements
+* [stagas/mouseenter](https://github.com/stagas/mouseenter) - Bind to mouseenter events cross-browser
+* [stagas/mouseleave](https://github.com/stagas/mouseleave) - Bind to mouseleave events cross-browser
+* [stagas/within](https://github.com/stagas/within) - Check if an event came from within an element
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
