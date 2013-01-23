@@ -158,6 +158,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [vicapow/digital-clock](https://github.com/vicapow/digital-clock) - a simple retro digital clock
 * [vastandendless/gplus-widget](https://github.com/vastandendless/gplus-widget) - google+ widget similar to Twitter's
 * [discore/fluid-modal](https://github.com/discore/fluid-modal) - Facebook inspired fluid-modal that is both vertically and horizontally centered
+* [stagas/infinite-carousel](https://github.com/stagas/infinite-carousel) - Infinite carousel / slider
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
