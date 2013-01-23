@@ -546,6 +546,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) — Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
+* [CamShaft/bootstrap-reset](https://github.com/CamShaft/bootstrap-reset) — Bootstrap Reset Component
+* [CamShaft/bootstrap-grid](https://github.com/CamShaft/bootstrap-grid) — Bootstrap Grid Component
+* [CamShaft/bootstrap-type](https://github.com/CamShaft/bootstrap-type) — Bootstrap Type Component
+* [CamShaft/bootstrap-forms](https://github.com/CamShaft/bootstrap-forms) — Bootstrap Forms Component
+* [CamShaft/bootstrap-tables](https://github.com/CamShaft/bootstrap-tables) — Bootstrap Tables Component
+* [CamShaft/bootstrap-sprites](https://github.com/CamShaft/bootstrap-sprites) — Bootstrap Sprites Component
+* [CamShaft/bootstrap-dropdowns](https://github.com/CamShaft/bootstrap-dropdowns) — Bootstrap Dropdowns Component
 * [component/d3](https://github.com/component/d3) - A JavaScript visualization library for HTML and SVG
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) - test whether an object is array-like, e.g arguments or NodeList
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) - trigger events when scrolling over specific dom elements
