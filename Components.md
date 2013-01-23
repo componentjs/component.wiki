@@ -553,6 +553,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [CamShaft/bootstrap-tables](https://github.com/CamShaft/bootstrap-tables) — Bootstrap Tables Component
 * [CamShaft/bootstrap-sprites](https://github.com/CamShaft/bootstrap-sprites) — Bootstrap Sprites Component
 * [CamShaft/bootstrap-dropdowns](https://github.com/CamShaft/bootstrap-dropdowns) — Bootstrap Dropdowns Component
+* [CamShaft/bootstrap-buttons](https://github.com/CamShaft/bootstrap-buttons) — Bootstrap Buttons Component
 * [component/d3](https://github.com/component/d3) - A JavaScript visualization library for HTML and SVG
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) - test whether an object is array-like, e.g arguments or NodeList
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) - trigger events when scrolling over specific dom elements
