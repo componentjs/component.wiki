@@ -486,8 +486,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/audio](https://github.com/component/audio) — sleek radial audio player with radial progress
 * [jsantell/allen](https://github.com/jsantell/allen) - Utilities for the Web Audio API
 * [yields/canplaytype](https://github.com/yields/canplaytype) - Audio canplaytype douchebaggery removed
-* [nick-thompson/overdrive](https://github.com/nick-thompson/overdrive) - An overdrive/distortion effect module for the Web Audio API
-* [nick-thompson/delay](https://github.com/nick-thompson/delay) - Delay effect module for the Web Audio API
+* [web-audio-components/delay](https://github.com/web-audio-components/delay) - A simple delay/echo effect module for the Web Audio API.
+* [web-audio-components/overdrive](https://github.com/web-audio-components/overdrive) - An overdrive/distortion effect module for the Web Audio API.
 
 <a name="wiki-video"></a>
 ## [Video](#video)
