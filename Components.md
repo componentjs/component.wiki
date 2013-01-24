@@ -62,6 +62,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [microjs/path](https://github.com/microjs/path) - Simple, lightweight routing for web browsers
 * [ramitos/match-route](https://github.com/ramitos/match-route) - Match a request against a object of routes
 * [mrmarbles/stringrouter](https://github.com/mrmarbles/stringrouter) - Lightweight string router ideal for restful web service URL and variable binding
+* [anthonyshort/static-router](https://github.com/anthonyshort/static-router) - Router for simple sites that want Sinatra-style routes but don't need pushState.
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
@@ -159,6 +160,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [vastandendless/gplus-widget](https://github.com/vastandendless/gplus-widget) - google+ widget similar to Twitter's
 * [discore/fluid-modal](https://github.com/discore/fluid-modal) - Facebook inspired fluid-modal that is both vertically and horizontally centered
 * [stagas/infinite-carousel](https://github.com/stagas/infinite-carousel) - Infinite carousel / slider
+* [anthonyshort/calendar](https://github.com/anthonyshort/calendar) - Calendar with no template. Bring your own and just add some class hooks.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -192,6 +194,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tmcw/happen](https://github.com/tmcw/happen) — native browser mouse and key events with optional jQuery bindings
 * [tomerdmnt/offset](https://github.com/tomerdmnt/offset) — get element's offset in the document
 * [timoxley/offset](https://github.com/timoxley/offset) — Get offset of an element within the viewport
+* [anthonyshort/offset](https://github.com/anthonyshort/offset) - Another way to get the offset of an element on the page
 * [rvagg/traversty](https://github.com/rvagg/traversty) — comprehensive DOM collection management and traversal with a jQuery inspired interface
 * [yields/data](https://github.com/yields/data) — attach data to elements, think `$.data()`
 * [shaunxcode/elements-overlap](https://github.com/shaunxcode/elements-overlap) - determine if two dom elements overlap
@@ -214,6 +217,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewp/text](http://github.com/matthewp/text) - Cross browser DOM inner text manipulation.
 * [matthewp/attr](http://github.com/matthewp/attr) - Cross browser DOM attribute manipulation.
 * [code42day/dataset](https://github.com/code42day/dataset) - Cross browser DOM dataset manipulation.
+* [anthonyshort/waypoints](https://github.com/anthonyshort/waypoints) - Fire methods when points on the page are reached. Useful for adding animations when scrolling down the page
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
