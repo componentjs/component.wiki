@@ -218,6 +218,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewp/attr](http://github.com/matthewp/attr) - Cross browser DOM attribute manipulation.
 * [code42day/dataset](https://github.com/code42day/dataset) - Cross browser DOM dataset manipulation.
 * [anthonyshort/waypoints](https://github.com/anthonyshort/waypoints) - Fire methods when points on the page are reached. Useful for adding animations when scrolling down the page
+* [jb55/domready](https://github.com/jb55/domready) - Lets you know when the dom is ready
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
