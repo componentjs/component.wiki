@@ -676,6 +676,10 @@ The eventual goal of components is that you use only the pieces that you need, n
  * [component/aurora-calendar](https://github.com/component/aurora-calendar) — calendar theme
  * [component/aurora-popover](https://github.com/component/aurora-popover) — popover theme
 
+### Nightrider
+
+ * [jb55/nightrider-tip](https://github.com/jb55/nightrider-tip) — tooltip theme
+
 ### Celtic
 
  * [colinf/celtic-calendar](https://github.com/colinf/celtic-calendar) — calendar theme
