@@ -223,6 +223,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jb55/domready](https://github.com/jb55/domready) - Lets you know when the dom is ready
 * [jkroso/position](https://github.com/jkroso/position) - provides useful information when working with positioned elements
 * [jkroso/dom-event](https://github.com/jkroso/dom-event) - helper for creating dom event objects
+* [jsantell/rotate](https://github.com/jsantell/rotate) - helper for CSS3 rotations
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
