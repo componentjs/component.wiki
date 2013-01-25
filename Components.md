@@ -608,7 +608,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/mouseenter](https://github.com/stagas/mouseenter) - Bind to mouseenter events cross-browser
 * [stagas/mouseleave](https://github.com/stagas/mouseleave) - Bind to mouseleave events cross-browser
 * [stagas/within](https://github.com/stagas/within) - Check if an event came from within an element
-* [airbnb/polyglot](https://github.com/airbnb/polyglot.js) - Give your JavaScript the ability to speak many languages.
+* [airbnb/polyglot.js](https://github.com/airbnb/polyglot.js) - Give your JavaScript the ability to speak many languages.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
