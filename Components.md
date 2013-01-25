@@ -161,6 +161,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [discore/fluid-modal](https://github.com/discore/fluid-modal) - Facebook inspired fluid-modal that is both vertically and horizontally centered
 * [stagas/infinite-carousel](https://github.com/stagas/infinite-carousel) - Infinite carousel / slider
 * [anthonyshort/calendar](https://github.com/anthonyshort/calendar) - Calendar with no template. Bring your own and just add some class hooks.
+* [jkroso/satellite](https://github.com/jkroso/satellite) - Position one thing around another
+* [jkroso/contextmenu](https://github.com/jkroso/contextmenu) - An OTT contextmenu
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
