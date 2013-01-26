@@ -163,6 +163,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [anthonyshort/calendar](https://github.com/anthonyshort/calendar) - Calendar with no template. Bring your own and just add some class hooks.
 * [jkroso/satellite](https://github.com/jkroso/satellite) - Position one thing around another
 * [jkroso/contextmenu](https://github.com/jkroso/contextmenu) - An OTT contextmenu
+* [jsantell/dial](https://github.com/jsantell/dial) - A UI dial/knob
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
