@@ -164,6 +164,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/satellite](https://github.com/jkroso/satellite) - Position one thing around another
 * [jkroso/contextmenu](https://github.com/jkroso/contextmenu) - An OTT contextmenu
 * [jsantell/dial](https://github.com/jsantell/dial) - A UI dial/knob
+* [silvinci/infinite](https://github.com/silvinci/infinite) - make an element/page infinitely scrollable
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
