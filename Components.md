@@ -505,6 +505,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [web-audio-components/delay](https://github.com/web-audio-components/delay) — A simple delay/echo effect module for the Web Audio API.
 * [web-audio-components/overdrive](https://github.com/web-audio-components/overdrive) — An overdrive/distortion effect module for the Web Audio API.
 * [web-audio-components/comb](https://github.com/web-audio-components/comb) — A lowpass comb filter effect module for the Web Audio API.
+* [web-audio-components/filter](https://github.com/web-audio-components/filter) - A simplification of Web Audio filters.
 
 <a name="wiki-video"></a>
 ## [Video](#video)
