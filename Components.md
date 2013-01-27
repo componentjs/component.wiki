@@ -226,6 +226,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/position](https://github.com/jkroso/position) — provides useful information when working with positioned elements
 * [jkroso/dom-event](https://github.com/jkroso/dom-event) — helper for creating dom event objects
 * [jsantell/rotate](https://github.com/jsantell/rotate) — helper for CSS3 rotations
+* [ecarter/css-emitter](https://github.com/ecarter/css-emitter) — Lets you know when css `transition` & `animation` events end
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
