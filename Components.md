@@ -164,6 +164,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/satellite](https://github.com/jkroso/satellite) — Position one thing around another
 * [jkroso/contextmenu](https://github.com/jkroso/contextmenu) — An OTT contextmenu
 * [jsantell/dial](https://github.com/jsantell/dial) — A UI dial/knob
+* [jsantell/button](https://github.com/jsantell/button) — A UI on/off button
 * [silvinci/infinite](https://github.com/silvinci/infinite) — make an element/page infinitely scrollable
 * [stagas/tabify](https://github.com/stagas/tabify) — Convert a list to tabs
 
