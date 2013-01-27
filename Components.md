@@ -672,6 +672,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [entity/mouse](https://github.com/entity/mouse) — Mouse component/system
 * [entity/dom](https://github.com/entity/dom) — Dom renderer component/system
 * [entity/log](https://github.com/entity/log) — Log system
+* [entity/css-sprite](https://github.com/entity/css-sprite) — Css sprite component/system
+* [entity/keyboard](https://github.com/entity/keyboard) — Keyboard system
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
