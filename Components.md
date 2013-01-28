@@ -229,6 +229,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/dom-event](https://github.com/jkroso/dom-event) — helper for creating dom event objects
 * [jsantell/rotate](https://github.com/jsantell/rotate) — helper for CSS3 rotations
 * [ecarter/css-emitter](https://github.com/ecarter/css-emitter) — Lets you know when css `transition` & `animation` events end
+* [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) — CSS animation event types detection (`start`, `iteration`, `end`).
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
