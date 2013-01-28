@@ -518,6 +518,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/user-agent-parser](https://github.com/component/user-agent-parser) — user-agent string parser
 * [component/os](https://github.com/component/os) — return the operating system name
 * [component/title](https://github.com/component/title) — manipulate and reset the document title
 * [javascript/augment](https://github.com/javascript/augment "augment") — The world's smallest and fastest classical JavaScript inheritance pattern
