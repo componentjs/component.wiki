@@ -411,6 +411,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewp/keys](https://github.com/matthewp/keys) — Cross-browser Object.keys
 * [jkroso/equals](https://github.com/jkroso/equals) — Check if two values are deeply equivalent
 * [matthewp/is](https://github.com/matthewp/is) - Egal function, based on ES6 Object.is
+* [kenkouot/namespacer](https://github.com/kenkouot/namespacer) - convenience utility for namespace applications
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
