@@ -686,6 +686,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [entity/arrows](https://github.com/entity/arrows) — Arrows component/system
 * [entity/directional](https://github.com/entity/directional) — Directional motion component/system
 * [entity/smooth](https://github.com/entity/smooth) — Interpolate system
+* [entity/tiles](https://github.com/entity/tiles) — Tiles system
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
