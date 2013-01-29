@@ -230,6 +230,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jsantell/rotate](https://github.com/jsantell/rotate) — helper for CSS3 rotations
 * [ecarter/css-emitter](https://github.com/ecarter/css-emitter) — Lets you know when css `transition` & `animation` events end
 * [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) — CSS animation event types detection (`start`, `iteration`, `end`).
+* [kelonye/jquery-ui](https://github.com/kelonye/jquery-ui) — jQuery-ui component
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -645,20 +646,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
 
-### Core
-
-* [kelonye/ember](https://github.com/kelonye/ember) — A JavaScript framework for creating ambitious web applications
-* [kelonye/handlebars](https://github.com/kelonye/handlebars) — Handlebars helps you build semantic templates effectively with no frustration
-* [kelonye/ember-data](https://github.com/kelonye/ember-data) — A data persistence library for Ember.js
-
-### Rest Adapters
-
+* [kelonye/ember](https://github.com/kelonye/ember) — Ember.js component
+* [kelonye/handlebars](https://github.com/kelonye/handlebars) — Handlebars.js component
+* [kelonye/ember-data](https://github.com/kelonye/ember-data) — Ember-data component
 * [kelonye/ember-gae](https://github.com/kelonye/ember-gae) — Ember data adapter for Google App Engine
 * [kelonye/ember-tastypie](https://github.com/kelonye/ember-tastypie) — Ember data adapter for Django Tastypie
 * [kelonye/ember-localstorage](https://github.com/kelonye/ember-localstorage) — Ember data adapter for Local Storage
-
-### Utils
-
 * [jamesarosen/progressbars](https://github.com/jamesarosen/progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
 * [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — Validate ember objects
 * [kelonye/ember-dots](https://github.com/kelonye/ember-dots) — Dots loader
