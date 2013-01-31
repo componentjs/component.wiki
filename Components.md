@@ -341,6 +341,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/cloner](https://github.com/retrofox/cloner) — Clone an array/object
 * [aheckmann/sliced](https://github.com/aheckmann/sliced) — A faster alternative to `[].slice.call(arguments)`
 * [jkroso/winner](https://github.com/jkroso/winner) — Describe judging criteria and get back a winner
+* [hkjels/object-to-array](https://github.com/hkjels/object-to-array) - Return an array from an array-like object
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
