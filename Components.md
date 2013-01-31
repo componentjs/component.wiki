@@ -502,6 +502,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [microjs/plates](https://github.com/microjs/plates) — Light-weight, logic-less, DSL-free, templates for all javascript environments!
 * [component/format-parser](https://github.com/component/format-parser) — declarative format string parser (`created_at | date:"%Y %M %d"` etc)
 * [discore/create-element](https://github.com/discore/create-element) — Create HTML strings programatically
+* [avanwago/stencil](https://github.com/avanwago/stencil) - async ejs style templating
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
