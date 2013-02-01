@@ -628,6 +628,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/within](https://github.com/stagas/within) — Check if an event came from within an element
 * [airbnb/polyglot.js](https://github.com/airbnb/polyglot.js) — Give your JavaScript the ability to speak many languages.
 * [yields/k](https://github.com/yields/k) - Keyboard event dispatcher.
+* [yields/atkinson](https://github.com/yields/atkinson) - Atkinson can remember and restore form input data across requests.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
