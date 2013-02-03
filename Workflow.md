@@ -2,4 +2,4 @@ When building something you should be able to see the product as you work, and w
 
 * __[jkroso/buildfresh](https://github.com/jkroso/buildfresh)__ - monitors your project and executes a command when files change before refreshing your browser. It should work fine cross platform. Needs to be paired with the [liveReload](http://livereload.com/) browser plugin in order to reload your browser.
 * __[sublime-component](https://gist.github.com/4700806)__ - a tiny plugin for [st3](http://www.sublimetext.com/). runs `make` on `post_save`.
-* __[watch](https://github.com/visionmedia/watch)__ - watch command
+* __[watch](https://github.com/visionmedia/watch)__ - periodically execute a command
