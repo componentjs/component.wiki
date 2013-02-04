@@ -53,6 +53,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/shoe](https://github.com/juliangruber/shoe) — streaming sockjs for node and the browser
 * [matthewmueller/io](https://github.com/matthewmueller/io) — event-emitter built on top of engine.io
 * [wearefractal/holla](https://github.com/wearefractal/holla) — WebRTC master library
+* [wearefractal/vein](https://github.com/wearefractal/vein) — RPC over WebSockets
+* [wearefractal/pulsar](https://github.com/wearefractal/pulsar) — PubSub over WebSockets
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
