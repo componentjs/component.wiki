@@ -493,11 +493,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/comic-sans](https://github.com/ForbesLindesay/comic-sans) — Make all your pages Comic Sans... Inspired by http://youtu.be/OBibXwwLBts (P.S. intended as a joke)
 * [brynbellomy/less.js](https://github.com/brynbellomy/less.js) — [cloudhead](https://github.com/cloudhead)'s [LESS.js](https://github.com/cloudhead/less.js) as a component
 * [brynbellomy/foresight.js](https://github.com/brynbellomy/foresight.js) — [adamdbradley](https://github.com/adamdbradley)'s little library for "retina" and "non-retina" capability detection and automatic image replacement
-* [onirame/foundation](https://github.com/onirame/foundation) — Zurb Foundation CSS framework component
 * [jasonkuhrt/pin](https://github.com/jasonkuhrt/pin) — Class-based absolute positioning
 * [jasonkuhrt/uncollapse](https://github.com/jasonkuhrt/uncollapse) — Class utility for undoing css margin collapsing
 * [wilsonpage/sass-import-once](https://github.com/wilsonpage/sass-import-once) — Stops modules being @imported more than once, so that each module can state dependencies
 * [kelonye/ui.css](https://github.com/kelonye/ui.css)  — Css mini-framework
+* [onirame/foundation](https://github.com/onirame/foundation) — Zurb Foundation CSS framework component
+* [onirame/css-reset](https://github.com/onirame/css-reset) — CSS reset component
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
