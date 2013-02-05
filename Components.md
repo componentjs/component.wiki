@@ -467,7 +467,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [paulmillr/es6-shim](https://github.com/paulmillr/es6-shim) — ECMAScript 6 (Harmony) compatibility shims for legacy JavaScript engines
 * [eriwen/smap.js](https://github.com/eriwen/smap.js) — A forward polyfill for ES6 Maps
 * [eriwen/es6-map-shim](https://github.com/eriwen/es6-map-shim) — Destructive, slow ES6 Map shim that follows the very latest spec
-* [brunch/console-polyfill](https://github.com/brunch/console-polyfill) — Shim for all browser console methods. Makes it safe to do `console.log()`s etc always
+* [paulmillr/console-polyfill](https://github.com/paulmillr/console-polyfill) — Shim for all browser console methods. Makes it safe to do `console.log()`s etc always
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
