@@ -279,6 +279,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [compositejs/stream](https://github.com/compositejs/stream.git) — API compatible port of Node.js' Stream to the browser.
 * [compositejs/detect](https://github.com/compositejs/detect.git) — Detect your environment: Node.js, Browser, and CommonJS.
 
+
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
 
@@ -301,6 +302,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [hughsk/shuffler](https://github.com/hughsk/shuffler) — swaps around the order of a function's arguments by index
 * [silvinci/sanitize-arguments](https://github.com/silvinci/sanitize-arguments) — Sanitize and order a function's arguments
 * [stagas/interval](https://github.com/stagas/interval) — Function interval decorator
+* [raganwald/YouAreDaChef](https://github.com/raganwald/YouAreDaChef) — powerful method combinations
+
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
