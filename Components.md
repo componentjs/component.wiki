@@ -643,6 +643,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/gif](https://github.com/timoxley/gif) — Gif Encoder. Extracted from jsgif.
 * [timoxley/lzw](https://github.com/timoxley/lzw) — LZW Encoder. Extracted from jsgif.
 * [timoxley/neuquant](https://github.com/timoxley/neuquant) NeuQuant Neural-Net Quantization Algorithm. Extracted from jsgif.
+* [timoxley/chrome-keyvalue](https://github.com/timoxley/chrome-keyvalue) key/value store on top of chrome.storage. For chrome extensions
 
 
 <a name="wiki-mvc"></a>
