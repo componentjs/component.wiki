@@ -636,6 +636,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [airbnb/polyglot.js](https://github.com/airbnb/polyglot.js) — Give your JavaScript the ability to speak many languages.
 * [yields/k](https://github.com/yields/k) - Keyboard event dispatcher.
 * [yields/atkinson](https://github.com/yields/atkinson) - Atkinson can remember and restore form input data across requests.
+* [timoxley/gif](https://github.com/timoxley/gif) — Gif Encoder. Extracted from jsgif.
+* [timoxley/lzw](https://github.com/timoxley/lzw) — LZW Encoder. Extracted from jsgif.
+* [timoxley/neuquant](https://github.com/timoxley/neuquant) NeuQuant Neural-Net Quantization Algorithm. Extracted from jsgif.
+
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
