@@ -646,6 +646,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/neuquant](https://github.com/timoxley/neuquant) – NeuQuant Neural-Net Quantization Algorithm. Extracted from jsgif.
 * [timoxley/chrome-keyvalue](https://github.com/timoxley/chrome-keyvalue) _ key/value store on top of chrome.storage. For chrome extensions
 * [timoxley/persona](https://github.com/timoxley/persona) – Mozilla's Persona authentication buttons
+* [esundahl/stately](https://github.com/esundahl/stately) - Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
