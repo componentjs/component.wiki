@@ -649,12 +649,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
 
+* [apily/emitter](https://github.com/apily/emitter) — Event emitter component
 * [apily/model](https://github.com/apily/model) — Model component
 * [apily/collection](https://github.com/apily/collection) — Collection component
 * [apily/event-manager](https://github.com/apily/event-manager) — Event manager
 * [apily/delegate-manager](https://github.com/apily/delegate-manager) — Delegate manager
+* [apily/view](https://github.com/apily/view) — View component
 * [apily/viewmodel](https://github.com/apily/viewmodel) — ViewModel component
 * [apily/viewcollection](https://github.com/apily/viewcollection) — ViewCollection component
+* [apily/guid](https://github.com/apily/guid) — Simple prefixed unique id generator component
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
