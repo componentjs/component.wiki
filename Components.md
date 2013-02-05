@@ -235,6 +235,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ecarter/css-emitter](https://github.com/ecarter/css-emitter) — Lets you know when css `transition` & `animation` events end
 * [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) — CSS animation event types detection (`start`, `iteration`, `end`).
 * [kelonye/jquery-ui](https://github.com/kelonye/jquery-ui) — jQuery-ui component
+* [fat/bean](https://github.com/fat/bean) — An events API for JavaScript
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
