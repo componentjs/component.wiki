@@ -171,6 +171,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jsantell/button](https://github.com/jsantell/button) — A UI on/off button
 * [silvinci/infinite](https://github.com/silvinci/infinite) — make an element/page infinitely scrollable
 * [stagas/tabify](https://github.com/stagas/tabify) — Convert a list to tabs
+* [educabilia/gmap](https://github.com/educabilia/gmap) — Friendlier Google Maps
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
