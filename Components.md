@@ -590,6 +590,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) — Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
+* [layerssss/todc-bootstrap](https://github.com/layerssss/todc-bootstrap) — Google-styled theme for Twitter Bootstrap.
 * [CamShaft/bootstrap-reset](https://github.com/CamShaft/bootstrap-reset) — Bootstrap Reset Component
 * [CamShaft/bootstrap-grid](https://github.com/CamShaft/bootstrap-grid) — Bootstrap Grid Component
 * [CamShaft/bootstrap-type](https://github.com/CamShaft/bootstrap-type) — Bootstrap Type Component
