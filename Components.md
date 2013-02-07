@@ -478,6 +478,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/assert](https://github.com/component/assert) — C-style assertion library
 * [timoxley/assert](https://github.com/timoxley/assert) — node-style assertion library
 * [bestander/jasmine](https://github.com/bestander/jasmine/) — A JavaScript Testing Framework
+* [xaethos/jasmine-let](https://github.com/xaethos/jasmine-let/) — Lazy variable evaluation for Jasmine specs, inspired by Rspec's let
 * [philbooth/spooks.js](https://github.com/philbooth/spooks.js) — a small and simple library for creating unit test spies and mock objects
 
 <a name="wiki-styling"></a>
