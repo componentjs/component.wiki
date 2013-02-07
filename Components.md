@@ -519,6 +519,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/format-parser](https://github.com/component/format-parser) — declarative format string parser (`created_at | date:"%Y %M %d"` etc)
 * [discore/create-element](https://github.com/discore/create-element) — Create HTML strings programatically
 * [avanwago/stencil](https://github.com/avanwago/stencil) - async ejs style templating
+* [manuelstofer/richardparker](https://github.com/manuelstofer/richardparker) - Simple template engine for two way bindings
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
