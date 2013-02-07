@@ -407,6 +407,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/seed-random](https://github.com/ForbesLindesay/seed-random) — generate random numbers with a seed
 * [retrofox/romanize](https://github.com/retrofox/romanize) — convert a number to a roman number string
 * [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) — descriptive statistics for the browser
+* [KenanY/prime](https://github.com/KenanY/prime) — Primality test
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
@@ -436,7 +437,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cvdlab/simplexn](https://github.com/cvdlab/simplexn) — dimension-independent geometric kernel based on simplicial complex
 * [cvdlab/plasm](https://github.com/cvdlab/plasm) — JavaScript Programming Language for Solid Modeling
 * [cvdlab/plasm-fun](https://github.com/cvdlab/plasm-fun) — JavaScript functional PLaSM
-* [KenanY/prime](https://github.com/KenanY/prime) — Primality test
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
