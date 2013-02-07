@@ -654,6 +654,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/persona](https://github.com/timoxley/persona) – Mozilla's Persona authentication buttons
 * [esundahl/stately](https://github.com/esundahl/stately) - Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
 * [danmilon/assurance](https://github.com/danmilon/assurance) - Validation & sanitization with a handsome API.
+* [yields/status](https://github.com/yields/status) - Invoke a function when the user becomes "active" or "idle".
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
