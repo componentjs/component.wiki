@@ -660,6 +660,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danmilon/assurance](https://github.com/danmilon/assurance) - Validation & sanitization with a handsome API.
 * [yields/status](https://github.com/yields/status) - Invoke a function when the user becomes "active" or "idle".
 * [benatkin/codemirror](https://github.com/benatkin/codemirror) - The core of CodeMirror.
+* [ignacioola/insights](https://github.com/ignacioola/insights) - Force graph component.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
