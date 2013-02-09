@@ -242,6 +242,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [fat/bean](https://github.com/fat/bean) — An events API for JavaScript
 * [yields/wrap](https://github.com/yields/wrap) - wrap an element.
 * [yields/before](https://github.com/yields/before) - insert before element.
+* [ecarter/dragdrop](https://github.com/ecarter/dragdrop) — dead simple drag and drop event handling
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
