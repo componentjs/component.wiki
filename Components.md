@@ -687,6 +687,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
 * [spini/backbone-router](https://github.com/spini/backbone-router) — Backbone.Router component
 * [spini/backbone-history](https://github.com/spini/backbone-history) — Backbone.History component
+* [manuelstofer/backbone-pflock](https://github.com/manuelstofer/backbone-pflock) —  Two way data bindings adapter for Pflock
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
