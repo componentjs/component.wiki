@@ -485,6 +485,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bestander/jasmine](https://github.com/bestander/jasmine/) — A JavaScript Testing Framework
 * [xaethos/jasmine-let](https://github.com/xaethos/jasmine-let/) — Lazy variable evaluation for Jasmine specs, inspired by Rspec's let
 * [philbooth/spooks.js](https://github.com/philbooth/spooks.js) — a small and simple library for creating unit test spies and mock objects
+* [manuelstofer/component-travis-mocha-phantomjs-chai](https://github.com/manuelstofer/component-travis-mocha-phantomjs-chai) — Test setup for components with travis support
+
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
