@@ -433,6 +433,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/equals](https://github.com/jkroso/equals) — Check if two values are deeply equivalent
 * [matthewp/is](https://github.com/matthewp/is) - Egal function, based on ES6 Object.is
 * [kenkouot/namespacer](https://github.com/kenkouot/namespacer) - convenience utility for namespace applications
+* [segmentio/extend](https://github.com/segmentio/extend) - extend, just like in [underscore](http://underscorejs.org/).
+* [segmentio/alias](https://github.com/segmentio/alias) - change an objects keys to new keys.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
@@ -678,6 +680,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/viewmodel](https://github.com/apily/viewmodel) — ViewModel component
 * [apily/viewcollection](https://github.com/apily/viewcollection) — ViewCollection component
 * [apily/guid](https://github.com/apily/guid) — Simple prefixed unique id generator component
+* [segmentio/is-email](https://github.com/segmentio/is-email) - loosely validate an email address.
+* [segmentio/load-script](https://github.com/segmentio/load-script) - loads a Javascript file by appending a script tag to the DOM.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
