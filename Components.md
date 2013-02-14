@@ -676,6 +676,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/emitter](https://github.com/apily/emitter) — Event emitter component
 * [apily/model](https://github.com/apily/model) — Model component
 * [apily/collection](https://github.com/apily/collection) — Collection component
+* [apily/history](https://github.com/apily/history) — History component
+* [apily/router](https://github.com/apily/router) — Router component
+* [apily/route-manager](https://github.com/apily/route-manager) — Route manager component
 * [apily/event-manager](https://github.com/apily/event-manager) — Event manager
 * [apily/delegate-manager](https://github.com/apily/delegate-manager) — Delegate manager
 * [apily/view](https://github.com/apily/view) — View component
