@@ -414,6 +414,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/romanize](https://github.com/retrofox/romanize) — convert a number to a roman number string
 * [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) — descriptive statistics for the browser
 * [KenanY/prime](https://github.com/KenanY/prime) — Primality test
+* [adamwdraper/Numeral-js](https://github.com/adamwdraper/Numeral-js) - Library for formatting and manipulating numbers
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
