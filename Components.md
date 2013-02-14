@@ -313,7 +313,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [silvinci/sanitize-arguments](https://github.com/silvinci/sanitize-arguments) — Sanitize and order a function's arguments
 * [stagas/interval](https://github.com/stagas/interval) — Function interval decorator
 * [raganwald/YouAreDaChef](https://github.com/raganwald/YouAreDaChef) — powerful method combinations
-
+* [segmentio/after](https://github.com/segmentio/after) - call a function after n times, just like in underscore.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
