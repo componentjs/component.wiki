@@ -172,6 +172,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [silvinci/infinite](https://github.com/silvinci/infinite) — make an element/page infinitely scrollable
 * [stagas/tabify](https://github.com/stagas/tabify) — Convert a list to tabs
 * [educabilia/gmap](https://github.com/educabilia/gmap) — Friendlier Google Maps
+* [juliangruber/supersize](https://github.com/juliangruber/supersize) — make text as big as possible in its parent element
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
