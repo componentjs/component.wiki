@@ -627,8 +627,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/uid](https://github.com/matthewmueller/uid) — Generates a uid of any length
 * [yields/visibility](https://github.com/yields/visibility) — Sane page visibility API
 * [apily/request](https://github.com/apily/request) — HTTP request library
-* [apily/client-sha1](https://github.com/apily/client-sha1) — Apily Client SHA1
-* [apily/client-user](https://github.com/apily/client-user) — Apily Client User
 * [enyo/md5](https://github.com/enyo/md5) — MD5 algorithm written by Paul Johnston. (Also supports HMAC)
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) — Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) — Animated typing
@@ -678,12 +676,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/collection](https://github.com/apily/collection) — Collection component
 * [apily/history](https://github.com/apily/history) — History component
 * [apily/router](https://github.com/apily/router) — Router component
-* [apily/route-manager](https://github.com/apily/route-manager) — Route manager component
-* [apily/event-manager](https://github.com/apily/event-manager) — Event manager
-* [apily/delegate-manager](https://github.com/apily/delegate-manager) — Delegate manager
 * [apily/view](https://github.com/apily/view) — View component
 * [apily/viewmodel](https://github.com/apily/viewmodel) — ViewModel component
 * [apily/viewcollection](https://github.com/apily/viewcollection) — ViewCollection component
+* [apily/route-manager](https://github.com/apily/route-manager) — Route manager component
+* [apily/event-manager](https://github.com/apily/event-manager) — Event manager
+* [apily/delegate-manager](https://github.com/apily/delegate-manager) — Delegate manager
+* [apily/selectors-map](https://github.com/apily/selectors-map) — Element selectors map
 * [apily/guid](https://github.com/apily/guid) — Simple prefixed unique id generator component
 * [segmentio/is-email](https://github.com/segmentio/is-email) - loosely validate an email address.
 * [segmentio/load-script](https://github.com/segmentio/load-script) - loads a Javascript file by appending a script tag to the DOM.
