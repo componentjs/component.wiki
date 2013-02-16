@@ -674,6 +674,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/status](https://github.com/yields/status) - Invoke a function when the user becomes "active" or "idle".
 * [benatkin/codemirror](https://github.com/benatkin/codemirror) - The core of CodeMirror.
 * [ignacioola/insights](https://github.com/ignacioola/insights) - Force graph component.
+* [marcelklehr/toposort](https://github.com/marcelklehr/toposort) - Topologically sort directed acyclic graphs (such as dependency lists).
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
