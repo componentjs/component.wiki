@@ -406,6 +406,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [hughsk/special-html](https://github.com/hughsk/special-html) — converts special UTF-8 characters in a string to their HTML escape code equivalents
 * [matthewmueller/increment](https://github.com/matthewmueller/increment) — increment strings. good for keeping slugs unique.
 * [brighthas/jade](https://github.com/brighthas/jade) — visionmedia's jade , for browser .
+* [anthonyshort/event-splitter](https://github.com/anthonyshort/event-splitter) - Split events strings like Backbone does, eg. 'click .foo > ul'
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
