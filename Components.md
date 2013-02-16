@@ -174,6 +174,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [educabilia/gmap](https://github.com/educabilia/gmap) — Friendlier Google Maps
 * [juliangruber/supersize](https://github.com/juliangruber/supersize) — make text as big as possible in its parent element
 * [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) — html textarea tag auto indentation.
+* [stagas/schedule](https://github.com/stagas/schedule) — A multi-layered weekly-view type schedule calendar.
+
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
