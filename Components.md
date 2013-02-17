@@ -175,6 +175,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/supersize](https://github.com/juliangruber/supersize) — make text as big as possible in its parent element
 * [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) — html textarea tag auto indentation.
 * [stagas/schedule](https://github.com/stagas/schedule) — A multi-layered weekly-view type schedule calendar.
+* [ui-component/resizable](https://github.com/ui-component/resizable) - make any dom element resizable.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
