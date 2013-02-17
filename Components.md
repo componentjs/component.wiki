@@ -679,6 +679,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [benatkin/codemirror](https://github.com/benatkin/codemirror) - The core of CodeMirror.
 * [ignacioola/insights](https://github.com/ignacioola/insights) - Force graph component.
 * [marcelklehr/toposort](https://github.com/marcelklehr/toposort) - Topologically sort directed acyclic graphs (such as dependency lists).
+* [marcelklehr/changesets](https://github.com/marcelklehr/changesets) - The all-in-one changeset library for node.js including operational transformation!
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
