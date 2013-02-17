@@ -176,6 +176,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) — html textarea tag auto indentation.
 * [stagas/schedule](https://github.com/stagas/schedule) — A multi-layered weekly-view type schedule calendar.
 * [ui-component/resizable](https://github.com/ui-component/resizable) - make any dom element resizable.
+* [ui-component/draggable](https://github.com/ui-component/draggable) - make any dom element draggable.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
