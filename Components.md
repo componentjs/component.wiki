@@ -680,6 +680,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ignacioola/insights](https://github.com/ignacioola/insights) - Force graph component.
 * [marcelklehr/toposort](https://github.com/marcelklehr/toposort) - Topologically sort directed acyclic graphs (such as dependency lists).
 * [marcelklehr/changesets](https://github.com/marcelklehr/changesets) - The all-in-one changeset library for node.js including operational transformation!
+* [yields/prevent](https://github.com/yields/prevent) - Cross-browser `.preventDefault()`.
+* [yields/stop](https://github.com/yields/stop) - Cross-browser `.stopPropagation()`.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
