@@ -306,6 +306,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
 
+* [component/once](https://github.com/component/once) — make a function callback only once, otherwise noop
 * [component/to-function](https://github.com/component/to-function) — convert various inputs to a callback function
 * [manuelstofer/each](https://github.com/manuelstofer/each) — underscore's each
 * [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
