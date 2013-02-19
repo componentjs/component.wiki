@@ -183,6 +183,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ui-component/resizable](https://github.com/ui-component/resizable) - make any dom element resizable.
 * [ui-component/draggable](https://github.com/ui-component/draggable) - make any dom element draggable.
 * [yields/crop](https://github.com/yields/crop) - Image cropper.
+* [nickjackson/forms](https://github.com/nickjackson/forms) - create forms dynamically by providing a JSON schema
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
