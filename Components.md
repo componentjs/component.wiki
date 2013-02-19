@@ -69,7 +69,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [anthonyshort/static-router](https://github.com/anthonyshort/static-router) — Router for simple sites that want Sinatra-style routes but don't need pushState.
 
 <a name="cqrs"></a>
-## [CQRS DDD Domain](#data-modelling)
+## [CQRS DDD Domain](#cqrs)
 * [brighthas/jsdm](https://github.com/brighthas/jsdm) — Domain development , DDD-CRS framework.
 
 <a name="data-modelling"></a>
