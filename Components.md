@@ -5,6 +5,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [AJAX](#ajax)
 * [WebSocket](#websocket)
 * [Routing](#routing)
+* [CQRS](#cqrs)
 * [Data Modelling](#data-modelling)
 * [Data Structures](#data-structures)
 * [Dependency Injection](#dependency-injection)
@@ -67,9 +68,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mrmarbles/stringrouter](https://github.com/mrmarbles/stringrouter) — Lightweight string router ideal for restful web service URL and variable binding
 * [anthonyshort/static-router](https://github.com/anthonyshort/static-router) — Router for simple sites that want Sinatra-style routes but don't need pushState.
 
+<a name="cqrs"></a>
+## [CQRS DDD Domain](#data-modelling)
+* [brighthas/jsdm](https://github.com/brighthas/jsdm) — Domain development , DDD-CRS framework.
+
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
-
+* [component/collection](https://github.com/component/collection) — enumerable data models
 * [component/collection](https://github.com/component/collection) — enumerable data models
 * [component/model](https://github.com/component/model) — tiny, flexible, extensibly data models
 * [component/model-timestamps](https://github.com/component/model-timestamps) — `created_at` / `updated_at` for model
