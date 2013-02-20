@@ -491,6 +491,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cvdlab/three-trackball](https://github.com/cvdlab/three-trackball) — Three.js trackball component
 * [bencevans/canvas-battery](https://github.com/bencevans/canvas-battery) — Battery Charge Gauge
 * [hughsk/opaque](https://github.com/hughsk/opaque) - detect if an image/canvas element contains any transparent pixels
+* [charlottegore/bezier](https://github.com/charlottegore/bezier) - Bezier Curve generator, including renderToCanvas()
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
@@ -691,6 +692,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/prevent](https://github.com/yields/prevent) - Cross-browser `.preventDefault()`.
 * [yields/stop](https://github.com/yields/stop) - Cross-browser `.stopPropagation()`.
 * [yields/is-touch](https://github/yields/is-touch) - Check if touch is supported.
+
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
