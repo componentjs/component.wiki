@@ -572,6 +572,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/fullscreen](https://github.com/component/fullscreen) - display document or element fullscreen
 * [mafintosh/json-markup](https://github.com/mafintosh/json-markup) - Prettyprint JSON to HTML
 * [component/user-agent-parser](https://github.com/component/user-agent-parser) — user-agent string parser
 * [component/os](https://github.com/component/os) — return the operating system name
