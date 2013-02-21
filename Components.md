@@ -82,7 +82,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [MatthewMueller/model-slug](https://github.com/MatthewMueller/model-slug) — automatic `slug` generation for `component/model`
 * [timoxley/react](https://github.com/timoxley/react) – Fire `change` events whenever objects change. Instantly make any object compatible with `component/reactive`
 * [js-coder/Strukt](https://github.com/js-coder/Strukt) – Minimalistic Ruby inspired Structs for JavaScript
-
+* [wearefractal/mixer](https://github.com/wearefractal/mixer) - A simple observable model that fits the Stapes and Backbone API
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
@@ -682,6 +682,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/lzw](https://github.com/timoxley/lzw) — LZW Encoder. Extracted from jsgif.
 * [timoxley/neuquant](https://github.com/timoxley/neuquant) – NeuQuant Neural-Net Quantization Algorithm. Extracted from jsgif.
 * [timoxley/chrome-keyvalue](https://github.com/timoxley/chrome-keyvalue) _ key/value store on top of chrome.storage. For chrome extensions
+* [wearefractal/singly](https://github.com/wearefractal/singly) - Sign in with any social network using singly
 * [timoxley/persona](https://github.com/timoxley/persona) – Mozilla's Persona authentication buttons
 * [esundahl/stately](https://github.com/esundahl/stately) - Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
 * [danmilon/assurance](https://github.com/danmilon/assurance) - Validation & sanitization with a handsome API.
