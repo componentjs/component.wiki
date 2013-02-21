@@ -535,6 +535,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kelonye/ui.css](https://github.com/kelonye/ui.css)  — Css mini-framework
 * [onirame/foundation](https://github.com/onirame/foundation) — Zurb Foundation CSS framework component
 * [onirame/css-reset](https://github.com/onirame/css-reset) — CSS reset component
+* [yuanchuan/style](https://github.com/yuanchuan/style) — Create stylesheets dynamically in javascript
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
