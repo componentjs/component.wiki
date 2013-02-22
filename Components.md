@@ -536,6 +536,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [onirame/foundation](https://github.com/onirame/foundation) — Zurb Foundation CSS framework component
 * [onirame/css-reset](https://github.com/onirame/css-reset) — CSS reset component
 * [yuanchuan/style](https://github.com/yuanchuan/style) — Create stylesheets dynamically in javascript
+* [ianstormtaylor/css-reset](https://github.com/ianstormtaylor/css-reset) - Eric Meyer's CSS reset.
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
