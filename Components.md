@@ -184,6 +184,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ui-component/draggable](https://github.com/ui-component/draggable) - make any dom element draggable.
 * [yields/crop](https://github.com/yields/crop) - Image cropper.
 * [nickjackson/forms](https://github.com/nickjackson/forms) - create forms dynamically by providing a JSON schema
+* [code42day/clock](https://github.com/code42day/clock) - simple hh:mm panel to be used as timepicker
+* [code42day/timepicker](https://github.com/code42day/timepicker) - hh:mm timepicker in a popover
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
