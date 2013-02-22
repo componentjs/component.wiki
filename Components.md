@@ -257,6 +257,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/before](https://github.com/yields/before) - insert before element.
 * [ecarter/dragdrop](https://github.com/ecarter/dragdrop) — dead simple drag and drop event handling
 * [manuelstofer/pflock](https://github.com/manuelstofer/pflock) — two way data bindings
+* [ianstormtaylor/animate](https://github.com/ianstormtaylor/animate) - easily apply animate.css animations to elements via Javascript.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
