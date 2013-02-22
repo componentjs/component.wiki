@@ -538,6 +538,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [onirame/css-reset](https://github.com/onirame/css-reset) — CSS reset component
 * [yuanchuan/style](https://github.com/yuanchuan/style) — Create stylesheets dynamically in javascript
 * [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) - Eric Meyer's CSS reset.
+* [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) - An opinionated CSS reset for web _apps_.
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
