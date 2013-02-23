@@ -536,8 +536,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jasonkuhrt/uncollapse](https://github.com/jasonkuhrt/uncollapse) — Class utility for undoing css margin collapsing
 * [wilsonpage/sass-import-once](https://github.com/wilsonpage/sass-import-once) — Stops modules being @imported more than once, so that each module can state dependencies
 * [kelonye/ui.css](https://github.com/kelonye/ui.css)  — Css mini-framework
-* [onirame/foundation](https://github.com/onirame/foundation) — Zurb Foundation CSS framework component
-* [onirame/css-reset](https://github.com/onirame/css-reset) — CSS reset component
+* [enricomarino/foundation](https://github.com/enricomarino/foundation) — Zurb Foundation CSS framework component
+* [enricomarino/css-reset](https://github.com/enricomarino/css-reset) — CSS reset component
 * [yuanchuan/style](https://github.com/yuanchuan/style) — Create stylesheets dynamically in javascript
 * [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) - Eric Meyer's CSS reset.
 * [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) - An opinionated CSS reset for web _apps_.
@@ -666,7 +666,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
 * [eldargab/parse-fn-args](https://github.com/eldargab/parse-fn-args) — Parse function arguments
 * [codedoc/redox](https://github.com/codedoc/redox) — JavaScript RegExp based Doc generator
-* [onirame/stick](https://github.com/onirame/stick) — JavaScript MVC view library
 * [uniba/sound-manager-2](https://github.com/uniba/sound-manager-2) — A JavaScript sound API
 * [yields/hasflash](https://github.com/yields/hasflash) — Wether or not the browser has flash plugin enabled
 * [cgarvis/validator](https://github.com/cgarvis/validator) — Lightweight validator utility
