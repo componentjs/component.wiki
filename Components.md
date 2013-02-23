@@ -469,6 +469,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cvdlab/plasm](https://github.com/cvdlab/plasm) — JavaScript Programming Language for Solid Modeling
 * [cvdlab/plasm-fun](https://github.com/cvdlab/plasm-fun) — JavaScript functional PLaSM
 * [KenanY/gcd](https://github.com/KenanY/gcd) — Greatest common denominator
+* [KenanY/lcm](https://github.com/KenanY/lcm) — Least common multiple
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
