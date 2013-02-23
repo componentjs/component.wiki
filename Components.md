@@ -544,6 +544,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yuanchuan/style](https://github.com/yuanchuan/style) — Create stylesheets dynamically in javascript
 * [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) - Eric Meyer's CSS reset.
 * [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) - An opinionated CSS reset for web _apps_.
+* [yields/skeleton](https://github.com/yields/skeleton) - skeleton's css.
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
