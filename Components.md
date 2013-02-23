@@ -186,6 +186,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [nickjackson/forms](https://github.com/nickjackson/forms) - create forms dynamically by providing a JSON schema
 * [code42day/clock](https://github.com/code42day/clock) - simple hh:mm panel to be used as timepicker
 * [code42day/timepicker](https://github.com/code42day/timepicker) - hh:mm timepicker in a popover
+* [stagas/lorem](https://github.com/stagas/lorem) — Lorem ipsum text and image placeholders.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
