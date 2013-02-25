@@ -262,6 +262,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/pflock](https://github.com/manuelstofer/pflock) — two way data bindings
 * [ianstormtaylor/animate](https://github.com/ianstormtaylor/animate) - easily apply animate.css animations to elements via Javascript.
 * [pazguille/horwheel](https://github.com/pazguille/horwheel) - Scroll horizontally with mouse wheel.
+* [adamsanderson/wysiwyg](https://github.com/adamsanderson/wysiwyg) – Want to roll your own WYSIWYG editor? This will help you get started.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
