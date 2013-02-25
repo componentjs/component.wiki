@@ -705,6 +705,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/prevent](https://github.com/yields/prevent) - Cross-browser `.preventDefault()`.
 * [yields/stop](https://github.com/yields/stop) - Cross-browser `.stopPropagation()`.
 * [yields/is-touch](https://github/yields/is-touch) - Check if touch is supported.
+* [benatkin/codemirror](https://github.com/benatkin/codemirror) — a syntax highlighting editor for browsers
+* [benatkin/codemirror-mode-javascript](https://github.com/benatkin/codemirror-mode-javascript) — a javascript mode for CodeMirror
+* [benatkin/codemirror-mode-css](https://github.com/benatkin/codemirror-mode-css) — a CSS mode for CodeMirror
+* [benatkin/codemirror-mode-xml](https://github.com/benatkin/codemirror-mode-xml) — an XML mode for CodeMirror
+* [benatkin/codemirror-mode-htmlmixed](https://github.com/benatkin/codemirror-mode-htmlmixed) — an HTML mode for CodeMirror with support for highlighting inside style and script tags
 
 
 <a name="wiki-mvc"></a>
