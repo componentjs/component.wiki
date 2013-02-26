@@ -217,6 +217,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/inserted](https://github.com/component/inserted) — invoke a callback when the element is inserted into the dom
 * [component/within-document](https://github.com/component/within-document) — check if an element is within the document
 * [discore/closest](https://github.com/discore/closest) - given an element, finds the nearest ancestor that matches a given selector. Synonymous to jQuery's `$.fn.closest` and `$.fn.parents` methods.
+* [discore/children](https://github.com/discore/children) - get the children of an element with an optional selector filter
+* [discore/siblings](https://github.com/discore/siblings) - get the siblings of an element with an optional selector, direction (next, prev), and limit
 * [adamsanderson/trigger-event](https://github.com/adamsanderson/trigger-event) — trigger native DOM events
 * [componitable/editable](https://github.com/componitable/editable) — provides an API for developing in-line editing controls (click to edit, blur to save)
 * [timoxley/xpath](https://github.com/timoxley/xpath) — generate xpaths from dom elements
