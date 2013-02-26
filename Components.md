@@ -153,6 +153,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) — Display the time anywhere on your web-page
 * [btknorr/bootbox](https://github.com/btknorr/bootbox) — Twitter Bootstrap powered alert, confirm and flexible dialog boxes
 * [matthewmueller/autocomplete](https://github.com/matthewmueller/autocomplete) — Flexible autocomplete component
+* [richthegeek/select2](https://github.com/richthegeek/select2) - The Select2 plugin ([port of ivaynberg's repo](http://ivaynberg.github.com/select2/))
 * [pazguille/editable](https://github.com/pazguille/editable) — Simple and tiny in-place Editor
 * [shaunxcode/marquee](https://github.com/shaunxcode/marquee) — Marquee tool for selecting dom elements
 * [shaunxcode/draggable](https://github.com/shaunxcode/draggable) — Draggable element
