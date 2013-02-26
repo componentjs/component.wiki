@@ -107,6 +107,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/popup](https://github.com/component/popup) — component to create a native popup window via window.open()
 * [component/progress](https://github.com/component/progress) — a circular progress indicator using canvas
 * [component/progress-notification](https://github.com/component/progress-notification) — a progress notification (upload progress for ex)
+* [component/spin](https://github.com/component/spin) — higher level spinner api, auto-positioning and scaling to target element
 * [godmodelabs/spinner](https://github.com/godmodelabs/spinner) — a flexible spinner using canvas
 * [esundahl/spin.js](https://github.com/esundahl/spin.js) — An animated CSS3 loading spinner with VML fallback for IE
 * [component/calendar](https://github.com/component/calendar) — flexible calendar ui component
