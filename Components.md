@@ -268,7 +268,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/animate](https://github.com/ianstormtaylor/animate) - easily apply animate.css animations to elements via Javascript.
 * [pazguille/horwheel](https://github.com/pazguille/horwheel) - Scroll horizontally with mouse wheel.
 * [adamsanderson/wysiwyg](https://github.com/adamsanderson/wysiwyg) – Want to roll your own WYSIWYG editor? This will help you get started.
-* [stagas/select](https://github.com/stagas/select) — Cross-browser input selection range
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -718,7 +717,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [benatkin/codemirror-mode-css](https://github.com/benatkin/codemirror-mode-css) — a CSS mode for CodeMirror
 * [benatkin/codemirror-mode-xml](https://github.com/benatkin/codemirror-mode-xml) — an XML mode for CodeMirror
 * [benatkin/codemirror-mode-htmlmixed](https://github.com/benatkin/codemirror-mode-htmlmixed) — an HTML mode for CodeMirror with support for highlighting inside style and script tags
-
+* [stagas/select](https://github.com/stagas/select) — Cross-browser input selection range
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
