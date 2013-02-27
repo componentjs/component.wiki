@@ -515,6 +515,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [eriwen/smap.js](https://github.com/eriwen/smap.js) — A forward polyfill for ES6 Maps
 * [eriwen/es6-map-shim](https://github.com/eriwen/es6-map-shim) — Destructive, slow ES6 Map shim that follows the very latest spec
 * [paulmillr/console-polyfill](https://github.com/paulmillr/console-polyfill) — Shim for all browser console methods. Makes it safe to do `console.log()`s etc always
+* [danmilon/object.keys-shim](https://github.com/danmilon/object.keys-shim) - Object.keys shim
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
