@@ -186,7 +186,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ui-component/draggable](https://github.com/ui-component/draggable) - make any dom element draggable.
 * [yields/crop](https://github.com/yields/crop) - Image cropper.
 * [nickjackson/forms](https://github.com/nickjackson/forms) - create forms dynamically by providing a JSON schema
-* [component-formjs/formjs](https://github.com/richthegeek/formjs) - create forms by providing a JSON specification, similar to the Drupal form API.
+* [component-formjs/formjs](https://github.com/component-formjs/formjs) - create forms by providing a JSON specification, similar to the Drupal form API.
 * [code42day/clock](https://github.com/code42day/clock) - simple hh:mm panel to be used as timepicker
 * [code42day/timepicker](https://github.com/code42day/timepicker) - hh:mm timepicker in a popover
 * [stagas/lorem](https://github.com/stagas/lorem) — Lorem ipsum text and image placeholders.
