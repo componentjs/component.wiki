@@ -91,6 +91,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) — create frequency lists
 * [publicclass/stash](https://github.com/publicclass/stash) — a dense stash of values
 * [matthewmueller/index](https://github.com/MatthewMueller/index) — create a simple index for fuzzy search
+* [janogonzalez/stackjs](https://github.com/janogonzalez/stackjs) - a simple stack data sctructure
 
 <a name="dependency-injection"></a>
 ## [Dependency Injection](#dependency-injection)
