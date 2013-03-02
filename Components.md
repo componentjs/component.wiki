@@ -92,7 +92,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [publicclass/stash](https://github.com/publicclass/stash) — a dense stash of values
 * [matthewmueller/index](https://github.com/MatthewMueller/index) — create a simple index for fuzzy search
 * [janogonzalez/stackjs](https://github.com/janogonzalez/stackjs) - a simple stack data structure
-* [janogonzalez/queuejs](https://github.com/janogonzalez/stackjs) - a simple queue data structure
+* [janogonzalez/queuejs](https://github.com/janogonzalez/queuejs) - a simple queue data structure
+* [janogonzalez/priorityqueuejs](https://github.com/janogonzalez/priorityqueuejs) - a simple priority queue data structure
 
 <a name="dependency-injection"></a>
 ## [Dependency Injection](#dependency-injection)
