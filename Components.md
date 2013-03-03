@@ -744,6 +744,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/guid](https://github.com/apily/guid) — Simple prefixed unique id generator component
 * [segmentio/is-email](https://github.com/segmentio/is-email) - loosely validate an email address.
 * [segmentio/load-script](https://github.com/segmentio/load-script) - loads a Javascript file by appending a script tag to the DOM.
+* [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) - Views inspired by backbone, built with components only.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
