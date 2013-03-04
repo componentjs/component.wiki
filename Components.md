@@ -726,6 +726,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [benatkin/codemirror-mode-xml](https://github.com/benatkin/codemirror-mode-xml) — an XML mode for CodeMirror
 * [benatkin/codemirror-mode-htmlmixed](https://github.com/benatkin/codemirror-mode-htmlmixed) — an HTML mode for CodeMirror with support for highlighting inside style and script tags
 * [stagas/select](https://github.com/stagas/select) — Cross-browser input selection range
+* [segmentio/is-email](https://github.com/segmentio/is-email) - loosely validate an email address.
+* [segmentio/load-script](https://github.com/segmentio/load-script) - loads a Javascript file by appending a script tag to the DOM.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
@@ -743,8 +745,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/delegate-manager](https://github.com/apily/delegate-manager) — Delegate manager
 * [apily/selectors-map](https://github.com/apily/selectors-map) — Element selectors map
 * [apily/guid](https://github.com/apily/guid) — Simple prefixed unique id generator component
-* [segmentio/is-email](https://github.com/segmentio/is-email) - loosely validate an email address.
-* [segmentio/load-script](https://github.com/segmentio/load-script) - loads a Javascript file by appending a script tag to the DOM.
 * [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) - Views inspired by backbone, built with components only.
 
 <a name="wiki-backbone"></a>
