@@ -47,6 +47,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/CORS](https://github.com/pazguille/CORS) — Simple and tiny CORS component
 * [matthewp/xhrerror](https://github.com/matthewp/xhrerror) — A generic Error object for use when performing HTTP requests
 * [matthewp/xhr](https://github.com/matthewp/xhr) — A tiny and minimal function for HTTP requests
+* [kaerus-component/ajax](https://github.com/kaerus-component/ajax) — Promised Ajax
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
@@ -99,6 +100,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Dependency Injection](#dependency-injection)
 
 * [eldargab/easy-app](https://github.com/eldargab/easy-app) — simple and powerful container for applications
+* [kaerus-component/script](https://github.com/kaerus-component/script) — Script injection
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
@@ -275,6 +277,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/horwheel](https://github.com/pazguille/horwheel) - Scroll horizontally with mouse wheel.
 * [adamsanderson/wysiwyg](https://github.com/adamsanderson/wysiwyg) – Want to roll your own WYSIWYG editor? This will help you get started.
 * [jkroso/dom-emitter](https://github.com/jkroso/dom-emitter) - manage the events of a DOM element
+* [kaerus-component/event](https://github.com/kaerus-component/event) — Dom events
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -321,6 +324,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [compositejs/detect](https://github.com/compositejs/detect.git) — Detect your environment: Node.js, Browser, and CommonJS.
 * [RobertWHurst/LucidJS](https://github.com/RobertWHurst/LucidJS) - Chainable event emitter library.
 * [marcelklehr/intervarl](https://github.com/marcelklehr/intervarl) - Variable intervals. (dynamically change the interval period)
+* [kaerus-component/emitter](https://github.com/kaerus-component/emitter) — Event emitter
+* [kaerus-component/promise](https://github.com/kaerus-component/promise) — Supercharged A+/Promises
 
 
 <a name="wiki-function-utilities"></a>
