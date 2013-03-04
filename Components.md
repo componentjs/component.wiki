@@ -47,7 +47,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/CORS](https://github.com/pazguille/CORS) — Simple and tiny CORS component
 * [matthewp/xhrerror](https://github.com/matthewp/xhrerror) — A generic Error object for use when performing HTTP requests
 * [matthewp/xhr](https://github.com/matthewp/xhr) — A tiny and minimal function for HTTP requests
-* [kaerus-component/ajax](https://github.com/kaerus-component/ajax) — Promised Ajax
+* [kaerus/component/ajax](https://github.com/kaerus-component/ajax) — Promised Ajax
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
