@@ -278,6 +278,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [adamsanderson/wysiwyg](https://github.com/adamsanderson/wysiwyg) – Want to roll your own WYSIWYG editor? This will help you get started.
 * [jkroso/dom-emitter](https://github.com/jkroso/dom-emitter) - manage the events of a DOM element
 * [kaerus-component/event](https://github.com/kaerus-component/event) — Dom events
+* [jkroso/computed-style](https://github.com/jkroso/computed-style) - cross browser getComputedStyle
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
