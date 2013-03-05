@@ -736,6 +736,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/is-email](https://github.com/segmentio/is-email) - loosely validate an email address.
 * [segmentio/load-script](https://github.com/segmentio/load-script) - loads a Javascript file by appending a script tag to the DOM.
 * [pazguille/selfstorage](https://github.com/pazguille/selfstorage) - Library for caching scripts in localStorage.
+* [segmentio/canonical](https://github.com/segmentio/canonical) - returns the canonical URL for the page.
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
