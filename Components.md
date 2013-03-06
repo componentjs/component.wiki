@@ -741,6 +741,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/selfstorage](https://github.com/pazguille/selfstorage) - Library for caching scripts in localStorage.
 * [segmentio/canonical](https://github.com/segmentio/canonical) - returns the canonical URL for the page.
 * [kaerus-component/hawk](https://github.com/kaerus-component/hawk) — Hawk Authentication
+* [segmentio/load-date](https://github.com/segmentio/load-date) - returns the Date the page started loading, with a "good enough" version for browsers without performance.timing.
+
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
 
