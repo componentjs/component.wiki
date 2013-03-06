@@ -211,6 +211,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/event](https://github.com/component/event) — low-level event binding
 * [component/events](https://github.com/component/events) — high level event binding built on `event-manager`
 * [component/delegate](https://github.com/component/delegate) — low-level event delegation
+* [jonathanong/delegate](https://github.com/jonathanong/delegate) - event delegation
 * [ftlabs/dom-delegate](https://github.com/ftlabs/dom-delegate) — low-level DOM event delegation
 * [component/delegates](https://github.com/component/delegates) — high level event binding built on `event-manager`
 * [component/event-manager](https://github.com/component/event-manager) — abstract high level event subscription mechanism
