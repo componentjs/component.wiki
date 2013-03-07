@@ -454,6 +454,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [anthonyshort/event-splitter](https://github.com/anthonyshort/event-splitter) - Split events strings like Backbone does, eg. 'click .foo > ul'
 * [marcelklehr/diff_match_patch](https://github.com/marcelklehr/diff_match_patch) - The famous [Diff, Match and Patch library](https://code.google.com/p/google-diff-match-patch/) for Plain Text by Neil Fraser, even supports fuzzy patch!
 * [KenanY/levenshtein](https://github.com/KenanY/levenshtein) — Levenshtein string difference.
+* [kaerus-component/url](https://github.com/kaerus-component/url) — Url to object
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
