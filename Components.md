@@ -742,7 +742,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/select](https://github.com/stagas/select) — Cross-browser input selection range
 * [segmentio/is-email](https://github.com/segmentio/is-email) - loosely validate an email address.
 * [segmentio/load-script](https://github.com/segmentio/load-script) - loads a Javascript file by appending a script tag to the DOM.
-* [pazguille/selfstorage](https://github.com/pazguille/selfstorage) - Library for caching scripts in localStorage.
+* [pazguille/selfstorage](https://github.com/pazguille/selfstorage) - Library for caching JavaScript resources in the localStorage.
 * [segmentio/canonical](https://github.com/segmentio/canonical) - returns the canonical URL for the page.
 * [kaerus-component/hawk](https://github.com/kaerus-component/hawk) — Hawk Authentication
 * [segmentio/load-date](https://github.com/segmentio/load-date) - returns the Date the page started loading, with a "good enough" version for browsers without performance.timing.
