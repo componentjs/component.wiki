@@ -286,6 +286,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/dom-emitter](https://github.com/jkroso/dom-emitter) - manage the events of a DOM element
 * [kaerus-component/event](https://github.com/kaerus-component/event) — Dom events
 * [jkroso/computed-style](https://github.com/jkroso/computed-style) - cross browser getComputedStyle
+* [ftlabs/ftscroller](https://github.com/ftlabs/ftscroller) - cross-browser Javascript/CSS library to allow touch, mouse or scrollwheel scrolling within specified elements, with pagination, snapping and bouncing support
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
