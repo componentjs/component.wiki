@@ -199,7 +199,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [code42day/timepicker](https://github.com/code42day/timepicker) - hh:mm timepicker in a popover
 * [stagas/lorem](https://github.com/stagas/lorem) — Lorem ipsum text and image placeholders.
 * [stagas/gallery](https://github.com/stagas/gallery) — The UI piece for a potential gallery image selector/uploader
-* [charlottegore/easing](https://github.com/charlottegore/easing) — Cubic Bezier based easing module, compatible with CSS3 cubic-bezier curves. 
+* [charlottegore/easing](https://github.com/charlottegore/easing) — Cubic Bezier based easing module, compatible with CSS3 cubic-bezier curves.
+* [stagas/menu](https://github.com/stagas/menu) — Fork of component/menu with added features
+* [stagas/dropdown](https://github.com/stagas/dropdown) — A minimal dropdown with UX details
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
