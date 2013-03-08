@@ -204,6 +204,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/menu](https://github.com/stagas/menu) — Fork of component/menu with added features
 * [stagas/dropdown](https://github.com/stagas/dropdown) — A minimal dropdown with UX details
 * [nrako/toc](https://github.com/nrako/toc) — Table of content UI component
+* [stagas/autocomplete](https://github.com/stagas/autocomplete) — Dropdown autocomplete for input elements
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
