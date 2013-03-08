@@ -203,6 +203,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [charlottegore/easing](https://github.com/charlottegore/easing) — Cubic Bezier based easing module, compatible with CSS3 cubic-bezier curves.
 * [stagas/menu](https://github.com/stagas/menu) — Fork of component/menu with added features
 * [stagas/dropdown](https://github.com/stagas/dropdown) — A minimal dropdown with UX details
+* [nrako/toc](https://github.com/nrako/toc) — Table of content UI component
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
