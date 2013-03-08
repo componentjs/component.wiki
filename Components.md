@@ -254,6 +254,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [shaunxcode/bounding-dimensions](https://github.com/shaunxcode/bounding-dimensions) — get bounding dimensions for elements
 * [ramitos/iseventsupported](https://github.com/ramitos/iseventsupported) — detect event support in browsers ([kangax/iseventsupported](https://github.com/kangax/iseventsupported) fork)
 * [ramitos/mousewheel](https://github.com/ramitos/mousewheel) — cross-browser `wheel` event handling based on [Mozilla wheel shim](https://developer.mozilla.org/en-US/docs/Mozilla_event_reference/wheel#Listening_to_this_event_across_browser)
+* [richthegeek/jquery-mousewheel](https://github.com/richthegeek/jquery-mousewheel) - A jQuery plugin that adds cross-browser mouse wheel support.
 * [matthewmueller/helix](https://github.com/matthewmueller/helix) — jQuery-like DOM manipulation. Tiny (1kb)
 * [ramitos/resize](https://github.com/ramitos/resize) — resize event for any DOM element with polling
 * [matthewmueller/json-to-dom](https://github.com/matthewmueller/json-to-dom) — fill in DOM nodes with JSON
@@ -289,6 +290,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/event](https://github.com/kaerus-component/event) — Dom events
 * [jkroso/computed-style](https://github.com/jkroso/computed-style) - cross browser getComputedStyle
 * [ftlabs/ftscroller](https://github.com/ftlabs/ftscroller) - cross-browser Javascript/CSS library to allow touch, mouse or scrollwheel scrolling within specified elements, with pagination, snapping and bouncing support
+* [richthegeek/antiscroll](https://github.com/richthegeek/antiscroll) - OS X Lion style cross-browser native scrolling on the web that gets out of the way.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -684,6 +686,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [CamShaft/bootstrap-dropdowns](https://github.com/CamShaft/bootstrap-dropdowns) — Bootstrap Dropdowns Component
 * [CamShaft/bootstrap-buttons](https://github.com/CamShaft/bootstrap-buttons) — Bootstrap Buttons Component
 * [component/d3](https://github.com/component/d3) — A JavaScript visualization library for HTML and SVG
+* [richthegeek/raphael](https://github.com/richthegeek/raphael) - Raphaël: Cross-browser vector graphics the easy way.
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) — test whether an object is array-like, e.g arguments or NodeList
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) — trigger events when scrolling over specific dom elements
 * [redventures/pixel](https://github.com/redventures/pixel) — Send "pixel" requests over scripts, images and iframes
