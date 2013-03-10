@@ -368,7 +368,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/interval](https://github.com/stagas/interval) — Function interval decorator
 * [raganwald/YouAreDaChef](https://github.com/raganwald/YouAreDaChef) — powerful method combinations
 * [segmentio/after](https://github.com/segmentio/after) - call a function after n times, just like in underscore.
-* [wilmoore/selectn](https://github.com/wilmoore/selectn) - Select n-levels deep into an object by providing a dot/bracket-notation query string.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
@@ -498,6 +497,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kenkouot/namespacer](https://github.com/kenkouot/namespacer) - convenience utility for namespace applications
 * [segmentio/extend](https://github.com/segmentio/extend) - extend, just like in [underscore](http://underscorejs.org/).
 * [segmentio/alias](https://github.com/segmentio/alias) - change an objects keys to new keys.
+* [wilmoore/selectn](https://github.com/wilmoore/selectn) - Select n-levels deep into an object by providing a dot/bracket-notation query string.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
