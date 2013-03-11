@@ -295,6 +295,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ftlabs/ftscroller](https://github.com/ftlabs/ftscroller) - cross-browser Javascript/CSS library to allow touch, mouse or scrollwheel scrolling within specified elements, with pagination, snapping and bouncing support
 * [richthegeek/antiscroll](https://github.com/richthegeek/antiscroll) - OS X Lion style cross-browser native scrolling on the web that gets out of the way.
 * [stagas/dom-lite](https://github.com/stagas/dom-lite) — Not fancy dom helper utils
+* [stagas/binder](https://github.com/stagas/binder) — High level common api for event/delegate.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
