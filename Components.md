@@ -37,7 +37,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
 
-* [component/s3](https://github.com/component/s3) — upload files directly to s3 from the browser via CORS
 * [learnboost/jsonp](https://github.com/learnboost/jsonp) — super simple JSONP client
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies
 * [visionmedia/superagent](https://github.com/visionmedia/superagent) — simple fluent HTTP client
