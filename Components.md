@@ -540,6 +540,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bencevans/canvas-battery](https://github.com/bencevans/canvas-battery) — Battery Charge Gauge
 * [hughsk/opaque](https://github.com/hughsk/opaque) - detect if an image/canvas element contains any transparent pixels
 * [charlottegore/bezier](https://github.com/charlottegore/bezier) - Bezier Curve generator, including renderToCanvas()
+* [scottcorbett/histogram](https://github.com/scottcorbett/histogram) - Create image histograms from DOM imgs or canvas objects
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
