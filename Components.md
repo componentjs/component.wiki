@@ -75,7 +75,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="cqrs"></a>
 ## [CQRS DDD Domain](#cqrs)
 * [brighthas/jsdm](https://github.com/brighthas/jsdm) — Domain development , DDD-CRS framework.
-* [brighthas/jsdm](https://github.com/brighthas/jsdm.proxy) — jsdm proxy access server domain for component/component framework.
+* [brighthas/jsdm.proxy](https://github.com/brighthas/jsdm.proxy) — jsdm proxy access server domain for component/component framework.
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
