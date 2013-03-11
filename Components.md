@@ -49,6 +49,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewp/xhrerror](https://github.com/matthewp/xhrerror) — A generic Error object for use when performing HTTP requests
 * [matthewp/xhr](https://github.com/matthewp/xhr) — A tiny and minimal function for HTTP requests
 * [kaerus-component/ajax](https://github.com/kaerus-component/ajax) — Promised Ajax
+* [enyo/dropzone](https://github.com/enyo/dropzone) — Easy to use drag'n'drop library for file uploads with image previews
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
