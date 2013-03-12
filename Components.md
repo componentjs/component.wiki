@@ -719,6 +719,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) — Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) — Animated typing
 * [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
+* [eldargab/load-script](https://github.com/eldargab/load-script) — cross browser load script function  
 * [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
 * [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
