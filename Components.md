@@ -209,7 +209,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/dropdown](https://github.com/stagas/dropdown) — A minimal dropdown with UX details
 * [nrako/toc](https://github.com/nrako/toc) — Table of content UI component
 * [stagas/autocomplete](https://github.com/stagas/autocomplete) — Dropdown autocomplete for input elements
-* [stagas/remote-pager](https://github.com/stagas/remote-pager) — Remote resource pager (or generic async pagination) 
+* [stagas/remote-pager](https://github.com/stagas/remote-pager) — Remote resource pager (or generic async pagination)
+* [jofan/draggy](https://github.com/jofan/Draggy) — Make elements draggable using CSS3 for moving them, great for creating sliders
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
