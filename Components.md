@@ -50,6 +50,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewp/xhr](https://github.com/matthewp/xhr) — A tiny and minimal function for HTTP requests
 * [kaerus-component/ajax](https://github.com/kaerus-component/ajax) — Promised Ajax
 * [enyo/dropzone](https://github.com/enyo/dropzone) — Easy to use drag'n'drop library for file uploads with image previews
+* [jofan/get-file](https://github.com/jofan/get-file) — Get file locally or on server. Good for when developing iOS web content stored locally
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
