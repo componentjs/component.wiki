@@ -42,6 +42,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies
 * [visionmedia/superagent](https://github.com/visionmedia/superagent) — simple fluent HTTP client
 * [ForbesLindesay/submit](https://github.com/ForbesLindesay/submit) — submit a multi-part form and get progress events
+* [component/s3](https://github.com/component/s3) — upload files to s3 from the client
 * [component/upload](https://github.com/component/upload) — upload file as multi-part form
 * [ForbesLindesay/imgur](https://github.com/ForbesLindesay/imgur) — imgur image uploading api
 * [yields/xhr](https://github.com/yields/xhr) — Get XMLHttpRequest with fallback to ActiveXObject
