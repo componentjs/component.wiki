@@ -193,6 +193,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [silvinci/infinite](https://github.com/silvinci/infinite) — make an element/page infinitely scrollable
 * [stagas/tabify](https://github.com/stagas/tabify) — Convert a list to tabs
 * [educabilia/gmap](https://github.com/educabilia/gmap) — Friendlier Google Maps
+* [eldargab/google-maps](https://github.com/eldargab/google-maps) — Load google maps from JavaScript
 * [juliangruber/supersize](https://github.com/juliangruber/supersize) — make text as big as possible in its parent element
 * [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) — html textarea tag auto indentation.
 * [stagas/schedule](https://github.com/stagas/schedule) — A multi-layered weekly-view type schedule calendar.
