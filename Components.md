@@ -670,7 +670,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/indexof](https://github.com/component/indexof) — find the index of an element in an array because ie-sucks
 * [component/escape-regexp](https://github.com/component/escape-regexp) — escape regular expression special characters
 * [component/thumb](https://github.com/component/thumb) — scale an image or data uri within the given dimensions
-* [component/batch](https://github.com/component/batch) — async task batching with progress events
+* [visionmedia/batch](https://github.com/visionmedia/batch) — async task batching with progress events and concurrency control
 * [component/file](https://github.com/component/file) — file component wrapping the native File and FileReader objects with a higher level API
 * [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
