@@ -237,6 +237,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/escape-html](https://github.com/component/escape-html) — escape HTML entities in a string
 * [component/classes](https://github.com/component/classes) — cross-browser element class manipulation (add, remove, toggle, etc)
 * [component/zest](https://github.com/component/zest) — a fast, lightweight, and extensible CSS selector engine
+* [component/query](https://github.com/component/query) — unified dom query interface with fallback support
+* [component/query-zest](https://github.com/component/query-zest) — zest support for `query`
 * [component/jquery](https://github.com/component/jquery) — the jQuery you already know
 * [component/zepto](https://github.com/component/zepto) — the smaller webkit-only jQuery
 * [component/removed](https://github.com/component/removed) — invoke a callback when the element is removed from the dom
