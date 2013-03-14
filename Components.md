@@ -635,6 +635,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Video](#video)
 
 * [discore/fit-video-frame](https://github.com/discore/fit-video-frame) — Fit a video within specified dimensions/container while maintaining 16x9 aspect ratio
+* [xufeng123/jekyll-video](https://github.com/xufeng123/jekyll-video) - Video support for jekyll template based web page
 
 <a name="wiki-other"></a>
 ## [Other](#other)
