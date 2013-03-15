@@ -470,6 +470,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [hughsk/special-html](https://github.com/hughsk/special-html) — converts special UTF-8 characters in a string to their HTML escape code equivalents
 * [matthewmueller/increment](https://github.com/matthewmueller/increment) — increment strings. good for keeping slugs unique.
 * [brighthas/jade](https://github.com/brighthas/jade) — visionmedia's jade , for browser .
+* [monstercat/jade-runtime](https://github.com/monstercat/jade-runtime) — jade runtime for compiled jade templates
 * [anthonyshort/event-splitter](https://github.com/anthonyshort/event-splitter) - Split events strings like Backbone does, eg. 'click .foo > ul'
 * [marcelklehr/diff_match_patch](https://github.com/marcelklehr/diff_match_patch) - The famous [Diff, Match and Patch library](https://code.google.com/p/google-diff-match-patch/) for Plain Text by Neil Fraser, even supports fuzzy patch!
 * [KenanY/levenshtein](https://github.com/KenanY/levenshtein) — Levenshtein string difference.
