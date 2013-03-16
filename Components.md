@@ -213,6 +213,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/autocomplete](https://github.com/stagas/autocomplete) — Dropdown autocomplete for input elements
 * [stagas/remote-pager](https://github.com/stagas/remote-pager) — Remote resource pager (or generic async pagination)
 * [jofan/draggy](https://github.com/jofan/Draggy) — Make elements draggable using CSS3 for moving them, great for creating sliders
+* [HubSpot/messenger](https://github.com/HubSpot/messenger) - Show messages in your app
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
