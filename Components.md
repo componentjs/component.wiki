@@ -785,7 +785,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [rowanmanning/upcast](https://github.com/rowanmanning/upcast) - a low-level JavaScript type checking and casting library
 * [segmentio/is-meta](https://github.com/segmentio/is-meta) - check whether a DOM click event would open a link in a new tab.
 * [charlottegore/tick](https://github.com/CharlotteGore/tick) - a centralised, single animationFrame handler  with normalised outputs that can be paused and resumed
-
+* [enricomarino/is](https://github.com/enricomarino/is) - The definitive type testing library
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
