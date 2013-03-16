@@ -428,6 +428,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [aheckmann/sliced](https://github.com/aheckmann/sliced) — A faster alternative to `[].slice.call(arguments)`
 * [jkroso/winner](https://github.com/jkroso/winner) — Describe judging criteria and get back a winner
 * [hkjels/object-to-array](https://github.com/hkjels/object-to-array) - Return an array from an array-like object
+* [charlottegore/binary-search](https://github.com/CharlotteGore/binary-search) - Searches large sorted for values or insertion points.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
