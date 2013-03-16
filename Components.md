@@ -783,6 +783,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/load-date](https://github.com/segmentio/load-date) - returns the Date the page started loading, with a "good enough" version for browsers without performance.timing.
 * [rowanmanning/upcast](https://github.com/rowanmanning/upcast) - a low-level JavaScript type checking and casting library
 * [segmentio/is-meta](https://github.com/segmentio/is-meta) - check whether a DOM click event would open a link in a new tab.
+* [charlottegore/tick](https://github.com/CharlotteGore/tick) - a centralised, single animationFrame handler  with normalised outputs that can be paused and resumed
 
 
 <a name="wiki-crypto"></a>
