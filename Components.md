@@ -74,6 +74,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mrmarbles/stringrouter](https://github.com/mrmarbles/stringrouter) — Lightweight string router ideal for restful web service URL and variable binding
 * [anthonyshort/static-router](https://github.com/anthonyshort/static-router) — Router for simple sites that want Sinatra-style routes but don't need pushState.
 * [kaerus-component/hash](https://github.com/kaerus-component/hash) — Window location hash navigation
+* [component/route](https://github.com/component/route) — `Route` implementation for client-side routers
+* [component/router](https://github.com/component/router) — simple client-side router
 
 <a name="cqrs"></a>
 ## [CQRS DDD Domain](#cqrs)
