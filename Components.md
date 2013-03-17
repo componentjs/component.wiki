@@ -77,6 +77,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/hash](https://github.com/kaerus-component/hash) — Window location hash navigation
 * [component/route](https://github.com/component/route) — `Route` implementation for client-side routers
 * [component/router](https://github.com/component/router) — simple client-side router
+* [pazguille/route66](https://github.com/pazguille/route66) — Simple and tiny hash router library for web browsers.
 
 <a name="cqrs"></a>
 ## [CQRS DDD Domain](#cqrs)
