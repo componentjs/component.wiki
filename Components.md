@@ -222,6 +222,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
+* [component/el](https://github.com/markgandolfo/el.js) - Create dom elements, quickly and easily.
 * [component/sort](https://github.com/component/sort) — sort dom elements
 * [component/css](https://github.com/component/css) — element css manipulation helper
 * [component/filter](https://github.com/component/filter) — dynamic dom filtering via callback (inline search, etc)
