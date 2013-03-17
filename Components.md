@@ -32,6 +32,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [MVC](#mvc)
 * [Backbone](#backbone)
 * [Ember](#ember)
+* [Foundation](#foundation)
 * [Gaming](#gaming)
 * [Themes](#themes)
 
@@ -841,6 +842,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kelonye/ember-rating](https://github.com/kelonye/ember-rating) — Rating widget
 * [kelonye/ember-overlay](https://github.com/kelonye/ember-overlay) — Overlay component
 * [kelonye/ember-ckedit](https://github.com/kelonye/ember-ckedit) — Ckeditor component
+
+<a name="wiki-foundation"></a>
+## [Foundation](#foundation)
+
+* [jofan/foundation-global](https://github.com/jofan/foundation-global) — Global CSS component of Foundation framework 4
 
 <a name="wiki-gaming"></a>
 ## [Gaming](#gaming)
