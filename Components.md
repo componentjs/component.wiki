@@ -851,6 +851,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jofan/foundation-global](https://github.com/jofan/foundation-global) — Global CSS component
 * [jofan/foundation-grid](https://github.com/jofan/foundation-grid) — Grid CSS component
 * [jofan/foundation-block-grid](https://github.com/jofan/foundation-block-grid) — Block grid CSS component
+* [jofan/foundation-visibility](https://github.com/jofan/foundation-visibility) — Visibility CSS component
 
 <a name="wiki-gaming"></a>
 ## [Gaming](#gaming)
