@@ -728,6 +728,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [CamShaft/bootstrap-buttons](https://github.com/CamShaft/bootstrap-buttons) — Bootstrap Buttons Component
 * [component/d3](https://github.com/component/d3) — A JavaScript visualization library for HTML and SVG
 * [richthegeek/raphael](https://github.com/richthegeek/raphael) - Raphaël: Cross-browser vector graphics the easy way.
+* [cristiandouce/rickshaw](https://github.com/cristiandouce/rickshaw) - JavaScript toolkit for creating interactive time series graphs.
 * [timoxley/is-collection](https://github.com/timoxley/is-collection) — test whether an object is array-like, e.g arguments or NodeList
 * [timoxley/scroll-position](https://github.com/timoxley/scroll-position) — trigger events when scrolling over specific dom elements
 * [redventures/pixel](https://github.com/redventures/pixel) — Send "pixel" requests over scripts, images and iframes
