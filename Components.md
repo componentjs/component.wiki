@@ -219,6 +219,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/remote-pager](https://github.com/stagas/remote-pager) — Remote resource pager (or generic async pagination)
 * [jofan/draggy](https://github.com/jofan/Draggy) — Make elements draggable using CSS3 for moving them, great for creating sliders
 * [HubSpot/messenger](https://github.com/HubSpot/messenger) - Show messages in your app
+* [bmcmahen/cast](https://github.com/bmcmahen/cast) - Create animated, grid-based layouts. 
+* [bmcmahen/dropdown](https://github.com/bmcmahen/dropdown) - Bootstrap-inspired, vanilla javascript dropdown.
+* [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) - UI-kit inspired confirmation dialog, in pure javascript.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
