@@ -541,6 +541,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
+* [component/chart](https://github.com/component/chart) — charting library
 * [component/has-canvas-jpeg](https://github.com/component/has-canvas-jpeg) — check if toDataURL() supports jpegs
 * [component/rounded-rect](https://github.com/component/rounded-rect) — rounded rectangles
 * [component/sparkline](https://github.com/component/sparkline) — tiny spark line graphs
