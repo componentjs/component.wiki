@@ -112,7 +112,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Dependency Injection](#dependency-injection)
 
 * [eldargab/easy-app](https://github.com/eldargab/easy-app) — simple and powerful container for applications
-* [kaerus-component/script](https://github.com/kaerus-component/script) — Script injection
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
@@ -316,6 +315,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/dom-lite](https://github.com/stagas/dom-lite) — Not fancy dom helper utils
 * [stagas/binder](https://github.com/stagas/binder) — High level common api for event/delegate.
 * [segmentio/on-body](https://github.com/segmentio/on-body) - calls back after document.body exists.
+* [kaerus-component/script](https://github.com/kaerus-component/script) — Script injection
+* [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
+* [eldargab/load-script](https://github.com/eldargab/load-script) — cross browser load script function
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -746,8 +748,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enyo/md5](https://github.com/enyo/md5) — MD5 algorithm written by Paul Johnston. (Also supports HMAC)
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) — Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) — Animated typing
-* [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
-* [eldargab/load-script](https://github.com/eldargab/load-script) — cross browser load script function  
 * [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
 * [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
 * [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
