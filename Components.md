@@ -42,6 +42,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [learnboost/jsonp](https://github.com/learnboost/jsonp) — super simple JSONP client
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies
 * [visionmedia/superagent](https://github.com/visionmedia/superagent) — simple fluent HTTP client
+* [Swatinem/superagent-queue](https://github.com/Swatinem/superagent-queue) — Multiple concurrent queues for superagent
 * [ForbesLindesay/submit](https://github.com/ForbesLindesay/submit) — submit a multi-part form and get progress events
 * [component/s3](https://github.com/component/s3) — upload files to s3 from the client
 * [component/upload](https://github.com/component/upload) — upload file as multi-part form
@@ -558,6 +559,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danzajdband/zelig](https://github.com/danzajdband/zelig) — classic convolution filters on top of component/convolve
 * [component/focus](https://github.com/component/focus) — image focal point detection
 * [component/style](https://github.com/component/style) — style canvas renders using CSS
+* [Swatinem/style-canvas](https://github.com/Swatinem/style-canvas) — style canvas renders using CSS with common SVG properties
 * [microjs/simplify](https://github.com/microjs/simplify) — polyline simplification utility
 * [microjs/simplify-2D](https://github.com/microjs/simplify-2D) — 2D polyline simplification utility
 * [microjs/simplify-3D](https://github.com/microjs/simplify-3D) — 3D polyline simplification utility
