@@ -223,6 +223,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/cast](https://github.com/bmcmahen/cast) - Create animated, grid-based layouts. 
 * [bmcmahen/dropdown](https://github.com/bmcmahen/dropdown) - Bootstrap-inspired, vanilla javascript dropdown.
 * [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) - UI-kit inspired confirmation dialog, in pure javascript.
+* [kaerus-component/menu](https://github.com/kaerus-component/menu) — Nested menu
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
