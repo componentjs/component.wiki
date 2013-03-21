@@ -144,7 +144,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/dropdown](https://github.com/component/dropdown) — drop-down menu component with structural styling
 * [component/histogram](https://github.com/component/histogram) — generate image histograms with canvas
 * [component/menu](https://github.com/component/menu) — generic menu component (context menu, autocomplete, etc)
-* [brighthas/menu](https://github.com/brighthas/menu) — html5 menu component.
+* [brighthas/menu](https://github.com/brighthas/menu) — html5 menu component
 * [colinf/listbox-menu](https://github.com/colinf/listbox-menu) — a listbox menu component built on top of component/menu
 * [colinf/datepicker](https://github.com/colinf/datepicker) — a date picker component built on top of component/calendar and popover
 * [component/counter](https://github.com/component/counter) — a counter, great for displaying number of downloads etc
@@ -191,7 +191,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [vastandendless/gplus-widget](https://github.com/vastandendless/gplus-widget) — google+ widget similar to Twitter's
 * [discore/fluid-modal](https://github.com/discore/fluid-modal) — Facebook inspired fluid-modal that is both vertically and horizontally centered
 * [stagas/infinite-carousel](https://github.com/stagas/infinite-carousel) — Infinite carousel / slider
-* [anthonyshort/calendar](https://github.com/anthonyshort/calendar) — Calendar with no template. Bring your own and just add some class hooks.
+* [anthonyshort/calendar](https://github.com/anthonyshort/calendar) — Calendar with no template. Bring your own and just add some class hooks
 * [jkroso/satellite](https://github.com/jkroso/satellite) — Position one thing around another
 * [jkroso/contextmenu](https://github.com/jkroso/contextmenu) — An OTT contextmenu
 * [jsantell/dial](https://github.com/jsantell/dial) — A UI dial/knob
@@ -201,18 +201,18 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [educabilia/gmap](https://github.com/educabilia/gmap) — Friendlier Google Maps
 * [eldargab/google-maps](https://github.com/eldargab/google-maps) — Load google maps from JavaScript
 * [juliangruber/supersize](https://github.com/juliangruber/supersize) — make text as big as possible in its parent element
-* [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) — html textarea tag auto indentation.
-* [stagas/schedule](https://github.com/stagas/schedule) — A multi-layered weekly-view type schedule calendar.
+* [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) — html textarea tag auto indentation
+* [stagas/schedule](https://github.com/stagas/schedule) — A multi-layered weekly-view type schedule calendar
 * [ui-component/resizable](https://github.com/ui-component/resizable) - make any dom element resizable.
 * [ui-component/draggable](https://github.com/ui-component/draggable) - make any dom element draggable.
 * [yields/crop](https://github.com/yields/crop) - Image cropper.
 * [nickjackson/forms](https://github.com/nickjackson/forms) - create forms dynamically by providing a JSON schema
-* [component-formjs/formjs](https://github.com/component-formjs/formjs) - create forms by providing a JSON specification, similar to the Drupal form API.
+* [component-formjs/formjs](https://github.com/component-formjs/formjs) - create forms by providing a JSON specification, similar to the Drupal form API
 * [code42day/clock](https://github.com/code42day/clock) - simple hh:mm panel to be used as timepicker
 * [code42day/timepicker](https://github.com/code42day/timepicker) - hh:mm timepicker in a popover
-* [stagas/lorem](https://github.com/stagas/lorem) — Lorem ipsum text and image placeholders.
+* [stagas/lorem](https://github.com/stagas/lorem) — Lorem ipsum text and image placeholders
 * [stagas/gallery](https://github.com/stagas/gallery) — The UI piece for a potential gallery image selector/uploader
-* [charlottegore/easing](https://github.com/charlottegore/easing) — Cubic Bezier based easing module, compatible with CSS3 cubic-bezier curves.
+* [charlottegore/easing](https://github.com/charlottegore/easing) — Cubic Bezier based easing module, compatible with CSS3 cubic-bezier curves
 * [stagas/menu](https://github.com/stagas/menu) — Fork of component/menu with added features
 * [stagas/dropdown](https://github.com/stagas/dropdown) — A minimal dropdown with UX details
 * [nrako/toc](https://github.com/nrako/toc) — Table of content UI component
@@ -222,13 +222,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [HubSpot/messenger](https://github.com/HubSpot/messenger) - Show messages in your app
 * [bmcmahen/cast](https://github.com/bmcmahen/cast) - Create animated, grid-based layouts. 
 * [bmcmahen/dropdown](https://github.com/bmcmahen/dropdown) - Bootstrap-inspired, vanilla javascript dropdown.
-* [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) - UI-kit inspired confirmation dialog, in pure javascript.
+* [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) - UI-kit inspired confirmation dialog, in pure javascript
 * [kaerus-component/menu](https://github.com/kaerus-component/menu) — Nested menu
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
-* [component/el](https://github.com/markgandolfo/el.js) - Create dom elements, quickly and easily.
+* [component/el](https://github.com/markgandolfo/el.js) - Create dom elements, quickly and easily
 * [component/sort](https://github.com/component/sort) — sort dom elements
 * [component/css](https://github.com/component/css) — element css manipulation helper
 * [component/filter](https://github.com/component/filter) — dynamic dom filtering via callback (inline search, etc)
@@ -257,7 +257,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/removed](https://github.com/component/removed) — invoke a callback when the element is removed from the dom
 * [component/inserted](https://github.com/component/inserted) — invoke a callback when the element is inserted into the dom
 * [component/within-document](https://github.com/component/within-document) — check if an element is within the document
-* [discore/closest](https://github.com/discore/closest) - given an element, finds the nearest ancestor that matches a given selector. Synonymous to jQuery's `$.fn.closest` and `$.fn.parents` methods.
+* [discore/closest](https://github.com/discore/closest) - given an element, finds the nearest ancestor that matches a given selector. Synonymous to jQuery's `$.fn.closest` and `$.fn.parents` methods
 * [discore/children](https://github.com/discore/children) - get the children of an element with an optional selector filter
 * [discore/siblings](https://github.com/discore/siblings) - get the siblings of an element with an optional selector, direction (next, prev), and limit
 * [discore/remove](https://github.com/discore/remove) - remove elements from the document
@@ -299,7 +299,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/dom-event](https://github.com/jkroso/dom-event) — helper for creating dom event objects
 * [jsantell/rotate](https://github.com/jsantell/rotate) — helper for CSS3 rotations
 * [ecarter/css-emitter](https://github.com/ecarter/css-emitter) — Lets you know when css `transition` & `animation` events end
-* [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) — CSS animation event types detection (`start`, `iteration`, `end`).
+* [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) — CSS animation event types detection (`start`, `iteration`, `end`)
 * [kelonye/jquery-ui](https://github.com/kelonye/jquery-ui) — jQuery-ui component
 * [fat/bean](https://github.com/fat/bean) — An events API for JavaScript
 * [yields/wrap](https://github.com/yields/wrap) - wrap an element.
