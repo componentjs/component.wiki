@@ -367,6 +367,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [marcelklehr/intervarl](https://github.com/marcelklehr/intervarl) - Variable intervals. (dynamically change the interval period)
 * [kaerus-component/emitter](https://github.com/kaerus-component/emitter) — Event emitter
 * [kaerus-component/promise](https://github.com/kaerus-component/promise) — Supercharged A+/Promises
+* [pazguille/mediumjs](https://github.com/pazguille/mediumjs) — A small library that implements the Mediator Pattern.
 
 
 <a name="wiki-function-utilities"></a>
