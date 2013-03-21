@@ -396,6 +396,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/interval](https://github.com/stagas/interval) — Function interval decorator
 * [raganwald/YouAreDaChef](https://github.com/raganwald/YouAreDaChef) — powerful method combinations
 * [segmentio/after](https://github.com/segmentio/after) - call a function after n times, just like in underscore.
+* [code42day/limiter](https://github.com/code42day/limiter) - limit the rate of function calls to one per period
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
@@ -806,6 +807,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/is-meta](https://github.com/segmentio/is-meta) - check whether a DOM click event would open a link in a new tab.
 * [charlottegore/tick](https://github.com/CharlotteGore/tick) - a centralised, single animationFrame handler  with normalised outputs that can be paused and resumed
 * [enricomarino/is](https://github.com/enricomarino/is) - The definitive type testing library
+* [code42day/bounds](https://github.com/code42day/bounds) — mixin for checking if value is inside or outside of bounds
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
