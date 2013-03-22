@@ -676,6 +676,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [discore/fit-video-frame](https://github.com/discore/fit-video-frame) — Fit a video within specified dimensions/container while maintaining 16x9 aspect ratio
 * [xufeng123/jekyll-video](https://github.com/xufeng123/jekyll-video) - Video support for jekyll template based web page
+* [Contra/whammy](https://github.com/Contra/whammy) — Turn an array of data uris into a WebM video blob
+* [wearefractal/recorder](https://github.com/wearefractal/recorder) — Record video tags and media streams 
 
 <a name="wiki-other"></a>
 ## [Other](#other)
