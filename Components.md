@@ -377,7 +377,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/emitter](https://github.com/kaerus-component/emitter) — Event emitter
 * [kaerus-component/promise](https://github.com/kaerus-component/promise) — Supercharged A+/Promises
 * [pazguille/mediumjs](https://github.com/pazguille/mediumjs) — A small library that implements the Mediator Pattern.
-
+* [juliangruber/periodic](https://github.com/juliangruber/periodic) — Reliable periodic events.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
