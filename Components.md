@@ -327,6 +327,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/script](https://github.com/kaerus-component/script) — Script injection
 * [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
 * [eldargab/load-script](https://github.com/eldargab/load-script) — cross browser load script function
+* [matthewmueller/remember](https://github.com/matthewmueller/remember) - Use localstorage to remember input values. Supports textareas and inputs including radio buttons and checkboxes.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -339,7 +340,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/ts](https://github.com/juliangruber/ts) — `ts(1352700000) => 'Mon Nov 12 2012 07:00:00 GMT+0100 (CET) (6h 45m 24s ago)'`
 * [mattcg/har-to-curl](https://github.com/mattcg/har-to-curl) — convert a HAR (HTTP Archive) object to a cURL command
 * [philbooth/css-time.js](https://github.com/philbooth/css-time.js) — converts milliseconds to and from CSS time
-* [matthewmueller/remember](https://github.com/matthewmueller/remember) - Use localstorage to remember input values. Supports textareas and inputs including radio buttons and checkboxes.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
