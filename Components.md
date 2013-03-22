@@ -557,6 +557,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Database Utilities](#database-utilities)
 
 * [kaerus-component/arango](https://github.com/kaerus-component/arango) — ArangoDB ODM client
+* [manuelstofer/qry](https://github.com/manuelstofer/qry) — Creates match functions from MongoDB query objects.
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
