@@ -8,6 +8,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [CQRS](#cqrs)
 * [Data Modelling](#data-modelling)
 * [Data Structures](#data-structures)
+* [DOM Storage](#dom-storage)
 * [Dependency Injection](#dependency-injection)
 * [UI Elements](#ui)
 * [DOM Interaction](#dom-interaction)
@@ -107,6 +108,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [janogonzalez/queuejs](https://github.com/janogonzalez/queuejs) - a simple queue data structure
 * [janogonzalez/priorityqueuejs](https://github.com/janogonzalez/priorityqueuejs) - a simple priority queue data structure
 * [janogonzalez/ringbufferjs](https://github.com/janogonzalez/ringbufferjs) - a simple ring buffer data structure
+
+<a name="dom-storage"></a>
+## [DOM Storage](#dom-storage)
+
+* [marcuswestin/store.js](https://github.com/marcuswestin/store.js) - localStorage wrapper for all browsers without using cookies or flash
+* [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
 
 <a name="dependency-injection"></a>
 ## [Dependency Injection](#dependency-injection)
@@ -769,7 +776,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) — Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API
 * [matthewp/fs](https://github.com/matthewp/fs) — File system abstraction for the browser in the spirit of Node's [fs module](http://nodejs.org/api/fs.html).
 * [code42day/ga](https://github.com/code42day/ga) — Google Analytics tracking snippet
-* [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
 * [stagas/hover](https://github.com/stagas/hover) — Hover elements
 * [stagas/mouseenter](https://github.com/stagas/mouseenter) — Bind to mouseenter events cross-browser
 * [stagas/mouseleave](https://github.com/stagas/mouseleave) — Bind to mouseleave events cross-browser
