@@ -149,7 +149,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/notification](https://github.com/component/notification) — growl-style notifications
 * [component/pillbox](https://github.com/component/pillbox) — tokenized or "tag" input
 * [component/dropdown](https://github.com/component/dropdown) — drop-down menu component with structural styling
-* [component/histogram](https://github.com/component/histogram) — generate image histograms with canvas
 * [component/menu](https://github.com/component/menu) — generic menu component (context menu, autocomplete, etc)
 * [brighthas/menu](https://github.com/brighthas/menu) — html5 menu component
 * [colinf/listbox-menu](https://github.com/colinf/listbox-menu) — a listbox menu component built on top of component/menu
@@ -563,6 +562,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
+* [visionmedia/histogram](https://github.com/visionmedia/histogram) — generate histograms from arbitrary data
+* [component/histogram](https://github.com/component/histogram) — generate photo histograms with canvas
 * [component/chart](https://github.com/component/chart) — charting library
 * [component/has-canvas-jpeg](https://github.com/component/has-canvas-jpeg) — check if toDataURL() supports jpegs
 * [component/rounded-rect](https://github.com/component/rounded-rect) — rounded rectangles
