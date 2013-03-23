@@ -457,6 +457,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [hkjels/object-to-array](https://github.com/hkjels/object-to-array) - Return an array from an array-like object
 * [charlottegore/binary-search](https://github.com/CharlotteGore/binary-search) - Searches large sorted for values or insertion points.
 * [reinpk/zeroes](https://github.com/reinpk/zeroes) - Creates arrays full of zeroes with arbitrary dimensions.
+* [kewah/for-each](https://github.com/kewah/for-each) - Iterates an array.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
@@ -541,6 +542,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/extend](https://github.com/segmentio/extend) - extend, just like in [underscore](http://underscorejs.org/).
 * [segmentio/alias](https://github.com/segmentio/alias) - change an objects keys to new keys.
 * [wilmoore/selectn](https://github.com/wilmoore/selectn) - Select n-levels deep into an object by providing a dot/bracket-notation query string.
+* [kewah/for-in](https://github.com/kewah/for-in) - Iterates an object.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
