@@ -315,6 +315,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/animate](https://github.com/ianstormtaylor/animate) - easily apply animate.css animations to elements via Javascript.
 * [pazguille/horwheel](https://github.com/pazguille/horwheel) - Scroll horizontally with mouse wheel.
 * [adamsanderson/wysiwyg](https://github.com/adamsanderson/wysiwyg) – Want to roll your own WYSIWYG editor? This will help you get started.
+* [adamsanderson/caret](https://github.com/adamsanderson/caret) – Observe and manipulate the text caret, useful when working with `contenteditable` elements.
 * [jkroso/dom-emitter](https://github.com/jkroso/dom-emitter) - manage the events of a DOM element
 * [kaerus-component/event](https://github.com/kaerus-component/event) — Dom events
 * [jkroso/computed-style](https://github.com/jkroso/computed-style) - cross browser getComputedStyle
