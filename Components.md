@@ -933,7 +933,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="css-animations"></a>
 ## [CSS Animations](#css-animations)
 
-* [esundahl/attentions-seekers](https://github.com/esundahl/attention-seekers) - Attention seeking animations
+* [esundahl/attention-seekers](https://github.com/esundahl/attention-seekers) - Attention seeking animations
 * [esundahl/bouncing-entrances](https://github.com/esundahl/bouncing-entrances) - Bouncing entrance animations
 * [esundahl/bouncing-exits](https://github.com/esundahl/bouncing-exits) - Bouncing exit animations
 * [esundahl/fading-entrances](https://github.com/esundahl/fading-entrances) - Fading entrance animations
