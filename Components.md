@@ -595,6 +595,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [hughsk/opaque](https://github.com/hughsk/opaque) - detect if an image/canvas element contains any transparent pixels
 * [charlottegore/bezier](https://github.com/charlottegore/bezier) - Bezier Curve generator, including renderToCanvas()
 * [scottcorbett/histogram](https://github.com/scottcorbett/histogram) - Create image histograms from DOM imgs or canvas objects
+* [scottcorbett/photopop](https://github.com/scottcorbett/photopop) - Extensible image editing component.
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
