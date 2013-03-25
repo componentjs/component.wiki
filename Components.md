@@ -933,6 +933,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="css-animations"></a>
 ## [CSS Animations](#css-animations)
 
+* [esundahl/animations](https://github.com/esundahl/animations) - Collection of CSS3 animations
 * [esundahl/attention-seekers](https://github.com/esundahl/attention-seekers) - Attention seeking animations
 * [esundahl/bouncing-entrances](https://github.com/esundahl/bouncing-entrances) - Bouncing entrance animations
 * [esundahl/bouncing-exits](https://github.com/esundahl/bouncing-exits) - Bouncing exit animations
@@ -999,7 +1000,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
