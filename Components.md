@@ -807,7 +807,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [marcelklehr/changesets](https://github.com/marcelklehr/changesets) - The all-in-one changeset library for node.js including operational transformation!
 * [yields/prevent](https://github.com/yields/prevent) - Cross-browser `.preventDefault()`.
 * [yields/stop](https://github.com/yields/stop) - Cross-browser `.stopPropagation()`.
-* [yields/is-touch](https://github/yields/is-touch) - Check if touch is supported.
+* [yields/is-touch](https://github.com/yields/is-touch) - Check if touch is supported.
 * [benatkin/codemirror](https://github.com/benatkin/codemirror) — a syntax highlighting editor for browsers
 * [benatkin/codemirror-mode-javascript](https://github.com/benatkin/codemirror-mode-javascript) — a javascript mode for CodeMirror
 * [benatkin/codemirror-mode-css](https://github.com/benatkin/codemirror-mode-css) — a CSS mode for CodeMirror
