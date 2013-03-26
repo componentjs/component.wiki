@@ -865,7 +865,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Ember](#ember)
 
 * [kelonye/ember](https://github.com/kelonye/ember) — Ember.js component
-* [kelonye/handlebars](https://github.com/kelonye/handlebars) — Handlebars.js component
 * [kelonye/ember-data](https://github.com/kelonye/ember-data) — Ember-data component
 * [kelonye/ember-gae](https://github.com/kelonye/ember-gae) — Ember data adapter for Google App Engine
 * [kelonye/ember-tastypie](https://github.com/kelonye/ember-tastypie) — Ember data adapter for Django Tastypie
@@ -1003,7 +1002,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
