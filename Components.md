@@ -546,6 +546,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/alias](https://github.com/segmentio/alias) - change an objects keys to new keys.
 * [wilmoore/selectn](https://github.com/wilmoore/selectn) - Select n-levels deep into an object by providing a dot/bracket-notation query string.
 * [kewah/for-in](https://github.com/kewah/for-in) - Iterates an object.
+* [nathan7/camelize](https://github.com/nathan7/camelize) - Convert object keys to camel-case.
+* [nathan7/snakeize](https://github.com/nathan7/camelize) - Convert object keys from camel-case to underscore-style (snake case).
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
@@ -1002,7 +1004,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
