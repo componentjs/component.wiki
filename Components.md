@@ -349,6 +349,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Control Flow](#control-flow)
 
 * [component/emitter](https://github.com/component/emitter) — an event emitter, similar to the one built into node
+* [eldargab/hooks-emitter](https://github.com/eldargab/hooks-emitter) - an event emitter, but for hooks.
 * [js-coder/observable](https://github.com/js-coder/observable) — an event system for JavaScript libraries
 * [matthewmueller/æmitter](https://github.com/MatthewMueller/aemitter) - asynchronous event emitter.
 * [component/bus](https://github.com/component/bus) — application-wide event bus component (a singleton `Emitter`)
@@ -1010,7 +1011,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
