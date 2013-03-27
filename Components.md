@@ -330,6 +330,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [eldargab/load-script](https://github.com/eldargab/load-script) — cross browser load script function
 * [matthewmueller/remember](https://github.com/matthewmueller/remember) - Use localstorage to remember input values. Supports textareas and inputs including radio buttons and checkboxes.
 * [puckey/is-dev](https://github.com/puckey/is-dev) - Checks whether the document is being served from a .dev domain.
+* [puckey/toggle](https://github.com/puckey/toggle) - Display or hide an element.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -1007,7 +1008,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
