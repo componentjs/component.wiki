@@ -4,7 +4,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [AJAX](#ajax)
 * [WebSocket](#websocket)
-* [Transpiling](#transpiling)
 * [Routing](#routing)
 * [CQRS](#cqrs)
 * [Data Modelling](#data-modelling)
@@ -67,11 +66,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [wearefractal/holla](https://github.com/wearefractal/holla) — WebRTC master library
 * [wearefractal/vein](https://github.com/wearefractal/vein) — RPC over WebSockets
 * [wearefractal/pulsar](https://github.com/wearefractal/pulsar) — PubSub over WebSockets
-
-<a name="wiki-transpiling"></a>
-## [Transpiling](#transpiling)
-* [rschmukler/component-stylus-plugin](https://github.com/rschmukler/component-stylus-plugin) — Highly configurable stylus transpiler
-* [segmentio/component-jade](https://github.com/segmentio/component-jade) — Jade transpiler for component
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
@@ -1018,6 +1012,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
+
 
 
 
