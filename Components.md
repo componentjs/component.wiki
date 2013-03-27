@@ -523,6 +523,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) — descriptive statistics for the browser
 * [KenanY/prime](https://github.com/KenanY/prime) — Primality test
 * [adamwdraper/Numeral-js](https://github.com/adamwdraper/Numeral-js) - Library for formatting and manipulating numbers
+* [puckey/pad-number](https://github.com/puckey/pad-number) — convert a number to a string with n leading zeroes.
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
@@ -1005,7 +1006,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
