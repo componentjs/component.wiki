@@ -119,7 +119,7 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 }
 ```
 
-  The remote "https://raw.github.com" is implied by default and automatically added to the _end_ of the `remotes` array. To increase performance if most of your components originate from GitHub it is recommended to add it as the _first_ remote so that it is hit before the others:
+  The remote "https://raw.github.com" is implied and automatically added to the _end_ of the `remotes` array at all times. To increase performance if most of your components originate from GitHub it is recommended to add it as the _first_ remote so that it is hit before the others:
 
 ```json
 {
