@@ -696,6 +696,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [marcelklehr/prism.io](https://github.com/marcelklehr/prism.io) - Share and edit documents in real-time. Lightweight and modular alternative to shareJS.
 * [component/data-uri-to-blob](https://github.com/component/data-uri-to-blob) - get a `Blob` from a data uri
 * [component/fullscreen](https://github.com/component/fullscreen) - display document or element fullscreen
 * [mafintosh/json-markup](https://github.com/mafintosh/json-markup) - Prettyprint JSON to HTML
