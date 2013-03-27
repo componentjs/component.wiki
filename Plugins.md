@@ -1,0 +1,2 @@
+- [rschmukler/component-stylus-plugin](https://github.com/rschmukler/component-stylus-plugin) — Highly configurable stylus transpiler
+- [segmentio/component-jade](https://github.com/segmentio/component-jade) — Jade transpiler for component
