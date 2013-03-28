@@ -235,6 +235,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
+* [component/onload](https://github.com/component/onload) - DOM element onload transitions (fade in images etc)
 * [markgandolfo/el.js](https://github.com/markgandolfo/el.js) - Create dom elements, quickly and easily
 * [component/sort](https://github.com/component/sort) — sort dom elements
 * [component/css](https://github.com/component/css) — element css manipulation helper
@@ -1012,7 +1013,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
