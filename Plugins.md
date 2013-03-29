@@ -1,2 +1,3 @@
 - [rschmukler/component-stylus-plugin](https://github.com/rschmukler/component-stylus-plugin) — Highly configurable stylus transpiler
 - [segmentio/component-jade](https://github.com/segmentio/component-jade) — Jade transpiler for component
+- [anthonyshort/component-string](https://github.com/anthonyshort/component-string) - Require files as strings, eg. templates.
