@@ -843,6 +843,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [charlottegore/tick](https://github.com/CharlotteGore/tick) - a centralised, single animationFrame handler  with normalised outputs that can be paused and resumed
 * [enricomarino/is](https://github.com/enricomarino/is) - The definitive type testing library
 * [code42day/bounds](https://github.com/code42day/bounds) — mixin for checking if value is inside or outside of bounds
+* [pazguille/camera-action](https://github.com/pazguille/camera-action) — Camera-action is a component to ease camera (getusermedia) management.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
@@ -1019,7 +1020,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
