@@ -578,7 +578,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Debugging Utilities](#debugging-utilities)
 
 * [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
-* [component/inspect](https://github.com/component/inspect) — associate objects to DOM elements for web inspector inspection
+* [component/dev](https://github.com/component/dev) — associate objects to DOM elements in development for web inspector inspection
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
