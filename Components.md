@@ -22,6 +22,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Math Utilities](#math-utilities)
 * [Object Utilities](#object-utilities)
 * [Database Utilities](#database-utilities)
+* [Debugging Utilities](#debugging-utilities)
 * [Canvas](#canvas)
 * [Shims](#shims)
 * [Testing](#testing)
@@ -573,6 +574,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/arango](https://github.com/kaerus-component/arango) — ArangoDB ODM client
 * [manuelstofer/qry](https://github.com/manuelstofer/qry) — Creates match functions from MongoDB query objects.
 
+<a name="debugging-utilities"></a>
+## [Debugging Utilities](#debugging-utilities)
+
+* [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
+* [component/inspect](https://github.com/component/inspect) — associate objects to DOM elements for web inspector inspection
+
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
@@ -736,7 +743,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
 * [solutionio/async](https://github.com/solutionio/async) — higher-order functions and common patterns for asynchronous code
 * [solutionio/countdown](https://github.com/solutionio/countdown) — evented countdown timer
-* [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
 * [component/t](https://github.com/component/t) — translation of UI strings
 * [component/json](https://github.com/component/json) — JSON parser / stringifier
 * [ForbesLindesay/jssn](https://github.com/ForbesLindesay/jssn) — JSON style parser/stringifier with support for advanced data structures and circular refrences
@@ -1013,7 +1019,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
