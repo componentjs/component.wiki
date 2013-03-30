@@ -232,6 +232,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/dropdown](https://github.com/bmcmahen/dropdown) - Bootstrap-inspired, vanilla javascript dropdown.
 * [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) - UI-kit inspired confirmation dialog, in pure javascript
 * [kaerus-component/menu](https://github.com/kaerus-component/menu) — Nested menu
+* [xufeng123/api-stability-indicator](https://github.com/xufeng123/api-stability-indicator) — API Stability Indicator
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -1020,7 +1021,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
