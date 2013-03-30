@@ -335,6 +335,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [puckey/dot-dev](https://github.com/puckey/dot-dev) - Tells you whether the document is being served from a .dev domain.
 * [puckey/is-retina](https://github.com/puckey/is-retina) - Detects whether the device has a retina display.
 * [puckey/toggle](https://github.com/puckey/toggle) - Display or hide an element.
+* [enricomarino/swipe](https://github.com/enricomarino/swipe) - Swipe component with touch support.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
