@@ -626,6 +626,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [paulmillr/console-polyfill](https://github.com/paulmillr/console-polyfill) — Shim for all browser console methods. Makes it safe to do `console.log()`s etc always
 * [danmilon/object.keys-shim](https://github.com/danmilon/object.keys-shim) - Object.keys shim
 * [enyo/functionbind](https://github.com/enyo/functionbind) — `myFunction.bind()` polyfill
+* [anthonyshort/symbol](https://github.com/anthonyshort/symbol) - ES6 Symbol polyfill by [Andrea Giammarchi](http://webreflection.blogspot.com.au/2013/03/simulating-es6-symbols-in-es5.html)
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
@@ -1023,7 +1024,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
