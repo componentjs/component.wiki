@@ -898,6 +898,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kelonye/ember-rating](https://github.com/kelonye/ember-rating) — Rating widget
 * [kelonye/ember-overlay](https://github.com/kelonye/ember-overlay) — Overlay component
 * [kelonye/ember-ckedit](https://github.com/kelonye/ember-ckedit) — Ckeditor component
+* [kelonye/ember-upload](https://github.com/kelonye/ember-upload) — Uploads component
 
 <a name="wiki-foundation"></a>
 ## [Foundation](#foundation)
@@ -1025,7 +1026,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
