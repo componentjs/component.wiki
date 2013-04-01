@@ -661,7 +661,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jasonkuhrt/pin](https://github.com/jasonkuhrt/pin) — Class-based absolute positioning
 * [jasonkuhrt/uncollapse](https://github.com/jasonkuhrt/uncollapse) — Class utility for undoing css margin collapsing
 * [wilsonpage/sass-import-once](https://github.com/wilsonpage/sass-import-once) — Stops modules being @imported more than once, so that each module can state dependencies
-* [kelonye/ui.css](https://github.com/kelonye/ui.css)  — Css mini-framework
 * [enricomarino/foundation](https://github.com/enricomarino/foundation) — Zurb Foundation CSS framework component
 * [enricomarino/css-reset](https://github.com/enricomarino/css-reset) — CSS reset component
 * [yuanchuan/style](https://github.com/yuanchuan/style) — Create stylesheets dynamically in javascript
