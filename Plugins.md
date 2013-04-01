@@ -2,3 +2,4 @@
 - [segmentio/component-jade](https://github.com/segmentio/component-jade) — Jade transpiler for component
 - [anthonyshort/component-string](https://github.com/anthonyshort/component-string) - Require files as strings, eg. templates.
 - [anthonyshort/component-coffee](https://github.com/anthonyshort/component-coffee) - Require CoffeeScript files as scripts
+- [anthonyshort/component-sass](https://github.com/anthonyshort/component-sass) - Compile Sass files using node-sass
