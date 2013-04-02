@@ -514,13 +514,14 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/remove](https://github.com/retrofox/remove) — remove items from array
 * [hughsk/special-html](https://github.com/hughsk/special-html) — converts special UTF-8 characters in a string to their HTML escape code equivalents
 * [matthewmueller/increment](https://github.com/matthewmueller/increment) — increment strings. good for keeping slugs unique.
-* [brighthas/jade](https://github.com/brighthas/jade) — visionmedia's jade , for browser .
+* [brighthas/jade](https://github.com/brighthas/jade) — visionmedia's jade, for browser.
 * [monstercat/jade-runtime](https://github.com/monstercat/jade-runtime) — jade runtime for compiled jade templates
 * [anthonyshort/event-splitter](https://github.com/anthonyshort/event-splitter) - Split events strings like Backbone does, eg. 'click .foo > ul'
 * [marcelklehr/diff_match_patch](https://github.com/marcelklehr/diff_match_patch) - The famous [Diff, Match and Patch library](https://code.google.com/p/google-diff-match-patch/) for Plain Text by Neil Fraser, even supports fuzzy patch!
 * [KenanY/levenshtein](https://github.com/KenanY/levenshtein) — Levenshtein string difference.
 * [kaerus-component/url](https://github.com/kaerus-component/url) — Url to object
 * [kaerus-component/base64](https://github.com/kaerus-component/base64) — Base64 encoder/decoder with URL support.
+* [Nami-Doc/to-camel-case](https://github.com/Nami-Doc/to-camel-case) - Convert string to camel case.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
@@ -1025,7 +1026,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
