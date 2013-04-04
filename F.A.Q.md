@@ -99,7 +99,7 @@ other communities could write similar tool-chains in their own native language. 
 
   In short web components themselves won't really affect how component(1) developers build components at all, you'll just have additional browser features available to you for creating custom tags and so on.
 
-## What are the benefits of creating well-defined components in my application?
+## What are the benefits of creating an application out of private components?
 
   Modern applications are often developed in a non-modular fashion, for example CSS often lives in a directory such as `./styles`, views in `./views`, models in `./models` and so on. While this is certainly not a poor way to develop an application, there are several benefits and gotchas when creating an application solely from well-defined modules.
 
