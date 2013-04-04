@@ -98,3 +98,11 @@ other communities could write similar tool-chains in their own native language. 
   We view the future of web components to be complimentary to our effort with component(1), our components serve as a solid abstraction that will work seamlessly with or without web components. For example web components require a single `.html` file for the browser to fetch, which we may easily compile with our existing system, without developer modifications, making component(1) a future-proof solution which remains working for legacy systems.
 
   In short web components themselves won't really affect how component(1) developers build components at all, you'll just have additional browser features available to you for creating custom tags and so on.
+
+## What are the benefits of creating well-defined components in my application?
+
+  Modern applications are often developed in a non-modular fashion, for example CSS often lives in a directory such as `./styles`, views in `./views`, models in `./models` and so on. While this is certainly not a poor way to develop an application, there are several benefits and gotchas when creating an application solely from well-defined modules.
+
+  If your application shares code between one or more other applications using modules makes it extremely easy to share between the two. If you suddenly decide another application could really use this private module you can simply copy/paste, link, or create a private repo out of what already exists in your codebase. Removing unused code is also another nice benefit since all dependencies, styles, scripts, etc are self-contained within the module you can simply delete the directory. Normally this can be a painstaking process as it's unclear what utilities, styles, images and scripts relate to the module.
+
+  One obvious downside of this technique is the bookkeeping overhead of maintaing dependencies within each module instead of at the application-level.
