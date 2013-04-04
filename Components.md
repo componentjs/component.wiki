@@ -110,6 +110,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [janogonzalez/queuejs](https://github.com/janogonzalez/queuejs) - a simple queue data structure
 * [janogonzalez/priorityqueuejs](https://github.com/janogonzalez/priorityqueuejs) - a simple priority queue data structure
 * [janogonzalez/ringbufferjs](https://github.com/janogonzalez/ringbufferjs) - a simple ring buffer data structure
+* [pluma/obs.js](https://github.com/pluma/obs.js) - observables and computed observables
 
 <a name="dom-storage"></a>
 ## [DOM Storage](#dom-storage)
