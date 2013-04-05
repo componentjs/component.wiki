@@ -487,6 +487,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [retrofox/deromanize](https://github.com/retrofox/deromanize) — convert a roman number string to a number
 * [component/trim](https://github.com/component/trim) — string trimming utilities
 * [jprichardson/string.js](https://github.com/jprichardson/string.js) — string library to strip tags, escape HTML, and decode HTML entities
+* [cristiandouce/tags-free](https://github.com/cristiandouce/tags-free) — Strips tags from raw html strings.
 * [component/truncate](https://github.com/component/truncate) — string truncation utility
 * [timoxley/diff](https://github.com/timoxley/diff) — string diff + patch/apply
 * [component/directionality](https://github.com/component/directionality) — RTL and LTR language detection
