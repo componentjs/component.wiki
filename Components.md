@@ -422,6 +422,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [code42day/limiter](https://github.com/code42day/limiter) - limit the rate of function calls to one per period
 * [brighthas/jsdi](https://github.com/brighthas/jsdi) - DI - Dependency Injection , Inversion of Control - IoC , for JS.
 * [nathan7/fcomp](https://github.com/nathan7/fcomp) - Function composition.
+* [nathan7/memoize](https://github.com/nathan7/memoize) - underscore's memoize.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
@@ -1030,7 +1031,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
