@@ -370,6 +370,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [henriknorberg/domnode-dom](https://github.com/henriknorberg/domnode-dom) — Turns DOM elements into streams
 * [godmodelabs/tee](https://github.com/godmodelabs/tee) — tee(1) for javascript
 * [matthewmueller/events](http://github.com/matthewmueller/events) — Stand-alone event bindings, based on how Backbone's views handle events
+* [jamischarles/custom-evt-manager](https://github.com/jamischarles/custom-evt-manager) — wrapper for gorillatron/mediator that binds ONE single mediator object to a global window object for easy cross component custom events
 * [gorillatron/mediator](https://github.com/gorillatron/mediator) — mediator that does namespaced pub-sub. For loosely coupled communication between modules/widgets
 * [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) — Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
 * [then/promise](https://github.com/then/promise) — A bare bones promise implementation to build off
@@ -1031,7 +1032,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
 
