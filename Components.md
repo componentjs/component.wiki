@@ -236,6 +236,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/menu](https://github.com/kaerus-component/menu) — Nested menu
 * [xufeng123/api-stability-indicator](https://github.com/xufeng123/api-stability-indicator) — API Stability Indicator
 * [enricomarino/deck](https://github.com/enricomarino/deck) — Deck component
+* [eugenicsarchivesca/horizontal-accordion](https://github.com/eugenicsarchivesca/horizontal-accordion) - A simple, vanilla javascript, horizontal accordion / pamphlet. 
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -1032,6 +1033,5 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
 
