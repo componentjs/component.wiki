@@ -568,6 +568,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kewah/for-in](https://github.com/kewah/for-in) - Iterates an object.
 * [nathan7/camelize](https://github.com/nathan7/camelize) - Convert object keys to camel-case.
 * [nathan7/snakeize](https://github.com/nathan7/camelize) - Convert object keys from camel-case to underscore-style (snake case).
+* [manuelstofer/json-pointer](https://github.com/manuelstofer/json-pointer) - Some utilities for JSON pointers described by RFC 6901
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
@@ -1033,5 +1034,4 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
 
