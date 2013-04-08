@@ -393,8 +393,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/mediumjs](https://github.com/pazguille/mediumjs) — A small library that implements the Mediator Pattern.
 * [juliangruber/periodic](https://github.com/juliangruber/periodic) — Reliable periodic events.
 * [juliangruber/encounter](https://github.com/juliangruber/encounter) — Flexible reliable counting.
-* [jonathanong/array-parallel](https://github.com/jonathanong/parallel) - Call an array of asynchronous functions in parallel
-* [jonathanong/array-series](https://github.com/jonathanong/series) - Call an array of asynchronous functions in series
+* [jonathanong/array-parallel](https://github.com/jonathanong/array-parallel) - Call an array of asynchronous functions in parallel
+* [jonathanong/array-series](https://github.com/jonathanong/array-series) - Call an array of asynchronous functions in series
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
