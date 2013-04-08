@@ -395,6 +395,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/encounter](https://github.com/juliangruber/encounter) — Flexible reliable counting.
 * [jonathanong/array-parallel](https://github.com/jonathanong/array-parallel) - Call an array of asynchronous functions in parallel
 * [jonathanong/array-series](https://github.com/jonathanong/array-series) - Call an array of asynchronous functions in series
+* [pluma/sublish](https://github.com/pluma/sublish) - Minimalist publish/subscribe.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
