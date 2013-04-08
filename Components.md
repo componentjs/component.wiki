@@ -237,7 +237,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [xufeng123/api-stability-indicator](https://github.com/xufeng123/api-stability-indicator) — API Stability Indicator
 * [enricomarino/deck](https://github.com/enricomarino/deck) — Deck component
 * [eugenicsarchivesca/horizontal-accordion](https://github.com/eugenicsarchivesca/horizontal-accordion) - A simple, vanilla javascript, horizontal accordion / pamphlet. 
-* [studiomoniker/swiper](https://github.com/studiomoniker/swiper) — image carousel component with buttons built on top of [component/swipe](component/swipe).
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
