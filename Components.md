@@ -393,6 +393,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/mediumjs](https://github.com/pazguille/mediumjs) — A small library that implements the Mediator Pattern.
 * [juliangruber/periodic](https://github.com/juliangruber/periodic) — Reliable periodic events.
 * [juliangruber/encounter](https://github.com/juliangruber/encounter) — Flexible reliable counting.
+* [jonathanong/array-parallel](https://github.com/jonathanong/parallel) - Call an array of asynchronous functions in parallel
+* [jonathanong/array-series](https://github.com/jonathanong/series) - Call an array of asynchronous functions in series
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
@@ -739,7 +741,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/inherit](https://github.com/component/inherit) — prototype inheritance utility
 * [component/touchit](https://github.com/component/touchit) — multi-touch event simulation for your browser
 * [component/type](https://github.com/component/type) — a less broken `typeof` (supports date, regexp, arguments and array)
-* [discore/is-element](https://github.com/discore/is-element) - check if a variable refers to an `HTMLElement`
 * [philbooth/check-types.js](https://github.com/philbooth/check-types.js) — Check types and throw exceptions if they're wrong
 * [manuelstofer/is](https://github.com/manuelstofer/is) — type checking functions (is.array, is.string, is.function etc)
 * [component/favicon](https://github.com/component/favicon) — dynamically change a favicon using a data uri string, typically from `canvas.toDataURL()`
@@ -1034,4 +1035,3 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-
