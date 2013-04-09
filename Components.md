@@ -38,6 +38,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Gaming](#gaming)
 * [Themes](#themes)
 * [CSS Animations](#css-animations)
+* [Fonts](#fonts)
 
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
@@ -1036,3 +1037,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
+
+<a name="fonts"></a>
+## [Fonts](#fonts)
+
+* [yields/alef](https://github.com/yields/alef) - the [alef](http://alef.hagilda.com) font.
