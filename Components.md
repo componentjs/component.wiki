@@ -429,6 +429,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [brighthas/jsdi](https://github.com/brighthas/jsdi) - DI - Dependency Injection , Inversion of Control - IoC , for JS.
 * [nathan7/fcomp](https://github.com/nathan7/fcomp) - Function composition.
 * [nathan7/memoize](https://github.com/nathan7/memoize) - underscore's memoize.
+* [rowanmanning/asynchronize](https://github.com/rowanmanning/asynchronize) - Make synchronous functions look asynchronous.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
