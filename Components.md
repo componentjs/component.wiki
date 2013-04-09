@@ -1041,4 +1041,4 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="fonts"></a>
 ## [Fonts](#fonts)
 
-* [yields/alef](https://github.com/yields/alef) - the [alef](http://alef.hagilda.com) font.
+* [yields/alef](https://github.com/yields/alef) - Alef is an open source bilingual web-font
