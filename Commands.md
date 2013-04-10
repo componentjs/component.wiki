@@ -1,2 +1,2 @@
-
   - [graph](https://github.com/component/component-graph) - output a dependency graph
+  - [compile](https://github.com/btknorr/component-compile) - pre-compile all your .ejs files to requirable js files. Sorry does not work on Windows :(
