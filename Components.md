@@ -36,9 +36,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Ember](#ember)
 * [Foundation](#foundation)
 * [Gaming](#gaming)
-* [Themes](#themes)
 * [CSS Animations](#css-animations)
 * [Fonts](#fonts)
+* [Themes](#themes)
 
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
@@ -943,31 +943,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [entity/smooth](https://github.com/entity/smooth) — Interpolate system
 * [entity/tiles](https://github.com/entity/tiles) — Tiles system
 
-<a name="wiki-themes"></a>
-## [Themes](#themes)
-
-### Aurora
-
- * [component/aurora](https://github.com/component/aurora) — Aurora bundle of all sub-themes
- * [component/aurora-tip](https://github.com/component/aurora-tip) — tooltip theme
- * [component/aurora-calendar](https://github.com/component/aurora-calendar) — calendar theme
- * [component/aurora-popover](https://github.com/component/aurora-popover) — popover theme
-
-### Nightrider
-
- * [jb55/nightrider-tip](https://github.com/jb55/nightrider-tip) — tooltip theme
-
-### Celtic
-
- * [colinf/celtic-calendar](https://github.com/colinf/celtic-calendar) — calendar theme
-
-### Darktone
-
- * [colinf/darktone](https://github.com/colinf/darktone) — dark tone bundle of all individual component themes
- * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) — dark tone tip theme
- * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) — darktone popover theme
- * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — dark tone calendar theme
-
 <a name="css-animations"></a>
 ## [CSS Animations](#css-animations)
 
@@ -1044,3 +1019,28 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Fonts](#fonts)
 
 * [yields/alef](https://github.com/yields/alef) - Alef is an open source bilingual web-font
+
+<a name="wiki-themes"></a>
+## [Themes](#themes)
+
+### Aurora
+
+ * [component/aurora](https://github.com/component/aurora) — Aurora bundle of all sub-themes
+ * [component/aurora-tip](https://github.com/component/aurora-tip) — tooltip theme
+ * [component/aurora-calendar](https://github.com/component/aurora-calendar) — calendar theme
+ * [component/aurora-popover](https://github.com/component/aurora-popover) — popover theme
+
+### Nightrider
+
+ * [jb55/nightrider-tip](https://github.com/jb55/nightrider-tip) — tooltip theme
+
+### Celtic
+
+ * [colinf/celtic-calendar](https://github.com/colinf/celtic-calendar) — calendar theme
+
+### Darktone
+
+ * [colinf/darktone](https://github.com/colinf/darktone) — dark tone bundle of all individual component themes
+ * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) — dark tone tip theme
+ * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) — darktone popover theme
+ * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — dark tone calendar theme
