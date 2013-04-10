@@ -4,3 +4,4 @@
  - [[Building better components]] - tips and tricks for building better web components
  - [[Workflow]] - tools to use while developing with components
  - [[Plugins]] - component builder plugins
+ - [[Commands]] - third-party component sub-commands
