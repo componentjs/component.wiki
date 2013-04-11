@@ -862,6 +862,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/is](https://github.com/enricomarino/is) - The definitive type testing library
 * [code42day/bounds](https://github.com/code42day/bounds) — mixin for checking if value is inside or outside of bounds
 * [pazguille/camera-action](https://github.com/pazguille/camera-action) — Camera-action is a component to ease camera (getusermedia) management.
+* [yields/load-image](https://github.com/yields/load-image) - load and create an image.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
