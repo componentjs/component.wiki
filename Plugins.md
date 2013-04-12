@@ -6,3 +6,4 @@
 - [kewah/component-builder-handlebars](https://github.com/kewah/component-builder-handlebars) - Precompile Handlebars templates
 - [segmentio/component-sass](https://github.com/segmentio/component-sass) — Sass transpiler for component
 - [segmentio/component-json](https://github.com/segmentio/component-json) — Require JSON files as Javascript.
+- [kelonye/hooks](https://github.com/kelonye/hooks) — Coffee, stylus, jade express middleware.
