@@ -434,6 +434,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [nathan7/fcomp](https://github.com/nathan7/fcomp) - Function composition.
 * [nathan7/memoize](https://github.com/nathan7/memoize) - underscore's memoize.
 * [rowanmanning/asynchronize](https://github.com/rowanmanning/asynchronize) - Make synchronous functions look asynchronous.
+* [pluma/par](https://github.com/pluma/par) - Partial function application (sometimes mislabelled "currying").
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
