@@ -689,6 +689,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) - An opinionated CSS reset for web _apps_.
 * [yields/skeleton](https://github.com/yields/skeleton) - skeleton's css.
 * [enricomarino/palette](https://github.com/enricomarino/palette) - Color set component.
+* [yyolk/random-color](https://github.com/yyolk/random-color) - Return a random color from `palette`
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
