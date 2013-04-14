@@ -302,6 +302,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [creationix/dombuilder](https://github.com/creationix/dombuilder) — an easy dombuilder using json-ml style syntax
 * [javve/get-by-class](https://github.com/javve/get-by-class) — cross browser implementation of getElementsByClassName
 * [javve/get-attribute](https://github.com/javve/get-attribute) — cross browser and convenient implementation of getAttribute
+* [component/value](https://github.com/component/value) — get/set form field values
 * [nickjackson/val](https://github.com/nickjackson/val) — get/set element value - inspired by jQuery .val()
 * [matthewmueller/end-of](http://github.com/matthewmueller/end-of) — Check to see if you're at the end of an input element or textarea. Useful for "drifting" textareas
 * [nathan7/microdata](https://github.com/nathan7/microdata) — a component for extracting HTML5 microdata in the browser
