@@ -580,6 +580,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [nathan7/camelize](https://github.com/nathan7/camelize) - Convert object keys to camel-case.
 * [nathan7/snakeize](https://github.com/nathan7/camelize) - Convert object keys from camel-case to underscore-style (snake case).
 * [manuelstofer/json-pointer](https://github.com/manuelstofer/json-pointer) - Some utilities for JSON pointers described by RFC 6901
+* [pluma/mixed](https://github.com/pluma/mixed) - Turn any constructor into a mixin.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
