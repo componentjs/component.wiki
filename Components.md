@@ -446,6 +446,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [philbooth/vagueDate.js](https://github.com/philbooth/vagueDate.js) — formats precise time differences as a vague date, e.g. 'yesterday', 'today' or 'next week'
 * [juliangruber/intervals](https://github.com/juliangruber/intervals) — common intervals
 * [segmentio/new-date](https://github.com/segmentio/new-date) - creates a new Date, but accepts a few more input types than normal, like Unix timestamps.
+* [twolfson/computedStyle](https://github.com/twolfson/computedStyle) - Cross-browser currentStyle/getComputedStyle implementation with unit tests and JS and CSS property name support.
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
