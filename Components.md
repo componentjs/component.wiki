@@ -100,6 +100,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [js-coder/Strukt](https://github.com/js-coder/Strukt) – Minimalistic Ruby inspired Structs for JavaScript
 * [wearefractal/mixer](https://github.com/wearefractal/mixer) - A simple observable model that fits the Stapes and Backbone API
 * [wizcorp/node-tomes.js](https://github.com/Wizcorp/node-tomes) - Evented, storage agnostic, data API
+* [pluma/obs.js](https://github.com/pluma/obs.js) - observables and computed observables
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
@@ -112,7 +113,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [janogonzalez/queuejs](https://github.com/janogonzalez/queuejs) - a simple queue data structure
 * [janogonzalez/priorityqueuejs](https://github.com/janogonzalez/priorityqueuejs) - a simple priority queue data structure
 * [janogonzalez/ringbufferjs](https://github.com/janogonzalez/ringbufferjs) - a simple ring buffer data structure
-* [pluma/obs.js](https://github.com/pluma/obs.js) - observables and computed observables
 
 <a name="dom-storage"></a>
 ## [DOM Storage](#dom-storage)
