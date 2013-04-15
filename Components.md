@@ -1026,6 +1026,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
+* [yyolk/blinkftw](https://github.com/yyolk/blinkftw) - [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
 
 <a name="fonts"></a>
 ## [Fonts](#fonts)
