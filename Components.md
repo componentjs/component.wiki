@@ -124,7 +124,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Dependency Injection](#dependency-injection)
 
 * [eldargab/easy-app](https://github.com/eldargab/easy-app) — simple and powerful container for applications
-* [timoxley/domstantiate](https://github.com/timoxley/domstantiate) — Reverse DOM/script dependency direction
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
