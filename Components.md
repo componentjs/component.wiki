@@ -394,7 +394,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [RobertWHurst/LucidJS](https://github.com/RobertWHurst/LucidJS) - Chainable event emitter library.
 * [marcelklehr/intervarl](https://github.com/marcelklehr/intervarl) - Variable intervals. (dynamically change the interval period)
 * [kaerus-component/emitter](https://github.com/kaerus-component/emitter) — Event emitter
-* [kaerus-component/promise](https://github.com/kaerus-component/promise) — Supercharged A+/Promises
+* [kaerus-component/promise](https://github.com/kaerus-component/promise) — A+/Promises
+* [kaerus-component/statemachine](https://github.com/kaerus-component/statemachine) - Statemachine
 * [pazguille/mediumjs](https://github.com/pazguille/mediumjs) — A small library that implements the Mediator Pattern.
 * [juliangruber/periodic](https://github.com/juliangruber/periodic) — Reliable periodic events.
 * [juliangruber/encounter](https://github.com/juliangruber/encounter) — Flexible reliable counting.
