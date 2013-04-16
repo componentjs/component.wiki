@@ -874,6 +874,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/camera-action](https://github.com/pazguille/camera-action) — Camera-action is a component to ease camera (getusermedia) management.
 * [yields/load-image](https://github.com/yields/load-image) - load and create an image.
 * [kaerus-component/tumblrPosts](https://github.com/kaerus-component/tumblrPosts) - Tumblr posts
+* [juliangruber/offline](https://github.com/juliangruber/offline) - Check if offline.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
