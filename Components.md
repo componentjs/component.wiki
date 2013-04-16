@@ -542,6 +542,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/url](https://github.com/kaerus-component/url) — Url to object
 * [kaerus-component/base64](https://github.com/kaerus-component/base64) — Base64 encoder/decoder with URL support.
 * [Nami-Doc/to-camel-case](https://github.com/Nami-Doc/to-camel-case) - Convert string to camel case.
+* [juliangruber/browser-split](https://github.com/juliangruber/browser-split) — Cross browser String#split implementation.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
