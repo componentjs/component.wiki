@@ -490,6 +490,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [reinpk/zeroes](https://github.com/reinpk/zeroes) - Creates arrays full of zeroes with arbitrary dimensions.
 * [kewah/for-each](https://github.com/kewah/for-each) - Iterates an array.
 * [javve/natural-sort](https://github.com/javve/natural-sort) - Natural sort algorithm with unicode support.
+* [juliangruber/intersect](https://github.com/juliangruber/intersect) — Find the intersection of two arrays.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
