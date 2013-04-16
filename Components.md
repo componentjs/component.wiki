@@ -605,6 +605,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
 * [component/dev](https://github.com/component/dev) — associate objects to DOM elements in development for web inspector inspection
+* [juliangruber/stream-debug](https://github.com/juliangruber/stream-debug) — Debug streams.
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
