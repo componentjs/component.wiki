@@ -878,6 +878,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/load-image](https://github.com/yields/load-image) - load and create an image.
 * [kaerus-component/tumblrPosts](https://github.com/kaerus-component/tumblrPosts) - Tumblr posts
 * [juliangruber/offline](https://github.com/juliangruber/offline) - Check if offline.
+* [jonathanong/imagesLoaded](https://github.com/jonathanong/imagesLoaded) - Fire a callback when a container's images are loaded
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
