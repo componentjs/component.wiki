@@ -1,3 +1,4 @@
   - [graph](https://github.com/component/component-graph) - output a dependency graph
   - [compile](https://github.com/btknorr/component-compile) - pre-compile all your .ejs files to requirable js files. Sorry does not work on Windows :(
   - [shrinkwrap](https://github.com/code42day/component-shrinkwrap) - save and reload specific versions of the components
+  - [npm-post-install](https://github.com/eldargab/component-npm-post-install) - Post-install script for npm(1) which makes a component to be a valid node module.
