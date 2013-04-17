@@ -240,6 +240,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [eugenicsarchivesca/horizontal-accordion](https://github.com/eugenicsarchivesca/horizontal-accordion) - A simple, vanilla javascript, horizontal accordion / pamphlet.
 * [kaerus-component/carousel](https://github.com/kaerus-component/carousel) — Carousel 
 * [Ensighten/jqueryp](https://github.com/Ensighten/jqueryp) - Quickly create new jQuery plugins and chain together jQuery plugin requires
+* [rabidmachine9/tagcloud](https://github.com/rabidmachine9/tagcloud) - A tagcloud component
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
