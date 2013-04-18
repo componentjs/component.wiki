@@ -22,7 +22,7 @@ Due to npm's "global" registry namespace even the name field of component.json a
 
  The component.json requirements are detailed in the [[Spec]]
 
-## How can I make component compatible with npm?
+## How can I use components on node?
 
 You can have a look at [component-as-module](https://github.com/eldargab/component-as-module).
 
