@@ -921,19 +921,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
 
-* [kelonye/ember](https://github.com/kelonye/ember) — Ember.js component
-* [kelonye/ember-data](https://github.com/kelonye/ember-data) — Ember-data component
-* [kelonye/ember-gae](https://github.com/kelonye/ember-gae) — Ember data adapter for Google App Engine
-* [kelonye/ember-tastypie](https://github.com/kelonye/ember-tastypie) — Ember data adapter for Django Tastypie
-* [kelonye/ember-localstorage](https://github.com/kelonye/ember-localstorage) — Ember data adapter for Local Storage
 * [jamesarosen/progressbars](https://github.com/jamesarosen/progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
-* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — Validate ember objects
-* [kelonye/ember-dots](https://github.com/kelonye/ember-dots) — Dots loader
-* [kelonye/ember-select](https://github.com/kelonye/ember-select) — Selection view
-* [kelonye/ember-rating](https://github.com/kelonye/ember-rating) — Rating widget
-* [kelonye/ember-overlay](https://github.com/kelonye/ember-overlay) — Overlay component
-* [kelonye/ember-ckedit](https://github.com/kelonye/ember-ckedit) — Ckeditor component
-* [kelonye/ember-upload](https://github.com/kelonye/ember-upload) — Uploads component
 
 <a name="wiki-foundation"></a>
 ## [Foundation](#foundation)
