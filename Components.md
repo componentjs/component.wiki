@@ -585,6 +585,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [nathan7/snakeize](https://github.com/nathan7/camelize) - Convert object keys from camel-case to underscore-style (snake case).
 * [manuelstofer/json-pointer](https://github.com/manuelstofer/json-pointer) - Some utilities for JSON pointers described by RFC 6901
 * [pluma/mixed](https://github.com/pluma/mixed) - Turn any constructor into a mixin.
+* [simov/deep-copy](https://github.com/simov/deep-copy) — Deep copy any object or array.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
@@ -713,6 +714,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [discore/create-element](https://github.com/discore/create-element) — Create HTML strings programatically
 * [avanwago/stencil](https://github.com/avanwago/stencil) - async ejs style templating
 * [manuelstofer/richardparker](https://github.com/manuelstofer/richardparker) - Simple template engine for two way bindings
+* [simov/sr-json](https://github.com/simov/sr-json) — JSON parser, render and serializer.
+* [simov/sr-pagination](https://github.com/simov/sr-pagination) — Simple pagination generator.
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
