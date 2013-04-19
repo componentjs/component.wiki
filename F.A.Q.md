@@ -16,9 +16,7 @@ Due to npm's "global" registry namespace even the name field of component.json a
 
  Another issue with using npm is that packages are ambiguous between environments. Attempts have been made to allow _any_ npm module to work in the browser, regardless of it being designed as such, making discovery and compatibility more difficult.
 
- Yet another drawback of using a single file, especially when paired with npm, is that the installation of a component such as "debug" which may support both the client and server, is instantly ambiguous. Before writing component(1) we used npm, and we found that you would effectively have to duplicate every module in order to resolve this ambiguity. For example "debug-component" and "debug", where a server-side library like Express might use "debug", you certainly wouldn't want it to automatically become part of your client-side code without opting in to this behaviour. 
-
-  Lastly npm conveniences only node users. With the component spec developers may use the component(1) I've created (using node), or implement their own to match the spec. The same goes for "why not use gem(1)?" or other existing package managers, components are a concept not an implementation.
+  Lastly npm conveniences only node users. With the component spec developers may use the component(1) written with node, or implement their own to match the spec. Asking "why not use npm?" is like asking "why not use gem?", or any other package manager. Components are a concept not an implementation.
 
  The component.json requirements are detailed in the [[Spec]]
 
