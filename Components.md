@@ -740,6 +740,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/trace](https://github.com/component/trace) - client-side tracing for performance analysis in production 
 * [component/worker](https://github.com/component/worker) - nicer web worker api 
 * [component/exif](https://github.com/component/exif) - EXIF image meta-data parser 
 * [marcelklehr/prism.io](https://github.com/marcelklehr/prism.io) - Share and edit documents in real-time. Lightweight and modular alternative to shareJS.
