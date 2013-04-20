@@ -348,6 +348,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [puckey/toggle](https://github.com/puckey/toggle) - Display or hide an element.
 * [enricomarino/swipe](https://github.com/enricomarino/swipe) - Swipe component with touch support.
 * [twolfson/computedStyle](https://github.com/twolfson/computedStyle) - Cross-browser currentStyle/getComputedStyle implementation with unit tests and JS and CSS property name support.
+* [mikanda/maximize](https://github.com/mikanda/maximize) - Dynamic cross browser maximizer for any DOM element.
+* [mikanda/window-size](https://github.com/mikanda/window-size) - Get the window size as an object.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
