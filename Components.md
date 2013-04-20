@@ -120,6 +120,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [marcuswestin/store.js](https://github.com/marcuswestin/store.js) - localStorage wrapper for all browsers without using cookies or flash
 * [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
+* [yields/store](https://github.com/yields/store) - minimal store inspired by [component/cookie](https://github.com/component/cookie)
 
 <a name="dependency-injection"></a>
 ## [Dependency Injection](#dependency-injection)
