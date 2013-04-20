@@ -83,6 +83,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/route](https://github.com/component/route) — `Route` implementation for client-side routers
 * [component/router](https://github.com/component/router) — simple client-side router
 * [pazguille/route66](https://github.com/pazguille/route66) — Simple and tiny hash router library for web browsers.
+* [yields/unserialize](https://github.com/yields/unserialize) - Unserialize a json string currectly.
 
 <a name="cqrs"></a>
 ## [CQRS DDD Domain](#cqrs)
