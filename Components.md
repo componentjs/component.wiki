@@ -741,6 +741,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [xufeng123/jekyll-video](https://github.com/xufeng123/jekyll-video) - Video support for jekyll template based web page
 * [Contra/whammy](https://github.com/Contra/whammy) — Turn an array of data uris into a WebM video blob
 * [wearefractal/recorder](https://github.com/wearefractal/recorder) — Record video tags and media streams 
+* [yields/video](https://github.com/yields/video) - video api.
 
 <a name="wiki-other"></a>
 ## [Other](#other)
