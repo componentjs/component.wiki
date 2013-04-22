@@ -965,6 +965,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="css-animations"></a>
 ## [CSS Animations](#css-animations)
 
+* [component/translate](https://github.com/component/translate) - Hardware accelerated translations with fallback support
 * [mciparelli/animate](https://github.com/mciparelli/animate) - Component for handling CSS3 animations easily with Javascript
 * [esundahl/animations](https://github.com/esundahl/animations) - Collection of CSS3 animations
 * [esundahl/attention-seekers](https://github.com/esundahl/attention-seekers) - Attention seeking animations
