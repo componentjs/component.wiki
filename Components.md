@@ -660,6 +660,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [danmilon/object.keys-shim](https://github.com/danmilon/object.keys-shim) - Object.keys shim
 * [enyo/functionbind](https://github.com/enyo/functionbind) — `myFunction.bind()` polyfill
 * [anthonyshort/symbol](https://github.com/anthonyshort/symbol) - ES6 Symbol polyfill by [Andrea Giammarchi](http://webreflection.blogspot.com.au/2013/03/simulating-es6-symbols-in-es5.html)
+* [mattcg/stopImmediatePropagation](https://github.com/mattcg/stopImmediatePropagation) - Event#stopImmediatePropagation polyfill for Android 2 browser and others
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
