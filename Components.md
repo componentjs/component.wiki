@@ -593,6 +593,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/json-pointer](https://github.com/manuelstofer/json-pointer) - Some utilities for JSON pointers described by RFC 6901
 * [pluma/mixed](https://github.com/pluma/mixed) - Turn any constructor into a mixin.
 * [simov/deep-copy](https://github.com/simov/deep-copy) — Deep copy any object or array.
+* [pluma/assimilate](https://github.com/pluma/assimilate) - Extend / merge objects, deep or shallow.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
