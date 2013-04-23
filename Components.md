@@ -102,7 +102,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [js-coder/Strukt](https://github.com/js-coder/Strukt) – Minimalistic Ruby inspired Structs for JavaScript
 * [wearefractal/mixer](https://github.com/wearefractal/mixer) - A simple observable model that fits the Stapes and Backbone API
 * [wizcorp/node-tomes.js](https://github.com/Wizcorp/node-tomes) - Evented, storage agnostic, data API
-* [pluma/obs.js](https://github.com/pluma/obs.js) - observables and computed observables
+* [pluma/obs](https://github.com/pluma/obs) - observables and computed observables
+* [pluma/obs-model](https://github.com/pluma/obs-model) - easily extensible observable models
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
