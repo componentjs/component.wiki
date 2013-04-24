@@ -595,6 +595,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pluma/mixed](https://github.com/pluma/mixed) - Turn any constructor into a mixin.
 * [simov/deep-copy](https://github.com/simov/deep-copy) — Deep copy any object or array.
 * [pluma/assimilate](https://github.com/pluma/assimilate) - Extend / merge objects, deep or shallow.
+* [enricomarino/globalize](https://github.com/enricomarino/globalize) - Globalize object properties.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
