@@ -23,6 +23,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Object Utilities](#object-utilities)
 * [Database Utilities](#database-utilities)
 * [Debugging Utilities](#debugging-utilities)
+* [Performance Utilities](#performance-utilities)
 * [Canvas](#canvas)
 * [SVG](#svg)
 * [Shims](#shims)
@@ -621,6 +622,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/dev](https://github.com/component/dev) — associate objects to DOM elements in development for web inspector inspection
 * [juliangruber/stream-debug](https://github.com/juliangruber/stream-debug) — Debug streams.
 
+<a name="performance-utilities"></a>
+## [Performance Utilities](#performance-utilities)
+
+* [component/trace](https://github.com/component/trace) - client-side tracing for performance analysis in production 
+* [component/network](https://github.com/component/network) - measure network latency to make dynamic adjustments to the content served
+
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
@@ -760,7 +767,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
-* [component/trace](https://github.com/component/trace) - client-side tracing for performance analysis in production 
 * [component/worker](https://github.com/component/worker) - nicer web worker api 
 * [component/exif](https://github.com/component/exif) - EXIF image meta-data parser based on mattiasw/ExifReader
 * [mattiasw/ExifReader](https://github.com/mattiasw/ExifReader) - EXIF image meta-data parser 
