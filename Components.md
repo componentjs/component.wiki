@@ -24,6 +24,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Database Utilities](#database-utilities)
 * [Debugging Utilities](#debugging-utilities)
 * [Canvas](#canvas)
+* [SVG](#svg)
 * [Shims](#shims)
 * [Testing](#testing)
 * [Styling](#styling)
@@ -652,6 +653,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [charlottegore/bezier](https://github.com/charlottegore/bezier) - Bezier Curve generator, including renderToCanvas()
 * [scottcorbett/histogram](https://github.com/scottcorbett/histogram) - Create image histograms from DOM imgs or canvas objects
 * [scottcorbett/photopop](https://github.com/scottcorbett/photopop) - Extensible image editing component.
+
+<a name="svg"></a>
+## [SVG](#svg)
+
+* [matthewmueller/svg-element](https://github.com/MatthewMueller/svg-element) - low-level svg element helper
+* [matthewmueller/time-series](https://github.com/MatthewMueller/time-series) - simple streaming time series with svg
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
