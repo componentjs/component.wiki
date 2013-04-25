@@ -171,6 +171,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/confirmation](https://github.com/component/confirmation) — a confirmation dialog
 * [component/more](https://github.com/component/more) — expand and collapse lists
 * [component/dropload](https://github.com/component/dropload) — drag and drop uploading of files
+* [component/drop](https://github.com/component/drop) — drag and drop uploading with a single drop event
 * [component/drop-anywhere](https://github.com/component/drop-anywhere) — drag and drop files anywhere in the document to upload
 * [adamsanderson/inline-edit](https://github.com/adamsanderson/inline-edit) — simple inline editing
 * [adamsanderson/placeholder](https://github.com/adamsanderson/placeholder) — css image placeholders, great for mockups
