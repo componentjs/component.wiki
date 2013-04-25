@@ -81,7 +81,7 @@ other communities could write similar tool-chains in their own native language. 
 
 ## How should I structure my application?
 
-  This is a heated debate, with no real answer. The sample [Todo list](https://github.com/component/todo) application has several branches, each implementing a different application structure to demonstrate various ways to approach the task. Some prefer structuring their application linearly by "resource", as in a single flat-listed directory containing all client / server components in one. Others prefer traditional Rails-style MVC directory structure focusing on domain-specific tasks, and splitting associated resource files into directories such as "models", "controllers" and "views. There are pros and cons of each approach, it's your call.
+  This is a heated debate, with no real answer. The sample [Todo list](https://github.com/component/todo) application has several branches, each implementing a different application structure to demonstrate various ways to approach the task. Some prefer structuring their application linearly by "resource", as in a single flat-listed directory containing all client / server components in one. Others prefer traditional Rails-style MVC directory structure focusing on domain-specific tasks, and splitting associated resource files into directories such as "models", "controllers" and "views". There are pros and cons of each approach, it's your call.
 
 ## Can I use components without component(1)?
 
