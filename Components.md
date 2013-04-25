@@ -953,6 +953,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Ember](#ember)
 
 * [jamesarosen/progressbars](https://github.com/jamesarosen/progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
+* [kelonye/ember](https://github.com/kelonye/ember) — Ember
+* [kelonye/ember-data](https://github.com/kelonye/ember-data) — Ember data
+* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — Ember validate
 
 <a name="wiki-foundation"></a>
 ## [Foundation](#foundation)
