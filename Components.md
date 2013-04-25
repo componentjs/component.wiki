@@ -665,7 +665,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="svg"></a>
 ## [SVG](#svg)
 
-* [matthewmueller/svg-element](https://github.com/MatthewMueller/svg-element) - low-level svg element helper
+* [matthewmueller/svg](https://github.com/MatthewMueller/svg) - low-level svg helper
 * [matthewmueller/time-series](https://github.com/MatthewMueller/time-series) - simple streaming time series with svg
 
 <a name="wiki-shims"></a>
