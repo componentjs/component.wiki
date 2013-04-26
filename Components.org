@@ -663,7 +663,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [charlottegore/bezier](https://github.com/charlottegore/bezier) - Bezier Curve generator, including renderToCanvas()
 * [scottcorbett/histogram](https://github.com/scottcorbett/histogram) - Create image histograms from DOM imgs or canvas objects
 * [scottcorbett/photopop](https://github.com/scottcorbett/photopop) - Extensible image editing component.
-
+* [weiyongqing123/createjs](https://github.com/weiyongqing123/createjs) - createjs component,include EASELJS TWEENJS SOUNDJS PRELOADJS.
 <a name="svg"></a>
 ## [SVG](#svg)
 
