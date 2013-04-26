@@ -769,6 +769,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/normalized-upload](https://github.com/component/normalized-upload) - less painful upload item handling
 * [component/worker](https://github.com/component/worker) - nicer web worker api 
 * [component/exif](https://github.com/component/exif) - EXIF image meta-data parser based on mattiasw/ExifReader
 * [mattiasw/ExifReader](https://github.com/mattiasw/ExifReader) - EXIF image meta-data parser 
