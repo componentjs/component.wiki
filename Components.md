@@ -845,7 +845,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [redventures/pixel](https://github.com/redventures/pixel) — Send "pixel" requests over scripts, images and iframes
 * [carlmw/widget-init](http://github.com/carlmw/widget-init) — Initialise widgets through the DOM
 * [topcoat/topcoat](https://github.com/topcoat/topcoat) — TopCoat theme
-* [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) — Font-Awesome Icon font by Fort Awesome. 
 * [pazguille/viewport](https://github.com/pazguille/viewport/) — Gets the dimensions of the Viewport and beyond
 * [gjohnson/uuid](https://github.com/gjohnson/uuid) — Generates a v4 uuid
 * [matthewmueller/uid](https://github.com/matthewmueller/uid) — Generates a uid of any length
@@ -884,7 +883,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/chrome-keyvalue](https://github.com/timoxley/chrome-keyvalue) _ key/value store on top of chrome.storage. For chrome extensions
 * [wearefractal/singly](https://github.com/wearefractal/singly) - Sign in with any social network using singly
 * [timoxley/persona](https://github.com/timoxley/persona) – Mozilla's Persona authentication buttons
-* [esundahl/stately](https://github.com/esundahl/stately) - Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
 * [danmilon/assurance](https://github.com/danmilon/assurance) - Validation & sanitization with a handsome API.
 * [yields/status](https://github.com/yields/status) - Invoke a function when the user becomes "active" or "idle".
 * [ignacioola/insights](https://github.com/ignacioola/insights) - Force graph component.
@@ -1065,6 +1063,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="fonts"></a>
 ## [Fonts](#fonts)
 
+* [esundahl/stately](https://github.com/esundahl/stately) - Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
+* [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) — Font-Awesome Icon font by Fort Awesome. 
 * [yields/alef](https://github.com/yields/alef) - Alef is an open source bilingual web-font
 
 <a name="wiki-themes"></a>
