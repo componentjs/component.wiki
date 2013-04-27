@@ -357,6 +357,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mikanda/window-size](https://github.com/mikanda/window-size) - Get the window size as an object.
 * [yields/scrolltop](https://github.com/yields/scrolltop) - get the window's scrolltop value.
 * [pgherveou/prefix](https://github.com/pgherveou/prefix) - get prefixed style property
+* [pgherveou/transitionend](https://github.com/pgherveou/transitionend) - get transitionend event name
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
