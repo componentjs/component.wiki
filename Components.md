@@ -711,6 +711,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [visionmedia/rework](https://github.com/visionmedia/rework) — css preprocessor
 * [component/simple-grid](https://github.com/component/simple-grid) — simple responsive css grids
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
+* [mattcg/css3-translate](https://github.com/mattcg/css3-translate) - A tiny, functional CSS3 translation transforms API
 * [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) — Cross browser CSS manipulation
 * [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) — CSS3 Transforms Parser and Manipulator
 * [DamonOehlman/bedazzle](https://github.com/DamonOehlman/bedazzle) — Manage elaborate CSS3 Transitions using JS
