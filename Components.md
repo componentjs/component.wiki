@@ -439,7 +439,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/next-tick](https://github.com/timoxley/next-tick) — faster setTimeout(fn, 0)
 * [timoxley/async-compose](https://github.com/timoxley/async-compose) — compose async function chains
 * [cvdlab/f](https://github.com/cvdlab/f) — JavaScript functional library
-* [bestander/lodash](https://github.com/bestander/lodash) — An alternative to Underscore.js, delivering consistency, customization, performance, and extra features
 * [shannonmoeller/func.js](https://github.com/shannonmoeller/func.js) — A better JavaScript constructor pattern
 * [gjohnson/pluck](https://github.com/gjohnson/pluck) — composes a function to pluck property values from arrays or objects
 * [hughsk/shuffler](https://github.com/hughsk/shuffler) — swaps around the order of a function's arguments by index
