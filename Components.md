@@ -256,6 +256,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/onload](https://github.com/component/onload) - DOM element onload transitions (fade in images etc)
 * [markgandolfo/el.js](https://github.com/markgandolfo/el.js) - Create dom elements, quickly and easily
 * [component/sort](https://github.com/component/sort) — sort dom elements
+* [jb55/tablesort](https://github.com/jb55/tablesort) — sortable tables using component/sort
 * [component/css](https://github.com/component/css) — element css manipulation helper
 * [component/filter](https://github.com/component/filter) — dynamic dom filtering via callback (inline search, etc)
 * [component/event](https://github.com/component/event) — low-level event binding
