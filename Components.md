@@ -432,6 +432,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jonathanong/debounce-hashed](https://github.com/jonathanong/debounce-hashed) — debounce a function based on a hash created by its arguments
 * [component/throttle](https://github.com/component/throttle) — throttle a function
 * [matthewmueller/throttle](https://github.com/matthewmueller/throttle) — underscore's [throttle](http://underscorejs.org/#throttle) function as a component
+* [bestiejs/lodash](https://github.com/bestiejs/lodash) — A low-level utility library delivering consistency, customization, performance, and extra features
 * [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
 * [timoxley/get](https://github.com/timoxley/get) — use map/reduce/etc with properties without anonymous function wrappers
 * [ForbesLindesay/curry](https://github.com/ForbesLindesay/curry) — Curry a function in JavaScript
