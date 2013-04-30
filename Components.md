@@ -776,6 +776,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/struct](https://github.com/component/struct) - C style structs for reading and writing to `Uint8Array`s
 * [component/jpeg-size](https://github.com/component/jpeg-size) - read jpeg dimensions from a `Uint8Array`
 * [component/png-size](https://github.com/component/png-size) - read png dimensions from a `Uint8Array`
 * [component/normalized-upload](https://github.com/component/normalized-upload) - less painful upload item handling
