@@ -639,6 +639,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
+* [component/pipe](https://github.com/component/pipe) — draw a pipe between two points
 * [visionmedia/histogram](https://github.com/visionmedia/histogram) — generate histograms from arbitrary data
 * [component/histogram](https://github.com/component/histogram) — generate photo histograms with canvas
 * [component/chart](https://github.com/component/chart) — charting library
