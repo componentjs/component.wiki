@@ -45,1064 +45,1064 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
 
-* [learnboost/jsonp](https://github.com/learnboost/jsonp) — super simple JSONP client
-* [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) — jQuery style ajax in a component form without the huge dependencies
-* [visionmedia/superagent](https://github.com/visionmedia/superagent) — simple fluent HTTP client
-* [Swatinem/superagent-queue](https://github.com/Swatinem/superagent-queue) — Multiple concurrent queues for superagent
-* [ForbesLindesay/submit](https://github.com/ForbesLindesay/submit) — submit a multi-part form and get progress events
-* [component/s3](https://github.com/component/s3) — upload files to s3 from the client
-* [component/upload](https://github.com/component/upload) — upload file as multi-part form
-* [ForbesLindesay/imgur](https://github.com/ForbesLindesay/imgur) — imgur image uploading api
-* [yields/xhr](https://github.com/yields/xhr) — Get XMLHttpRequest with fallback to ActiveXObject
-* [code42day/jsonp](https://github.com/code42day/jsonp) — fluent API for JSONP requests
-* [pazguille/CORS](https://github.com/pazguille/CORS) — Simple and tiny CORS component
-* [matthewp/xhrerror](https://github.com/matthewp/xhrerror) — A generic Error object for use when performing HTTP requests
-* [matthewp/xhr](https://github.com/matthewp/xhr) — A tiny and minimal function for HTTP requests
-* [kaerus-component/ajax](https://github.com/kaerus-component/ajax) — Promised Ajax
-* [enyo/dropzone](https://github.com/enyo/dropzone) — Easy to use drag'n'drop library for file uploads with image previews
-* [jofan/get-file](https://github.com/jofan/get-file) — Get file locally or on server. Good for when developing iOS web content stored locally
-* [yields/download](https://github.com/yields/download) - Download a file with `xhr`. let's you implement [https://mega.co.nz](https://mega.co.nz) style downloads.
+* [learnboost/jsonp](https://github.com/learnboost/jsonp) – super simple JSONP client
+* [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) – jQuery style ajax in a component form without the huge dependencies
+* [visionmedia/superagent](https://github.com/visionmedia/superagent) – simple fluent HTTP client
+* [Swatinem/superagent-queue](https://github.com/Swatinem/superagent-queue) – Multiple concurrent queues for superagent
+* [ForbesLindesay/submit](https://github.com/ForbesLindesay/submit) – submit a multi-part form and get progress events
+* [component/s3](https://github.com/component/s3) – upload files to s3 from the client
+* [component/upload](https://github.com/component/upload) – upload file as multi-part form
+* [ForbesLindesay/imgur](https://github.com/ForbesLindesay/imgur) – imgur image uploading api
+* [yields/xhr](https://github.com/yields/xhr) – Get XMLHttpRequest with fallback to ActiveXObject
+* [code42day/jsonp](https://github.com/code42day/jsonp) – fluent API for JSONP requests
+* [pazguille/CORS](https://github.com/pazguille/CORS) – Simple and tiny CORS component
+* [matthewp/xhrerror](https://github.com/matthewp/xhrerror) – A generic Error object for use when performing HTTP requests
+* [matthewp/xhr](https://github.com/matthewp/xhr) – A tiny and minimal function for HTTP requests
+* [kaerus-component/ajax](https://github.com/kaerus-component/ajax) – Promised Ajax
+* [enyo/dropzone](https://github.com/enyo/dropzone) – Easy to use drag'n'drop library for file uploads with image previews
+* [jofan/get-file](https://github.com/jofan/get-file) – Get file locally or on server. Good for when developing iOS web content stored locally
+* [yields/download](https://github.com/yields/download) – Download a file with `xhr`. let's you implement [https://mega.co.nz](https://mega.co.nz) style downloads.
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
 
-* [juliangruber/shoe](https://github.com/juliangruber/shoe) — streaming sockjs for node and the browser
-* [matthewmueller/io](https://github.com/matthewmueller/io) — event-emitter built on top of engine.io
-* [wearefractal/holla](https://github.com/wearefractal/holla) — WebRTC master library
-* [wearefractal/vein](https://github.com/wearefractal/vein) — RPC over WebSockets
-* [wearefractal/pulsar](https://github.com/wearefractal/pulsar) — PubSub over WebSockets
+* [juliangruber/shoe](https://github.com/juliangruber/shoe) – streaming sockjs for node and the browser
+* [matthewmueller/io](https://github.com/matthewmueller/io) – event-emitter built on top of engine.io
+* [wearefractal/holla](https://github.com/wearefractal/holla) – WebRTC master library
+* [wearefractal/vein](https://github.com/wearefractal/vein) – RPC over WebSockets
+* [wearefractal/pulsar](https://github.com/wearefractal/pulsar) – PubSub over WebSockets
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
 
-* [component/path-to-regexp](https://github.com/component/path-to-regexp) — turn an Express-style path string such as `/user/:name` into a regular expression
-* [visionmedia/page.js](https://github.com/visionmedia/page.js) — tiny Express inspired router
-* [btknorr/davis.js](https://github.com/btknorr/davis.js) — a small JavaScript library using HTML5 history.pushState that allows simple Sinatra style routing for your JavaScript apps
-* [microjs/path](https://github.com/microjs/path) — Simple, lightweight routing for web browsers
-* [ramitos/match-route](https://github.com/ramitos/match-route) — Match a request against a object of routes
-* [mrmarbles/stringrouter](https://github.com/mrmarbles/stringrouter) — Lightweight string router ideal for restful web service URL and variable binding
-* [anthonyshort/static-router](https://github.com/anthonyshort/static-router) — Router for simple sites that want Sinatra-style routes but don't need pushState.
-* [kaerus-component/hash](https://github.com/kaerus-component/hash) — Window location hash navigation
-* [component/route](https://github.com/component/route) — `Route` implementation for client-side routers
-* [component/router](https://github.com/component/router) — simple client-side router
-* [pazguille/route66](https://github.com/pazguille/route66) — Simple and tiny hash router library for web browsers.
-* [yields/unserialize](https://github.com/yields/unserialize) - Unserialize a json string currectly.
+* [component/path-to-regexp](https://github.com/component/path-to-regexp) – turn an Express-style path string such as `/user/:name` into a regular expression
+* [visionmedia/page.js](https://github.com/visionmedia/page.js) – tiny Express inspired router
+* [btknorr/davis.js](https://github.com/btknorr/davis.js) – a small JavaScript library using HTML5 history.pushState that allows simple Sinatra style routing for your JavaScript apps
+* [microjs/path](https://github.com/microjs/path) – Simple, lightweight routing for web browsers
+* [ramitos/match-route](https://github.com/ramitos/match-route) – Match a request against a object of routes
+* [mrmarbles/stringrouter](https://github.com/mrmarbles/stringrouter) – Lightweight string router ideal for restful web service URL and variable binding
+* [anthonyshort/static-router](https://github.com/anthonyshort/static-router) – Router for simple sites that want Sinatra-style routes but don't need pushState.
+* [kaerus-component/hash](https://github.com/kaerus-component/hash) – Window location hash navigation
+* [component/route](https://github.com/component/route) – `Route` implementation for client-side routers
+* [component/router](https://github.com/component/router) – simple client-side router
+* [pazguille/route66](https://github.com/pazguille/route66) – Simple and tiny hash router library for web browsers.
+* [yields/unserialize](https://github.com/yields/unserialize) – Unserialize a json string currectly.
 
 <a name="cqrs"></a>
 ## [CQRS DDD Domain](#cqrs)
-* [brighthas/jsdm](https://github.com/brighthas/jsdm) — Domain development , DDD-CRS framework.
-* [brighthas/jsdm.proxy](https://github.com/brighthas/jsdm.proxy) — jsdm proxy access server domain for component/component framework.
+* [brighthas/jsdm](https://github.com/brighthas/jsdm) – Domain development , DDD-CRS framework.
+* [brighthas/jsdm.proxy](https://github.com/brighthas/jsdm.proxy) – jsdm proxy access server domain for component/component framework.
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
-* [component/collection](https://github.com/component/collection) — enumerable data models
-* [component/model](https://github.com/component/model) — tiny, flexible, extensibly data models
-* [component/model-timestamps](https://github.com/component/model-timestamps) — `created_at` / `updated_at` for model
-* [weepy/attr](https://github.com/weepy/attr) — evented attributes with automatic dependencies
-* [MatthewMueller/model-slug](https://github.com/MatthewMueller/model-slug) — automatic `slug` generation for `component/model`
+* [component/collection](https://github.com/component/collection) – enumerable data models
+* [component/model](https://github.com/component/model) – tiny, flexible, extensibly data models
+* [component/model-timestamps](https://github.com/component/model-timestamps) – `created_at` / `updated_at` for model
+* [weepy/attr](https://github.com/weepy/attr) – evented attributes with automatic dependencies
+* [MatthewMueller/model-slug](https://github.com/MatthewMueller/model-slug) – automatic `slug` generation for `component/model`
 * [timoxley/react](https://github.com/timoxley/react) – Fire `change` events whenever objects change. Instantly make any object compatible with `component/reactive`
 * [js-coder/Strukt](https://github.com/js-coder/Strukt) – Minimalistic Ruby inspired Structs for JavaScript
-* [wearefractal/mixer](https://github.com/wearefractal/mixer) - A simple observable model that fits the Stapes and Backbone API
-* [wizcorp/node-tomes.js](https://github.com/Wizcorp/node-tomes) - Evented, storage agnostic, data API
-* [pluma/obs](https://github.com/pluma/obs) - observables and computed observables
-* [pluma/obs-model](https://github.com/pluma/obs-model) - easily extensible observable models
+* [wearefractal/mixer](https://github.com/wearefractal/mixer) – A simple observable model that fits the Stapes and Backbone API
+* [wizcorp/node-tomes.js](https://github.com/Wizcorp/node-tomes) – Evented, storage agnostic, data API
+* [pluma/obs](https://github.com/pluma/obs) – observables and computed observables
+* [pluma/obs-model](https://github.com/pluma/obs-model) – easily extensible observable models
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
 
-* [component/set](https://github.com/component/set) — create sets
-* [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) — create frequency lists
-* [publicclass/stash](https://github.com/publicclass/stash) — a dense stash of values
-* [matthewmueller/index](https://github.com/MatthewMueller/index) — create a simple index for fuzzy search
-* [janogonzalez/stackjs](https://github.com/janogonzalez/stackjs) - a simple stack data structure
-* [janogonzalez/queuejs](https://github.com/janogonzalez/queuejs) - a simple queue data structure
-* [janogonzalez/priorityqueuejs](https://github.com/janogonzalez/priorityqueuejs) - a simple priority queue data structure
-* [janogonzalez/ringbufferjs](https://github.com/janogonzalez/ringbufferjs) - a simple ring buffer data structure
+* [component/set](https://github.com/component/set) – create sets
+* [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) – create frequency lists
+* [publicclass/stash](https://github.com/publicclass/stash) – a dense stash of values
+* [matthewmueller/index](https://github.com/MatthewMueller/index) – create a simple index for fuzzy search
+* [janogonzalez/stackjs](https://github.com/janogonzalez/stackjs) – a simple stack data structure
+* [janogonzalez/queuejs](https://github.com/janogonzalez/queuejs) – a simple queue data structure
+* [janogonzalez/priorityqueuejs](https://github.com/janogonzalez/priorityqueuejs) – a simple priority queue data structure
+* [janogonzalez/ringbufferjs](https://github.com/janogonzalez/ringbufferjs) – a simple ring buffer data structure
 
 <a name="dom-storage"></a>
 ## [DOM Storage](#dom-storage)
 
-* [marcuswestin/store.js](https://github.com/marcuswestin/store.js) - localStorage wrapper for all browsers without using cookies or flash
+* [marcuswestin/store.js](https://github.com/marcuswestin/store.js) – localStorage wrapper for all browsers without using cookies or flash
 * [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
-* [yields/store](https://github.com/yields/store) - minimal store inspired by [component/cookie](https://github.com/component/cookie)
+* [yields/store](https://github.com/yields/store) – minimal store inspired by [component/cookie](https://github.com/component/cookie)
 
 <a name="dependency-injection"></a>
 ## [Dependency Injection](#dependency-injection)
 
-* [eldargab/easy-app](https://github.com/eldargab/easy-app) — simple and powerful container for applications
+* [eldargab/easy-app](https://github.com/eldargab/easy-app) – simple and powerful container for applications
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
 
-* [monstercat/zoom](https://github.com/monstercat/zoom) - pure css hover zoom
-* [component/autosuggest](https://github.com/component/autosuggest) - autosuggest values for text inputs
-* [component/top](https://github.com/component/top) — transient back to top link shown on scroll
-* [component/swipe](https://github.com/component/swipe) — swipe component with touch support (image carousels etc)
-* [component/ease](https://github.com/component/ease) — easing functions
-* [component/tween](https://github.com/component/tween) — motion tween engine using "ease"
-* [component/popup](https://github.com/component/popup) — component to create a native popup window via window.open()
-* [component/progress](https://github.com/component/progress) — a circular progress indicator using canvas
-* [component/progress-notification](https://github.com/component/progress-notification) — a progress notification (upload progress for ex)
-* [component/spin](https://github.com/component/spin) — higher level spinner api, auto-positioning and scaling to target element
-* [godmodelabs/spinner](https://github.com/godmodelabs/spinner) — a flexible spinner using canvas
-* [esundahl/spin.js](https://github.com/esundahl/spin.js) — An animated CSS3 loading spinner with VML fallback for IE
-* [component/calendar](https://github.com/component/calendar) — flexible calendar ui component
-* [component/color-picker](https://github.com/component/color-picker) — simple colour picker component
-* [component/confirmation-popover](https://github.com/component/confirmation-popover) — a popover for inline confirmation
-* [component/prompt-popover](https://github.com/component/prompt-popover) — a popover for inline prompts
-* [component/confirmation-notification](https://github.com/component/confirmation-notification) — a confirmation notification (accepting friend request for ex)
-* [joshrtay/confirmation-notification](https://github.com/component/confirmation-notification) — a confirmation notification with html messages
-* [component/dialog](https://github.com/component/dialog) — a generic dialog with optional overlay, close, modal etc
-* [component/tip](https://github.com/component/tip) — tool-tip component, inspired by tipsy
-* [component/pager](https://github.com/component/pager) — pagination ui component
-* [component/popover](https://github.com/component/popover) — popover component built on top of tip
-* [component/notification](https://github.com/component/notification) — growl-style notifications
-* [component/pillbox](https://github.com/component/pillbox) — tokenized or "tag" input
-* [component/dropdown](https://github.com/component/dropdown) — drop-down menu component with structural styling
-* [component/menu](https://github.com/component/menu) — generic menu component (context menu, autocomplete, etc)
-* [brighthas/menu](https://github.com/brighthas/menu) — html5 menu component
-* [colinf/listbox-menu](https://github.com/colinf/listbox-menu) — a listbox menu component built on top of component/menu
-* [colinf/datepicker](https://github.com/colinf/datepicker) — a date picker component built on top of component/calendar and popover
-* [component/counter](https://github.com/component/counter) — a counter, great for displaying number of downloads etc
-* [component/grow](https://github.com/component/grow) — grow text areas as the user types
-* [matthewmueller/grow](https://github.com/matthewmueller/grow) — grow textareas. Will work with any input, including long lines that don't have spaces
-* [component/overlay](https://github.com/component/overlay) — page overlay, perfect for putting behind a dialog
-* [timoxley/overlay](https://github.com/timoxley/overlay) — element overlay, perfect for highlighting an element
-* [component/confirmation](https://github.com/component/confirmation) — a confirmation dialog
-* [component/more](https://github.com/component/more) — expand and collapse lists
-* [component/dropload](https://github.com/component/dropload) — drag and drop uploading of files
-* [component/drop](https://github.com/component/drop) — drag and drop uploading with a single drop event
-* [component/drop-anywhere](https://github.com/component/drop-anywhere) — drag and drop files anywhere in the document to upload
-* [adamsanderson/inline-edit](https://github.com/adamsanderson/inline-edit) — simple inline editing
-* [adamsanderson/placeholder](https://github.com/adamsanderson/placeholder) — css image placeholders, great for mockups
-* [retrofox/buttonset](https://github.com/RetroFOX/buttonset) — buttonset menu component
-* [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) — make nav-bar stick to top when you scroll down
-* [juliangruber/sorta](https://github.com/juliangruber/sorta) — preserve the ordering of html elements in the browser as updates stream in
-* [ForbesLindesay/sorter](https://github.com/ForbesLindesay/sorter) — A simple up down ui-element for indicating sort direction in column headings
-* [necolas/suit-button](https://github.com/necolas/suit-button) — a CSS template for UI buttons
-* [tomerdmnt/tag-input](https://github.com/tomerdmnt/tag-input) — an Evernote like tags input
-* [tomerdmnt/carousel](https://github.com/tomerdmnt/carousel) — Simple carousel component
-* [tomerdmnt/carousel-slide](https://github.com/tomerdmnt/carousel-slide) — Slide transition for tomerdmnt/carousel component
-* [tomerdmnt/offcanvas](https://github.com/tomerdmnt/offcanvas) — OffCanvas component as [described here](http://jasonweaver.name/lab/offcanvas/)
-* [matthewmueller/list](https://github.com/MatthewMueller/list) — Generic list component, based off of [component/menu](https://github.com/component/menu)
-* [matthewmueller/list.css](https://github.com/MatthewMueller/list.css) — Focused, flexible CSS for creating lists, forms, etc
-* [cbou/jquery-mobile](https://github.com/cbou/jquery-mobile) — jQuery Mobile Framework
-* [danzajdband/vanilla-masonry](https://github.com/danzajdband/vanilla-masonry) — Masonry layouts without any framework
-* [retrofox/datatable](https://github.com/RetroFOX/datatable) — Data table UI component
-* [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) — Display the time anywhere on your web-page
-* [btknorr/bootbox](https://github.com/btknorr/bootbox) — Twitter Bootstrap powered alert, confirm and flexible dialog boxes
-* [matthewmueller/autocomplete](https://github.com/matthewmueller/autocomplete) — Flexible autocomplete component
-* [richthegeek/select2](https://github.com/richthegeek/select2) - The Select2 plugin ([port of ivaynberg's repo](http://ivaynberg.github.com/select2/))
-* [pazguille/editable](https://github.com/pazguille/editable) — Simple and tiny in-place Editor
-* [shaunxcode/marquee](https://github.com/shaunxcode/marquee) — Marquee tool for selecting dom elements
-* [shaunxcode/draggable](https://github.com/shaunxcode/draggable) — Draggable element
-* [shaunxcode/resizable](https://github.com/shaunxcode/resizable) — Resizable element
-* [matthewmueller/brewster-form](https://github.com/matthewmueller/brewster-form) — Text input form based on the brewster iPhone app
-* [matthewmueller/input-group.css](https://github.com/MatthewMueller/input-group.css) — Create custom radio and checkbox inputs
-* [ramitos/carousel](https://github.com/ramitos/carousel) — image carousel
-* [ramitos/dots](https://github.com/ramitos/dots) — loading animation with dots
-* [ramitos/rating](https://github.com/ramitos/rating) — rating widget
-* [lauramelos/isotope](https://github.com/lauramelos/isotope) — An exquisite jQuery plugin for magical layouts
-* [bestander/tween.js](https://github.com/bestander/tween.js) — Super simple, fast and easy to use tweening engine which incorporates optimised Robert Penner's equations
-* [pinkTurtle/skrollr](https://github.com/pinkTurtle/skrollr) — Stand-alone parallax scrolling library with zero dependencies
-* [vicapow/digital-clock](https://github.com/vicapow/digital-clock) — a simple retro digital clock
-* [vastandendless/gplus-widget](https://github.com/vastandendless/gplus-widget) — google+ widget similar to Twitter's
-* [discore/fluid-modal](https://github.com/discore/fluid-modal) — Facebook inspired fluid-modal that is both vertically and horizontally centered
-* [stagas/infinite-carousel](https://github.com/stagas/infinite-carousel) — Infinite carousel / slider
-* [anthonyshort/calendar](https://github.com/anthonyshort/calendar) — Calendar with no template. Bring your own and just add some class hooks
-* [jkroso/satellite](https://github.com/jkroso/satellite) — Position one thing around another
-* [jkroso/contextmenu](https://github.com/jkroso/contextmenu) — An OTT contextmenu
-* [jsantell/dial](https://github.com/jsantell/dial) — A UI dial/knob
-* [jsantell/button](https://github.com/jsantell/button) — A UI on/off button
-* [silvinci/infinite](https://github.com/silvinci/infinite) — make an element/page infinitely scrollable
-* [stagas/tabify](https://github.com/stagas/tabify) — Convert a list to tabs
-* [educabilia/gmap](https://github.com/educabilia/gmap) — Friendlier Google Maps
-* [eldargab/google-maps](https://github.com/eldargab/google-maps) — Load google maps from JavaScript
-* [juliangruber/supersize](https://github.com/juliangruber/supersize) — make text as big as possible in its parent element
-* [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) — html textarea tag auto indentation
-* [stagas/schedule](https://github.com/stagas/schedule) — A multi-layered weekly-view type schedule calendar
-* [ui-component/resizable](https://github.com/ui-component/resizable) - make any dom element resizable.
-* [ui-component/draggable](https://github.com/ui-component/draggable) - make any dom element draggable.
-* [yields/crop](https://github.com/yields/crop) - Image cropper.
-* [nickjackson/forms](https://github.com/nickjackson/forms) - create forms dynamically by providing a JSON schema
-* [component-formjs/formjs](https://github.com/component-formjs/formjs) - create forms by providing a JSON specification, similar to the Drupal form API
-* [code42day/clock](https://github.com/code42day/clock) - simple hh:mm panel to be used as timepicker
-* [code42day/timepicker](https://github.com/code42day/timepicker) - hh:mm timepicker in a popover
-* [stagas/lorem](https://github.com/stagas/lorem) — Lorem ipsum text and image placeholders
-* [stagas/gallery](https://github.com/stagas/gallery) — The UI piece for a potential gallery image selector/uploader
-* [charlottegore/easing](https://github.com/charlottegore/easing) — Cubic Bezier based easing module, compatible with CSS3 cubic-bezier curves
-* [stagas/menu](https://github.com/stagas/menu) — Fork of component/menu with added features
-* [stagas/dropdown](https://github.com/stagas/dropdown) — A minimal dropdown with UX details
-* [nrako/toc](https://github.com/nrako/toc) — Table of content UI component
-* [stagas/autocomplete](https://github.com/stagas/autocomplete) — Dropdown autocomplete for input elements
-* [stagas/remote-pager](https://github.com/stagas/remote-pager) — Remote resource pager (or generic async pagination)
-* [jofan/draggy](https://github.com/jofan/Draggy) — Make elements draggable using CSS3 for moving them, great for creating sliders
-* [HubSpot/messenger](https://github.com/HubSpot/messenger) - Show messages in your app
-* [bmcmahen/cast](https://github.com/bmcmahen/cast) - Create animated, grid-based layouts. 
-* [bmcmahen/dropdown](https://github.com/bmcmahen/dropdown) - Bootstrap-inspired, vanilla javascript dropdown.
-* [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) - UI-kit inspired confirmation dialog, in pure javascript
-* [kaerus-component/menu](https://github.com/kaerus-component/menu) — Nested menu
-* [xufeng123/api-stability-indicator](https://github.com/xufeng123/api-stability-indicator) — API Stability Indicator
-* [enricomarino/deck](https://github.com/enricomarino/deck) — Deck component
-* [eugenicsarchivesca/horizontal-accordion](https://github.com/eugenicsarchivesca/horizontal-accordion) - A simple, vanilla javascript, horizontal accordion / pamphlet.
-* [ericgj/accordion](https://github.com/ericgj/accordion) — Simple vertical accordion
-* [kaerus-component/carousel](https://github.com/kaerus-component/carousel) — Carousel 
-* [Ensighten/jqueryp](https://github.com/Ensighten/jqueryp) - Quickly create new jQuery plugins and chain together jQuery plugin requires
-* [rabidmachine9/tagcloud](https://github.com/rabidmachine9/tagcloud) - A tagcloud component
-* [yields/sidebar](https://github.com/yields/sidebar) - Sidebar implementation inspired by OSX notification center.
-* [yields/colorpicker](https://github.com/yields/colorpicker) - minimal colorpicker, inspired by [http://color.hailpixel.com/](http://color.hailpixel.com/).
+* [monstercat/zoom](https://github.com/monstercat/zoom) – pure css hover zoom
+* [component/autosuggest](https://github.com/component/autosuggest) – autosuggest values for text inputs
+* [component/top](https://github.com/component/top) – transient back to top link shown on scroll
+* [component/swipe](https://github.com/component/swipe) – swipe component with touch support (image carousels etc)
+* [component/ease](https://github.com/component/ease) – easing functions
+* [component/tween](https://github.com/component/tween) – motion tween engine using "ease"
+* [component/popup](https://github.com/component/popup) – component to create a native popup window via window.open()
+* [component/progress](https://github.com/component/progress) – a circular progress indicator using canvas
+* [component/progress-notification](https://github.com/component/progress-notification) – a progress notification (upload progress for ex)
+* [component/spin](https://github.com/component/spin) – higher level spinner api, auto-positioning and scaling to target element
+* [godmodelabs/spinner](https://github.com/godmodelabs/spinner) – a flexible spinner using canvas
+* [esundahl/spin.js](https://github.com/esundahl/spin.js) – An animated CSS3 loading spinner with VML fallback for IE
+* [component/calendar](https://github.com/component/calendar) – flexible calendar ui component
+* [component/color-picker](https://github.com/component/color-picker) – simple colour picker component
+* [component/confirmation-popover](https://github.com/component/confirmation-popover) – a popover for inline confirmation
+* [component/prompt-popover](https://github.com/component/prompt-popover) – a popover for inline prompts
+* [component/confirmation-notification](https://github.com/component/confirmation-notification) – a confirmation notification (accepting friend request for ex)
+* [joshrtay/confirmation-notification](https://github.com/component/confirmation-notification) – a confirmation notification with html messages
+* [component/dialog](https://github.com/component/dialog) – a generic dialog with optional overlay, close, modal etc
+* [component/tip](https://github.com/component/tip) – tool-tip component, inspired by tipsy
+* [component/pager](https://github.com/component/pager) – pagination ui component
+* [component/popover](https://github.com/component/popover) – popover component built on top of tip
+* [component/notification](https://github.com/component/notification) – growl-style notifications
+* [component/pillbox](https://github.com/component/pillbox) – tokenized or "tag" input
+* [component/dropdown](https://github.com/component/dropdown) – drop-down menu component with structural styling
+* [component/menu](https://github.com/component/menu) – generic menu component (context menu, autocomplete, etc)
+* [brighthas/menu](https://github.com/brighthas/menu) – html5 menu component
+* [colinf/listbox-menu](https://github.com/colinf/listbox-menu) – a listbox menu component built on top of component/menu
+* [colinf/datepicker](https://github.com/colinf/datepicker) – a date picker component built on top of component/calendar and popover
+* [component/counter](https://github.com/component/counter) – a counter, great for displaying number of downloads etc
+* [component/grow](https://github.com/component/grow) – grow text areas as the user types
+* [matthewmueller/grow](https://github.com/matthewmueller/grow) – grow textareas. Will work with any input, including long lines that don't have spaces
+* [component/overlay](https://github.com/component/overlay) – page overlay, perfect for putting behind a dialog
+* [timoxley/overlay](https://github.com/timoxley/overlay) – element overlay, perfect for highlighting an element
+* [component/confirmation](https://github.com/component/confirmation) – a confirmation dialog
+* [component/more](https://github.com/component/more) – expand and collapse lists
+* [component/dropload](https://github.com/component/dropload) – drag and drop uploading of files
+* [component/drop](https://github.com/component/drop) – drag and drop uploading with a single drop event
+* [component/drop-anywhere](https://github.com/component/drop-anywhere) – drag and drop files anywhere in the document to upload
+* [adamsanderson/inline-edit](https://github.com/adamsanderson/inline-edit) – simple inline editing
+* [adamsanderson/placeholder](https://github.com/adamsanderson/placeholder) – css image placeholders, great for mockups
+* [retrofox/buttonset](https://github.com/RetroFOX/buttonset) – buttonset menu component
+* [ForbesLindesay/booting-sub-nav](https://github.com/ForbesLindesay/booting-sub-nav) – make nav-bar stick to top when you scroll down
+* [juliangruber/sorta](https://github.com/juliangruber/sorta) – preserve the ordering of html elements in the browser as updates stream in
+* [ForbesLindesay/sorter](https://github.com/ForbesLindesay/sorter) – A simple up down ui-element for indicating sort direction in column headings
+* [necolas/suit-button](https://github.com/necolas/suit-button) – a CSS template for UI buttons
+* [tomerdmnt/tag-input](https://github.com/tomerdmnt/tag-input) – an Evernote like tags input
+* [tomerdmnt/carousel](https://github.com/tomerdmnt/carousel) – Simple carousel component
+* [tomerdmnt/carousel-slide](https://github.com/tomerdmnt/carousel-slide) – Slide transition for tomerdmnt/carousel component
+* [tomerdmnt/offcanvas](https://github.com/tomerdmnt/offcanvas) – OffCanvas component as [described here](http://jasonweaver.name/lab/offcanvas/)
+* [matthewmueller/list](https://github.com/MatthewMueller/list) – Generic list component, based off of [component/menu](https://github.com/component/menu)
+* [matthewmueller/list.css](https://github.com/MatthewMueller/list.css) – Focused, flexible CSS for creating lists, forms, etc
+* [cbou/jquery-mobile](https://github.com/cbou/jquery-mobile) – jQuery Mobile Framework
+* [danzajdband/vanilla-masonry](https://github.com/danzajdband/vanilla-masonry) – Masonry layouts without any framework
+* [retrofox/datatable](https://github.com/RetroFOX/datatable) – Data table UI component
+* [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) – Display the time anywhere on your web-page
+* [btknorr/bootbox](https://github.com/btknorr/bootbox) – Twitter Bootstrap powered alert, confirm and flexible dialog boxes
+* [matthewmueller/autocomplete](https://github.com/matthewmueller/autocomplete) – Flexible autocomplete component
+* [richthegeek/select2](https://github.com/richthegeek/select2) – The Select2 plugin ([port of ivaynberg's repo](http://ivaynberg.github.com/select2/))
+* [pazguille/editable](https://github.com/pazguille/editable) – Simple and tiny in-place Editor
+* [shaunxcode/marquee](https://github.com/shaunxcode/marquee) – Marquee tool for selecting dom elements
+* [shaunxcode/draggable](https://github.com/shaunxcode/draggable) – Draggable element
+* [shaunxcode/resizable](https://github.com/shaunxcode/resizable) – Resizable element
+* [matthewmueller/brewster-form](https://github.com/matthewmueller/brewster-form) – Text input form based on the brewster iPhone app
+* [matthewmueller/input-group.css](https://github.com/MatthewMueller/input-group.css) – Create custom radio and checkbox inputs
+* [ramitos/carousel](https://github.com/ramitos/carousel) – image carousel
+* [ramitos/dots](https://github.com/ramitos/dots) – loading animation with dots
+* [ramitos/rating](https://github.com/ramitos/rating) – rating widget
+* [lauramelos/isotope](https://github.com/lauramelos/isotope) – An exquisite jQuery plugin for magical layouts
+* [bestander/tween.js](https://github.com/bestander/tween.js) – Super simple, fast and easy to use tweening engine which incorporates optimised Robert Penner's equations
+* [pinkTurtle/skrollr](https://github.com/pinkTurtle/skrollr) – Stand-alone parallax scrolling library with zero dependencies
+* [vicapow/digital-clock](https://github.com/vicapow/digital-clock) – a simple retro digital clock
+* [vastandendless/gplus-widget](https://github.com/vastandendless/gplus-widget) – google+ widget similar to Twitter's
+* [discore/fluid-modal](https://github.com/discore/fluid-modal) – Facebook inspired fluid-modal that is both vertically and horizontally centered
+* [stagas/infinite-carousel](https://github.com/stagas/infinite-carousel) – Infinite carousel / slider
+* [anthonyshort/calendar](https://github.com/anthonyshort/calendar) – Calendar with no template. Bring your own and just add some class hooks
+* [jkroso/satellite](https://github.com/jkroso/satellite) – Position one thing around another
+* [jkroso/contextmenu](https://github.com/jkroso/contextmenu) – An OTT contextmenu
+* [jsantell/dial](https://github.com/jsantell/dial) – A UI dial/knob
+* [jsantell/button](https://github.com/jsantell/button) – A UI on/off button
+* [silvinci/infinite](https://github.com/silvinci/infinite) – make an element/page infinitely scrollable
+* [stagas/tabify](https://github.com/stagas/tabify) – Convert a list to tabs
+* [educabilia/gmap](https://github.com/educabilia/gmap) – Friendlier Google Maps
+* [eldargab/google-maps](https://github.com/eldargab/google-maps) – Load google maps from JavaScript
+* [juliangruber/supersize](https://github.com/juliangruber/supersize) – make text as big as possible in its parent element
+* [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) – html textarea tag auto indentation
+* [stagas/schedule](https://github.com/stagas/schedule) – A multi-layered weekly-view type schedule calendar
+* [ui-component/resizable](https://github.com/ui-component/resizable) – make any dom element resizable.
+* [ui-component/draggable](https://github.com/ui-component/draggable) – make any dom element draggable.
+* [yields/crop](https://github.com/yields/crop) – Image cropper.
+* [nickjackson/forms](https://github.com/nickjackson/forms) – create forms dynamically by providing a JSON schema
+* [component-formjs/formjs](https://github.com/component-formjs/formjs) – create forms by providing a JSON specification, similar to the Drupal form API
+* [code42day/clock](https://github.com/code42day/clock) – simple hh:mm panel to be used as timepicker
+* [code42day/timepicker](https://github.com/code42day/timepicker) – hh:mm timepicker in a popover
+* [stagas/lorem](https://github.com/stagas/lorem) – Lorem ipsum text and image placeholders
+* [stagas/gallery](https://github.com/stagas/gallery) – The UI piece for a potential gallery image selector/uploader
+* [charlottegore/easing](https://github.com/charlottegore/easing) – Cubic Bezier based easing module, compatible with CSS3 cubic-bezier curves
+* [stagas/menu](https://github.com/stagas/menu) – Fork of component/menu with added features
+* [stagas/dropdown](https://github.com/stagas/dropdown) – A minimal dropdown with UX details
+* [nrako/toc](https://github.com/nrako/toc) – Table of content UI component
+* [stagas/autocomplete](https://github.com/stagas/autocomplete) – Dropdown autocomplete for input elements
+* [stagas/remote-pager](https://github.com/stagas/remote-pager) – Remote resource pager (or generic async pagination)
+* [jofan/draggy](https://github.com/jofan/Draggy) – Make elements draggable using CSS3 for moving them, great for creating sliders
+* [HubSpot/messenger](https://github.com/HubSpot/messenger) – Show messages in your app
+* [bmcmahen/cast](https://github.com/bmcmahen/cast) – Create animated, grid-based layouts. 
+* [bmcmahen/dropdown](https://github.com/bmcmahen/dropdown) – Bootstrap-inspired, vanilla javascript dropdown.
+* [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) – UI-kit inspired confirmation dialog, in pure javascript
+* [kaerus-component/menu](https://github.com/kaerus-component/menu) – Nested menu
+* [xufeng123/api-stability-indicator](https://github.com/xufeng123/api-stability-indicator) – API Stability Indicator
+* [enricomarino/deck](https://github.com/enricomarino/deck) – Deck component
+* [eugenicsarchivesca/horizontal-accordion](https://github.com/eugenicsarchivesca/horizontal-accordion) – A simple, vanilla javascript, horizontal accordion / pamphlet.
+* [ericgj/accordion](https://github.com/ericgj/accordion) – Simple vertical accordion
+* [kaerus-component/carousel](https://github.com/kaerus-component/carousel) – Carousel 
+* [Ensighten/jqueryp](https://github.com/Ensighten/jqueryp) – Quickly create new jQuery plugins and chain together jQuery plugin requires
+* [rabidmachine9/tagcloud](https://github.com/rabidmachine9/tagcloud) – A tagcloud component
+* [yields/sidebar](https://github.com/yields/sidebar) – Sidebar implementation inspired by OSX notification center.
+* [yields/colorpicker](https://github.com/yields/colorpicker) – minimal colorpicker, inspired by [http://color.hailpixel.com/](http://color.hailpixel.com/).
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
-* [component/onload](https://github.com/component/onload) - DOM element onload transitions (fade in images etc)
-* [markgandolfo/el.js](https://github.com/markgandolfo/el.js) - Create dom elements, quickly and easily
-* [component/sort](https://github.com/component/sort) — sort dom elements
-* [jb55/tablesort](https://github.com/jb55/tablesort) — sortable tables using component/sort
-* [component/css](https://github.com/component/css) — element css manipulation helper
-* [component/filter](https://github.com/component/filter) — dynamic dom filtering via callback (inline search, etc)
-* [component/event](https://github.com/component/event) — low-level event binding
-* [component/events](https://github.com/component/events) — high level event binding built on `event-manager`
-* [component/delegate](https://github.com/component/delegate) — low-level event delegation
-* [jonathanong/delegate](https://github.com/jonathanong/delegate) - event delegation
-* [ftlabs/dom-delegate](https://github.com/ftlabs/dom-delegate) — low-level DOM event delegation
-* [component/delegates](https://github.com/component/delegates) — high level event binding built on `event-manager`
-* [component/event-manager](https://github.com/component/event-manager) — abstract high level event subscription mechanism
-* [javve/events](https://github.com/javve/events) — bind event to a collection of elements
-* [component/dom](https://github.com/component/dom) — jQuery inspired DOM traversal / manipulation component
-* [component/matches-selector](https://github.com/component/matches-selector) — Check if an element matches a given selector
-* [ericclemmons/unique-selector](https://github.com/ericclemmons/unique-selector) — Given a DOM node, return a unique CSS selector matching only that element
+* [component/onload](https://github.com/component/onload) – DOM element onload transitions (fade in images etc)
+* [markgandolfo/el.js](https://github.com/markgandolfo/el.js) – Create dom elements, quickly and easily
+* [component/sort](https://github.com/component/sort) – sort dom elements
+* [jb55/tablesort](https://github.com/jb55/tablesort) – sortable tables using component/sort
+* [component/css](https://github.com/component/css) – element css manipulation helper
+* [component/filter](https://github.com/component/filter) – dynamic dom filtering via callback (inline search, etc)
+* [component/event](https://github.com/component/event) – low-level event binding
+* [component/events](https://github.com/component/events) – high level event binding built on `event-manager`
+* [component/delegate](https://github.com/component/delegate) – low-level event delegation
+* [jonathanong/delegate](https://github.com/jonathanong/delegate) – event delegation
+* [ftlabs/dom-delegate](https://github.com/ftlabs/dom-delegate) – low-level DOM event delegation
+* [component/delegates](https://github.com/component/delegates) – high level event binding built on `event-manager`
+* [component/event-manager](https://github.com/component/event-manager) – abstract high level event subscription mechanism
+* [javve/events](https://github.com/javve/events) – bind event to a collection of elements
+* [component/dom](https://github.com/component/dom) – jQuery inspired DOM traversal / manipulation component
+* [component/matches-selector](https://github.com/component/matches-selector) – Check if an element matches a given selector
+* [ericclemmons/unique-selector](https://github.com/ericclemmons/unique-selector) – Given a DOM node, return a unique CSS selector matching only that element
 * [timoxley/css-path](https://github.com/timoxley/css-path) – Get CSS path to an element. 
-* [component/domify](https://github.com/component/domify) — turn HTML into DOM elements
-* [microjs/DOMinate](https://github.com/microjs/DOMinate) — parse json to create DOM elements
-* [component/escape-html](https://github.com/component/escape-html) — escape HTML entities in a string
-* [component/classes](https://github.com/component/classes) — cross-browser element class manipulation (add, remove, toggle, etc)
-* [component/zest](https://github.com/component/zest) — a fast, lightweight, and extensible CSS selector engine
-* [component/query](https://github.com/component/query) — unified dom query interface with fallback support
-* [component/query-zest](https://github.com/component/query-zest) — zest support for `query`
-* [jamischarles/query-qwery](https://github.com/jamischarles/query-qwery) — qwery support for `query`
-* [component/jquery](https://github.com/component/jquery) — the jQuery you already know
-* [component/zepto](https://github.com/component/zepto) — the smaller webkit-only jQuery
-* [component/removed](https://github.com/component/removed) — invoke a callback when the element is removed from the dom
-* [component/inserted](https://github.com/component/inserted) — invoke a callback when the element is inserted into the dom
-* [component/within-document](https://github.com/component/within-document) — check if an element is within the document
-* [discore/closest](https://github.com/discore/closest) - given an element, finds the nearest ancestor that matches a given selector. Synonymous to jQuery's `$.fn.closest` and `$.fn.parents` methods
-* [discore/children](https://github.com/discore/children) - get the children of an element with an optional selector filter
-* [discore/siblings](https://github.com/discore/siblings) - get the siblings of an element with an optional selector, direction (next, prev), and limit
-* [discore/remove](https://github.com/discore/remove) - remove elements from the document
-* [adamsanderson/trigger-event](https://github.com/adamsanderson/trigger-event) — trigger native DOM events
-* [componitable/editable](https://github.com/componitable/editable) — provides an API for developing in-line editing controls (click to edit, blur to save)
-* [timoxley/xpath](https://github.com/timoxley/xpath) — generate xpaths from dom elements
-* [timoxley/xpath2css](https://github.com/timoxley/xpath2css) — convert simple xpaths to css selectors
-* [tmcw/happen](https://github.com/tmcw/happen) — native browser mouse and key events with optional jQuery bindings
-* [tomerdmnt/offset](https://github.com/tomerdmnt/offset) — get element's offset in the document
-* [timoxley/offset](https://github.com/timoxley/offset) — Get offset of an element within the viewport
-* [anthonyshort/offset](https://github.com/anthonyshort/offset) — Another way to get the offset of an element on the page
-* [rvagg/traversty](https://github.com/rvagg/traversty) — comprehensive DOM collection management and traversal with a jQuery inspired interface
-* [yields/data](https://github.com/yields/data) — attach data to elements, think `$.data()`
-* [shaunxcode/elements-overlap](https://github.com/shaunxcode/elements-overlap) — determine if two dom elements overlap
-* [ForbesLindesay/to-element-array](https://github.com/ForbesLindesay/to-element-array) — Turn a query-string, element, or collection of elements into a real array
-* [timoxley/element-collection](https://github.com/timoxley/element-collection) — Simple Enumerable DOM Element Collection
-* [shaunxcode/bounding-dimensions](https://github.com/shaunxcode/bounding-dimensions) — get bounding dimensions for elements
-* [ramitos/iseventsupported](https://github.com/ramitos/iseventsupported) — detect event support in browsers ([kangax/iseventsupported](https://github.com/kangax/iseventsupported) fork)
-* [ramitos/mousewheel](https://github.com/ramitos/mousewheel) — cross-browser `wheel` event handling based on [Mozilla wheel shim](https://developer.mozilla.org/en-US/docs/Mozilla_event_reference/wheel#Listening_to_this_event_across_browser)
-* [richthegeek/jquery-mousewheel](https://github.com/richthegeek/jquery-mousewheel) - A jQuery plugin that adds cross-browser mouse wheel support.
-* [matthewmueller/helix](https://github.com/matthewmueller/helix) — jQuery-like DOM manipulation. Tiny (1kb)
-* [ramitos/resize](https://github.com/ramitos/resize) — resize event for any DOM element with polling
-* [matthewmueller/json-to-dom](https://github.com/matthewmueller/json-to-dom) — fill in DOM nodes with JSON
-* [ramitos/resizable-textarea](https://github.com/ramitos/resizable-textarea) — make a textarea auto resizable
-* [creationix/dombuilder](https://github.com/creationix/dombuilder) — an easy dombuilder using json-ml style syntax
-* [javve/get-by-class](https://github.com/javve/get-by-class) — cross browser implementation of getElementsByClassName
-* [javve/get-attribute](https://github.com/javve/get-attribute) — cross browser and convenient implementation of getAttribute
-* [component/value](https://github.com/component/value) — get/set form field values
-* [nickjackson/val](https://github.com/nickjackson/val) — get/set element value - inspired by jQuery .val()
-* [matthewmueller/end-of](http://github.com/matthewmueller/end-of) — Check to see if you're at the end of an input element or textarea. Useful for "drifting" textareas
-* [nathan7/microdata](https://github.com/nathan7/microdata) — a component for extracting HTML5 microdata in the browser
-* [matthewmueller/switcher](http://github.com/matthewmueller/switcher) — Switch between elements using a class. Ensures that you can only select one element at a time
-* [matthewp/text](http://github.com/matthewp/text) — Cross browser DOM inner text manipulation.
-* [matthewp/attr](http://github.com/matthewp/attr) — Cross browser DOM attribute manipulation.
-* [code42day/dataset](https://github.com/code42day/dataset) — Cross browser DOM dataset manipulation.
-* [anthonyshort/waypoints](https://github.com/anthonyshort/waypoints) — Fire methods when points on the page are reached. Useful for adding animations when scrolling down the page
-* [jb55/domready](https://github.com/jb55/domready) — Lets you know when the dom is ready
-* [jamischarles/node-ready](https://github.com/jamischarles/node-ready) — Fires callback when a specified node is ready in the DOM for access.
-* [jkroso/position](https://github.com/jkroso/position) — provides useful information when working with positioned elements
-* [jkroso/dom-event](https://github.com/jkroso/dom-event) — helper for creating dom event objects
-* [jsantell/rotate](https://github.com/jsantell/rotate) — helper for CSS3 rotations
-* [ecarter/css-emitter](https://github.com/ecarter/css-emitter) — Lets you know when css `transition` & `animation` events end
-* [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) — CSS animation event types detection (`start`, `iteration`, `end`)
-* [kelonye/jquery-ui](https://github.com/kelonye/jquery-ui) — jQuery-ui component
-* [fat/bean](https://github.com/fat/bean) — An events API for JavaScript
-* [yields/wrap](https://github.com/yields/wrap) - wrap an element.
-* [yields/before](https://github.com/yields/before) - insert before element.
-* [ecarter/dragdrop](https://github.com/ecarter/dragdrop) — dead simple drag and drop event handling
-* [manuelstofer/pflock](https://github.com/manuelstofer/pflock) — two way data bindings
-* [ianstormtaylor/animate](https://github.com/ianstormtaylor/animate) - easily apply animate.css animations to elements via Javascript.
-* [pazguille/horwheel](https://github.com/pazguille/horwheel) - Scroll horizontally with mouse wheel.
+* [component/domify](https://github.com/component/domify) – turn HTML into DOM elements
+* [microjs/DOMinate](https://github.com/microjs/DOMinate) – parse json to create DOM elements
+* [component/escape-html](https://github.com/component/escape-html) – escape HTML entities in a string
+* [component/classes](https://github.com/component/classes) – cross-browser element class manipulation (add, remove, toggle, etc)
+* [component/zest](https://github.com/component/zest) – a fast, lightweight, and extensible CSS selector engine
+* [component/query](https://github.com/component/query) – unified dom query interface with fallback support
+* [component/query-zest](https://github.com/component/query-zest) – zest support for `query`
+* [jamischarles/query-qwery](https://github.com/jamischarles/query-qwery) – qwery support for `query`
+* [component/jquery](https://github.com/component/jquery) – the jQuery you already know
+* [component/zepto](https://github.com/component/zepto) – the smaller webkit-only jQuery
+* [component/removed](https://github.com/component/removed) – invoke a callback when the element is removed from the dom
+* [component/inserted](https://github.com/component/inserted) – invoke a callback when the element is inserted into the dom
+* [component/within-document](https://github.com/component/within-document) – check if an element is within the document
+* [discore/closest](https://github.com/discore/closest) – given an element, finds the nearest ancestor that matches a given selector. Synonymous to jQuery's `$.fn.closest` and `$.fn.parents` methods
+* [discore/children](https://github.com/discore/children) – get the children of an element with an optional selector filter
+* [discore/siblings](https://github.com/discore/siblings) – get the siblings of an element with an optional selector, direction (next, prev), and limit
+* [discore/remove](https://github.com/discore/remove) – remove elements from the document
+* [adamsanderson/trigger-event](https://github.com/adamsanderson/trigger-event) – trigger native DOM events
+* [componitable/editable](https://github.com/componitable/editable) – provides an API for developing in-line editing controls (click to edit, blur to save)
+* [timoxley/xpath](https://github.com/timoxley/xpath) – generate xpaths from dom elements
+* [timoxley/xpath2css](https://github.com/timoxley/xpath2css) – convert simple xpaths to css selectors
+* [tmcw/happen](https://github.com/tmcw/happen) – native browser mouse and key events with optional jQuery bindings
+* [tomerdmnt/offset](https://github.com/tomerdmnt/offset) – get element's offset in the document
+* [timoxley/offset](https://github.com/timoxley/offset) – Get offset of an element within the viewport
+* [anthonyshort/offset](https://github.com/anthonyshort/offset) – Another way to get the offset of an element on the page
+* [rvagg/traversty](https://github.com/rvagg/traversty) – comprehensive DOM collection management and traversal with a jQuery inspired interface
+* [yields/data](https://github.com/yields/data) – attach data to elements, think `$.data()`
+* [shaunxcode/elements-overlap](https://github.com/shaunxcode/elements-overlap) – determine if two dom elements overlap
+* [ForbesLindesay/to-element-array](https://github.com/ForbesLindesay/to-element-array) – Turn a query-string, element, or collection of elements into a real array
+* [timoxley/element-collection](https://github.com/timoxley/element-collection) – Simple Enumerable DOM Element Collection
+* [shaunxcode/bounding-dimensions](https://github.com/shaunxcode/bounding-dimensions) – get bounding dimensions for elements
+* [ramitos/iseventsupported](https://github.com/ramitos/iseventsupported) – detect event support in browsers ([kangax/iseventsupported](https://github.com/kangax/iseventsupported) fork)
+* [ramitos/mousewheel](https://github.com/ramitos/mousewheel) – cross-browser `wheel` event handling based on [Mozilla wheel shim](https://developer.mozilla.org/en-US/docs/Mozilla_event_reference/wheel#Listening_to_this_event_across_browser)
+* [richthegeek/jquery-mousewheel](https://github.com/richthegeek/jquery-mousewheel) – A jQuery plugin that adds cross-browser mouse wheel support.
+* [matthewmueller/helix](https://github.com/matthewmueller/helix) – jQuery-like DOM manipulation. Tiny (1kb)
+* [ramitos/resize](https://github.com/ramitos/resize) – resize event for any DOM element with polling
+* [matthewmueller/json-to-dom](https://github.com/matthewmueller/json-to-dom) – fill in DOM nodes with JSON
+* [ramitos/resizable-textarea](https://github.com/ramitos/resizable-textarea) – make a textarea auto resizable
+* [creationix/dombuilder](https://github.com/creationix/dombuilder) – an easy dombuilder using json-ml style syntax
+* [javve/get-by-class](https://github.com/javve/get-by-class) – cross browser implementation of getElementsByClassName
+* [javve/get-attribute](https://github.com/javve/get-attribute) – cross browser and convenient implementation of getAttribute
+* [component/value](https://github.com/component/value) – get/set form field values
+* [nickjackson/val](https://github.com/nickjackson/val) – get/set element value - inspired by jQuery .val()
+* [matthewmueller/end-of](http://github.com/matthewmueller/end-of) – Check to see if you're at the end of an input element or textarea. Useful for "drifting" textareas
+* [nathan7/microdata](https://github.com/nathan7/microdata) – a component for extracting HTML5 microdata in the browser
+* [matthewmueller/switcher](http://github.com/matthewmueller/switcher) – Switch between elements using a class. Ensures that you can only select one element at a time
+* [matthewp/text](http://github.com/matthewp/text) – Cross browser DOM inner text manipulation.
+* [matthewp/attr](http://github.com/matthewp/attr) – Cross browser DOM attribute manipulation.
+* [code42day/dataset](https://github.com/code42day/dataset) – Cross browser DOM dataset manipulation.
+* [anthonyshort/waypoints](https://github.com/anthonyshort/waypoints) – Fire methods when points on the page are reached. Useful for adding animations when scrolling down the page
+* [jb55/domready](https://github.com/jb55/domready) – Lets you know when the dom is ready
+* [jamischarles/node-ready](https://github.com/jamischarles/node-ready) – Fires callback when a specified node is ready in the DOM for access.
+* [jkroso/position](https://github.com/jkroso/position) – provides useful information when working with positioned elements
+* [jkroso/dom-event](https://github.com/jkroso/dom-event) – helper for creating dom event objects
+* [jsantell/rotate](https://github.com/jsantell/rotate) – helper for CSS3 rotations
+* [ecarter/css-emitter](https://github.com/ecarter/css-emitter) – Lets you know when css `transition` & `animation` events end
+* [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) – CSS animation event types detection (`start`, `iteration`, `end`)
+* [kelonye/jquery-ui](https://github.com/kelonye/jquery-ui) – jQuery-ui component
+* [fat/bean](https://github.com/fat/bean) – An events API for JavaScript
+* [yields/wrap](https://github.com/yields/wrap) – wrap an element.
+* [yields/before](https://github.com/yields/before) – insert before element.
+* [ecarter/dragdrop](https://github.com/ecarter/dragdrop) – dead simple drag and drop event handling
+* [manuelstofer/pflock](https://github.com/manuelstofer/pflock) – two way data bindings
+* [ianstormtaylor/animate](https://github.com/ianstormtaylor/animate) – easily apply animate.css animations to elements via Javascript.
+* [pazguille/horwheel](https://github.com/pazguille/horwheel) – Scroll horizontally with mouse wheel.
 * [adamsanderson/wysiwyg](https://github.com/adamsanderson/wysiwyg) – Want to roll your own WYSIWYG editor? This will help you get started.
 * [adamsanderson/caret](https://github.com/adamsanderson/caret) – Observe and manipulate the text caret, useful when working with `contenteditable` elements.
-* [jkroso/dom-emitter](https://github.com/jkroso/dom-emitter) - manage the events of a DOM element
-* [kaerus-component/event](https://github.com/kaerus-component/event) — Dom events
-* [jkroso/computed-style](https://github.com/jkroso/computed-style) - cross browser getComputedStyle
-* [ftlabs/ftscroller](https://github.com/ftlabs/ftscroller) - cross-browser Javascript/CSS library to allow touch, mouse or scrollwheel scrolling within specified elements, with pagination, snapping and bouncing support
-* [richthegeek/antiscroll](https://github.com/richthegeek/antiscroll) - OS X Lion style cross-browser native scrolling on the web that gets out of the way.
-* [stagas/dom-lite](https://github.com/stagas/dom-lite) — Not fancy dom helper utils
-* [stagas/binder](https://github.com/stagas/binder) — High level common api for event/delegate.
-* [segmentio/on-body](https://github.com/segmentio/on-body) - calls back after document.body exists.
-* [kaerus-component/script](https://github.com/kaerus-component/script) — Script injection
-* [timoxley/script-loader](https://github.com/timoxley/script-loader) — simple on-demand script loader
-* [eldargab/load-script](https://github.com/eldargab/load-script) — cross browser load script function
-* [matthewmueller/remember](https://github.com/matthewmueller/remember) - Use localstorage to remember input values. Supports textareas and inputs including radio buttons and checkboxes.
-* [puckey/dot-dev](https://github.com/puckey/dot-dev) - Tells you whether the document is being served from a .dev domain.
-* [puckey/is-retina](https://github.com/puckey/is-retina) - Detects whether the device has a retina display.
-* [puckey/toggle](https://github.com/puckey/toggle) - Display or hide an element.
-* [enricomarino/swipe](https://github.com/enricomarino/swipe) - Swipe component with touch support.
-* [twolfson/computedStyle](https://github.com/twolfson/computedStyle) - Cross-browser currentStyle/getComputedStyle implementation with unit tests and JS and CSS property name support.
-* [mikanda/maximize](https://github.com/mikanda/maximize) - Dynamic cross browser maximizer for any DOM element.
-* [mikanda/window-size](https://github.com/mikanda/window-size) - Get the window size as an object.
-* [yields/scrolltop](https://github.com/yields/scrolltop) - get the window's scrolltop value.
-* [pgherveou/prefix](https://github.com/pgherveou/prefix) - get prefixed style property
-* [pgherveou/transitionend](https://github.com/pgherveou/transitionend) - get transitionend event name
+* [jkroso/dom-emitter](https://github.com/jkroso/dom-emitter) – manage the events of a DOM element
+* [kaerus-component/event](https://github.com/kaerus-component/event) – Dom events
+* [jkroso/computed-style](https://github.com/jkroso/computed-style) – cross browser getComputedStyle
+* [ftlabs/ftscroller](https://github.com/ftlabs/ftscroller) – cross-browser Javascript/CSS library to allow touch, mouse or scrollwheel scrolling within specified elements, with pagination, snapping and bouncing support
+* [richthegeek/antiscroll](https://github.com/richthegeek/antiscroll) – OS X Lion style cross-browser native scrolling on the web that gets out of the way.
+* [stagas/dom-lite](https://github.com/stagas/dom-lite) – Not fancy dom helper utils
+* [stagas/binder](https://github.com/stagas/binder) – High level common api for event/delegate.
+* [segmentio/on-body](https://github.com/segmentio/on-body) – calls back after document.body exists.
+* [kaerus-component/script](https://github.com/kaerus-component/script) – Script injection
+* [timoxley/script-loader](https://github.com/timoxley/script-loader) – simple on-demand script loader
+* [eldargab/load-script](https://github.com/eldargab/load-script) – cross browser load script function
+* [matthewmueller/remember](https://github.com/matthewmueller/remember) – Use localstorage to remember input values. Supports textareas and inputs including radio buttons and checkboxes.
+* [puckey/dot-dev](https://github.com/puckey/dot-dev) – Tells you whether the document is being served from a .dev domain.
+* [puckey/is-retina](https://github.com/puckey/is-retina) – Detects whether the device has a retina display.
+* [puckey/toggle](https://github.com/puckey/toggle) – Display or hide an element.
+* [enricomarino/swipe](https://github.com/enricomarino/swipe) – Swipe component with touch support.
+* [twolfson/computedStyle](https://github.com/twolfson/computedStyle) – Cross-browser currentStyle/getComputedStyle implementation with unit tests and JS and CSS property name support.
+* [mikanda/maximize](https://github.com/mikanda/maximize) – Dynamic cross browser maximizer for any DOM element.
+* [mikanda/window-size](https://github.com/mikanda/window-size) – Get the window size as an object.
+* [yields/scrolltop](https://github.com/yields/scrolltop) – get the window's scrolltop value.
+* [pgherveou/prefix](https://github.com/pgherveou/prefix) – get prefixed style property
+* [pgherveou/transitionend](https://github.com/pgherveou/transitionend) – get transitionend event name
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
 
-* [guille/ms.js](https://github.com/guille/ms.js) — `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
-* [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) — `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
-* [juliangruber/span](https://github.com/juliangruber/span) — `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
-* [timoxley/keycode](https://github.com/timoxley/keycode) — `keycode(13) => "Enter"` & `keycode('Esc') => 27`
-* [superjoe30/diacritics](https://github.com/superjoe30/diacritics) — `removeDiacritics("Iлｔèｒｎåｔïｏｎɑｌíƶａｔï߀ԉ") => "internationalization"`
-* [juliangruber/ts](https://github.com/juliangruber/ts) — `ts(1352700000) => 'Mon Nov 12 2012 07:00:00 GMT+0100 (CET) (6h 45m 24s ago)'`
-* [mattcg/har-to-curl](https://github.com/mattcg/har-to-curl) — convert a HAR (HTTP Archive) object to a cURL command
-* [philbooth/css-time.js](https://github.com/philbooth/css-time.js) — converts milliseconds to and from CSS time
-* [cristiandouce/csv](https://github.com/cristiandouce/csv) - Comma-separated values component.
+* [guille/ms.js](https://github.com/guille/ms.js) – `ms(5000) => "5 seconds"` & `m('1 minute') => 60000`
+* [visionmedia/bytes.js](https://github.com/visionmedia/bytes.js) – `bytes('1kb') => 1024` & `bytes(1073741824 ) => "1gb"`
+* [juliangruber/span](https://github.com/juliangruber/span) – `span(266400000) => "3d 2h"` & `span('3days 2 h') => 266400000`
+* [timoxley/keycode](https://github.com/timoxley/keycode) – `keycode(13) => "Enter"` & `keycode('Esc') => 27`
+* [superjoe30/diacritics](https://github.com/superjoe30/diacritics) – `removeDiacritics("Iлｔèｒｎåｔïｏｎɑｌíƶａｔï߀ԉ") => "internationalization"`
+* [juliangruber/ts](https://github.com/juliangruber/ts) – `ts(1352700000) => 'Mon Nov 12 2012 07:00:00 GMT+0100 (CET) (6h 45m 24s ago)'`
+* [mattcg/har-to-curl](https://github.com/mattcg/har-to-curl) – convert a HAR (HTTP Archive) object to a cURL command
+* [philbooth/css-time.js](https://github.com/philbooth/css-time.js) – converts milliseconds to and from CSS time
+* [cristiandouce/csv](https://github.com/cristiandouce/csv) – Comma-separated values component.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
 
-* [component/emitter](https://github.com/component/emitter) — an event emitter, similar to the one built into node
-* [eldargab/hooks-emitter](https://github.com/eldargab/hooks-emitter) - an event emitter, but for hooks.
-* [js-coder/observable](https://github.com/js-coder/observable) — an event system for JavaScript libraries
-* [matthewmueller/æmitter](https://github.com/MatthewMueller/aemitter) - asynchronous event emitter.
-* [component/bus](https://github.com/component/bus) — application-wide event bus component (a singleton `Emitter`)
-* [juliangruber/stream](https://github.com/juliangruber/stream) — the stream module from node core, using `Emitter`
-* [juliangruber/fwd](https://github.com/juliangruber/fwd) — Forward one (emitter|stream)'s events to another. Filter with rules and functions on-the-fly
-* [juliangruber/streamback](https://github.com/juliangruber/streamback) — Turn repeatedly called callbacks into streams. Pass a stream back!
-* [juliangruber/events](https://github.com/juliangruber/events) — node's events module as a wrapper around `component/emitter`
-* [juliangruber/through](https://github.com/juliangruber/through) — simple way to create a ReadableWritable stream that works
-* [juliangruber/duplexer](https://github.com/juliangruber/duplexer) — Creates a duplex stream
-* [juliangruber/min-wait](https://github.com/juliangruber/min-wait) — Through stream that buffers data for at least x milliseconds
-* [henriknorberg/domnode-dom](https://github.com/henriknorberg/domnode-dom) — Turns DOM elements into streams
-* [godmodelabs/tee](https://github.com/godmodelabs/tee) — tee(1) for javascript
-* [matthewmueller/events](http://github.com/matthewmueller/events) — Stand-alone event bindings, based on how Backbone's views handle events
-* [jamischarles/custom-evt-manager](https://github.com/jamischarles/custom-evt-manager) — wrapper for gorillatron/mediator that binds ONE single mediator object to a global window object for easy cross component custom events
-* [gorillatron/mediator](https://github.com/gorillatron/mediator) — mediator that does namespaced pub-sub. For loosely coupled communication between modules/widgets
-* [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) — Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
-* [then/promise](https://github.com/then/promise) — A bare bones promise implementation to build off
-* [then/is-promise](https://github.com/then/is-promise) — A simple function to test whether a variable represents a promise (promises/A+ compliant)
-* [microjs/q](https://github.com/microjs/q) — A heavyweight promise implementation, perfect for serious async work
-* [jkroso/Laissez-faire](https://github.com/jkroso/Laissez-faire) — A Promise class. Simple, Fast, and user friendly
-* [pazguille/jvent](https://github.com/pazguille/jvent) — Event Emitter Class for the browser based on NodeJS EventEmitter
-* [superjoe30/throttled](https://github.com/superjoe30/throttled) — create functions which only run once per event loop
-* [component/rect](https://github.com/component/rect) — abstract `Rect` prototype for canvas, dom selection rects, etc
-* [mattcg/tiny-deferred](https://github.com/mattcg/tiny-deferred) — a tiny deferred object constructor
-* [eldargab/make-flow](https://github.com/eldargab/make-flow) — Make style control flow
-* [compositejs/eventemitter](https://github.com/compositejs/eventemitter) — API compatible port of Node.js' EventEmitter to the browser.
-* [compositejs/stream](https://github.com/compositejs/stream.git) — API compatible port of Node.js' Stream to the browser.
-* [compositejs/detect](https://github.com/compositejs/detect.git) — Detect your environment: Node.js, Browser, and CommonJS.
-* [RobertWHurst/LucidJS](https://github.com/RobertWHurst/LucidJS) - Chainable event emitter library.
-* [marcelklehr/intervarl](https://github.com/marcelklehr/intervarl) - Variable intervals. (dynamically change the interval period)
-* [kaerus-component/emitter](https://github.com/kaerus-component/emitter) — Event emitter
-* [kaerus-component/promise](https://github.com/kaerus-component/promise) — A+/Promises
-* [kaerus-component/statemachine](https://github.com/kaerus-component/statemachine) - Statemachine
-* [pazguille/mediumjs](https://github.com/pazguille/mediumjs) — A small library that implements the Mediator Pattern.
-* [juliangruber/periodic](https://github.com/juliangruber/periodic) — Reliable periodic events.
-* [juliangruber/encounter](https://github.com/juliangruber/encounter) — Flexible reliable counting.
-* [jonathanong/array-parallel](https://github.com/jonathanong/array-parallel) - Call an array of asynchronous functions in parallel
-* [jonathanong/array-series](https://github.com/jonathanong/array-series) - Call an array of asynchronous functions in series
-* [pluma/sublish](https://github.com/pluma/sublish) - Minimalist publish/subscribe
-* [bergie/noflo](https://github.com/bergie/noflo) - Flow-based programming framework
+* [component/emitter](https://github.com/component/emitter) – an event emitter, similar to the one built into node
+* [eldargab/hooks-emitter](https://github.com/eldargab/hooks-emitter) – an event emitter, but for hooks.
+* [js-coder/observable](https://github.com/js-coder/observable) – an event system for JavaScript libraries
+* [matthewmueller/æmitter](https://github.com/MatthewMueller/aemitter) – asynchronous event emitter.
+* [component/bus](https://github.com/component/bus) – application-wide event bus component (a singleton `Emitter`)
+* [juliangruber/stream](https://github.com/juliangruber/stream) – the stream module from node core, using `Emitter`
+* [juliangruber/fwd](https://github.com/juliangruber/fwd) – Forward one (emitter|stream)'s events to another. Filter with rules and functions on-the-fly
+* [juliangruber/streamback](https://github.com/juliangruber/streamback) – Turn repeatedly called callbacks into streams. Pass a stream back!
+* [juliangruber/events](https://github.com/juliangruber/events) – node's events module as a wrapper around `component/emitter`
+* [juliangruber/through](https://github.com/juliangruber/through) – simple way to create a ReadableWritable stream that works
+* [juliangruber/duplexer](https://github.com/juliangruber/duplexer) – Creates a duplex stream
+* [juliangruber/min-wait](https://github.com/juliangruber/min-wait) – Through stream that buffers data for at least x milliseconds
+* [henriknorberg/domnode-dom](https://github.com/henriknorberg/domnode-dom) – Turns DOM elements into streams
+* [godmodelabs/tee](https://github.com/godmodelabs/tee) – tee(1) for javascript
+* [matthewmueller/events](http://github.com/matthewmueller/events) – Stand-alone event bindings, based on how Backbone's views handle events
+* [jamischarles/custom-evt-manager](https://github.com/jamischarles/custom-evt-manager) – wrapper for gorillatron/mediator that binds ONE single mediator object to a global window object for easy cross component custom events
+* [gorillatron/mediator](https://github.com/gorillatron/mediator) – mediator that does namespaced pub-sub. For loosely coupled communication between modules/widgets
+* [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) – Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
+* [then/promise](https://github.com/then/promise) – A bare bones promise implementation to build off
+* [then/is-promise](https://github.com/then/is-promise) – A simple function to test whether a variable represents a promise (promises/A+ compliant)
+* [microjs/q](https://github.com/microjs/q) – A heavyweight promise implementation, perfect for serious async work
+* [jkroso/Laissez-faire](https://github.com/jkroso/Laissez-faire) – A Promise class. Simple, Fast, and user friendly
+* [pazguille/jvent](https://github.com/pazguille/jvent) – Event Emitter Class for the browser based on NodeJS EventEmitter
+* [superjoe30/throttled](https://github.com/superjoe30/throttled) – create functions which only run once per event loop
+* [component/rect](https://github.com/component/rect) – abstract `Rect` prototype for canvas, dom selection rects, etc
+* [mattcg/tiny-deferred](https://github.com/mattcg/tiny-deferred) – a tiny deferred object constructor
+* [eldargab/make-flow](https://github.com/eldargab/make-flow) – Make style control flow
+* [compositejs/eventemitter](https://github.com/compositejs/eventemitter) – API compatible port of Node.js' EventEmitter to the browser.
+* [compositejs/stream](https://github.com/compositejs/stream.git) – API compatible port of Node.js' Stream to the browser.
+* [compositejs/detect](https://github.com/compositejs/detect.git) – Detect your environment: Node.js, Browser, and CommonJS.
+* [RobertWHurst/LucidJS](https://github.com/RobertWHurst/LucidJS) – Chainable event emitter library.
+* [marcelklehr/intervarl](https://github.com/marcelklehr/intervarl) – Variable intervals. (dynamically change the interval period)
+* [kaerus-component/emitter](https://github.com/kaerus-component/emitter) – Event emitter
+* [kaerus-component/promise](https://github.com/kaerus-component/promise) – A+/Promises
+* [kaerus-component/statemachine](https://github.com/kaerus-component/statemachine) – Statemachine
+* [pazguille/mediumjs](https://github.com/pazguille/mediumjs) – A small library that implements the Mediator Pattern.
+* [juliangruber/periodic](https://github.com/juliangruber/periodic) – Reliable periodic events.
+* [juliangruber/encounter](https://github.com/juliangruber/encounter) – Flexible reliable counting.
+* [jonathanong/array-parallel](https://github.com/jonathanong/array-parallel) – Call an array of asynchronous functions in parallel
+* [jonathanong/array-series](https://github.com/jonathanong/array-series) – Call an array of asynchronous functions in series
+* [pluma/sublish](https://github.com/pluma/sublish) – Minimalist publish/subscribe
+* [bergie/noflo](https://github.com/bergie/noflo) – Flow-based programming framework
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
 
-* [gorillatron/funcmatch](https://github.com/gorillatron/funcmatch) — Pattern matching. Create typed functions.
-* [jb55/ap](https://github.com/jb55/ap) — apply function, otherwise return value
-* [component/once](https://github.com/component/once) — make a function callback only once, otherwise noop
-* [component/to-function](https://github.com/component/to-function) — convert various inputs to a callback function
-* [manuelstofer/foreach](https://github.com/manuelstofer/foreach) — foreach component + npm
-* [component/bind](https://github.com/component/bind) — function binding like `Function#bind`
-* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) — underscore's [debounce](http://underscorejs.org/#debounce) function as a component
-* [jonathanong/debounce-hashed](https://github.com/jonathanong/debounce-hashed) — debounce a function based on a hash created by its arguments
-* [component/throttle](https://github.com/component/throttle) — throttle a function
-* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) — underscore's [throttle](http://underscorejs.org/#throttle) function as a component
-* [bestiejs/lodash](https://github.com/bestiejs/lodash) — A low-level utility library delivering consistency, customization, performance, and extra features
-* [component/underscore](https://github.com/component/underscore) — helpers for writing functional JavaScript
-* [timoxley/get](https://github.com/timoxley/get) — use map/reduce/etc with properties without anonymous function wrappers
-* [ForbesLindesay/curry](https://github.com/ForbesLindesay/curry) — Curry a function in JavaScript
-* [ForbesLindesay/to-bool-function](https://github.com/ForbesLindesay/to-bool-function) — Convert things to functions for use in some/filter/every etc
-* [timoxley/next-tick](https://github.com/timoxley/next-tick) — faster setTimeout(fn, 0)
-* [timoxley/async-compose](https://github.com/timoxley/async-compose) — compose async function chains
-* [cvdlab/f](https://github.com/cvdlab/f) — JavaScript functional library
-* [shannonmoeller/func.js](https://github.com/shannonmoeller/func.js) — A better JavaScript constructor pattern
-* [gjohnson/pluck](https://github.com/gjohnson/pluck) — composes a function to pluck property values from arrays or objects
-* [hughsk/shuffler](https://github.com/hughsk/shuffler) — swaps around the order of a function's arguments by index
-* [silvinci/sanitize-arguments](https://github.com/silvinci/sanitize-arguments) — Sanitize and order a function's arguments
-* [stagas/interval](https://github.com/stagas/interval) — Function interval decorator
-* [raganwald/YouAreDaChef](https://github.com/raganwald/YouAreDaChef) — powerful method combinations
-* [segmentio/after](https://github.com/segmentio/after) - call a function after n times, just like in underscore.
-* [code42day/limiter](https://github.com/code42day/limiter) - limit the rate of function calls to one per period
-* [brighthas/jsdi](https://github.com/brighthas/jsdi) - DI - Dependency Injection , Inversion of Control - IoC , for JS.
-* [nathan7/fcomp](https://github.com/nathan7/fcomp) - Function composition.
-* [nathan7/memoize](https://github.com/nathan7/memoize) - underscore's memoize.
-* [rowanmanning/asynchronize](https://github.com/rowanmanning/asynchronize) - Make synchronous functions look asynchronous.
-* [pluma/par](https://github.com/pluma/par) - Partial function application (sometimes mislabelled "currying").
-* [yields/delay](https://github.com/yields/delay) - returns a delayed `fn` with `ms`, Useful for ajax keyup search.
+* [gorillatron/funcmatch](https://github.com/gorillatron/funcmatch) – Pattern matching. Create typed functions.
+* [jb55/ap](https://github.com/jb55/ap) – apply function, otherwise return value
+* [component/once](https://github.com/component/once) – make a function callback only once, otherwise noop
+* [component/to-function](https://github.com/component/to-function) – convert various inputs to a callback function
+* [manuelstofer/foreach](https://github.com/manuelstofer/foreach) – foreach component + npm
+* [component/bind](https://github.com/component/bind) – function binding like `Function#bind`
+* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) – underscore's [debounce](http://underscorejs.org/#debounce) function as a component
+* [jonathanong/debounce-hashed](https://github.com/jonathanong/debounce-hashed) – debounce a function based on a hash created by its arguments
+* [component/throttle](https://github.com/component/throttle) – throttle a function
+* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) – underscore's [throttle](http://underscorejs.org/#throttle) function as a component
+* [bestiejs/lodash](https://github.com/bestiejs/lodash) – A low-level utility library delivering consistency, customization, performance, and extra features
+* [component/underscore](https://github.com/component/underscore) – helpers for writing functional JavaScript
+* [timoxley/get](https://github.com/timoxley/get) – use map/reduce/etc with properties without anonymous function wrappers
+* [ForbesLindesay/curry](https://github.com/ForbesLindesay/curry) – Curry a function in JavaScript
+* [ForbesLindesay/to-bool-function](https://github.com/ForbesLindesay/to-bool-function) – Convert things to functions for use in some/filter/every etc
+* [timoxley/next-tick](https://github.com/timoxley/next-tick) – faster setTimeout(fn, 0)
+* [timoxley/async-compose](https://github.com/timoxley/async-compose) – compose async function chains
+* [cvdlab/f](https://github.com/cvdlab/f) – JavaScript functional library
+* [shannonmoeller/func.js](https://github.com/shannonmoeller/func.js) – A better JavaScript constructor pattern
+* [gjohnson/pluck](https://github.com/gjohnson/pluck) – composes a function to pluck property values from arrays or objects
+* [hughsk/shuffler](https://github.com/hughsk/shuffler) – swaps around the order of a function's arguments by index
+* [silvinci/sanitize-arguments](https://github.com/silvinci/sanitize-arguments) – Sanitize and order a function's arguments
+* [stagas/interval](https://github.com/stagas/interval) – Function interval decorator
+* [raganwald/YouAreDaChef](https://github.com/raganwald/YouAreDaChef) – powerful method combinations
+* [segmentio/after](https://github.com/segmentio/after) – call a function after n times, just like in underscore.
+* [code42day/limiter](https://github.com/code42day/limiter) – limit the rate of function calls to one per period
+* [brighthas/jsdi](https://github.com/brighthas/jsdi) – DI - Dependency Injection , Inversion of Control - IoC , for JS.
+* [nathan7/fcomp](https://github.com/nathan7/fcomp) – Function composition.
+* [nathan7/memoize](https://github.com/nathan7/memoize) – underscore's memoize.
+* [rowanmanning/asynchronize](https://github.com/rowanmanning/asynchronize) – Make synchronous functions look asynchronous.
+* [pluma/par](https://github.com/pluma/par) – Partial function application (sometimes mislabelled "currying").
+* [yields/delay](https://github.com/yields/delay) – returns a delayed `fn` with `ms`, Useful for ajax keyup search.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
 
-* [samsonjs/strftime](https://github.com/samsonjs/strftime) — c-style strftime date formatting utility
-* [component/date-range](https://github.com/component/date-range) — normalized object representation of a date range
-* [component/relative-date](https://github.com/component/relative-date) — relative date in words
-* [component/moment](https://github.com/component/moment) — parse, manipulate, and display dates
-* [colinf/datecalc](https://github.com/colinf/datecalc) — date calculation utility (age, daysInMonth)
-* [DamonOehlman/timelord](https://github.com/DamonOehlman/timelord) — JS duration functions and parser, focused on ISO8601 format
-* [philbooth/vagueTime.js](https://github.com/philbooth/vagueTime.js) — formats precise time differences as a vague time, e.g. '3 months ago', 'just now' or 'in 2 hours'
-* [philbooth/vagueDate.js](https://github.com/philbooth/vagueDate.js) — formats precise time differences as a vague date, e.g. 'yesterday', 'today' or 'next week'
-* [juliangruber/intervals](https://github.com/juliangruber/intervals) — common intervals
-* [segmentio/new-date](https://github.com/segmentio/new-date) - creates a new Date, but accepts a few more input types than normal, like Unix timestamps.
+* [samsonjs/strftime](https://github.com/samsonjs/strftime) – c-style strftime date formatting utility
+* [component/date-range](https://github.com/component/date-range) – normalized object representation of a date range
+* [component/relative-date](https://github.com/component/relative-date) – relative date in words
+* [component/moment](https://github.com/component/moment) – parse, manipulate, and display dates
+* [colinf/datecalc](https://github.com/colinf/datecalc) – date calculation utility (age, daysInMonth)
+* [DamonOehlman/timelord](https://github.com/DamonOehlman/timelord) – JS duration functions and parser, focused on ISO8601 format
+* [philbooth/vagueTime.js](https://github.com/philbooth/vagueTime.js) – formats precise time differences as a vague time, e.g. '3 months ago', 'just now' or 'in 2 hours'
+* [philbooth/vagueDate.js](https://github.com/philbooth/vagueDate.js) – formats precise time differences as a vague date, e.g. 'yesterday', 'today' or 'next week'
+* [juliangruber/intervals](https://github.com/juliangruber/intervals) – common intervals
+* [segmentio/new-date](https://github.com/segmentio/new-date) – creates a new Date, but accepts a few more input types than normal, like Unix timestamps.
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
 
-* [component/enumerable](https://github.com/component/enumerable) — enumerable mixin
-* [component/range](https://github.com/component/range) — return a range of integers
-* [js-coder/range.js](https://github.com/js-coder/range.js) — integer, decimal and letter ranges
-* [component/select](https://github.com/component/select) — array filtering
-* [component/map](https://github.com/component/map) — array mapping
-* [component/sum](https://github.com/component/sum) — sum utility
-* [component/min](https://github.com/component/min) — min value utility
-* [component/max](https://github.com/component/max) — max value utility
-* [component/mean](https://github.com/component/mean) — mean value utility
-* [component/variance](https://github.com/component/variance) — variance utility
-* [component/standard-deviation](https://github.com/component/standard-deviation) — standard deviation utility
-* [component/find](https://github.com/component/find) — find the first matching value
-* [component/in-groups-of](https://github.com/component/in-groups-of) — return an array in groups of N
-* [component/group-by](https://github.com/component/group-by) — group an array by prop or function
-* [retrofox/to-object](https://github.com/retrofox/to-object) — convert to object
-* [yields/uniq](https://github.com/yields/uniq) — produce duplicate free array from array
-* [timoxley/to-array](https://github.com/timoxley/to-array)  — convert an array-like (e.g. arguments) to an array
-* [yields/take](https://github.com/yields/take) — `take([1, 2, 3], 2)` > `[1, 2]`
-* [redventures/reduce](https://github.com/redventures/reduce) — array reduce
-* [Nami-Doc/contains](https://github.com/Nami-Doc/contains) — checks whether an element is in an array
-* [Nami-Doc/unique](https://github.com/Nami-Doc/unique) — filters an array by uniqueness
-* [matthewmueller/array](https://github.com/matthewmueller/array) — a more vocal array
-* [yields/some](https://github.com/yields/some) — Array some utility
-* [yields/every](https://github.com/yields/every) — Array every utility
-* [yields/isArray](https://github.com/yields/isArray) — isArray
-* [ForbesLindesay/queue](https://github.com/ForbesLindesay/queue) — A queue built from two stacks
-* [microjs/bitarray](https://github.com/microjs/bitarray) — A simple bit array/bit field library in pure JavaScript
-* [retrofox/cloner](https://github.com/retrofox/cloner) — Clone an array/object
-* [aheckmann/sliced](https://github.com/aheckmann/sliced) — A faster alternative to `[].slice.call(arguments)`
-* [jkroso/winner](https://github.com/jkroso/winner) — Describe judging criteria and get back a winner
-* [hkjels/object-to-array](https://github.com/hkjels/object-to-array) - Return an array from an array-like object
-* [charlottegore/binary-search](https://github.com/CharlotteGore/binary-search) - Searches large sorted for values or insertion points.
-* [reinpk/zeroes](https://github.com/reinpk/zeroes) - Creates arrays full of zeroes with arbitrary dimensions.
-* [kewah/for-each](https://github.com/kewah/for-each) - Iterates an array.
-* [javve/natural-sort](https://github.com/javve/natural-sort) - Natural sort algorithm with unicode support.
-* [juliangruber/intersect](https://github.com/juliangruber/intersect) — Find the intersection of two arrays.
+* [component/enumerable](https://github.com/component/enumerable) – enumerable mixin
+* [component/range](https://github.com/component/range) – return a range of integers
+* [js-coder/range.js](https://github.com/js-coder/range.js) – integer, decimal and letter ranges
+* [component/select](https://github.com/component/select) – array filtering
+* [component/map](https://github.com/component/map) – array mapping
+* [component/sum](https://github.com/component/sum) – sum utility
+* [component/min](https://github.com/component/min) – min value utility
+* [component/max](https://github.com/component/max) – max value utility
+* [component/mean](https://github.com/component/mean) – mean value utility
+* [component/variance](https://github.com/component/variance) – variance utility
+* [component/standard-deviation](https://github.com/component/standard-deviation) – standard deviation utility
+* [component/find](https://github.com/component/find) – find the first matching value
+* [component/in-groups-of](https://github.com/component/in-groups-of) – return an array in groups of N
+* [component/group-by](https://github.com/component/group-by) – group an array by prop or function
+* [retrofox/to-object](https://github.com/retrofox/to-object) – convert to object
+* [yields/uniq](https://github.com/yields/uniq) – produce duplicate free array from array
+* [timoxley/to-array](https://github.com/timoxley/to-array)  – convert an array-like (e.g. arguments) to an array
+* [yields/take](https://github.com/yields/take) – `take([1, 2, 3], 2)` > `[1, 2]`
+* [redventures/reduce](https://github.com/redventures/reduce) – array reduce
+* [Nami-Doc/contains](https://github.com/Nami-Doc/contains) – checks whether an element is in an array
+* [Nami-Doc/unique](https://github.com/Nami-Doc/unique) – filters an array by uniqueness
+* [matthewmueller/array](https://github.com/matthewmueller/array) – a more vocal array
+* [yields/some](https://github.com/yields/some) – Array some utility
+* [yields/every](https://github.com/yields/every) – Array every utility
+* [yields/isArray](https://github.com/yields/isArray) – isArray
+* [ForbesLindesay/queue](https://github.com/ForbesLindesay/queue) – A queue built from two stacks
+* [microjs/bitarray](https://github.com/microjs/bitarray) – A simple bit array/bit field library in pure JavaScript
+* [retrofox/cloner](https://github.com/retrofox/cloner) – Clone an array/object
+* [aheckmann/sliced](https://github.com/aheckmann/sliced) – A faster alternative to `[].slice.call(arguments)`
+* [jkroso/winner](https://github.com/jkroso/winner) – Describe judging criteria and get back a winner
+* [hkjels/object-to-array](https://github.com/hkjels/object-to-array) – Return an array from an array-like object
+* [charlottegore/binary-search](https://github.com/CharlotteGore/binary-search) – Searches large sorted for values or insertion points.
+* [reinpk/zeroes](https://github.com/reinpk/zeroes) – Creates arrays full of zeroes with arbitrary dimensions.
+* [kewah/for-each](https://github.com/kewah/for-each) – Iterates an array.
+* [javve/natural-sort](https://github.com/javve/natural-sort) – Natural sort algorithm with unicode support.
+* [juliangruber/intersect](https://github.com/juliangruber/intersect) – Find the intersection of two arrays.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
 
-* [component/join](https://github.com/component/join) — join a list in a human readable way (`red, green and blue` etc)
-* [component/pad](https://github.com/component/pad) — string padding utility, left / right / center
-* [component/url](https://github.com/component/url) — url parser
-* [component/querystring](https://github.com/component/querystring) — simple key / value pair query-string parser and formatter
-* [visionmedia/node-querystring](https://github.com/visionmedia/node-querystring) — more advanced nested query-string parser and formatter 
-* [retrofox/deromanize](https://github.com/retrofox/deromanize) — convert a roman number string to a number
-* [component/trim](https://github.com/component/trim) — string trimming utilities
-* [jprichardson/string.js](https://github.com/jprichardson/string.js) — string library to strip tags, escape HTML, and decode HTML entities
-* [cristiandouce/tags-free](https://github.com/cristiandouce/tags-free) — Strips tags from raw html strings.
-* [component/truncate](https://github.com/component/truncate) — string truncation utility
-* [timoxley/diff](https://github.com/timoxley/diff) — string diff + patch/apply
-* [component/directionality](https://github.com/component/directionality) — RTL and LTR language detection
-* [retrofox/standarize](https://github.com/retrofox/standarize) — string standarize utility
-* [retrofox/namize](https://github.com/retrofox/namize) — string namize utility
-* [heavyk/format](https://github.com/heavyk/format) — printf-like formatting for JavaScript
-* [DamonOehlman/wildcard](https://github.com/DamonOehlman/wildcard) — wildcard string matching helper
-* [DamonOehlman/formatter](https://github.com/DamonOehlman/formatter) — Simple String Variable Replacement Formatter
-* [yields/wordwrap](https://github.com/yields/wordwrap) — Word wrap utility
-* [yields/capitalize](https://github.com/yields/capitalize) — Capitalize
-* [ForbesLindesay/base64](https://github.com/ForbesLindesay/base64) — base64 encode/decode
-* [ForbesLindesay/utf8-encode](https://github.com/ForbesLindesay/utf8-encode) — Encode strings in UTF8
-* [ForbesLindesay/utf8-decode](https://github.com/ForbesLindesay/utf8-decode) — Decode strings from UTF8
-* [ForbesLindesay/base64-encode](https://github.com/ForbesLindesay/base64-encode) — base-64 encode strings
-* [ForbesLindesay/base64-decode](https://github.com/ForbesLindesay/base64-decode) — decode base-64 strings
-* [jjclark1982/markdown](https://github.com/jjclark1982/markdown) — Markdown parser
-* [timoxley/sift](https://github.com/timoxley/sift) — fast string distance (SIFT) algorithm
-* [danzajdband/tokenizer](https://github.com/danzajdband/tokenizer) — Base tokenizer
-* [danzajdband/aggressive-tokenizer](https://github.com/danzajdband/aggressive-tokenizer) — Aggressive tokenizer
-* [danzajdband/regexp-tokenizer](https://github.com/danzajdband/regexp-tokenizer) — Regexp tokenizer
-* [yields/slug](https://github.com/yields/slug) — slug generator
-* [chieffancypants/excerpt](https://github.com/chieffancypants/excerpt) — Extract an excerpt of text that matches a given string
-* [ramitos/sgen](https://github.com/ramitos/sgen) — random string generator
-* [ramitos/tld.js](https://github.com/ramitos/tld.js) — get the tld from an url
-* [ramitos/domain.js](https://github.com/ramitos/domain.js) — get the domain from an url
-* [ramitos/subdomain.js](https://github.com/ramitos/subdomain.js) — get the subdomain from an url
-* [publicclass/range](https://github.com/publicclass/range) — parse a range from a string (ex. "0...10")
-* [retrofox/remove](https://github.com/retrofox/remove) — remove items from array
-* [hughsk/special-html](https://github.com/hughsk/special-html) — converts special UTF-8 characters in a string to their HTML escape code equivalents
-* [matthewmueller/increment](https://github.com/matthewmueller/increment) — increment strings. good for keeping slugs unique.
-* [brighthas/jade](https://github.com/brighthas/jade) — visionmedia's jade, for browser.
-* [monstercat/jade-runtime](https://github.com/monstercat/jade-runtime) — jade runtime for compiled jade templates
-* [anthonyshort/event-splitter](https://github.com/anthonyshort/event-splitter) - Split events strings like Backbone does, eg. 'click .foo > ul'
-* [marcelklehr/diff_match_patch](https://github.com/marcelklehr/diff_match_patch) - The famous [Diff, Match and Patch library](https://code.google.com/p/google-diff-match-patch/) for Plain Text by Neil Fraser, even supports fuzzy patch!
-* [KenanY/levenshtein](https://github.com/KenanY/levenshtein) — Levenshtein string difference.
-* [kaerus-component/url](https://github.com/kaerus-component/url) — Url to object
-* [kaerus-component/base64](https://github.com/kaerus-component/base64) — Base64 encoder/decoder with URL support.
-* [Nami-Doc/to-camel-case](https://github.com/Nami-Doc/to-camel-case) - Convert string to camel case.
-* [juliangruber/browser-split](https://github.com/juliangruber/browser-split) — Cross browser String#split implementation.
+* [component/join](https://github.com/component/join) – join a list in a human readable way (`red, green and blue` etc)
+* [component/pad](https://github.com/component/pad) – string padding utility, left / right / center
+* [component/url](https://github.com/component/url) – url parser
+* [component/querystring](https://github.com/component/querystring) – simple key / value pair query-string parser and formatter
+* [visionmedia/node-querystring](https://github.com/visionmedia/node-querystring) – more advanced nested query-string parser and formatter 
+* [retrofox/deromanize](https://github.com/retrofox/deromanize) – convert a roman number string to a number
+* [component/trim](https://github.com/component/trim) – string trimming utilities
+* [jprichardson/string.js](https://github.com/jprichardson/string.js) – string library to strip tags, escape HTML, and decode HTML entities
+* [cristiandouce/tags-free](https://github.com/cristiandouce/tags-free) – Strips tags from raw html strings.
+* [component/truncate](https://github.com/component/truncate) – string truncation utility
+* [timoxley/diff](https://github.com/timoxley/diff) – string diff + patch/apply
+* [component/directionality](https://github.com/component/directionality) – RTL and LTR language detection
+* [retrofox/standarize](https://github.com/retrofox/standarize) – string standarize utility
+* [retrofox/namize](https://github.com/retrofox/namize) – string namize utility
+* [heavyk/format](https://github.com/heavyk/format) – printf-like formatting for JavaScript
+* [DamonOehlman/wildcard](https://github.com/DamonOehlman/wildcard) – wildcard string matching helper
+* [DamonOehlman/formatter](https://github.com/DamonOehlman/formatter) – Simple String Variable Replacement Formatter
+* [yields/wordwrap](https://github.com/yields/wordwrap) – Word wrap utility
+* [yields/capitalize](https://github.com/yields/capitalize) – Capitalize
+* [ForbesLindesay/base64](https://github.com/ForbesLindesay/base64) – base64 encode/decode
+* [ForbesLindesay/utf8-encode](https://github.com/ForbesLindesay/utf8-encode) – Encode strings in UTF8
+* [ForbesLindesay/utf8-decode](https://github.com/ForbesLindesay/utf8-decode) – Decode strings from UTF8
+* [ForbesLindesay/base64-encode](https://github.com/ForbesLindesay/base64-encode) – base-64 encode strings
+* [ForbesLindesay/base64-decode](https://github.com/ForbesLindesay/base64-decode) – decode base-64 strings
+* [jjclark1982/markdown](https://github.com/jjclark1982/markdown) – Markdown parser
+* [timoxley/sift](https://github.com/timoxley/sift) – fast string distance (SIFT) algorithm
+* [danzajdband/tokenizer](https://github.com/danzajdband/tokenizer) – Base tokenizer
+* [danzajdband/aggressive-tokenizer](https://github.com/danzajdband/aggressive-tokenizer) – Aggressive tokenizer
+* [danzajdband/regexp-tokenizer](https://github.com/danzajdband/regexp-tokenizer) – Regexp tokenizer
+* [yields/slug](https://github.com/yields/slug) – slug generator
+* [chieffancypants/excerpt](https://github.com/chieffancypants/excerpt) – Extract an excerpt of text that matches a given string
+* [ramitos/sgen](https://github.com/ramitos/sgen) – random string generator
+* [ramitos/tld.js](https://github.com/ramitos/tld.js) – get the tld from an url
+* [ramitos/domain.js](https://github.com/ramitos/domain.js) – get the domain from an url
+* [ramitos/subdomain.js](https://github.com/ramitos/subdomain.js) – get the subdomain from an url
+* [publicclass/range](https://github.com/publicclass/range) – parse a range from a string (ex. "0...10")
+* [retrofox/remove](https://github.com/retrofox/remove) – remove items from array
+* [hughsk/special-html](https://github.com/hughsk/special-html) – converts special UTF-8 characters in a string to their HTML escape code equivalents
+* [matthewmueller/increment](https://github.com/matthewmueller/increment) – increment strings. good for keeping slugs unique.
+* [brighthas/jade](https://github.com/brighthas/jade) – visionmedia's jade, for browser.
+* [monstercat/jade-runtime](https://github.com/monstercat/jade-runtime) – jade runtime for compiled jade templates
+* [anthonyshort/event-splitter](https://github.com/anthonyshort/event-splitter) – Split events strings like Backbone does, eg. 'click .foo > ul'
+* [marcelklehr/diff_match_patch](https://github.com/marcelklehr/diff_match_patch) – The famous [Diff, Match and Patch library](https://code.google.com/p/google-diff-match-patch/) for Plain Text by Neil Fraser, even supports fuzzy patch!
+* [KenanY/levenshtein](https://github.com/KenanY/levenshtein) – Levenshtein string difference.
+* [kaerus-component/url](https://github.com/kaerus-component/url) – Url to object
+* [kaerus-component/base64](https://github.com/kaerus-component/base64) – Base64 encoder/decoder with URL support.
+* [Nami-Doc/to-camel-case](https://github.com/Nami-Doc/to-camel-case) – Convert string to camel case.
+* [juliangruber/browser-split](https://github.com/juliangruber/browser-split) – Cross browser String#split implementation.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
 
-* [component/humanize-number](https://github.com/component/humanize-number) — humanize numbers (`1000 -> 1,000`)
-* [componitable/format-number](https://github.com/componitable/format-number) — format numbers as strings with ',' separators and currency etc
-* [danzajdband/random](https://github.com/danzajdband/random) — generate random numbers
-* [ForbesLindesay/seed-random](https://github.com/ForbesLindesay/seed-random) — generate random numbers with a seed
-* [retrofox/romanize](https://github.com/retrofox/romanize) — convert a number to a roman number string
-* [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) — descriptive statistics for the browser
-* [KenanY/prime](https://github.com/KenanY/prime) — Primality test
-* [adamwdraper/Numeral-js](https://github.com/adamwdraper/Numeral-js) - Library for formatting and manipulating numbers
-* [puckey/pad-number](https://github.com/puckey/pad-number) — convert a number to a string with n leading zeroes.
+* [component/humanize-number](https://github.com/component/humanize-number) – humanize numbers (`1000 -> 1,000`)
+* [componitable/format-number](https://github.com/componitable/format-number) – format numbers as strings with ',' separators and currency etc
+* [danzajdband/random](https://github.com/danzajdband/random) – generate random numbers
+* [ForbesLindesay/seed-random](https://github.com/ForbesLindesay/seed-random) – generate random numbers with a seed
+* [retrofox/romanize](https://github.com/retrofox/romanize) – convert a number to a roman number string
+* [tmcw/simple-statistics](https://github.com/tmcw/simple-statistics) – descriptive statistics for the browser
+* [KenanY/prime](https://github.com/KenanY/prime) – Primality test
+* [adamwdraper/Numeral-js](https://github.com/adamwdraper/Numeral-js) – Library for formatting and manipulating numbers
+* [puckey/pad-number](https://github.com/puckey/pad-number) – convert a number to a string with n leading zeroes.
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
 
-* [yields/merge](https://github.com/yields/merge) — merge two objects
-* [gorillatron/extend](https://github.com/gorillatron/extend) — extending/merging objects
-* [component/object](https://github.com/component/object) — object utilities (keys, values, etc)
-* [component/clone](https://github.com/component/clone) — object clone utility
-* [logicalparadox/goodwin](https://github.com/logicalparadox/goodwin) — deep object inspection and modification given a stringed path
-* [avetisk/defaults](https://github.com/avetisk/defaults) — merge properties of an object to another if they're undefined
-* [brynbellomy/watch](https://github.com/brynbellomy/watch) — Object.watch polyfill for binding callbacks to changes on objects
-* [yields/opts](https://github.com/yields/opts) — a tiny function to create "options" objects for libs that don't use [Configurable](https://github.com/visionmedia/configurable.js)
-* [matthewmueller/isObject](https://github.com/matthewmueller/isObject) — check if variable is an object
-* [eldargab/reuse.js](https://github.com/eldargab/reuse.js) — Utility for mixing, extending and configuring objects
-* [pazguille/oops.js](https://github.com/pazguille/oops.js) — Oops! JS is an Object Oriented JavaScript Library
-* [shannonmoeller/copier.js](https://github.com/shannonmoeller/copier.js) — Copies the enumerable properties of one or more objects to a target object
-* [matthewp/keys](https://github.com/matthewp/keys) — Cross-browser Object.keys
-* [jkroso/equals](https://github.com/jkroso/equals) — Check if two values are deeply equivalent
-* [matthewp/is](https://github.com/matthewp/is) - Egal function, based on ES6 Object.is
-* [kenkouot/namespacer](https://github.com/kenkouot/namespacer) - convenience utility for namespace applications
-* [segmentio/extend](https://github.com/segmentio/extend) - extend, just like in [underscore](http://underscorejs.org/).
-* [segmentio/alias](https://github.com/segmentio/alias) - change an objects keys to new keys.
-* [wilmoore/selectn](https://github.com/wilmoore/selectn) - Select n-levels deep into an object by providing a dot/bracket-notation query string.
-* [kewah/for-in](https://github.com/kewah/for-in) - Iterates an object.
-* [nathan7/camelize](https://github.com/nathan7/camelize) - Convert object keys to camel-case.
-* [nathan7/snakeize](https://github.com/nathan7/camelize) - Convert object keys from camel-case to underscore-style (snake case).
-* [manuelstofer/json-pointer](https://github.com/manuelstofer/json-pointer) - Some utilities for JSON pointers described by RFC 6901
-* [pluma/mixed](https://github.com/pluma/mixed) - Turn any constructor into a mixin.
-* [simov/deep-copy](https://github.com/simov/deep-copy) — Deep copy any object or array.
-* [pluma/assimilate](https://github.com/pluma/assimilate) - Extend / merge objects, deep or shallow.
-* [enricomarino/globalize](https://github.com/enricomarino/globalize) - Globalize object properties.
+* [yields/merge](https://github.com/yields/merge) – merge two objects
+* [gorillatron/extend](https://github.com/gorillatron/extend) – extending/merging objects
+* [component/object](https://github.com/component/object) – object utilities (keys, values, etc)
+* [component/clone](https://github.com/component/clone) – object clone utility
+* [logicalparadox/goodwin](https://github.com/logicalparadox/goodwin) – deep object inspection and modification given a stringed path
+* [avetisk/defaults](https://github.com/avetisk/defaults) – merge properties of an object to another if they're undefined
+* [brynbellomy/watch](https://github.com/brynbellomy/watch) – Object.watch polyfill for binding callbacks to changes on objects
+* [yields/opts](https://github.com/yields/opts) – a tiny function to create "options" objects for libs that don't use [Configurable](https://github.com/visionmedia/configurable.js)
+* [matthewmueller/isObject](https://github.com/matthewmueller/isObject) – check if variable is an object
+* [eldargab/reuse.js](https://github.com/eldargab/reuse.js) – Utility for mixing, extending and configuring objects
+* [pazguille/oops.js](https://github.com/pazguille/oops.js) – Oops! JS is an Object Oriented JavaScript Library
+* [shannonmoeller/copier.js](https://github.com/shannonmoeller/copier.js) – Copies the enumerable properties of one or more objects to a target object
+* [matthewp/keys](https://github.com/matthewp/keys) – Cross-browser Object.keys
+* [jkroso/equals](https://github.com/jkroso/equals) – Check if two values are deeply equivalent
+* [matthewp/is](https://github.com/matthewp/is) – Egal function, based on ES6 Object.is
+* [kenkouot/namespacer](https://github.com/kenkouot/namespacer) – convenience utility for namespace applications
+* [segmentio/extend](https://github.com/segmentio/extend) – extend, just like in [underscore](http://underscorejs.org/).
+* [segmentio/alias](https://github.com/segmentio/alias) – change an objects keys to new keys.
+* [wilmoore/selectn](https://github.com/wilmoore/selectn) – Select n-levels deep into an object by providing a dot/bracket-notation query string.
+* [kewah/for-in](https://github.com/kewah/for-in) – Iterates an object.
+* [nathan7/camelize](https://github.com/nathan7/camelize) – Convert object keys to camel-case.
+* [nathan7/snakeize](https://github.com/nathan7/camelize) – Convert object keys from camel-case to underscore-style (snake case).
+* [manuelstofer/json-pointer](https://github.com/manuelstofer/json-pointer) – Some utilities for JSON pointers described by RFC 6901
+* [pluma/mixed](https://github.com/pluma/mixed) – Turn any constructor into a mixin.
+* [simov/deep-copy](https://github.com/simov/deep-copy) – Deep copy any object or array.
+* [pluma/assimilate](https://github.com/pluma/assimilate) – Extend / merge objects, deep or shallow.
+* [enricomarino/globalize](https://github.com/enricomarino/globalize) – Globalize object properties.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
 
-* [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) — Isometric Math Helpers
-* [component/ellipse](https://github.com/component/ellipse) — Generates an array of the coordinate points into the given area along ellipse
-* [cvdlab/simplexn](https://github.com/cvdlab/simplexn) — dimension-independent geometric kernel based on simplicial complex
-* [cvdlab/plasm](https://github.com/cvdlab/plasm) — JavaScript Programming Language for Solid Modeling
-* [cvdlab/plasm-fun](https://github.com/cvdlab/plasm-fun) — JavaScript functional PLaSM
-* [KenanY/gcd](https://github.com/KenanY/gcd) — Greatest common denominator
-* [KenanY/lcm](https://github.com/KenanY/lcm) — Least common multiple
+* [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) – Isometric Math Helpers
+* [component/ellipse](https://github.com/component/ellipse) – Generates an array of the coordinate points into the given area along ellipse
+* [cvdlab/simplexn](https://github.com/cvdlab/simplexn) – dimension-independent geometric kernel based on simplicial complex
+* [cvdlab/plasm](https://github.com/cvdlab/plasm) – JavaScript Programming Language for Solid Modeling
+* [cvdlab/plasm-fun](https://github.com/cvdlab/plasm-fun) – JavaScript functional PLaSM
+* [KenanY/gcd](https://github.com/KenanY/gcd) – Greatest common denominator
+* [KenanY/lcm](https://github.com/KenanY/lcm) – Least common multiple
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
 
-* [kaerus-component/arango](https://github.com/kaerus-component/arango) — ArangoDB ODM client
-* [manuelstofer/qry](https://github.com/manuelstofer/qry) — Creates match functions from MongoDB query objects.
+* [kaerus-component/arango](https://github.com/kaerus-component/arango) – ArangoDB ODM client
+* [manuelstofer/qry](https://github.com/manuelstofer/qry) – Creates match functions from MongoDB query objects.
 
 <a name="debugging-utilities"></a>
 ## [Debugging Utilities](#debugging-utilities)
 
-* [visionmedia/debug](https://github.com/visionmedia/debug) — conditional debugging instrumentation
-* [component/dev](https://github.com/component/dev) — associate objects to DOM elements in development for web inspector inspection
-* [juliangruber/stream-debug](https://github.com/juliangruber/stream-debug) — Debug streams.
+* [visionmedia/debug](https://github.com/visionmedia/debug) – conditional debugging instrumentation
+* [component/dev](https://github.com/component/dev) – associate objects to DOM elements in development for web inspector inspection
+* [juliangruber/stream-debug](https://github.com/juliangruber/stream-debug) – Debug streams.
 
 <a name="performance-utilities"></a>
 ## [Performance Utilities](#performance-utilities)
 
-* [component/trace](https://github.com/component/trace) - client-side tracing for performance analysis in production 
-* [component/network](https://github.com/component/network) - measure network latency to make dynamic adjustments to the content served
+* [component/trace](https://github.com/component/trace) – client-side tracing for performance analysis in production 
+* [component/network](https://github.com/component/network) – measure network latency to make dynamic adjustments to the content served
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
-* [component/pipe](https://github.com/component/pipe) — draw a pipe between two points
-* [visionmedia/histogram](https://github.com/visionmedia/histogram) — generate histograms from arbitrary data
-* [component/histogram](https://github.com/component/histogram) — generate photo histograms with canvas
-* [component/chart](https://github.com/component/chart) — charting library
-* [component/has-canvas-jpeg](https://github.com/component/has-canvas-jpeg) — check if toDataURL() supports jpegs
-* [component/rounded-rect](https://github.com/component/rounded-rect) — rounded rectangles
-* [component/sparkline](https://github.com/component/sparkline) — tiny spark line graphs
-* [component/pie](https://github.com/component/pie) — pie charts
-* [component/piecon](https://github.com/component/piecon) — pie charts for favicons
-* [component/noticon](https://github.com/component/noticon) — favicon notification bubbles
-* [component/sketch](https://github.com/component/sketch) — turn a canvas into a sketch pad
-* [component/convolve](https://github.com/component/convolve) — canvas convolution filter (sharpen, blur, emboss etc) 
-* [danzajdband/zelig](https://github.com/danzajdband/zelig) — classic convolution filters on top of component/convolve
-* [component/focus](https://github.com/component/focus) — image focal point detection
-* [component/style](https://github.com/component/style) — style canvas renders using CSS
-* [Swatinem/style-canvas](https://github.com/Swatinem/style-canvas) — style canvas renders using CSS with common SVG properties
-* [microjs/simplify](https://github.com/microjs/simplify) — polyline simplification utility
-* [microjs/simplify-2D](https://github.com/microjs/simplify-2D) — 2D polyline simplification utility
-* [microjs/simplify-3D](https://github.com/microjs/simplify-3D) — 3D polyline simplification utility
-* [component/simplify](https://github.com/component/simplify) — path simplification utility
-* [component/autoscale-canvas](https://github.com/component/autoscale-canvas) — retina-enable an HTML canvas according to `devicePixelRatio`
-* [timoxley/canvas-noise](https://github.com/timoxley/canvas-noise) — generate noise
-* [cvdlab/three](https://github.com/cvdlab/three) — Three.js component
-* [cvdlab/three-detector](https://github.com/cvdlab/three-detector) — Three.js detector component
-* [cvdlab/three-stats](https://github.com/cvdlab/three-stats) — Three.js stats component
-* [cvdlab/three-trackball](https://github.com/cvdlab/three-trackball) — Three.js trackball component
-* [bencevans/canvas-battery](https://github.com/bencevans/canvas-battery) — Battery Charge Gauge
-* [hughsk/opaque](https://github.com/hughsk/opaque) - detect if an image/canvas element contains any transparent pixels
-* [charlottegore/bezier](https://github.com/charlottegore/bezier) - Bezier Curve generator, including renderToCanvas()
-* [scottcorbett/histogram](https://github.com/scottcorbett/histogram) - Create image histograms from DOM imgs or canvas objects
-* [scottcorbett/photopop](https://github.com/scottcorbett/photopop) - Extensible image editing component.
-* [weiyongqing123/createjs](https://github.com/weiyongqing123/createjs) - createjs component,include EASELJS TWEENJS SOUNDJS PRELOADJS.
+* [component/pipe](https://github.com/component/pipe) – draw a pipe between two points
+* [visionmedia/histogram](https://github.com/visionmedia/histogram) – generate histograms from arbitrary data
+* [component/histogram](https://github.com/component/histogram) – generate photo histograms with canvas
+* [component/chart](https://github.com/component/chart) – charting library
+* [component/has-canvas-jpeg](https://github.com/component/has-canvas-jpeg) – check if toDataURL() supports jpegs
+* [component/rounded-rect](https://github.com/component/rounded-rect) – rounded rectangles
+* [component/sparkline](https://github.com/component/sparkline) – tiny spark line graphs
+* [component/pie](https://github.com/component/pie) – pie charts
+* [component/piecon](https://github.com/component/piecon) – pie charts for favicons
+* [component/noticon](https://github.com/component/noticon) – favicon notification bubbles
+* [component/sketch](https://github.com/component/sketch) – turn a canvas into a sketch pad
+* [component/convolve](https://github.com/component/convolve) – canvas convolution filter (sharpen, blur, emboss etc) 
+* [danzajdband/zelig](https://github.com/danzajdband/zelig) – classic convolution filters on top of component/convolve
+* [component/focus](https://github.com/component/focus) – image focal point detection
+* [component/style](https://github.com/component/style) – style canvas renders using CSS
+* [Swatinem/style-canvas](https://github.com/Swatinem/style-canvas) – style canvas renders using CSS with common SVG properties
+* [microjs/simplify](https://github.com/microjs/simplify) – polyline simplification utility
+* [microjs/simplify-2D](https://github.com/microjs/simplify-2D) – 2D polyline simplification utility
+* [microjs/simplify-3D](https://github.com/microjs/simplify-3D) – 3D polyline simplification utility
+* [component/simplify](https://github.com/component/simplify) – path simplification utility
+* [component/autoscale-canvas](https://github.com/component/autoscale-canvas) – retina-enable an HTML canvas according to `devicePixelRatio`
+* [timoxley/canvas-noise](https://github.com/timoxley/canvas-noise) – generate noise
+* [cvdlab/three](https://github.com/cvdlab/three) – Three.js component
+* [cvdlab/three-detector](https://github.com/cvdlab/three-detector) – Three.js detector component
+* [cvdlab/three-stats](https://github.com/cvdlab/three-stats) – Three.js stats component
+* [cvdlab/three-trackball](https://github.com/cvdlab/three-trackball) – Three.js trackball component
+* [bencevans/canvas-battery](https://github.com/bencevans/canvas-battery) – Battery Charge Gauge
+* [hughsk/opaque](https://github.com/hughsk/opaque) – detect if an image/canvas element contains any transparent pixels
+* [charlottegore/bezier](https://github.com/charlottegore/bezier) – Bezier Curve generator, including renderToCanvas()
+* [scottcorbett/histogram](https://github.com/scottcorbett/histogram) – Create image histograms from DOM imgs or canvas objects
+* [scottcorbett/photopop](https://github.com/scottcorbett/photopop) – Extensible image editing component.
+* [weiyongqing123/createjs](https://github.com/weiyongqing123/createjs) – createjs component,include EASELJS TWEENJS SOUNDJS PRELOADJS.
 
 <a name="svg"></a>
 ## [SVG](#svg)
 
-* [matthewmueller/svg](https://github.com/MatthewMueller/svg) - low-level svg helper
-* [matthewmueller/time-series](https://github.com/MatthewMueller/time-series) - simple streaming time series with svg
+* [matthewmueller/svg](https://github.com/MatthewMueller/svg) – low-level svg helper
+* [matthewmueller/time-series](https://github.com/MatthewMueller/time-series) – simple streaming time series with svg
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
 
-* [paulmillr/es6-shim](https://github.com/paulmillr/es6-shim) — ECMAScript 6 (Harmony) compatibility shims for legacy JavaScript engines
-* [eriwen/smap.js](https://github.com/eriwen/smap.js) — A forward polyfill for ES6 Maps
-* [eriwen/es6-map-shim](https://github.com/eriwen/es6-map-shim) — Destructive, slow ES6 Map shim that follows the very latest spec
-* [paulmillr/console-polyfill](https://github.com/paulmillr/console-polyfill) — Shim for all browser console methods. Makes it safe to do `console.log()`s etc always
-* [danmilon/object.keys-shim](https://github.com/danmilon/object.keys-shim) - Object.keys shim
-* [enyo/functionbind](https://github.com/enyo/functionbind) — `myFunction.bind()` polyfill
-* [anthonyshort/symbol](https://github.com/anthonyshort/symbol) - ES6 Symbol polyfill by [Andrea Giammarchi](http://webreflection.blogspot.com.au/2013/03/simulating-es6-symbols-in-es5.html)
-* [mattcg/stopImmediatePropagation](https://github.com/mattcg/stopImmediatePropagation) - Event#stopImmediatePropagation polyfill for Android 2 browser and others
+* [paulmillr/es6-shim](https://github.com/paulmillr/es6-shim) – ECMAScript 6 (Harmony) compatibility shims for legacy JavaScript engines
+* [eriwen/smap.js](https://github.com/eriwen/smap.js) – A forward polyfill for ES6 Maps
+* [eriwen/es6-map-shim](https://github.com/eriwen/es6-map-shim) – Destructive, slow ES6 Map shim that follows the very latest spec
+* [paulmillr/console-polyfill](https://github.com/paulmillr/console-polyfill) – Shim for all browser console methods. Makes it safe to do `console.log()`s etc always
+* [danmilon/object.keys-shim](https://github.com/danmilon/object.keys-shim) – Object.keys shim
+* [enyo/functionbind](https://github.com/enyo/functionbind) – `myFunction.bind()` polyfill
+* [anthonyshort/symbol](https://github.com/anthonyshort/symbol) – ES6 Symbol polyfill by [Andrea Giammarchi](http://webreflection.blogspot.com.au/2013/03/simulating-es6-symbols-in-es5.html)
+* [mattcg/stopImmediatePropagation](https://github.com/mattcg/stopImmediatePropagation) – Event#stopImmediatePropagation polyfill for Android 2 browser and others
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
 
-* [visionmedia/mocha](https://github.com/visionmedia/mocha) — mocha test framework
-* [solid/client](https://github.com/solid/client) — Solid x-browser continuous integration client
-* [component/assert](https://github.com/component/assert) — C-style assertion library
-* [timoxley/assert](https://github.com/timoxley/assert) — node-style assertion library
-* [bestander/jasmine](https://github.com/bestander/jasmine/) — A JavaScript Testing Framework
-* [xaethos/jasmine-let](https://github.com/xaethos/jasmine-let/) — Lazy variable evaluation for Jasmine specs, inspired by Rspec's let
-* [philbooth/spooks.js](https://github.com/philbooth/spooks.js) — a small and simple library for creating unit test spies and mock objects
-* [manuelstofer/component-travis-mocha-phantomjs-chai](https://github.com/manuelstofer/component-travis-mocha-phantomjs-chai) — Test setup for components with travis support
-* [rowanmanning/proclaim](https://github.com/rowanmanning/proclaim) — A simple assertion library for server and client side JavaScript
+* [visionmedia/mocha](https://github.com/visionmedia/mocha) – mocha test framework
+* [solid/client](https://github.com/solid/client) – Solid x-browser continuous integration client
+* [component/assert](https://github.com/component/assert) – C-style assertion library
+* [timoxley/assert](https://github.com/timoxley/assert) – node-style assertion library
+* [bestander/jasmine](https://github.com/bestander/jasmine/) – A JavaScript Testing Framework
+* [xaethos/jasmine-let](https://github.com/xaethos/jasmine-let/) – Lazy variable evaluation for Jasmine specs, inspired by Rspec's let
+* [philbooth/spooks.js](https://github.com/philbooth/spooks.js) – a small and simple library for creating unit test spies and mock objects
+* [manuelstofer/component-travis-mocha-phantomjs-chai](https://github.com/manuelstofer/component-travis-mocha-phantomjs-chai) – Test setup for components with travis support
+* [rowanmanning/proclaim](https://github.com/rowanmanning/proclaim) – A simple assertion library for server and client side JavaScript
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
 
-* [microjs/css](https://github.com/microjs/css) — Edit css using JavaScript on the client
-* [component/live-css](https://github.com/component/live-css) — see css changes as they happen in development
-* [visionmedia/css-parse](https://github.com/visionmedia/css-parse) — css parser
-* [visionmedia/css-stringify](https://github.com/visionmedia/css-stringify) — css compiler
-* [visionmedia/css](https://github.com/visionmedia/css) — css parser / stringifier
-* [visionmedia/rework](https://github.com/visionmedia/rework) — css preprocessor
-* [component/simple-grid](https://github.com/component/simple-grid) — simple responsive css grids
-* [necolas/normalize.css](https://github.com/necolas/normalize.css) — a modern, html5-ready alternative to css resets
-* [mattcg/css3-translate](https://github.com/mattcg/css3-translate) - A tiny, functional CSS3 translation transforms API
-* [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) — Cross browser CSS manipulation
-* [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) — CSS3 Transforms Parser and Manipulator
-* [DamonOehlman/bedazzle](https://github.com/DamonOehlman/bedazzle) — Manage elaborate CSS3 Transitions using JS
-* [ForbesLindesay/comic-sans](https://github.com/ForbesLindesay/comic-sans) — Make all your pages Comic Sans... Inspired by http://youtu.be/OBibXwwLBts (P.S. intended as a joke)
-* [brynbellomy/less.js](https://github.com/brynbellomy/less.js) — [cloudhead](https://github.com/cloudhead)'s [LESS.js](https://github.com/cloudhead/less.js) as a component
-* [brynbellomy/foresight.js](https://github.com/brynbellomy/foresight.js) — [adamdbradley](https://github.com/adamdbradley)'s little library for "retina" and "non-retina" capability detection and automatic image replacement
-* [jasonkuhrt/pin](https://github.com/jasonkuhrt/pin) — Class-based absolute positioning
-* [jasonkuhrt/uncollapse](https://github.com/jasonkuhrt/uncollapse) — Class utility for undoing css margin collapsing
-* [wilsonpage/sass-import-once](https://github.com/wilsonpage/sass-import-once) — Stops modules being @imported more than once, so that each module can state dependencies
-* [enricomarino/foundation](https://github.com/enricomarino/foundation) — Zurb Foundation CSS framework component
-* [enricomarino/css-reset](https://github.com/enricomarino/css-reset) — CSS reset component
-* [yuanchuan/style](https://github.com/yuanchuan/style) — Create stylesheets dynamically in javascript
-* [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) - Eric Meyer's CSS reset.
-* [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) - An opinionated CSS reset for web _apps_.
-* [yields/skeleton](https://github.com/yields/skeleton) - skeleton's css.
-* [enricomarino/palette](https://github.com/enricomarino/palette) - Color set component.
-* [yyolk/random-palette-color](https://github.com/yyolk/random-palette-color) - Return a random color from [palette](https://github.com/enricomarino/palette)
-* [yyolk/random-border-style](https://github.com/yyolk/random-border-style) - Return a random CSS `border-style`
-* [premasagar/cleanslate](https://github.com/premasagar/cleanslate) - Extreme CSS reset stylesheet, for embedded apps
+* [microjs/css](https://github.com/microjs/css) – Edit css using JavaScript on the client
+* [component/live-css](https://github.com/component/live-css) – see css changes as they happen in development
+* [visionmedia/css-parse](https://github.com/visionmedia/css-parse) – css parser
+* [visionmedia/css-stringify](https://github.com/visionmedia/css-stringify) – css compiler
+* [visionmedia/css](https://github.com/visionmedia/css) – css parser / stringifier
+* [visionmedia/rework](https://github.com/visionmedia/rework) – css preprocessor
+* [component/simple-grid](https://github.com/component/simple-grid) – simple responsive css grids
+* [necolas/normalize.css](https://github.com/necolas/normalize.css) – a modern, html5-ready alternative to css resets
+* [mattcg/css3-translate](https://github.com/mattcg/css3-translate) – A tiny, functional CSS3 translation transforms API
+* [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) – Cross browser CSS manipulation
+* [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) – CSS3 Transforms Parser and Manipulator
+* [DamonOehlman/bedazzle](https://github.com/DamonOehlman/bedazzle) – Manage elaborate CSS3 Transitions using JS
+* [ForbesLindesay/comic-sans](https://github.com/ForbesLindesay/comic-sans) – Make all your pages Comic Sans... Inspired by http://youtu.be/OBibXwwLBts (P.S. intended as a joke)
+* [brynbellomy/less.js](https://github.com/brynbellomy/less.js) – [cloudhead](https://github.com/cloudhead)'s [LESS.js](https://github.com/cloudhead/less.js) as a component
+* [brynbellomy/foresight.js](https://github.com/brynbellomy/foresight.js) – [adamdbradley](https://github.com/adamdbradley)'s little library for "retina" and "non-retina" capability detection and automatic image replacement
+* [jasonkuhrt/pin](https://github.com/jasonkuhrt/pin) – Class-based absolute positioning
+* [jasonkuhrt/uncollapse](https://github.com/jasonkuhrt/uncollapse) – Class utility for undoing css margin collapsing
+* [wilsonpage/sass-import-once](https://github.com/wilsonpage/sass-import-once) – Stops modules being @imported more than once, so that each module can state dependencies
+* [enricomarino/foundation](https://github.com/enricomarino/foundation) – Zurb Foundation CSS framework component
+* [enricomarino/css-reset](https://github.com/enricomarino/css-reset) – CSS reset component
+* [yuanchuan/style](https://github.com/yuanchuan/style) – Create stylesheets dynamically in javascript
+* [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) – Eric Meyer's CSS reset.
+* [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) – An opinionated CSS reset for web _apps_.
+* [yields/skeleton](https://github.com/yields/skeleton) – skeleton's css.
+* [enricomarino/palette](https://github.com/enricomarino/palette) – Color set component.
+* [yyolk/random-palette-color](https://github.com/yyolk/random-palette-color) – Return a random color from [palette](https://github.com/enricomarino/palette)
+* [yyolk/random-border-style](https://github.com/yyolk/random-border-style) – Return a random CSS `border-style`
+* [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
 
-* [component/reactive](https://github.com/component/reactive) — tiny reactive template engine
-* [mikeric/rivets](https://github.com/mikeric/rivets) — declarative data bindings template engine
-* [visionmedia/minstache](https://github.com/visionmedia/minstache) — minimal mustache templating
-* [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) — hogan.js as a component
-* [btknorr/ejs](https://github.com/btknorr/ejs) — visionmedia/ejs as a Component
-* [colinf/distal](https://github.com/colinf/distal) — distal as a component
-* [component/marked](https://github.com/component/marked) — fast markdown parser / compiler
-* [microjs/plates](https://github.com/microjs/plates) — Light-weight, logic-less, DSL-free, templates for all javascript environments!
-* [component/format-parser](https://github.com/component/format-parser) — declarative format string parser (`created_at | date:"%Y %M %d"` etc)
-* [discore/create-element](https://github.com/discore/create-element) — Create HTML strings programatically
-* [avanwago/stencil](https://github.com/avanwago/stencil) - async ejs style templating
-* [manuelstofer/richardparker](https://github.com/manuelstofer/richardparker) - Simple template engine for two way bindings
-* [simov/sr-json](https://github.com/simov/sr-json) — JSON parser, render and serializer.
-* [simov/sr-pagination](https://github.com/simov/sr-pagination) — Simple pagination generator.
+* [component/reactive](https://github.com/component/reactive) – tiny reactive template engine
+* [mikeric/rivets](https://github.com/mikeric/rivets) – declarative data bindings template engine
+* [visionmedia/minstache](https://github.com/visionmedia/minstache) – minimal mustache templating
+* [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) – hogan.js as a component
+* [btknorr/ejs](https://github.com/btknorr/ejs) – visionmedia/ejs as a Component
+* [colinf/distal](https://github.com/colinf/distal) – distal as a component
+* [component/marked](https://github.com/component/marked) – fast markdown parser / compiler
+* [microjs/plates](https://github.com/microjs/plates) – Light-weight, logic-less, DSL-free, templates for all javascript environments!
+* [component/format-parser](https://github.com/component/format-parser) – declarative format string parser (`created_at | date:"%Y %M %d"` etc)
+* [discore/create-element](https://github.com/discore/create-element) – Create HTML strings programatically
+* [avanwago/stencil](https://github.com/avanwago/stencil) – async ejs style templating
+* [manuelstofer/richardparker](https://github.com/manuelstofer/richardparker) – Simple template engine for two way bindings
+* [simov/sr-json](https://github.com/simov/sr-json) – JSON parser, render and serializer.
+* [simov/sr-pagination](https://github.com/simov/sr-pagination) – Simple pagination generator.
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
 
-* [component/audio](https://github.com/component/audio) — sleek radial audio player with radial progress
-* [jsantell/allen](https://github.com/jsantell/allen) — Utilities for the Web Audio API
-* [yields/canplaytype](https://github.com/yields/canplaytype) — Audio canplaytype douchebaggery removed
-* [web-audio-components/delay](https://github.com/web-audio-components/delay) — A simple delay/echo effect module for the Web Audio API.
-* [web-audio-components/overdrive](https://github.com/web-audio-components/overdrive) — An overdrive/distortion effect module for the Web Audio API.
-* [web-audio-components/comb](https://github.com/web-audio-components/comb) — A lowpass comb filter effect module for the Web Audio API.
-* [web-audio-components/filter](https://github.com/web-audio-components/filter) - A simplification of Web Audio filters.
-* [web-audio-components/simple-reverb](https://github.com/web-audio-components/simple-reverb) - A simple reverb module for the Web Audio API.
+* [component/audio](https://github.com/component/audio) – sleek radial audio player with radial progress
+* [jsantell/allen](https://github.com/jsantell/allen) – Utilities for the Web Audio API
+* [yields/canplaytype](https://github.com/yields/canplaytype) – Audio canplaytype douchebaggery removed
+* [web-audio-components/delay](https://github.com/web-audio-components/delay) – A simple delay/echo effect module for the Web Audio API.
+* [web-audio-components/overdrive](https://github.com/web-audio-components/overdrive) – An overdrive/distortion effect module for the Web Audio API.
+* [web-audio-components/comb](https://github.com/web-audio-components/comb) – A lowpass comb filter effect module for the Web Audio API.
+* [web-audio-components/filter](https://github.com/web-audio-components/filter) – A simplification of Web Audio filters.
+* [web-audio-components/simple-reverb](https://github.com/web-audio-components/simple-reverb) – A simple reverb module for the Web Audio API.
 
 <a name="wiki-video"></a>
 ## [Video](#video)
 
-* [discore/fit-video-frame](https://github.com/discore/fit-video-frame) — Fit a video within specified dimensions/container while maintaining 16x9 aspect ratio
-* [xufeng123/jekyll-video](https://github.com/xufeng123/jekyll-video) - Video support for jekyll template based web page
-* [Contra/whammy](https://github.com/Contra/whammy) — Turn an array of data uris into a WebM video blob
-* [wearefractal/recorder](https://github.com/wearefractal/recorder) — Record video tags and media streams 
-* [yields/video](https://github.com/yields/video) - video api.
+* [discore/fit-video-frame](https://github.com/discore/fit-video-frame) – Fit a video within specified dimensions/container while maintaining 16x9 aspect ratio
+* [xufeng123/jekyll-video](https://github.com/xufeng123/jekyll-video) – Video support for jekyll template based web page
+* [Contra/whammy](https://github.com/Contra/whammy) – Turn an array of data uris into a WebM video blob
+* [wearefractal/recorder](https://github.com/wearefractal/recorder) – Record video tags and media streams 
+* [yields/video](https://github.com/yields/video) – video api.
 
 <a name="wiki-other"></a>
 ## [Other](#other)
 
-* [component/struct](https://github.com/component/struct) - C style structs for reading and writing to `Uint8Array`s
-* [component/jpeg-size](https://github.com/component/jpeg-size) - read jpeg dimensions from a `Uint8Array`
-* [component/png-size](https://github.com/component/png-size) - read png dimensions from a `Uint8Array`
-* [component/normalized-upload](https://github.com/component/normalized-upload) - less painful upload item handling
-* [component/worker](https://github.com/component/worker) - nicer web worker api 
-* [component/exif](https://github.com/component/exif) - EXIF image meta-data parser based on mattiasw/ExifReader
-* [mattiasw/ExifReader](https://github.com/mattiasw/ExifReader) - EXIF image meta-data parser 
-* [mattcg/exiflocation](https://github.com/mattcg/exiflocation) - Extract lat long data and build Google Maps URLs from EXIF data in images
-* [marcelklehr/prism.io](https://github.com/marcelklehr/prism.io) - Share and edit documents in real-time. Lightweight and modular alternative to shareJS.
-* [component/data-uri-to-blob](https://github.com/component/data-uri-to-blob) - get a `Blob` from a data uri
-* [component/fullscreen](https://github.com/component/fullscreen) - display document or element fullscreen
-* [mafintosh/json-markup](https://github.com/mafintosh/json-markup) - Prettyprint JSON to HTML
-* [component/user-agent-parser](https://github.com/component/user-agent-parser) — user-agent string parser
-* [component/os](https://github.com/component/os) — return the operating system name
-* [component/title](https://github.com/component/title) — manipulate and reset the document title
-* [javascript/augment](https://github.com/javascript/augment "augment") — The world's smallest and fastest classical JavaScript inheritance pattern
-* [aaditmshah/clockwork](https://github.com/aaditmshah/clockwork "Clockwork") — An elegant, incremental framework which pushes the envelope of JavaScript technology behind a simple and coherent API. It allows programmers to write reusable, extensible and maintainable code using classical object oriented constructs
-* [tmcw/coords](https://github.com/tmcw/coords) — parse and generate different geographic coordinate formats
-* [aaditmshah/lexer](https://github.com/aaditmshah/lexer "Lexer") — An elegant armor-plated JavaScript lexer modelled after flex. Easily extensible to tailor to your need for perfection
-* [component/keyname](https://github.com/component/keyname) — keyboard event key name map
-* [component/vector](https://github.com/component/vector) — vector
-* [component/mime](https://github.com/component/mime) — mime type lookup utility
-* [component/preloader](https://github.com/component/preloader) — image preloader with progress events
-* [component/path](https://github.com/component/path) — file path utilities (basename, dirname, extname)
-* [component/cookie](https://github.com/component/cookie) — get, set and clear cookies on the client
-* [component/clipboard](https://github.com/component/clipboard) — clipboard library
-* [component/clipboard-dom](https://github.com/component/clipboard-dom) — make a `<button>` write to the system clipboard
-* [component/inherit](https://github.com/component/inherit) — prototype inheritance utility
-* [component/touchit](https://github.com/component/touchit) — multi-touch event simulation for your browser
-* [component/type](https://github.com/component/type) — a less broken `typeof` (supports date, regexp, arguments and array)
-* [philbooth/check-types.js](https://github.com/philbooth/check-types.js) — Check types and throw exceptions if they're wrong
-* [manuelstofer/is](https://github.com/manuelstofer/is) — type checking functions (is.array, is.string, is.function etc)
-* [component/favicon](https://github.com/component/favicon) — dynamically change a favicon using a data uri string, typically from `canvas.toDataURL()`
-* [component/states](https://github.com/component/states) — an object containing states
-* [component/countries](https://github.com/component/countries) — an object containing countries
-* [component/regexps](https://github.com/component/regexps) — a collection of regular expressions
-* [component/history](https://github.com/component/history) — keep track of and cycle through capped history (chat messages, REPL command-lines etc)
-* [component/indexof](https://github.com/component/indexof) — find the index of an element in an array because ie-sucks
-* [component/escape-regexp](https://github.com/component/escape-regexp) — escape regular expression special characters
-* [component/thumb](https://github.com/component/thumb) — scale an image or data uri within the given dimensions
-* [visionmedia/batch](https://github.com/visionmedia/batch) — async task batching with progress events and concurrency control
-* [component/file](https://github.com/component/file) — file component wrapping the native File and FileReader objects with a higher level API
-* [component/suggest-email](https://github.com/component/suggest-email) — email domain suggestion based on a substring
-* [component/mousetrap](https://github.com/component/mousetrap) — handle keyboard events in JavaScript
-* [solutionio/async](https://github.com/solutionio/async) — higher-order functions and common patterns for asynchronous code
-* [solutionio/countdown](https://github.com/solutionio/countdown) — evented countdown timer
-* [component/t](https://github.com/component/t) — translation of UI strings
-* [component/json](https://github.com/component/json) — JSON parser / stringifier
-* [ForbesLindesay/jssn](https://github.com/ForbesLindesay/jssn) — JSON style parser/stringifier with support for advanced data structures and circular refrences
-* [component/gesture](https://github.com/component/gesture) — multi-touch gestures
-* [component/hammer.js](https://github.com/component/hammer.js) — hammerjs gestures
-* [component/raf](https://github.com/component/raf) — `requestAnimationFrame()` and fallback
-* [component/stack](https://github.com/component/stack) — array of `CallSite` objects
-* [timoxley/element-selector](https://github.com/timoxley/element-selector) — select/highlight DOM elements with the mouse
-* [timoxley/threejs](https://github.com/timoxley/threejs) — 3D Library
-* [alexlawrence/typed](https://github.com/alexlawrence/typed) — Static typing
-* [visionmedia/configurable.js](https://github.com/visionmedia/configurable.js) — configurable mixin (`.get()`, `.set()`, `.enable()` etc)
-* [godmodelabs/statsc](https://github.com/godmodelabs/statsc) — Push stats to StatsD from the browser!
-* [elving/wait](https://github.com/elving/wait) — Syntactic sugar for setTimeout and setInterval
-* [DamonOehlman/geojs](https://github.com/DamonOehlman/geojs) — Simple Geospatial Types and Tools for Javascript
-* [DamonOehlman/addressit](https://github.com/DamonOehlman/addressit) — Freeform Street Address Parser 
-* [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) — Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
-* [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) — Simple Object Query Language
-* [btknorr/bootstrap](https://github.com/btknorr/bootstrap) — Component version of the full twitter bootstrap framework
-* [layerssss/todc-bootstrap](https://github.com/layerssss/todc-bootstrap) — Google-styled theme for Twitter Bootstrap.
-* [CamShaft/bootstrap-reset](https://github.com/CamShaft/bootstrap-reset) — Bootstrap Reset Component
-* [CamShaft/bootstrap-grid](https://github.com/CamShaft/bootstrap-grid) — Bootstrap Grid Component
-* [CamShaft/bootstrap-type](https://github.com/CamShaft/bootstrap-type) — Bootstrap Type Component
-* [CamShaft/bootstrap-forms](https://github.com/CamShaft/bootstrap-forms) — Bootstrap Forms Component
-* [CamShaft/bootstrap-tables](https://github.com/CamShaft/bootstrap-tables) — Bootstrap Tables Component
-* [CamShaft/bootstrap-sprites](https://github.com/CamShaft/bootstrap-sprites) — Bootstrap Sprites Component
-* [CamShaft/bootstrap-dropdowns](https://github.com/CamShaft/bootstrap-dropdowns) — Bootstrap Dropdowns Component
-* [CamShaft/bootstrap-buttons](https://github.com/CamShaft/bootstrap-buttons) — Bootstrap Buttons Component
-* [mbostock/d3](https://github.com/mbostock/d3) — A JavaScript visualization library for HTML and SVG
-* [richthegeek/raphael](https://github.com/richthegeek/raphael) - Raphaël: Cross-browser vector graphics the easy way.
-* [cristiandouce/rickshaw](https://github.com/cristiandouce/rickshaw) - JavaScript toolkit for creating interactive time series graphs.
-* [timoxley/is-collection](https://github.com/timoxley/is-collection) — test whether an object is array-like, e.g arguments or NodeList
-* [timoxley/scroll-position](https://github.com/timoxley/scroll-position) — trigger events when scrolling over specific dom elements
-* [redventures/pixel](https://github.com/redventures/pixel) — Send "pixel" requests over scripts, images and iframes
-* [carlmw/widget-init](http://github.com/carlmw/widget-init) — Initialise widgets through the DOM
-* [topcoat/topcoat](https://github.com/topcoat/topcoat) — TopCoat theme
-* [pazguille/viewport](https://github.com/pazguille/viewport/) — Gets the dimensions of the Viewport and beyond
-* [gjohnson/uuid](https://github.com/gjohnson/uuid) — Generates a v4 uuid
-* [matthewmueller/uid](https://github.com/matthewmueller/uid) — Generates a uid of any length
-* [yields/visibility](https://github.com/yields/visibility) — Sane page visibility API
-* [apily/request](https://github.com/apily/request) — HTTP request library
-* [enyo/md5](https://github.com/enyo/md5) — MD5 algorithm written by Paul Johnston. (Also supports HMAC)
-* [ftlabs/fastclick](https://github.com/ftlabs/fastclick) — Polyfill to remove click delays on browsers with touch UIs
-* [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) — Animated typing
-* [component/color](https://github.com/component/color) — RGBA / HSLA color manipulation
-* [component/color-parser](https://github.com/component/color-parser) — Parse CSS color strings
-* [matthewmueller/color](https://github.com/matthewmueller/color) — really basic color tinting
+* [component/struct](https://github.com/component/struct) – C style structs for reading and writing to `Uint8Array`s
+* [component/jpeg-size](https://github.com/component/jpeg-size) – read jpeg dimensions from a `Uint8Array`
+* [component/png-size](https://github.com/component/png-size) – read png dimensions from a `Uint8Array`
+* [component/normalized-upload](https://github.com/component/normalized-upload) – less painful upload item handling
+* [component/worker](https://github.com/component/worker) – nicer web worker api 
+* [component/exif](https://github.com/component/exif) – EXIF image meta-data parser based on mattiasw/ExifReader
+* [mattiasw/ExifReader](https://github.com/mattiasw/ExifReader) – EXIF image meta-data parser 
+* [mattcg/exiflocation](https://github.com/mattcg/exiflocation) – Extract lat long data and build Google Maps URLs from EXIF data in images
+* [marcelklehr/prism.io](https://github.com/marcelklehr/prism.io) – Share and edit documents in real-time. Lightweight and modular alternative to shareJS.
+* [component/data-uri-to-blob](https://github.com/component/data-uri-to-blob) – get a `Blob` from a data uri
+* [component/fullscreen](https://github.com/component/fullscreen) – display document or element fullscreen
+* [mafintosh/json-markup](https://github.com/mafintosh/json-markup) – Prettyprint JSON to HTML
+* [component/user-agent-parser](https://github.com/component/user-agent-parser) – user-agent string parser
+* [component/os](https://github.com/component/os) – return the operating system name
+* [component/title](https://github.com/component/title) – manipulate and reset the document title
+* [javascript/augment](https://github.com/javascript/augment "augment") – The world's smallest and fastest classical JavaScript inheritance pattern
+* [aaditmshah/clockwork](https://github.com/aaditmshah/clockwork "Clockwork") – An elegant, incremental framework which pushes the envelope of JavaScript technology behind a simple and coherent API. It allows programmers to write reusable, extensible and maintainable code using classical object oriented constructs
+* [tmcw/coords](https://github.com/tmcw/coords) – parse and generate different geographic coordinate formats
+* [aaditmshah/lexer](https://github.com/aaditmshah/lexer "Lexer") – An elegant armor-plated JavaScript lexer modelled after flex. Easily extensible to tailor to your need for perfection
+* [component/keyname](https://github.com/component/keyname) – keyboard event key name map
+* [component/vector](https://github.com/component/vector) – vector
+* [component/mime](https://github.com/component/mime) – mime type lookup utility
+* [component/preloader](https://github.com/component/preloader) – image preloader with progress events
+* [component/path](https://github.com/component/path) – file path utilities (basename, dirname, extname)
+* [component/cookie](https://github.com/component/cookie) – get, set and clear cookies on the client
+* [component/clipboard](https://github.com/component/clipboard) – clipboard library
+* [component/clipboard-dom](https://github.com/component/clipboard-dom) – make a `<button>` write to the system clipboard
+* [component/inherit](https://github.com/component/inherit) – prototype inheritance utility
+* [component/touchit](https://github.com/component/touchit) – multi-touch event simulation for your browser
+* [component/type](https://github.com/component/type) – a less broken `typeof` (supports date, regexp, arguments and array)
+* [philbooth/check-types.js](https://github.com/philbooth/check-types.js) – Check types and throw exceptions if they're wrong
+* [manuelstofer/is](https://github.com/manuelstofer/is) – type checking functions (is.array, is.string, is.function etc)
+* [component/favicon](https://github.com/component/favicon) – dynamically change a favicon using a data uri string, typically from `canvas.toDataURL()`
+* [component/states](https://github.com/component/states) – an object containing states
+* [component/countries](https://github.com/component/countries) – an object containing countries
+* [component/regexps](https://github.com/component/regexps) – a collection of regular expressions
+* [component/history](https://github.com/component/history) – keep track of and cycle through capped history (chat messages, REPL command-lines etc)
+* [component/indexof](https://github.com/component/indexof) – find the index of an element in an array because ie-sucks
+* [component/escape-regexp](https://github.com/component/escape-regexp) – escape regular expression special characters
+* [component/thumb](https://github.com/component/thumb) – scale an image or data uri within the given dimensions
+* [visionmedia/batch](https://github.com/visionmedia/batch) – async task batching with progress events and concurrency control
+* [component/file](https://github.com/component/file) – file component wrapping the native File and FileReader objects with a higher level API
+* [component/suggest-email](https://github.com/component/suggest-email) – email domain suggestion based on a substring
+* [component/mousetrap](https://github.com/component/mousetrap) – handle keyboard events in JavaScript
+* [solutionio/async](https://github.com/solutionio/async) – higher-order functions and common patterns for asynchronous code
+* [solutionio/countdown](https://github.com/solutionio/countdown) – evented countdown timer
+* [component/t](https://github.com/component/t) – translation of UI strings
+* [component/json](https://github.com/component/json) – JSON parser / stringifier
+* [ForbesLindesay/jssn](https://github.com/ForbesLindesay/jssn) – JSON style parser/stringifier with support for advanced data structures and circular refrences
+* [component/gesture](https://github.com/component/gesture) – multi-touch gestures
+* [component/hammer.js](https://github.com/component/hammer.js) – hammerjs gestures
+* [component/raf](https://github.com/component/raf) – `requestAnimationFrame()` and fallback
+* [component/stack](https://github.com/component/stack) – array of `CallSite` objects
+* [timoxley/element-selector](https://github.com/timoxley/element-selector) – select/highlight DOM elements with the mouse
+* [timoxley/threejs](https://github.com/timoxley/threejs) – 3D Library
+* [alexlawrence/typed](https://github.com/alexlawrence/typed) – Static typing
+* [visionmedia/configurable.js](https://github.com/visionmedia/configurable.js) – configurable mixin (`.get()`, `.set()`, `.enable()` etc)
+* [godmodelabs/statsc](https://github.com/godmodelabs/statsc) – Push stats to StatsD from the browser!
+* [elving/wait](https://github.com/elving/wait) – Syntactic sugar for setTimeout and setInterval
+* [DamonOehlman/geojs](https://github.com/DamonOehlman/geojs) – Simple Geospatial Types and Tools for Javascript
+* [DamonOehlman/addressit](https://github.com/DamonOehlman/addressit) – Freeform Street Address Parser 
+* [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) – Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
+* [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) – Simple Object Query Language
+* [btknorr/bootstrap](https://github.com/btknorr/bootstrap) – Component version of the full twitter bootstrap framework
+* [layerssss/todc-bootstrap](https://github.com/layerssss/todc-bootstrap) – Google-styled theme for Twitter Bootstrap.
+* [CamShaft/bootstrap-reset](https://github.com/CamShaft/bootstrap-reset) – Bootstrap Reset Component
+* [CamShaft/bootstrap-grid](https://github.com/CamShaft/bootstrap-grid) – Bootstrap Grid Component
+* [CamShaft/bootstrap-type](https://github.com/CamShaft/bootstrap-type) – Bootstrap Type Component
+* [CamShaft/bootstrap-forms](https://github.com/CamShaft/bootstrap-forms) – Bootstrap Forms Component
+* [CamShaft/bootstrap-tables](https://github.com/CamShaft/bootstrap-tables) – Bootstrap Tables Component
+* [CamShaft/bootstrap-sprites](https://github.com/CamShaft/bootstrap-sprites) – Bootstrap Sprites Component
+* [CamShaft/bootstrap-dropdowns](https://github.com/CamShaft/bootstrap-dropdowns) – Bootstrap Dropdowns Component
+* [CamShaft/bootstrap-buttons](https://github.com/CamShaft/bootstrap-buttons) – Bootstrap Buttons Component
+* [mbostock/d3](https://github.com/mbostock/d3) – A JavaScript visualization library for HTML and SVG
+* [richthegeek/raphael](https://github.com/richthegeek/raphael) – Raphaël: Cross-browser vector graphics the easy way.
+* [cristiandouce/rickshaw](https://github.com/cristiandouce/rickshaw) – JavaScript toolkit for creating interactive time series graphs.
+* [timoxley/is-collection](https://github.com/timoxley/is-collection) – test whether an object is array-like, e.g arguments or NodeList
+* [timoxley/scroll-position](https://github.com/timoxley/scroll-position) – trigger events when scrolling over specific dom elements
+* [redventures/pixel](https://github.com/redventures/pixel) – Send "pixel" requests over scripts, images and iframes
+* [carlmw/widget-init](http://github.com/carlmw/widget-init) – Initialise widgets through the DOM
+* [topcoat/topcoat](https://github.com/topcoat/topcoat) – TopCoat theme
+* [pazguille/viewport](https://github.com/pazguille/viewport/) – Gets the dimensions of the Viewport and beyond
+* [gjohnson/uuid](https://github.com/gjohnson/uuid) – Generates a v4 uuid
+* [matthewmueller/uid](https://github.com/matthewmueller/uid) – Generates a uid of any length
+* [yields/visibility](https://github.com/yields/visibility) – Sane page visibility API
+* [apily/request](https://github.com/apily/request) – HTTP request library
+* [enyo/md5](https://github.com/enyo/md5) – MD5 algorithm written by Paul Johnston. (Also supports HMAC)
+* [ftlabs/fastclick](https://github.com/ftlabs/fastclick) – Polyfill to remove click delays on browsers with touch UIs
+* [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) – Animated typing
+* [component/color](https://github.com/component/color) – RGBA / HSLA color manipulation
+* [component/color-parser](https://github.com/component/color-parser) – Parse CSS color strings
+* [matthewmueller/color](https://github.com/matthewmueller/color) – really basic color tinting
 * [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
 * [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
 * [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
-* [eldargab/parse-fn-args](https://github.com/eldargab/parse-fn-args) — Parse function arguments
-* [codedoc/redox](https://github.com/codedoc/redox) — JavaScript RegExp based Doc generator
-* [uniba/sound-manager-2](https://github.com/uniba/sound-manager-2) — A JavaScript sound API
-* [yields/hasflash](https://github.com/yields/hasflash) — Wether or not the browser has flash plugin enabled
-* [cgarvis/validator](https://github.com/cgarvis/validator) — Lightweight validator utility
-* [rowanmanning/chic](https://github.com/rowanmanning/chic) — simple class-like interface to prototypal inheritance
-* [code42day/twitter-timeline](https://github.com/code42day/twitter-timeline) — simple style-able twitter timeline
-* [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) — Test whether you're a component in browser or a package in npm
-* [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) — Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API
-* [matthewp/fs](https://github.com/matthewp/fs) — File system abstraction for the browser in the spirit of Node's [fs module](http://nodejs.org/api/fs.html).
-* [code42day/ga](https://github.com/code42day/ga) — Google Analytics tracking snippet
-* [stagas/hover](https://github.com/stagas/hover) — Hover elements
-* [stagas/mouseenter](https://github.com/stagas/mouseenter) — Bind to mouseenter events cross-browser
-* [stagas/mouseleave](https://github.com/stagas/mouseleave) — Bind to mouseleave events cross-browser
-* [stagas/within](https://github.com/stagas/within) — Check if an event came from within an element
-* [airbnb/polyglot.js](https://github.com/airbnb/polyglot.js) — Give your JavaScript the ability to speak many languages.
-* [yields/k](https://github.com/yields/k) - Keyboard event dispatcher.
-* [yields/atkinson](https://github.com/yields/atkinson) - Atkinson can remember and restore form input data across requests.
-* [timoxley/gif](https://github.com/timoxley/gif) — Gif Encoder. Extracted from jsgif.
-* [timoxley/lzw](https://github.com/timoxley/lzw) — LZW Encoder. Extracted from jsgif.
+* [eldargab/parse-fn-args](https://github.com/eldargab/parse-fn-args) – Parse function arguments
+* [codedoc/redox](https://github.com/codedoc/redox) – JavaScript RegExp based Doc generator
+* [uniba/sound-manager-2](https://github.com/uniba/sound-manager-2) – A JavaScript sound API
+* [yields/hasflash](https://github.com/yields/hasflash) – Wether or not the browser has flash plugin enabled
+* [cgarvis/validator](https://github.com/cgarvis/validator) – Lightweight validator utility
+* [rowanmanning/chic](https://github.com/rowanmanning/chic) – simple class-like interface to prototypal inheritance
+* [code42day/twitter-timeline](https://github.com/code42day/twitter-timeline) – simple style-able twitter timeline
+* [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) – Test whether you're a component in browser or a package in npm
+* [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) – Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API
+* [matthewp/fs](https://github.com/matthewp/fs) – File system abstraction for the browser in the spirit of Node's [fs module](http://nodejs.org/api/fs.html).
+* [code42day/ga](https://github.com/code42day/ga) – Google Analytics tracking snippet
+* [stagas/hover](https://github.com/stagas/hover) – Hover elements
+* [stagas/mouseenter](https://github.com/stagas/mouseenter) – Bind to mouseenter events cross-browser
+* [stagas/mouseleave](https://github.com/stagas/mouseleave) – Bind to mouseleave events cross-browser
+* [stagas/within](https://github.com/stagas/within) – Check if an event came from within an element
+* [airbnb/polyglot.js](https://github.com/airbnb/polyglot.js) – Give your JavaScript the ability to speak many languages.
+* [yields/k](https://github.com/yields/k) – Keyboard event dispatcher.
+* [yields/atkinson](https://github.com/yields/atkinson) – Atkinson can remember and restore form input data across requests.
+* [timoxley/gif](https://github.com/timoxley/gif) – Gif Encoder. Extracted from jsgif.
+* [timoxley/lzw](https://github.com/timoxley/lzw) – LZW Encoder. Extracted from jsgif.
 * [timoxley/neuquant](https://github.com/timoxley/neuquant) – NeuQuant Neural-Net Quantization Algorithm. Extracted from jsgif.
 * [timoxley/chrome-keyvalue](https://github.com/timoxley/chrome-keyvalue) _ key/value store on top of chrome.storage. For chrome extensions
-* [wearefractal/singly](https://github.com/wearefractal/singly) - Sign in with any social network using singly
+* [wearefractal/singly](https://github.com/wearefractal/singly) – Sign in with any social network using singly
 * [timoxley/persona](https://github.com/timoxley/persona) – Mozilla's Persona authentication buttons
-* [danmilon/assurance](https://github.com/danmilon/assurance) - Validation & sanitization with a handsome API.
-* [yields/status](https://github.com/yields/status) - Invoke a function when the user becomes "active" or "idle".
-* [ignacioola/insights](https://github.com/ignacioola/insights) - Force graph component.
-* [marcelklehr/toposort](https://github.com/marcelklehr/toposort) - Topologically sort directed acyclic graphs (such as dependency lists).
-* [marcelklehr/changesets](https://github.com/marcelklehr/changesets) - The all-in-one changeset library for node.js including operational transformation!
-* [yields/prevent](https://github.com/yields/prevent) - Cross-browser `.preventDefault()`.
-* [yields/stop](https://github.com/yields/stop) - Cross-browser `.stopPropagation()`.
-* [yields/is-touch](https://github.com/yields/is-touch) - Check if touch is supported.
-* [benatkin/codemirror](https://github.com/benatkin/codemirror) — a syntax highlighting editor for browsers
-* [benatkin/codemirror-mode-javascript](https://github.com/benatkin/codemirror-mode-javascript) — a javascript mode for CodeMirror
-* [benatkin/codemirror-mode-css](https://github.com/benatkin/codemirror-mode-css) — a CSS mode for CodeMirror
-* [benatkin/codemirror-mode-xml](https://github.com/benatkin/codemirror-mode-xml) — an XML mode for CodeMirror
-* [benatkin/codemirror-mode-htmlmixed](https://github.com/benatkin/codemirror-mode-htmlmixed) — an HTML mode for CodeMirror with support for highlighting inside style and script tags
-* [stagas/select](https://github.com/stagas/select) — Cross-browser input selection range
-* [segmentio/is-email](https://github.com/segmentio/is-email) - loosely validate an email address.
-* [segmentio/load-script](https://github.com/segmentio/load-script) - loads a Javascript file by appending a script tag to the DOM.
-* [pazguille/selfstorage](https://github.com/pazguille/selfstorage) - Library for caching JavaScript resources in the localStorage.
-* [segmentio/canonical](https://github.com/segmentio/canonical) - returns the canonical URL for the page.
-* [kaerus-component/hawk](https://github.com/kaerus-component/hawk) — Hawk Authentication
-* [segmentio/load-date](https://github.com/segmentio/load-date) - returns the Date the page started loading, with a "good enough" version for browsers without performance.timing.
-* [rowanmanning/upcast](https://github.com/rowanmanning/upcast) - a low-level JavaScript type checking and casting library
-* [segmentio/is-meta](https://github.com/segmentio/is-meta) - check whether a DOM click event would open a link in a new tab.
-* [charlottegore/tick](https://github.com/CharlotteGore/tick) - a centralised, single animationFrame handler  with normalised outputs that can be paused and resumed
-* [enricomarino/is](https://github.com/enricomarino/is) - The definitive type testing library
-* [code42day/bounds](https://github.com/code42day/bounds) — mixin for checking if value is inside or outside of bounds
-* [pazguille/camera-action](https://github.com/pazguille/camera-action) — Camera-action is a component to ease camera (getusermedia) management.
-* [yields/load-image](https://github.com/yields/load-image) - load and create an image.
-* [kaerus-component/tumblrPosts](https://github.com/kaerus-component/tumblrPosts) - Tumblr posts
-* [juliangruber/offline](https://github.com/juliangruber/offline) - Check if offline.
-* [jonathanong/imagesLoaded](https://github.com/jonathanong/imagesLoaded) - Fire a callback when a container's images are loaded
-* [juliangruber/jsp](https://github.com/juliangruber/jsp) — A nicer JSON.parse() with convenient error handling.
+* [danmilon/assurance](https://github.com/danmilon/assurance) – Validation & sanitization with a handsome API.
+* [yields/status](https://github.com/yields/status) – Invoke a function when the user becomes "active" or "idle".
+* [ignacioola/insights](https://github.com/ignacioola/insights) – Force graph component.
+* [marcelklehr/toposort](https://github.com/marcelklehr/toposort) – Topologically sort directed acyclic graphs (such as dependency lists).
+* [marcelklehr/changesets](https://github.com/marcelklehr/changesets) – The all-in-one changeset library for node.js including operational transformation!
+* [yields/prevent](https://github.com/yields/prevent) – Cross-browser `.preventDefault()`.
+* [yields/stop](https://github.com/yields/stop) – Cross-browser `.stopPropagation()`.
+* [yields/is-touch](https://github.com/yields/is-touch) – Check if touch is supported.
+* [benatkin/codemirror](https://github.com/benatkin/codemirror) – a syntax highlighting editor for browsers
+* [benatkin/codemirror-mode-javascript](https://github.com/benatkin/codemirror-mode-javascript) – a javascript mode for CodeMirror
+* [benatkin/codemirror-mode-css](https://github.com/benatkin/codemirror-mode-css) – a CSS mode for CodeMirror
+* [benatkin/codemirror-mode-xml](https://github.com/benatkin/codemirror-mode-xml) – an XML mode for CodeMirror
+* [benatkin/codemirror-mode-htmlmixed](https://github.com/benatkin/codemirror-mode-htmlmixed) – an HTML mode for CodeMirror with support for highlighting inside style and script tags
+* [stagas/select](https://github.com/stagas/select) – Cross-browser input selection range
+* [segmentio/is-email](https://github.com/segmentio/is-email) – loosely validate an email address.
+* [segmentio/load-script](https://github.com/segmentio/load-script) – loads a Javascript file by appending a script tag to the DOM.
+* [pazguille/selfstorage](https://github.com/pazguille/selfstorage) – Library for caching JavaScript resources in the localStorage.
+* [segmentio/canonical](https://github.com/segmentio/canonical) – returns the canonical URL for the page.
+* [kaerus-component/hawk](https://github.com/kaerus-component/hawk) – Hawk Authentication
+* [segmentio/load-date](https://github.com/segmentio/load-date) – returns the Date the page started loading, with a "good enough" version for browsers without performance.timing.
+* [rowanmanning/upcast](https://github.com/rowanmanning/upcast) – a low-level JavaScript type checking and casting library
+* [segmentio/is-meta](https://github.com/segmentio/is-meta) – check whether a DOM click event would open a link in a new tab.
+* [charlottegore/tick](https://github.com/CharlotteGore/tick) – a centralised, single animationFrame handler  with normalised outputs that can be paused and resumed
+* [enricomarino/is](https://github.com/enricomarino/is) – The definitive type testing library
+* [code42day/bounds](https://github.com/code42day/bounds) – mixin for checking if value is inside or outside of bounds
+* [pazguille/camera-action](https://github.com/pazguille/camera-action) – Camera-action is a component to ease camera (getusermedia) management.
+* [yields/load-image](https://github.com/yields/load-image) – load and create an image.
+* [kaerus-component/tumblrPosts](https://github.com/kaerus-component/tumblrPosts) – Tumblr posts
+* [juliangruber/offline](https://github.com/juliangruber/offline) – Check if offline.
+* [jonathanong/imagesLoaded](https://github.com/jonathanong/imagesLoaded) – Fire a callback when a container's images are loaded
+* [juliangruber/jsp](https://github.com/juliangruber/jsp) – A nicer JSON.parse() with convenient error handling.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
-* [kaerus-component/sda](https://github.com/kaerus-component/sda) — Self decrypting archive
+* [kaerus-component/sda](https://github.com/kaerus-component/sda) – Self decrypting archive
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
 
-* [apily/emitter](https://github.com/apily/emitter) — Event emitter component
-* [apily/model](https://github.com/apily/model) — Model component
-* [apily/collection](https://github.com/apily/collection) — Collection component
-* [apily/history](https://github.com/apily/history) — History component
-* [apily/router](https://github.com/apily/router) — Router component
-* [apily/view](https://github.com/apily/view) — View component
-* [apily/viewmodel](https://github.com/apily/viewmodel) — ViewModel component
-* [apily/viewcollection](https://github.com/apily/viewcollection) — ViewCollection component
-* [apily/route-manager](https://github.com/apily/route-manager) — Route manager component
-* [apily/event-manager](https://github.com/apily/event-manager) — Event manager
-* [apily/delegate-manager](https://github.com/apily/delegate-manager) — Delegate manager
-* [apily/selectors-map](https://github.com/apily/selectors-map) — Element selectors map
-* [apily/guid](https://github.com/apily/guid) — Simple prefixed unique id generator component
-* [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) - Views inspired by backbone, built with components only.
-* [bpierre/webkit-svg-fixer](https://github.com/bpierre/webkit-svg-fixer) - Fix SVG images in WebKit browsers.
+* [apily/emitter](https://github.com/apily/emitter) – Event emitter component
+* [apily/model](https://github.com/apily/model) – Model component
+* [apily/collection](https://github.com/apily/collection) – Collection component
+* [apily/history](https://github.com/apily/history) – History component
+* [apily/router](https://github.com/apily/router) – Router component
+* [apily/view](https://github.com/apily/view) – View component
+* [apily/viewmodel](https://github.com/apily/viewmodel) – ViewModel component
+* [apily/viewcollection](https://github.com/apily/viewcollection) – ViewCollection component
+* [apily/route-manager](https://github.com/apily/route-manager) – Route manager component
+* [apily/event-manager](https://github.com/apily/event-manager) – Event manager
+* [apily/delegate-manager](https://github.com/apily/delegate-manager) – Delegate manager
+* [apily/selectors-map](https://github.com/apily/selectors-map) – Element selectors map
+* [apily/guid](https://github.com/apily/guid) – Simple prefixed unique id generator component
+* [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) – Views inspired by backbone, built with components only.
+* [bpierre/webkit-svg-fixer](https://github.com/bpierre/webkit-svg-fixer) – Fix SVG images in WebKit browsers.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
 
-* [solutionio/backbone](https://github.com/solutionio/backbone) — Backbone.js — evented models
-* [timoxley/backbone-events](https://github.com/timoxley/backbone-events) — Backbone.Events component
-* [timoxley/backbone-view](https://github.com/timoxley/backbone-view) — Backbone.View component
-* [spini/backbone-router](https://github.com/spini/backbone-router) — Backbone.Router component
-* [spini/backbone-history](https://github.com/spini/backbone-history) — Backbone.History component
-* [manuelstofer/backbone-pflock](https://github.com/manuelstofer/backbone-pflock) —  Two way data bindings adapter for Pflock
+* [solutionio/backbone](https://github.com/solutionio/backbone) – Backbone.js – evented models
+* [timoxley/backbone-events](https://github.com/timoxley/backbone-events) – Backbone.Events component
+* [timoxley/backbone-view](https://github.com/timoxley/backbone-view) – Backbone.View component
+* [spini/backbone-router](https://github.com/spini/backbone-router) – Backbone.Router component
+* [spini/backbone-history](https://github.com/spini/backbone-history) – Backbone.History component
+* [manuelstofer/backbone-pflock](https://github.com/manuelstofer/backbone-pflock) –  Two way data bindings adapter for Pflock
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
 
-* [jamesarosen/progressbars](https://github.com/jamesarosen/progressbars) — Twitter-Bootstrap-compatible progress bars for Ember.js
-* [kelonye/ember](https://github.com/kelonye/ember) — Ember
-* [kelonye/ember-data](https://github.com/kelonye/ember-data) — Ember data
-* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) — Ember validate
+* [jamesarosen/progressbars](https://github.com/jamesarosen/progressbars) – Twitter-Bootstrap-compatible progress bars for Ember.js
+* [kelonye/ember](https://github.com/kelonye/ember) – Ember
+* [kelonye/ember-data](https://github.com/kelonye/ember-data) – Ember data
+* [kelonye/ember-validate](https://github.com/kelonye/ember-validate) – Ember validate
 
 <a name="wiki-foundation"></a>
 ## [Foundation](#foundation)
 
-* [jofan/foundation-global](https://github.com/jofan/foundation-global) — Global CSS component
-* [jofan/foundation-grid](https://github.com/jofan/foundation-grid) — Grid CSS component
-* [jofan/foundation-block-grid](https://github.com/jofan/foundation-block-grid) — Block grid CSS component
-* [jofan/foundation-visibility](https://github.com/jofan/foundation-visibility) — Visibility CSS component
-* [enricomarino/foundation](https://github.com/enricomarino/foundation) — Zurb Foundation CSS framework 
+* [jofan/foundation-global](https://github.com/jofan/foundation-global) – Global CSS component
+* [jofan/foundation-grid](https://github.com/jofan/foundation-grid) – Grid CSS component
+* [jofan/foundation-block-grid](https://github.com/jofan/foundation-block-grid) – Block grid CSS component
+* [jofan/foundation-visibility](https://github.com/jofan/foundation-visibility) – Visibility CSS component
+* [enricomarino/foundation](https://github.com/enricomarino/foundation) – Zurb Foundation CSS framework 
 
 <a name="wiki-gaming"></a>
 ## [Gaming](#gaming)
 
-* [entity/manager](https://github.com/entity/manager) — Entity Component Systems manager
-* [entity/entity](https://github.com/entity/entity) — Entity class
-* [entity/vector](https://github.com/entity/vector) — Vector class/component
-* [entity/rect](https://github.com/entity/rect) — Rectangle class/component
-* [entity/position](https://github.com/entity/position) — Position component/system
-* [entity/motion](https://github.com/entity/motion) — Motion component/system
-* [entity/loop](https://github.com/entity/loop) — Loop system
-* [entity/uid](https://github.com/entity/uid) — Generate unique id component
-* [entity/mouse](https://github.com/entity/mouse) — Mouse component/system
-* [entity/dom](https://github.com/entity/dom) — Dom renderer component/system
-* [entity/log](https://github.com/entity/log) — Log system
-* [entity/css-sprite](https://github.com/entity/css-sprite) — Css sprite component/system
-* [entity/keyboard](https://github.com/entity/keyboard) — Keyboard system
-* [entity/arrows](https://github.com/entity/arrows) — Arrows component/system
-* [entity/directional](https://github.com/entity/directional) — Directional motion component/system
-* [entity/smooth](https://github.com/entity/smooth) — Interpolate system
-* [entity/tiles](https://github.com/entity/tiles) — Tiles system
+* [entity/manager](https://github.com/entity/manager) – Entity Component Systems manager
+* [entity/entity](https://github.com/entity/entity) – Entity class
+* [entity/vector](https://github.com/entity/vector) – Vector class/component
+* [entity/rect](https://github.com/entity/rect) – Rectangle class/component
+* [entity/position](https://github.com/entity/position) – Position component/system
+* [entity/motion](https://github.com/entity/motion) – Motion component/system
+* [entity/loop](https://github.com/entity/loop) – Loop system
+* [entity/uid](https://github.com/entity/uid) – Generate unique id component
+* [entity/mouse](https://github.com/entity/mouse) – Mouse component/system
+* [entity/dom](https://github.com/entity/dom) – Dom renderer component/system
+* [entity/log](https://github.com/entity/log) – Log system
+* [entity/css-sprite](https://github.com/entity/css-sprite) – Css sprite component/system
+* [entity/keyboard](https://github.com/entity/keyboard) – Keyboard system
+* [entity/arrows](https://github.com/entity/arrows) – Arrows component/system
+* [entity/directional](https://github.com/entity/directional) – Directional motion component/system
+* [entity/smooth](https://github.com/entity/smooth) – Interpolate system
+* [entity/tiles](https://github.com/entity/tiles) – Tiles system
 
 <a name="css-animations"></a>
 ## [CSS Animations](#css-animations)
 
-* [component/translate](https://github.com/component/translate) - Hardware accelerated translations with fallback support
-* [mciparelli/animate](https://github.com/mciparelli/animate) - Component for handling CSS3 animations easily with Javascript
-* [esundahl/animations](https://github.com/esundahl/animations) - Collection of CSS3 animations
-* [esundahl/attention-seekers](https://github.com/esundahl/attention-seekers) - Attention seeking animations
-* [esundahl/bouncing-entrances](https://github.com/esundahl/bouncing-entrances) - Bouncing entrance animations
-* [esundahl/bouncing-exits](https://github.com/esundahl/bouncing-exits) - Bouncing exit animations
-* [esundahl/fading-entrances](https://github.com/esundahl/fading-entrances) - Fading entrance animations
-* [esundahl/fading-exits](https://github.com/esundahl/fading-exits) - Fading exit animations
-* [esundahl/flippers](https://github.com/esundahl/flippers) - Flipper Animations
-* [esundahl/light-speed](https://github.com/esundahl/light-speed) - Light speed animations
-* [esundahl/rotating-entrances](https://github.com/esundahl/rotating-entrances) - Rotating entrance animations
-* [esundahl/rotating-exits](https://github.com/esundahl/rotating-exits) - Rotating exit animations
-* [esundahl/specials](https://github.com/esundahl/specials) - Special animations
-* [esundahl/bounce](https://github.com/esundahl/bounce) - Bounce animation
-* [esundahl/flash](https://github.com/esundahl/flash) - Flash animation
-* [esundahl/pulse](https://github.com/esundahl/pulse) - Pulse animation
-* [esundahl/shake](https://github.com/esundahl/shake) - Shake animation
-* [esundahl/swing](https://github.com/esundahl/swing) - Swing animation
-* [esundahl/tada](https://github.com/esundahl/tada) - Tada animation
-* [esundahl/wiggle](https://github.com/esundahl/wiggle) - Wiggle animation
-* [esundahl/wobble](https://github.com/esundahl/wobble) - Wobble animation
-* [esundahl/bounce-in](https://github.com/esundahl/bounce-in) - Bounce-in animation
-* [esundahl/bounce-in-down](https://github.com/esundahl/bounce-in-down) - Bounce-in-down animation
-* [esundahl/bounce-in-left](https://github.com/esundahl/bounce-in-left) - Bounce-in-left animation
-* [esundahl/bounce-in-right](https://github.com/esundahl/bounce-in-right) - Bounce-in-right animation
-* [esundahl/bounce-in-up](https://github.com/esundahl/bounce-in-up) - Bounce-in-up animation
-* [esundahl/bounce-out](https://github.com/esundahl/bounce-out) - Bounce-out animation
-* [esundahl/bounce-out-down](https://github.com/esundahl/bounce-out-down) - Bounce-out-down animation
-* [esundahl/bounce-out-left](https://github.com/esundahl/bounce-out-left) - Bounce-out-left animation
-* [esundahl/bounce-out-right](https://github.com/esundahl/bounce-out-right) - Bounce-out-right animation
-* [esundahl/bounce-out-up](https://github.com/esundahl/bounce-out-up) - Bounce-out-up animation
-* [esundahl/fade-in](https://github.com/esundahl/fade-in) - Fade-in animation
-* [esundahl/fade-in-down](https://github.com/esundahl/fade-in-down) - Fade-in-dowm animation
-* [esundahl/fade-in-down-big](https://github.com/esundahl/fade-in-down-big) - Fade-in-down-big animation
-* [esundahl/fade-in-left](https://github.com/esundahl/fade-in-left) - Fade-in-left animation
-* [esundahl/fade-in-left-big](https://github.com/esundahl/fade-in-left-big) - Fade-in-left-big animation
-* [esundahl/fade-in-right](https://github.com/esundahl/fade-in-right) - Fade-in-right animation
-* [esundahl/fade-in-right-big](https://github.com/esundahl/fade-in-right-big) - Fade-in-right-big animation
-* [esundahl/fade-in-up](https://github.com/esundahl/fade-in-up) - Fade-in-up animation
-* [esundahl/fade-in-up-big](https://github.com/esundahl/fade-in-up-big) - Fade-in-up-big animation
-* [esundahl/fade-out](https://github.com/esundahl/fade-out) - Fade-out animation
-* [esundahl/fade-out-down](https://github.com/esundahl/fade-out-down) - Fade-out-down animation
-* [esundahl/fade-out-down-big](https://github.com/esundahl/fade-out-down-big) - Fade-out-down-big animation
-* [esundahl/fade-out-left](https://github.com/esundahl/fade-out-left) - Fade-out-left animation
-* [esundahl/fade-out-left-big](https://github.com/esundahl/fade-out-left-big) - Fade-out-left-big animation
-* [esundahl/fade-out-right](https://github.com/esundahl/fade-out-right) - Fade-out-right animation
-* [esundahl/fade-out-right-big](https://github.com/esundahl/fade-out-right-big) - Fade-out-right-big animation
-* [esundahl/fade-out-up](https://github.com/esundahl/fade-out-up) - Fade-out-up animation
-* [esundahl/fade-out-up-big](https://github.com/esundahl/fade-out-up-big) - Fade-out-up-big animation
-* [esundahl/flip](https://github.com/esundahl/flip) - Flip animation
-* [esundahl/flip-in-x](https://github.com/esundahl/flip-in-x) - Flip-in-x animation
-* [esundahl/flip-in-y](https://github.com/esundahl/flip-in-y) - Flip-in-y animation
-* [esundahl/flip-out-x](https://github.com/esundahl/flip-out-x) - Flip-out-x animation
-* [esundahl/flip-out-y](https://github.com/esundahl/flip-out-y) - Flip-out-y animation
-* [esundahl/light-speed-in](https://github.com/esundahl/light-speed-in) - Light-speed-in animation
-* [esundahl/light-speed-out](https://github.com/esundahl/light-speed-out) - Light-speed-out animation
-* [esundahl/rotate-in](https://github.com/esundahl/rotate-in) - Rotate-in animation
-* [esundahl/rotate-in-down-left](https://github.com/esundahl/rotate-in-down-left) - Rotate-in-down-left animation
-* [esundahl/rotate-in-down-right](https://github.com/esundahl/rotate-in-down-right) - Rotate-in-down-right animation
-* [esundahl/rotate-in-up-left](https://github.com/esundahl/rotate-in-up-left) - Rotate-in-up-left animation
-* [esundahl/rotate-in-up-right](https://github.com/esundahl/rotate-in-up-right) - Rotate-in-up-right animation
-* [esundahl/rotate-out](https://github.com/esundahl/rotate-out) - Rotate-out animation
-* [esundahl/rotate-out-down-left](https://github.com/esundahl/rotate-out-down-left) - Rotate-out-down-left animation
-* [esundahl/rotate-out-down-right](https://github.com/esundahl/rotate-out-down-right) - Rotate-out-down-right animation
-* [esundahl/rotate-out-up-left](https://github.com/esundahl/rotate-out-up-left) - Rotate-out-up-left animation
-* [esundahl/rotate-out-up-right](https://github.com/esundahl/rotate-out-up-right) - Rotate-out-up-right animation
-* [esundahl/hinge](https://github.com/esundahl/hinge) - Hinge animation
-* [esundahl/roll-in](https://github.com/esundahl/roll-in) - Roll-in animation
-* [esundahl/roll-out](https://github.com/esundahl/roll-out) - Roll-out animation
-* [yyolk/blinkftw](https://github.com/yyolk/blinkftw) - [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
+* [component/translate](https://github.com/component/translate) – Hardware accelerated translations with fallback support
+* [mciparelli/animate](https://github.com/mciparelli/animate) – Component for handling CSS3 animations easily with Javascript
+* [esundahl/animations](https://github.com/esundahl/animations) – Collection of CSS3 animations
+* [esundahl/attention-seekers](https://github.com/esundahl/attention-seekers) – Attention seeking animations
+* [esundahl/bouncing-entrances](https://github.com/esundahl/bouncing-entrances) – Bouncing entrance animations
+* [esundahl/bouncing-exits](https://github.com/esundahl/bouncing-exits) – Bouncing exit animations
+* [esundahl/fading-entrances](https://github.com/esundahl/fading-entrances) – Fading entrance animations
+* [esundahl/fading-exits](https://github.com/esundahl/fading-exits) – Fading exit animations
+* [esundahl/flippers](https://github.com/esundahl/flippers) – Flipper Animations
+* [esundahl/light-speed](https://github.com/esundahl/light-speed) – Light speed animations
+* [esundahl/rotating-entrances](https://github.com/esundahl/rotating-entrances) – Rotating entrance animations
+* [esundahl/rotating-exits](https://github.com/esundahl/rotating-exits) – Rotating exit animations
+* [esundahl/specials](https://github.com/esundahl/specials) – Special animations
+* [esundahl/bounce](https://github.com/esundahl/bounce) – Bounce animation
+* [esundahl/flash](https://github.com/esundahl/flash) – Flash animation
+* [esundahl/pulse](https://github.com/esundahl/pulse) – Pulse animation
+* [esundahl/shake](https://github.com/esundahl/shake) – Shake animation
+* [esundahl/swing](https://github.com/esundahl/swing) – Swing animation
+* [esundahl/tada](https://github.com/esundahl/tada) – Tada animation
+* [esundahl/wiggle](https://github.com/esundahl/wiggle) – Wiggle animation
+* [esundahl/wobble](https://github.com/esundahl/wobble) – Wobble animation
+* [esundahl/bounce-in](https://github.com/esundahl/bounce-in) – Bounce-in animation
+* [esundahl/bounce-in-down](https://github.com/esundahl/bounce-in-down) – Bounce-in-down animation
+* [esundahl/bounce-in-left](https://github.com/esundahl/bounce-in-left) – Bounce-in-left animation
+* [esundahl/bounce-in-right](https://github.com/esundahl/bounce-in-right) – Bounce-in-right animation
+* [esundahl/bounce-in-up](https://github.com/esundahl/bounce-in-up) – Bounce-in-up animation
+* [esundahl/bounce-out](https://github.com/esundahl/bounce-out) – Bounce-out animation
+* [esundahl/bounce-out-down](https://github.com/esundahl/bounce-out-down) – Bounce-out-down animation
+* [esundahl/bounce-out-left](https://github.com/esundahl/bounce-out-left) – Bounce-out-left animation
+* [esundahl/bounce-out-right](https://github.com/esundahl/bounce-out-right) – Bounce-out-right animation
+* [esundahl/bounce-out-up](https://github.com/esundahl/bounce-out-up) – Bounce-out-up animation
+* [esundahl/fade-in](https://github.com/esundahl/fade-in) – Fade-in animation
+* [esundahl/fade-in-down](https://github.com/esundahl/fade-in-down) – Fade-in-dowm animation
+* [esundahl/fade-in-down-big](https://github.com/esundahl/fade-in-down-big) – Fade-in-down-big animation
+* [esundahl/fade-in-left](https://github.com/esundahl/fade-in-left) – Fade-in-left animation
+* [esundahl/fade-in-left-big](https://github.com/esundahl/fade-in-left-big) – Fade-in-left-big animation
+* [esundahl/fade-in-right](https://github.com/esundahl/fade-in-right) – Fade-in-right animation
+* [esundahl/fade-in-right-big](https://github.com/esundahl/fade-in-right-big) – Fade-in-right-big animation
+* [esundahl/fade-in-up](https://github.com/esundahl/fade-in-up) – Fade-in-up animation
+* [esundahl/fade-in-up-big](https://github.com/esundahl/fade-in-up-big) – Fade-in-up-big animation
+* [esundahl/fade-out](https://github.com/esundahl/fade-out) – Fade-out animation
+* [esundahl/fade-out-down](https://github.com/esundahl/fade-out-down) – Fade-out-down animation
+* [esundahl/fade-out-down-big](https://github.com/esundahl/fade-out-down-big) – Fade-out-down-big animation
+* [esundahl/fade-out-left](https://github.com/esundahl/fade-out-left) – Fade-out-left animation
+* [esundahl/fade-out-left-big](https://github.com/esundahl/fade-out-left-big) – Fade-out-left-big animation
+* [esundahl/fade-out-right](https://github.com/esundahl/fade-out-right) – Fade-out-right animation
+* [esundahl/fade-out-right-big](https://github.com/esundahl/fade-out-right-big) – Fade-out-right-big animation
+* [esundahl/fade-out-up](https://github.com/esundahl/fade-out-up) – Fade-out-up animation
+* [esundahl/fade-out-up-big](https://github.com/esundahl/fade-out-up-big) – Fade-out-up-big animation
+* [esundahl/flip](https://github.com/esundahl/flip) – Flip animation
+* [esundahl/flip-in-x](https://github.com/esundahl/flip-in-x) – Flip-in-x animation
+* [esundahl/flip-in-y](https://github.com/esundahl/flip-in-y) – Flip-in-y animation
+* [esundahl/flip-out-x](https://github.com/esundahl/flip-out-x) – Flip-out-x animation
+* [esundahl/flip-out-y](https://github.com/esundahl/flip-out-y) – Flip-out-y animation
+* [esundahl/light-speed-in](https://github.com/esundahl/light-speed-in) – Light-speed-in animation
+* [esundahl/light-speed-out](https://github.com/esundahl/light-speed-out) – Light-speed-out animation
+* [esundahl/rotate-in](https://github.com/esundahl/rotate-in) – Rotate-in animation
+* [esundahl/rotate-in-down-left](https://github.com/esundahl/rotate-in-down-left) – Rotate-in-down-left animation
+* [esundahl/rotate-in-down-right](https://github.com/esundahl/rotate-in-down-right) – Rotate-in-down-right animation
+* [esundahl/rotate-in-up-left](https://github.com/esundahl/rotate-in-up-left) – Rotate-in-up-left animation
+* [esundahl/rotate-in-up-right](https://github.com/esundahl/rotate-in-up-right) – Rotate-in-up-right animation
+* [esundahl/rotate-out](https://github.com/esundahl/rotate-out) – Rotate-out animation
+* [esundahl/rotate-out-down-left](https://github.com/esundahl/rotate-out-down-left) – Rotate-out-down-left animation
+* [esundahl/rotate-out-down-right](https://github.com/esundahl/rotate-out-down-right) – Rotate-out-down-right animation
+* [esundahl/rotate-out-up-left](https://github.com/esundahl/rotate-out-up-left) – Rotate-out-up-left animation
+* [esundahl/rotate-out-up-right](https://github.com/esundahl/rotate-out-up-right) – Rotate-out-up-right animation
+* [esundahl/hinge](https://github.com/esundahl/hinge) – Hinge animation
+* [esundahl/roll-in](https://github.com/esundahl/roll-in) – Roll-in animation
+* [esundahl/roll-out](https://github.com/esundahl/roll-out) – Roll-out animation
+* [yyolk/blinkftw](https://github.com/yyolk/blinkftw) – [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
 
 <a name="fonts"></a>
 ## [Fonts](#fonts)
 
-* [esundahl/stately](https://github.com/esundahl/stately) - Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
-* [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) — Font-Awesome Icon font by Fort Awesome. 
-* [yields/alef](https://github.com/yields/alef) - Alef is an open source bilingual web-font
+* [esundahl/stately](https://github.com/esundahl/stately) – Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
+* [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) – Font-Awesome Icon font by Fort Awesome. 
+* [yields/alef](https://github.com/yields/alef) – Alef is an open source bilingual web-font
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
 
 ### Aurora
 
- * [component/aurora](https://github.com/component/aurora) — Aurora bundle of all sub-themes
- * [component/aurora-tip](https://github.com/component/aurora-tip) — tooltip theme
- * [component/aurora-calendar](https://github.com/component/aurora-calendar) — calendar theme
- * [component/aurora-popover](https://github.com/component/aurora-popover) — popover theme
+ * [component/aurora](https://github.com/component/aurora) – Aurora bundle of all sub-themes
+ * [component/aurora-tip](https://github.com/component/aurora-tip) – tooltip theme
+ * [component/aurora-calendar](https://github.com/component/aurora-calendar) – calendar theme
+ * [component/aurora-popover](https://github.com/component/aurora-popover) – popover theme
 
 ### Nightrider
 
- * [jb55/nightrider-tip](https://github.com/jb55/nightrider-tip) — tooltip theme
+ * [jb55/nightrider-tip](https://github.com/jb55/nightrider-tip) – tooltip theme
 
 ### Celtic
 
- * [colinf/celtic-calendar](https://github.com/colinf/celtic-calendar) — calendar theme
+ * [colinf/celtic-calendar](https://github.com/colinf/celtic-calendar) – calendar theme
 
 ### Darktone
 
- * [colinf/darktone](https://github.com/colinf/darktone) — dark tone bundle of all individual component themes
- * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) — dark tone tip theme
- * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) — darktone popover theme
- * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) — dark tone calendar theme
+ * [colinf/darktone](https://github.com/colinf/darktone) – dark tone bundle of all individual component themes
+ * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) – dark tone tip theme
+ * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) – darktone popover theme
+ * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) – dark tone calendar theme
