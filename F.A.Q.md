@@ -16,6 +16,8 @@ Due to npm's "global" registry namespace even the name field of component.json a
 
  Another issue with using npm is that packages are ambiguous between environments. Attempts have been made to allow _any_ npm module to work in the browser, regardless of it being designed as such, making discovery and compatibility more difficult.
 
+  We also utilize many JSON keys that have different meanings in package.json, and others which are not guaranteed to be safe in the long-term.  
+
   Lastly npm conveniences only node users. With the component spec developers may use the component(1) written with node, or implement their own to match the spec. Asking "why not use npm?" is like asking "why not use gem?", or any other package manager. Components are a concept not an implementation.
 
  The component.json requirements are detailed in the [[Spec]]
