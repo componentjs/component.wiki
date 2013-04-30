@@ -673,6 +673,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [scottcorbett/histogram](https://github.com/scottcorbett/histogram) - Create image histograms from DOM imgs or canvas objects
 * [scottcorbett/photopop](https://github.com/scottcorbett/photopop) - Extensible image editing component.
 * [weiyongqing123/createjs](https://github.com/weiyongqing123/createjs) - createjs component,include EASELJS TWEENJS SOUNDJS PRELOADJS.
+
 <a name="svg"></a>
 ## [SVG](#svg)
 
@@ -703,7 +704,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [philbooth/spooks.js](https://github.com/philbooth/spooks.js) — a small and simple library for creating unit test spies and mock objects
 * [manuelstofer/component-travis-mocha-phantomjs-chai](https://github.com/manuelstofer/component-travis-mocha-phantomjs-chai) — Test setup for components with travis support
 * [rowanmanning/proclaim](https://github.com/rowanmanning/proclaim) — A simple assertion library for server and client side JavaScript
-
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
