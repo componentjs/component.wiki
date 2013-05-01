@@ -424,7 +424,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
-
+* [brighthas/strict-method](https://github.com/brighthas/strict-method) – create strict method.
 * [gorillatron/funcmatch](https://github.com/gorillatron/funcmatch) – Pattern matching. Create typed functions.
 * [jb55/ap](https://github.com/jb55/ap) – apply function, otherwise return value
 * [component/once](https://github.com/component/once) – make a function callback only once, otherwise noop
