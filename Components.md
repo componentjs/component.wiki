@@ -335,6 +335,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kelonye/jquery-ui](https://github.com/kelonye/jquery-ui) – jQuery-ui component
 * [fat/bean](https://github.com/fat/bean) – An events API for JavaScript
 * [yields/wrap](https://github.com/yields/wrap) – wrap an element.
+* [timoxley/wrap-text](https://github.com/timoxley/wrap-text) – wrap text nodes.
 * [yields/before](https://github.com/yields/before) – insert before element.
 * [ecarter/dragdrop](https://github.com/ecarter/dragdrop) – dead simple drag and drop event handling
 * [manuelstofer/pflock](https://github.com/manuelstofer/pflock) – two way data bindings
