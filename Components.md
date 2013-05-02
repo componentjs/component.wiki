@@ -149,6 +149,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/spin](https://github.com/component/spin) – higher level spinner api, auto-positioning and scaling to target element
 * [godmodelabs/spinner](https://github.com/godmodelabs/spinner) – a flexible spinner using canvas
 * [esundahl/spin.js](https://github.com/esundahl/spin.js) – An animated CSS3 loading spinner with VML fallback for IE
+* [cristiandouce/loading-lock](https://github.com/cristiandouce/loading-lock) – A loading Lock component with spinner.
 * [component/calendar](https://github.com/component/calendar) – flexible calendar ui component
 * [component/color-picker](https://github.com/component/color-picker) – simple colour picker component
 * [component/confirmation-popover](https://github.com/component/confirmation-popover) – a popover for inline confirmation
