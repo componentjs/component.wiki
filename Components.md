@@ -75,6 +75,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
 
+* [component/link-delegate](https://github.com/component/link-delegate) – anchor tag click delegation / negotiation for client-side routing
 * [component/path-to-regexp](https://github.com/component/path-to-regexp) – turn an Express-style path string such as `/user/:name` into a regular expression
 * [visionmedia/page.js](https://github.com/visionmedia/page.js) – tiny Express inspired router
 * [btknorr/davis.js](https://github.com/btknorr/davis.js) – a small JavaScript library using HTML5 history.pushState that allows simple Sinatra style routing for your JavaScript apps
