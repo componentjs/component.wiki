@@ -137,6 +137,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
 
+* [component/flipbox](https://github.com/component/flipbox) – double-sided flip box using css transformations
 * [monstercat/zoom](https://github.com/monstercat/zoom) – pure css hover zoom
 * [component/autosuggest](https://github.com/component/autosuggest) – autosuggest values for text inputs
 * [component/top](https://github.com/component/top) – transient back to top link shown on scroll
