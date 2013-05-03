@@ -344,6 +344,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ecarter/dragdrop](https://github.com/ecarter/dragdrop) – dead simple drag and drop event handling
 * [manuelstofer/pflock](https://github.com/manuelstofer/pflock) – two way data bindings
 * [ianstormtaylor/animate](https://github.com/ianstormtaylor/animate) – easily apply animate.css animations to elements via Javascript.
+* [bmcmahen/animate-css](https://github.com/bmcmahen/animate-css) - apply css transitions to an element & call back when the animation completes. 
 * [pazguille/horwheel](https://github.com/pazguille/horwheel) – Scroll horizontally with mouse wheel.
 * [adamsanderson/wysiwyg](https://github.com/adamsanderson/wysiwyg) – Want to roll your own WYSIWYG editor? This will help you get started.
 * [adamsanderson/caret](https://github.com/adamsanderson/caret) – Observe and manipulate the text caret, useful when working with `contenteditable` elements.
