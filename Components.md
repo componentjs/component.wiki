@@ -937,6 +937,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/offline](https://github.com/juliangruber/offline) – Check if offline.
 * [jonathanong/imagesLoaded](https://github.com/jonathanong/imagesLoaded) – Fire a callback when a container's images are loaded
 * [juliangruber/jsp](https://github.com/juliangruber/jsp) – A nicer JSON.parse() with convenient error handling.
+* [matthewmueller/qr-code](https://github.com/MatthewMueller/qr-code) - Easily create QR codes
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
