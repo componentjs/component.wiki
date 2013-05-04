@@ -96,6 +96,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
+* [brighthas/tree-data](https://github.com/brighthas/tree-data) – tree data structure for javascript.
 * [component/collection](https://github.com/component/collection) – enumerable data models
 * [component/model](https://github.com/component/model) – tiny, flexible, extensibly data models
 * [component/model-timestamps](https://github.com/component/model-timestamps) – `created_at` / `updated_at` for model
