@@ -371,6 +371,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/scrolltop](https://github.com/yields/scrolltop) – get the window's scrolltop value.
 * [pgherveou/prefix](https://github.com/pgherveou/prefix) – get prefixed style property
 * [pgherveou/transitionend](https://github.com/pgherveou/transitionend) – get transitionend event name
+* [yields/empty](https://github.com/yields/empty) - empty an element.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
