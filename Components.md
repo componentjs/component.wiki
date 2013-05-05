@@ -258,7 +258,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/sidebar](https://github.com/yields/sidebar) – Sidebar implementation inspired by OSX notification center.
 * [yields/colorpicker](https://github.com/yields/colorpicker) – minimal colorpicker, inspired by [http://color.hailpixel.com/](http://color.hailpixel.com/).
 * [yields/editable](https://github.com/yields/editable) – an attempt to fix `contenteditable`.
-
+* [eivindfjeldstad/combobox](https://github.com/eivindfjeldstad/combobox) A lightweight selectbox replacement.
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
