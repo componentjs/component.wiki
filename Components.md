@@ -802,6 +802,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mattiasw/ExifReader](https://github.com/mattiasw/ExifReader) – EXIF image meta-data parser 
 * [mattcg/exiflocation](https://github.com/mattcg/exiflocation) – Extract lat long data and build Google Maps URLs from EXIF data in images
 * [marcelklehr/prism.io](https://github.com/marcelklehr/prism.io) – Share and edit documents in real-time. Lightweight and modular alternative to shareJS.
+* [component/data-uri-to-u8](https://github.com/component/data-uri-to-u8) – get a `Uint8Array` from a data uri
 * [component/data-uri-to-blob](https://github.com/component/data-uri-to-blob) – get a `Blob` from a data uri
 * [component/fullscreen](https://github.com/component/fullscreen) – display document or element fullscreen
 * [mafintosh/json-markup](https://github.com/mafintosh/json-markup) – Prettyprint JSON to HTML
