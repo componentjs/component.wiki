@@ -433,6 +433,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jonathanong/array-series](https://github.com/jonathanong/array-series) – Call an array of asynchronous functions in series
 * [pluma/sublish](https://github.com/pluma/sublish) – Minimalist publish/subscribe
 * [bergie/noflo](https://github.com/bergie/noflo) – Flow-based programming framework
+* [ericgj/bus](https://github.com/ericgj/bus) – A simple, declarative event bus for typical cases
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
