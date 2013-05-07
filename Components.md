@@ -261,6 +261,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/colorpicker](https://github.com/yields/colorpicker) – minimal colorpicker, inspired by [http://color.hailpixel.com/](http://color.hailpixel.com/).
 * [yields/editable](https://github.com/yields/editable) – an attempt to fix `contenteditable`.
 * [eivindfjeldstad/combobox](https://github.com/eivindfjeldstad/combobox) A lightweight select box replacement.
+* [yields/sortable](https://github.com/yields/sortable) - Sortable, built on top of drag and drop API.
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
