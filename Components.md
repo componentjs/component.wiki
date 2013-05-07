@@ -263,6 +263,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [eivindfjeldstad/combobox](https://github.com/eivindfjeldstad/combobox) A lightweight select box replacement.
 * [yields/sortable](https://github.com/yields/sortable) - Sortable, built on top of drag and drop API.
 * [jofan/imgAreaSelect](https://github.com/jofan/imgAreaSelect) - Drag and select area on top of DOM element.
+* [yields/cycle](https://github.com/yields/cycle) - modern selectbox.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
