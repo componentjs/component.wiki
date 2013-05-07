@@ -438,6 +438,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pluma/sublish](https://github.com/pluma/sublish) – Minimalist publish/subscribe
 * [bergie/noflo](https://github.com/bergie/noflo) – Flow-based programming framework
 * [ericgj/bus](https://github.com/ericgj/bus) – A simple, declarative event bus for typical cases
+* [smagch/sprite](https://github.com/smagch/sprite) - Event bubble up, mixining emitter and enumerable
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
