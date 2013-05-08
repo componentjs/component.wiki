@@ -378,6 +378,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pgherveou/transitionend](https://github.com/pgherveou/transitionend) – get transitionend event name
 * [yields/empty](https://github.com/yields/empty) - empty an element.
 * [pazguille/is-near](https://github.com/pazguille/is-near) - Calculates if the mouse position is near to a given element.
+* [yields/indexof](https://github.com/yields/indexof) - element indexof.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
