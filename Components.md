@@ -137,6 +137,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
+
+* [cayasso/list](https://github.com/cayasso/list) – HTML lists and tables super flexible, searchable, sortable and filterable.
+* [cayasso/lungo](https://github.com/cayasso/lungo) – [Lungo.JS](http://lungo.tapquo.com/) as web component.
+* [cayasso/pull-to-refresh](https://github.com/cayasso/pull-to-refresh) - Pull to refresh for iOS.
+* [jakiestfu/Snap.js](https://github.com/jakiestfu/Snap.js) – A Library for creating beautiful mobile shelfs in Javascript.
 * [brighthas/tree](https://github.com/brighthas/tree) – tree ui , extends brighthas/tree-data.
 * [component/selectable](https://github.com/component/selectable) – make DOM elements selectable
 * [component/flipbox](https://github.com/component/flipbox) – double-sided flip box using css transformations
@@ -268,6 +273,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
+* [cayasso/quojs](https://github.com/cayasso/quojs) – [QuoJS](http://quojs.tapquo.com) as web component. Simplifies HTML document traversing, event handling, and Ajax interactions for rapid mobile web development.
 * [component/onload](https://github.com/component/onload) – DOM element onload transitions (fade in images etc)
 * [markgandolfo/el.js](https://github.com/markgandolfo/el.js) – Create dom elements, quickly and easily
 * [component/sort](https://github.com/component/sort) – sort dom elements
@@ -762,6 +768,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
 
+* [cayasso/doT](https://github.com/cayasso/doT) – The fastest + concise javascript template engine for nodejs and browsers. Partials, custom delimiters and more.
 * [component/reactive](https://github.com/component/reactive) – tiny reactive template engine
 * [mikeric/rivets](https://github.com/mikeric/rivets) – declarative data bindings template engine
 * [visionmedia/minstache](https://github.com/visionmedia/minstache) – minimal mustache templating
@@ -801,6 +808,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [debianw/x2js](https://github.com/debianw/x2js) - XML <=> JSon Javascript convert/mapping Library.
 * [component/struct](https://github.com/component/struct) – C style structs for reading and writing to `Uint8Array`s
 * [component/jpeg-size](https://github.com/component/jpeg-size) – read jpeg dimensions from a `Uint8Array`
 * [component/png-size](https://github.com/component/png-size) – read png dimensions from a `Uint8Array`
