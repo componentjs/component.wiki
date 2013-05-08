@@ -137,7 +137,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
-
+* [brighthas/tree](https://github.com/brighthas/tree) – tree ui , extends brighthas/tree-data.
 * [component/selectable](https://github.com/component/selectable) – make DOM elements selectable
 * [component/flipbox](https://github.com/component/flipbox) – double-sided flip box using css transformations
 * [monstercat/zoom](https://github.com/monstercat/zoom) – pure css hover zoom
