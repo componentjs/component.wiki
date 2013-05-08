@@ -639,6 +639,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cvdlab/plasm-fun](https://github.com/cvdlab/plasm-fun) – JavaScript functional PLaSM
 * [KenanY/gcd](https://github.com/KenanY/gcd) – Greatest common denominator
 * [KenanY/lcm](https://github.com/KenanY/lcm) – Least common multiple
+* [pazguille/euclidean](https://github.com/pazguille/euclidean) – Calculates the distance between two points.
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
