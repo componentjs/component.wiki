@@ -398,7 +398,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mattcg/har-to-curl](https://github.com/mattcg/har-to-curl) – convert a HAR (HTTP Archive) object to a cURL command
 * [philbooth/css-time.js](https://github.com/philbooth/css-time.js) – converts milliseconds to and from CSS time
 * [cristiandouce/csv](https://github.com/cristiandouce/csv) – Comma-separated values component.
-* [yields/parse-attrs](https://github.com/yields/parse-attrs) - `tabindex="1" disabled` > `{ tabindex: "1", disabled: "" }
+* [yields/parse-attrs](https://github.com/yields/parse-attrs) - `tabindex="1" disabled` > `{ tabindex: "1", disabled: "" }`
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
