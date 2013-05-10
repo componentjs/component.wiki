@@ -672,6 +672,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-webgl"></a>
 ## [WebGL](#webgl)
 * [jb55/has-webgl](https://github.com/jb55/has-webgl) – detects if the browser supports webgl
+* [cvdlab/three](https://github.com/cvdlab/three) – Three.js component
+* [cvdlab/three-detector](https://github.com/cvdlab/three-detector) – Three.js detector component
+* [cvdlab/three-stats](https://github.com/cvdlab/three-stats) – Three.js stats component
+* [cvdlab/three-trackball](https://github.com/cvdlab/three-trackball) – Three.js trackball component
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
@@ -698,10 +702,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/simplify](https://github.com/component/simplify) – path simplification utility
 * [component/autoscale-canvas](https://github.com/component/autoscale-canvas) – retina-enable an HTML canvas according to `devicePixelRatio`
 * [timoxley/canvas-noise](https://github.com/timoxley/canvas-noise) – generate noise
-* [cvdlab/three](https://github.com/cvdlab/three) – Three.js component
-* [cvdlab/three-detector](https://github.com/cvdlab/three-detector) – Three.js detector component
-* [cvdlab/three-stats](https://github.com/cvdlab/three-stats) – Three.js stats component
-* [cvdlab/three-trackball](https://github.com/cvdlab/three-trackball) – Three.js trackball component
 * [bencevans/canvas-battery](https://github.com/bencevans/canvas-battery) – Battery Charge Gauge
 * [hughsk/opaque](https://github.com/hughsk/opaque) – detect if an image/canvas element contains any transparent pixels
 * [charlottegore/bezier](https://github.com/charlottegore/bezier) – Bezier Curve generator, including renderToCanvas()
