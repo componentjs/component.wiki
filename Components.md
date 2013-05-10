@@ -25,6 +25,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Debugging Utilities](#debugging-utilities)
 * [Performance Utilities](#performance-utilities)
 * [Canvas](#canvas)
+* [WebGL](#webgl)
 * [SVG](#svg)
 * [Shims](#shims)
 * [Testing](#testing)
@@ -667,6 +668,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/trace](https://github.com/component/trace) – client-side tracing for performance analysis in production 
 * [component/network](https://github.com/component/network) – measure network latency to make dynamic adjustments to the content served
+
+<a name="wiki-webgl"></a>
+## [WebGL](#webgl)
+* [jb55/has-webgl](https://github.com/jb55/has-webgl) – detects if the browser supports webgl
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
