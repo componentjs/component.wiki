@@ -138,7 +138,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
-* [brighthas/editor](https://github.com/brighthas/editor) – HTML5 simple editor , graffiti / bold / image ... 
+* [brighthas/editor](https://github.com/brighthas/editor) – HTML5 simple editor , graffiti / bold / image
+* [brighthas/graffiti](https://github.com/brighthas/graffiti) – HTML5 graffiti component.  
 * [cayasso/list](https://github.com/cayasso/list) – HTML lists and tables super flexible, searchable, sortable and filterable.
 * [cayasso/lungo](https://github.com/cayasso/lungo) – [Lungo.JS](http://lungo.tapquo.com/) as web component.
 * [cayasso/pull-to-refresh](https://github.com/cayasso/pull-to-refresh) - Pull to refresh for iOS.
