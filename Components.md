@@ -974,6 +974,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/qr-code](https://github.com/MatthewMueller/qr-code) - Easily create QR codes
 * [jonathanong/github-buttons](https://github.com/jonathanong/github-buttons) - GitHub watch/follow/fork buttons
 * [yields/scan-html](https://github.com/yields/scan-html) - tiny html lexer.
+* [yields/dom](https://github.com/yields/dom) - create dom like structure from html string.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
