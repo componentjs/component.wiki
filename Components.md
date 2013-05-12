@@ -818,6 +818,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [aaditmshah/statemachines](https://github.com/aaditmshah/statemachines "aaditmshah/statemachines") - Deterministic and Nondeterministic Finite State Machines for JavaScript. The backend for my regex library.
 * [debianw/x2js](https://github.com/debianw/x2js) - XML <=> JSon Javascript convert/mapping Library.
 * [component/struct](https://github.com/component/struct) – C style structs for reading and writing to `Uint8Array`s
 * [component/jpeg-size](https://github.com/component/jpeg-size) – read jpeg dimensions from a `Uint8Array`
