@@ -155,6 +155,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/tween](https://github.com/component/tween) – motion tween engine using "ease"
 * [component/popup](https://github.com/component/popup) – component to create a native popup window via window.open()
 * [component/progress](https://github.com/component/progress) – a circular progress indicator using canvas
+* [jb55/progress](https://github.com/jb55/progress) – unstyled bootstrap-like progress bars
 * [component/progress-notification](https://github.com/component/progress-notification) – a progress notification (upload progress for ex)
 * [component/spin](https://github.com/component/spin) – higher level spinner api, auto-positioning and scaling to target element
 * [godmodelabs/spinner](https://github.com/godmodelabs/spinner) – a flexible spinner using canvas
