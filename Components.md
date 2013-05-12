@@ -290,6 +290,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/delegates](https://github.com/component/delegates) – high level event binding built on `event-manager`
 * [component/event-manager](https://github.com/component/event-manager) – abstract high level event subscription mechanism
 * [javve/events](https://github.com/javve/events) – bind event to a collection of elements
+* [JayceTDE/mouse-inout](https://github.com/JayceTDE/mouse-inout) - mouseenter and mouseleave event binding
 * [component/dom](https://github.com/component/dom) – jQuery inspired DOM traversal / manipulation component
 * [component/matches-selector](https://github.com/component/matches-selector) – Check if an element matches a given selector
 * [ericclemmons/unique-selector](https://github.com/ericclemmons/unique-selector) – Given a DOM node, return a unique CSS selector matching only that element
