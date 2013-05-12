@@ -141,6 +141,10 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 }
 ```
 
+## .demo
+
+  Optional full url for a live demonstration of a component.
+
 ## .license
 
   The license string such as "MIT" may be used for search output and other reporting, developers __SHOULD__ specify this field
