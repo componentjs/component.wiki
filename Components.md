@@ -1053,6 +1053,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [entity/smooth](https://github.com/entity/smooth) – Interpolate system
 * [entity/tiles](https://github.com/entity/tiles) – Tiles system
 
+* [whirlibulf/engine](https://github.com/whirlibulf/engine) - Entity-Component-System game engine
+
 <a name="css-animations"></a>
 ## [CSS Animations](#css-animations)
 
