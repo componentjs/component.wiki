@@ -1161,3 +1161,9 @@ The eventual goal of components is that you use only the pieces that you need, n
  * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) – dark tone tip theme
  * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) – darktone popover theme
  * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) – dark tone calendar theme
+
+<a name="angularjs"></a>
+## [AngularJS](#angularjs)
+
+* [hugojosefson/image-url-for-angular](https://github.com/hugojosefson/image-url-for-angular) – AngularJS directive for validating and figuring out width/height from an image url.
+
