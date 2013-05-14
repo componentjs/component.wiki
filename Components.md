@@ -389,6 +389,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/empty](https://github.com/yields/empty) - empty an element.
 * [pazguille/is-near](https://github.com/pazguille/is-near) - Calculates if the mouse position is near to a given element.
 * [yields/indexof](https://github.com/yields/indexof) - element indexof.
+* [JayceTDE/dom-contains](https://github.com/JayceTDE/dom-contains) - Check if a DOM element is a child of another DOM element
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
