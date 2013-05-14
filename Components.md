@@ -42,6 +42,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [CSS Animations](#css-animations)
 * [Fonts](#fonts)
 * [Themes](#themes)
+* [AngularJS](#angularjs)
 
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
