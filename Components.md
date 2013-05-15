@@ -983,6 +983,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jonathanong/github-buttons](https://github.com/jonathanong/github-buttons) - GitHub watch/follow/fork buttons
 * [yields/scan-html](https://github.com/yields/scan-html) - tiny html lexer.
 * [yields/dom](https://github.com/yields/dom) - create dom like structure from html string.
+* [hugojosefson/update-bower-from-component](https://github.com/hugojosefson/update-bower-from-component) – Updates or creates `bower.json` based on `repo`, `version` and `main` in `component.json`.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
@@ -1167,4 +1168,3 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [AngularJS](#angularjs)
 
 * [hugojosefson/image-url-for-angular](https://github.com/hugojosefson/image-url-for-angular) – AngularJS directive for validating and figuring out width/height from an image url.
-
