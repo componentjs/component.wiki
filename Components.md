@@ -391,6 +391,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/is-near](https://github.com/pazguille/is-near) - Calculates if the mouse position is near to a given element.
 * [yields/indexof](https://github.com/yields/indexof) - element indexof.
 * [JayceTDE/dom-contains](https://github.com/JayceTDE/dom-contains) - Check if a DOM element is a child of another DOM element
+* [jofan/touchy](https://github.com/jofan/Touchy) - custom events for touch and mouse devices
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
