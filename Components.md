@@ -985,6 +985,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/scan-html](https://github.com/yields/scan-html) - tiny html lexer.
 * [yields/dom](https://github.com/yields/dom) - create dom like structure from html string.
 * [hugojosefson/update-bower-from-component](https://github.com/hugojosefson/update-bower-from-component) – Updates or creates `bower.json` based on `repo`, `version` and `main` in `component.json`.
+* [discore/iproxy](https://github.com/discore/iproxy) - Full-stack, connect-mountable image proxy.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
