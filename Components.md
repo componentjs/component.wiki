@@ -716,6 +716,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [scottcorbett/histogram](https://github.com/scottcorbett/histogram) – Create image histograms from DOM imgs or canvas objects
 * [scottcorbett/photopop](https://github.com/scottcorbett/photopop) – Extensible image editing component.
 * [weiyongqing123/createjs](https://github.com/weiyongqing123/createjs) – createjs component,include EASELJS TWEENJS SOUNDJS PRELOADJS.
+* [bmcmahen/canvas-text-wrap](https://github.com/bmcmahen/canvas-text-wrap) - Text wrapping for canvas.
 
 <a name="svg"></a>
 ## [SVG](#svg)
