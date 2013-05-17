@@ -123,6 +123,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [janogonzalez/priorityqueuejs](https://github.com/janogonzalez/priorityqueuejs) – a simple priority queue data structure
 * [janogonzalez/ringbufferjs](https://github.com/janogonzalez/ringbufferjs) – a simple ring buffer data structure
 * [philbooth/safemap.js](https://github.com/philbooth/safemap.js) – a tiny, safe, ES3-compliant map/dictionary implementation in JavaScript
+* [codeactual/lru-list](https://github.com/codeactual/lru-list) - storage-agnostic LRU list with async/multi-key operations
 
 <a name="dom-storage"></a>
 ## [DOM Storage](#dom-storage)
