@@ -991,6 +991,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/dom](https://github.com/yields/dom) - create dom like structure from html string.
 * [hugojosefson/update-bower-from-component](https://github.com/hugojosefson/update-bower-from-component) – Updates or creates `bower.json` based on `repo`, `version` and `main` in `component.json`.
 * [discore/iproxy](https://github.com/discore/iproxy) - Full-stack, connect-mountable image proxy.
+* [danzajdband/latlng](https://github.com/danzajdband/latlng) – Geographical point data structure extracted from LeafletJS
+
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
