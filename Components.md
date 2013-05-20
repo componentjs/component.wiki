@@ -785,6 +785,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yyolk/random-palette-color](https://github.com/yyolk/random-palette-color) – Return a random color from [palette](https://github.com/enricomarino/palette)
 * [yyolk/random-border-style](https://github.com/yyolk/random-border-style) – Return a random CSS `border-style`
 * [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
+* [anthonyshort/has-transitions](https://github.com/anthonyshort/has-transitions) - Detect support for transitions
+* [anthonyshort/has-animations](https://github.com/anthonyshort/has-animations) - Detect support for animations
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
