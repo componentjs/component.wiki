@@ -98,7 +98,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
-* [brighthas/tree-data](https://github.com/brighthas/tree-data) – tree data structure for javascript.
 * [component/collection](https://github.com/component/collection) – enumerable data models
 * [component/model](https://github.com/component/model) – tiny, flexible, extensibly data models
 * [component/model-timestamps](https://github.com/component/model-timestamps) – `created_at` / `updated_at` for model
@@ -114,6 +113,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
 
+* [brighthas/tree-data](https://github.com/brighthas/tree-data) – tree data structure for javascript.
 * [component/set](https://github.com/component/set) – create sets
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) – create frequency lists
 * [publicclass/stash](https://github.com/publicclass/stash) – a dense stash of values
