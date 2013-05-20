@@ -413,6 +413,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
 
+* [component/queue](https://github.com/component/queue) – job (function) queue with concurrency and timeout support
 * [component/emitter](https://github.com/component/emitter) – an event emitter, similar to the one built into node
 * [eldargab/hooks-emitter](https://github.com/eldargab/hooks-emitter) – an event emitter, but for hooks.
 * [js-coder/observable](https://github.com/js-coder/observable) – an event system for JavaScript libraries
