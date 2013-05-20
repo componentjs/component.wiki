@@ -87,7 +87,7 @@ other communities could write similar tool-chains in their own native language. 
 
 ## Can I use components without component(1)?
 
-  Any component can built to produce a "standalone" version. This build wraps all the dependencies in a function and exposes only a single global variable that you specify, allowing _any_ component to work in _any_ application. To do this simply execute the following in a component directory:
+  Any component can be built to produce a "standalone" version. This build wraps all the dependencies in a function and exposes only a single global variable that you specify, allowing _any_ component to work in _any_ application. To do this simply execute the following in a component directory:
 
     $ component build --standalone myGlobalVariable
 
