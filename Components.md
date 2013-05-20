@@ -785,8 +785,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yyolk/random-palette-color](https://github.com/yyolk/random-palette-color) – Return a random color from [palette](https://github.com/enricomarino/palette)
 * [yyolk/random-border-style](https://github.com/yyolk/random-border-style) – Return a random CSS `border-style`
 * [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
-* [anthonyshort/has-transitions](https://github.com/anthonyshort/has-transitions) - Detect support for transitions
-* [anthonyshort/has-animations](https://github.com/anthonyshort/has-animations) - Detect support for animations
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
@@ -1144,6 +1142,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) – Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) – Roll-out animation
 * [yyolk/blinkftw](https://github.com/yyolk/blinkftw) – [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
+* [anthonyshort/has-transitions](https://github.com/anthonyshort/has-transitions) - Detect support for transitions
+* [anthonyshort/has-animations](https://github.com/anthonyshort/has-animations) - Detect support for animations
+* [anthonyshort/after-transition](https://github.com/anthonyshort/after-transition) - Fire a callback after a transition
 
 <a name="fonts"></a>
 ## [Fonts](#fonts)
