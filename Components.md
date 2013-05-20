@@ -1007,6 +1007,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/collection](https://github.com/apily/collection) – Collection component
 * [apily/history](https://github.com/apily/history) – History component
 * [apily/router](https://github.com/apily/router) – Router component
+* [apily/route](https://github.com/apily/route) – Route component
 * [apily/view](https://github.com/apily/view) – View component
 * [apily/viewmodel](https://github.com/apily/viewmodel) – ViewModel component
 * [apily/viewcollection](https://github.com/apily/viewcollection) – ViewCollection component
