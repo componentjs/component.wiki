@@ -397,6 +397,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/indexof](https://github.com/yields/indexof) - element indexof.
 * [JayceTDE/dom-contains](https://github.com/JayceTDE/dom-contains) - Check if a DOM element is a child of another DOM element
 * [jofan/touchy](https://github.com/jofan/Touchy) - custom events for touch and mouse devices
+* [smagch/autosize](https://github.com/smagch/autosize) - jQuery plugin for dynamic textarea sizing. Fork of [jackmoore/autosize](https://github.com/jackmoore/autosize)
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
