@@ -816,6 +816,7 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 * [manuelstofer/richardparker](https://github.com/manuelstofer/richardparker) – Simple template engine for two way bindings
 * [simov/sr-json](https://github.com/simov/sr-json) – JSON parser, render and serializer.
 * [simov/sr-pagination](https://github.com/simov/sr-pagination) – Simple pagination generator.
+* [funraiseme/block](https://github.com/funraiseme/block) - Replace block-replace templating
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
