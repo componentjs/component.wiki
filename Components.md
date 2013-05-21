@@ -413,6 +413,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [philbooth/css-time.js](https://github.com/philbooth/css-time.js) – converts milliseconds to and from CSS time
 * [cristiandouce/csv](https://github.com/cristiandouce/csv) – Comma-separated values component.
 * [yields/parse-attrs](https://github.com/yields/parse-attrs) - `tabindex="1" disabled` > `{ tabindex: "1", disabled: "" }`
+* [yields/hms](https://github.com/yields/hms) - `hms(2400000) => [0, 40, 0, h: 0, m: 40, s: 0]`.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
