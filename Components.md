@@ -1011,6 +1011,7 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 * [hugojosefson/update-bower-from-component](https://github.com/hugojosefson/update-bower-from-component) – Updates or creates `bower.json` based on `repo`, `version` and `main` in `component.json`.
 * [discore/iproxy](https://github.com/discore/iproxy) - Full-stack, connect-mountable image proxy.
 * [danzajdband/latlng](https://github.com/danzajdband/latlng) – Geographical point data structure extracted from LeafletJS
+* [juliangruber/wrap-map](https://github.com/juliangruber/wrap-map) - Wrap map from jquery.
 
 
 <a name="wiki-crypto"></a>
