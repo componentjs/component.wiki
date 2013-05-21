@@ -110,7 +110,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [wizcorp/node-tomes.js](https://github.com/Wizcorp/node-tomes) – Evented, storage agnostic, data API
 * [pluma/obs](https://github.com/pluma/obs) – observables and computed observables
 * [pluma/obs-model](https://github.com/pluma/obs-model) – easily extensible observable models
-* [fynyky/reactor.js](https://github.com/fynyky/reactor.js) – lightweight library for reactive programming
+* [fynyky/reactor.js](https://github.com/fynyky/reactor.js) – Functional reactive programming library
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
