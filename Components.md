@@ -278,6 +278,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jofan/imgAreaSelect](https://github.com/jofan/imgAreaSelect) - Drag and select area on top of DOM element.
 * [yields/cycle](https://github.com/yields/cycle) - modern selectbox.
 * [matthewmueller/clock](https://github.com/MatthewMueller/clock) - swiss railway inspired clock
+* [niclashoyer/drawer](https://github.com/niclashoyer/drawer.git) - Drawer navigation component. Supports vertical or horizontal drawers.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
