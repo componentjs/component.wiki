@@ -847,6 +847,7 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/each](https://github.com/component/each) - iteration utility
 * [component/timeout](https://github.com/component/timeout) - timeout function decorator
 * [component/timers](https://github.com/component/timers) - timer management for large groups of associated timers
 * [component/props](https://github.com/component/props) - parse immediate identifiers from a js expression string
