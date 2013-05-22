@@ -519,6 +519,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Array Utilities](#array-utilities)
 
 * [javascript/sorted-array](https://github.com/javascript/sorted-array) - An implementation of John von Neumann's sorted arrays in JavaScript. Implements insertion sort and binary search for fast insertion and deletion.
+* [jb55/pickrand](https://github.com/jb55/pickrand) - pick a random element
 * [component/enumerable](https://github.com/component/enumerable) – enumerable mixin
 * [component/range](https://github.com/component/range) – return a range of integers
 * [js-coder/range.js](https://github.com/js-coder/range.js) – integer, decimal and letter ranges
