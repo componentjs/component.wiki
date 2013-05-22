@@ -847,6 +847,7 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [component/timeout](https://github.com/component/timeout) - timeout function decorator
 * [component/timers](https://github.com/component/timers) - timer management for large groups of associated timers
 * [component/props](https://github.com/component/props) - parse immediate identifiers from a js expression string
 * [aaditmshah/statemachines](https://github.com/aaditmshah/statemachines "aaditmshah/statemachines") - Deterministic and Nondeterministic Finite State Machines for JavaScript. The backend for my regex library.
