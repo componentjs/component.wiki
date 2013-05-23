@@ -261,6 +261,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/cast](https://github.com/bmcmahen/cast) – Create animated, grid-based layouts. 
 * [bmcmahen/dropdown](https://github.com/bmcmahen/dropdown) – Bootstrap-inspired, vanilla javascript dropdown.
 * [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) – UI-kit inspired confirmation dialog, in pure javascript
+* [discore/dropdown-toggle](https://github.com/discore/dropdown-toggle) - Delegated version of Bootstrap's Dropdown
 * [kaerus-component/menu](https://github.com/kaerus-component/menu) – Nested menu
 * [xufeng123/api-stability-indicator](https://github.com/xufeng123/api-stability-indicator) – API Stability Indicator
 * [enricomarino/deck](https://github.com/enricomarino/deck) – Deck component
