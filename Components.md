@@ -565,6 +565,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kewah/for-each](https://github.com/kewah/for-each) – Iterates an array.
 * [javve/natural-sort](https://github.com/javve/natural-sort) – Natural sort algorithm with unicode support.
 * [juliangruber/intersect](https://github.com/juliangruber/intersect) – Find the intersection of two arrays.
+* [esundahl/flatten](https://github.com/esundahl/flatten) – Flattens a nested array.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
