@@ -74,6 +74,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [wearefractal/holla](https://github.com/wearefractal/holla) – WebRTC master library
 * [wearefractal/vein](https://github.com/wearefractal/vein) – RPC over WebSockets
 * [wearefractal/pulsar](https://github.com/wearefractal/pulsar) – PubSub over WebSockets
+* [stagas/websocket](https://github.com/stagas/websocket) - Thin layer on top of WebSockets with reconnection.
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
@@ -416,6 +417,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cristiandouce/csv](https://github.com/cristiandouce/csv) – Comma-separated values component.
 * [yields/parse-attrs](https://github.com/yields/parse-attrs) - `tabindex="1" disabled` > `{ tabindex: "1", disabled: "" }`
 * [yields/hms](https://github.com/yields/hms) - `hms(2400000) => [0, 40, 0, h: 0, m: 40, s: 0]`.
+* [stagas/stringify-attrs](https://github.com/stagas/stringify-attrs) - Html attributes serializer.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
@@ -466,6 +468,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ericgj/bus](https://github.com/ericgj/bus) – A simple, declarative event bus for typical cases
 * [smagch/sprite](https://github.com/smagch/sprite) - Event bubble up, mixining emitter and enumerable
 * [itsjoesullivan/event](https://github.com/itsjoesullivan/event) - Basic events: "on", "trigger"
+* [stagas/promisify](https://github.com/stagas/promisify) - Convert a callback based api to promises.
+* [stagas/vomit](https://github.com/stagas/vomit) - Magic scoped promisifier for imperative control flow.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
@@ -502,6 +506,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [rowanmanning/asynchronize](https://github.com/rowanmanning/asynchronize) – Make synchronous functions look asynchronous.
 * [pluma/par](https://github.com/pluma/par) – Partial function application (sometimes mislabelled "currying").
 * [yields/delay](https://github.com/yields/delay) – returns a delayed `fn` with `ms`, Useful for ajax keyup search.
+* [stagas/fan](https://github.com/stagas/fan) - Extracts argument names from a function.
+* [stagas/injectable](https://github.com/stagas/injectable) - Inject dependencies to functions.
+* [stagas/along](https://github.com/stagas/along) - Functional `with`.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
@@ -837,6 +844,9 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 * [web-audio-components/comb](https://github.com/web-audio-components/comb) – A lowpass comb filter effect module for the Web Audio API.
 * [web-audio-components/filter](https://github.com/web-audio-components/filter) – A simplification of Web Audio filters.
 * [web-audio-components/simple-reverb](https://github.com/web-audio-components/simple-reverb) – A simple reverb module for the Web Audio API.
+* [stagas/audio-process](https://github.com/stagas/audio-process) - WebAudio script process input node.
+* [stagas/mod-parser](https://github.com/stagas/mod-parser) - Module (.mod) parser for JavaScript.
+* [stagas/mod-player](https://github.com/stagas/mod-player) - Module (.mod) player for JavaScript.
 
 <a name="wiki-video"></a>
 ## [Video](#video)
@@ -1018,7 +1028,6 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 * [discore/iproxy](https://github.com/discore/iproxy) - Full-stack, connect-mountable image proxy.
 * [danzajdband/latlng](https://github.com/danzajdband/latlng) – Geographical point data structure extracted from LeafletJS
 * [juliangruber/wrap-map](https://github.com/juliangruber/wrap-map) - Wrap map from jquery.
-
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
