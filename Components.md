@@ -1044,6 +1044,8 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 * [apily/emitter](https://github.com/apily/emitter) – Event emitter component
 * [apily/model](https://github.com/apily/model) – Model component
 * [apily/collection](https://github.com/apily/collection) – Collection component
+* [apily/model-sync](https://github.com/apily/model-sync) – Model sync component
+* [apily/collection-sync](https://github.com/apily/collection-sync) – Collection sync component
 * [apily/history](https://github.com/apily/history) – History component
 * [apily/router](https://github.com/apily/router) – Router component
 * [apily/route](https://github.com/apily/route) – Route component
