@@ -105,6 +105,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/model-timestamps](https://github.com/component/model-timestamps) – `created_at` / `updated_at` for model
 * [weepy/attr](https://github.com/weepy/attr) – evented attributes with automatic dependencies
 * [MatthewMueller/model-slug](https://github.com/MatthewMueller/model-slug) – automatic `slug` generation for `component/model`
+* [ericgj/model-queries](https://github.com/ericgj/model-queries) - Custom collection endpoints for `component/model`
 * [timoxley/react](https://github.com/timoxley/react) – Fire `change` events whenever objects change. Instantly make any object compatible with `component/reactive`
 * [js-coder/Strukt](https://github.com/js-coder/Strukt) – Minimalistic Ruby inspired Structs for JavaScript
 * [wearefractal/mixer](https://github.com/wearefractal/mixer) – A simple observable model that fits the Stapes and Backbone API
