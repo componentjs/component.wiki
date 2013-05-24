@@ -660,7 +660,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [wilmoore/selectn](https://github.com/wilmoore/selectn) – Select n-levels deep into an object by providing a dot/bracket-notation query string.
 * [kewah/for-in](https://github.com/kewah/for-in) – Iterates an object.
 * [nathan7/camelize](https://github.com/nathan7/camelize) – Convert object keys to camel-case.
-* [nathan7/snakeize](https://github.com/nathan7/camelize) – Convert object keys from camel-case to underscore-style (snake case).
+* [nathan7/snakeize](https://github.com/nathan7/snakeize) – Convert object keys from camel-case to underscore-style (snake case).
 * [manuelstofer/json-pointer](https://github.com/manuelstofer/json-pointer) – Some utilities for JSON pointers described by RFC 6901
 * [pluma/mixed](https://github.com/pluma/mixed) – Turn any constructor into a mixin.
 * [simov/deep-copy](https://github.com/simov/deep-copy) – Deep copy any object or array.
