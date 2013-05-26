@@ -6,3 +6,4 @@
 - [kewah/component-builder-handlebars](https://github.com/kewah/component-builder-handlebars) - Precompile Handlebars templates
 - [segmentio/component-sass](https://github.com/segmentio/component-sass) — Sass transpiler for component
 - [segmentio/component-json](https://github.com/segmentio/component-json) — Require JSON files as Javascript.
+- [queckezz/component-roole](https://github.com/queckezz/component-roole) — Compile [Roole](http://roole.org) files
