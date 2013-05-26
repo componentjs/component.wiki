@@ -1034,7 +1034,8 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 * [discore/iproxy](https://github.com/discore/iproxy) - Full-stack, connect-mountable image proxy.
 * [danzajdband/latlng](https://github.com/danzajdband/latlng) – Geographical point data structure extracted from LeafletJS
 * [juliangruber/wrap-map](https://github.com/juliangruber/wrap-map) - Wrap map from jquery.
-* [brighthas/validator](https://github.com/brighthas/validator) - String validation and sanitization in JavaScript.
+* [brighthas/validator](https://github.com/brighthas/validator) - String validation and sanitization in JavaScript
+
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
 * [kaerus-component/sda](https://github.com/kaerus-component/sda) – Self decrypting archive
