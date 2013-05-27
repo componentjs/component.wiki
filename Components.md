@@ -75,6 +75,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [wearefractal/vein](https://github.com/wearefractal/vein) – RPC over WebSockets
 * [wearefractal/pulsar](https://github.com/wearefractal/pulsar) – PubSub over WebSockets
 * [stagas/websocket](https://github.com/stagas/websocket) - Thin layer on top of WebSockets with reconnection.
+* [fisch42/xbmc-client](https://github.com/fisch42/xbmc-client) - XBMC Client using WebSockets
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
