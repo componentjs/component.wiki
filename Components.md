@@ -282,6 +282,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/cycle](https://github.com/yields/cycle) - modern selectbox.
 * [matthewmueller/clock](https://github.com/MatthewMueller/clock) - swiss railway inspired clock
 * [niclashoyer/drawer](https://github.com/niclashoyer/drawer) - Drawer navigation component. Supports vertical or horizontal drawers.
+* [sunliwen/highlightable](https://github.com/sunliwen/highlightable) - jQuery plugin for making text highlightable.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -421,7 +422,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/parse-attrs](https://github.com/yields/parse-attrs) - `tabindex="1" disabled` > `{ tabindex: "1", disabled: "" }`
 * [yields/hms](https://github.com/yields/hms) - `hms(2400000) => [0, 40, 0, h: 0, m: 40, s: 0]`.
 * [stagas/stringify-attrs](https://github.com/stagas/stringify-attrs) - Html attributes serializer.
-* [sunliwen/highlightable](https://github.com/sunliwen/highlightable) - jQuery plugin for making text highlightable.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
