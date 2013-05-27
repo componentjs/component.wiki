@@ -402,6 +402,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [JayceTDE/dom-contains](https://github.com/JayceTDE/dom-contains) - Check if a DOM element is a child of another DOM element
 * [JayceTDE/pend](https://github.com/JayceTDE/pend) - Append and prepend DOM elements
 * [JayceTDE/serialize](https://github.com/JayceTDE/serialize) - Serialize forms into JSON object
+* [JayceTDE/form-disable](https://github.com/JayceTDE/form-disable) - Disable and enable all input inside a form
 * [jofan/touchy](https://github.com/jofan/Touchy) - custom events for touch and mouse devices
 * [smagch/autosize](https://github.com/smagch/autosize) - jQuery plugin for dynamic textarea sizing. Fork of [jackmoore/autosize](https://github.com/jackmoore/autosize)
 
