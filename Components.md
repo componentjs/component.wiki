@@ -159,7 +159,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/autosuggest](https://github.com/component/autosuggest) – autosuggest values for text inputs
 * [component/top](https://github.com/component/top) – transient back to top link shown on scroll
 * [component/swipe](https://github.com/component/swipe) – swipe component with touch support (image carousels etc)
-* [component/scroll-to)(https://github.com/component/scroll-to) – smooth scrolling built with Tween and requestAnimationFrame
+* [component/scroll-to](https://github.com/component/scroll-to) – smooth scrolling built with Tween and requestAnimationFrame
 * [component/ease](https://github.com/component/ease) – easing functions
 * [component/tween](https://github.com/component/tween) – motion tween engine using "ease"
 * [component/popup](https://github.com/component/popup) – component to create a native popup window via window.open()
