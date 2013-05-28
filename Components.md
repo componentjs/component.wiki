@@ -296,6 +296,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jb55/tablesort](https://github.com/jb55/tablesort) – sortable tables using component/sort
 * [component/css](https://github.com/component/css) – element css manipulation helper
 * [component/filter](https://github.com/component/filter) – dynamic dom filtering via callback (inline search, etc)
+* [nbubna/trigger](https://github.com/nbubna/trigger) - Rich, declarative custom events for your elements
 * [component/event](https://github.com/component/event) – low-level event binding
 * [component/events](https://github.com/component/events) – high level event binding built on `event-manager`
 * [component/delegate](https://github.com/component/delegate) – low-level event delegation
