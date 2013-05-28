@@ -134,6 +134,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [DOM Storage](#dom-storage)
 
 * [marcuswestin/store.js](https://github.com/marcuswestin/store.js) – localStorage wrapper for all browsers without using cookies or flash
+* [nbubna/store](https://github.com/nbubna/store) - A better way to use localStorage and sessionStorage (JSON, namespacing, extensions, etc)
 * [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
 * [yields/store](https://github.com/yields/store) – minimal store inspired by [component/cookie](https://github.com/component/cookie)
 * [pgherveou/store](https://github.com/pgherveou/store) – sipmle localstorage api
