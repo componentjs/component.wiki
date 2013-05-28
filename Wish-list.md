@@ -2,3 +2,9 @@ This page contains a list of components that may not already exist, anyone who w
 
  - `pipe`: SVG "pipe" between two points, using [matthewmueller/svg](https://github.com/matthewmueller/svg)
  - [devtools](https://developers.google.com/chrome-developer-tools/) plugin that shows some stats like: required but unused components, which components are installed and such..
+
+### Tooling
+
+not components themselves but things which help you work with components.
+
+- `component-serve(1)` like `component-build(1)` but instead of saving the build to disk it compiles it with each request. Its therefore a static file server with two special paths "build/build.js" and "build/build.css". This saves you having to rebuild after each change.
