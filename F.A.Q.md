@@ -64,7 +64,7 @@ other communities could write similar tool-chains in their own native language. 
 
 ## How do I use local private dependencies?
 
-  To use private components, add a `"locals"` key to `component.json`, for example: `"locals": ["foo", "bar"]`. Local dependencies will not be installed from a remote location, but `component(1)` will traverse them and install any dependencies these components may have.
+  To use private components, add a `"local"` key to `component.json`, for example: `"locals": ["foo", "bar"]`. Local dependencies will not be installed from a remote location, but `component(1)` will traverse them and install any dependencies these components may have.
 
   If you want to use different directories for components, for example `./components` for public components and `./lib` for private components, add a `"paths"` key to your `component.json`, as follows: `"paths": ["components", "lib"]`. `component(1)` will then search both `./components` and `./lib` for components.
 
