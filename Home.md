@@ -6,4 +6,4 @@
  - [[Plugins]] - component builder plugins
  - [[Commands]] - third-party component sub-commands
  - [[Wish list]] - wish list of components
- - [[Examples]] - examples of component in action on larger projects
+ - [[Examples]] - examples of component in action
