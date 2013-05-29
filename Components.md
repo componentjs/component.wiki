@@ -517,6 +517,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/fan](https://github.com/stagas/fan) - Extracts argument names from a function.
 * [stagas/injectable](https://github.com/stagas/injectable) - Inject dependencies to functions.
 * [stagas/along](https://github.com/stagas/along) - Functional `with`.
+* [jkroso/graph](https://github.com/jkroso/graph) - declarative function composition
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
@@ -531,6 +532,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [philbooth/vagueDate.js](https://github.com/philbooth/vagueDate.js) – formats precise time differences as a vague date, e.g. 'yesterday', 'today' or 'next week'
 * [juliangruber/intervals](https://github.com/juliangruber/intervals) – common intervals
 * [segmentio/new-date](https://github.com/segmentio/new-date) – creates a new Date, but accepts a few more input types than normal, like Unix timestamps.
+* [jkroso/now](https://github.com/jkroso/now) - x-browser `performance.now()`
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
@@ -1041,6 +1043,8 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 * [danzajdband/latlng](https://github.com/danzajdband/latlng) – Geographical point data structure extracted from LeafletJS
 * [juliangruber/wrap-map](https://github.com/juliangruber/wrap-map) - Wrap map from jquery.
 * [brighthas/validator](https://github.com/brighthas/validator) - String validation and sanitization in JavaScript
+* [jkroso/viewport](https://github.com/jkroso/viewport) - a minimal reification of the viewport
+
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
