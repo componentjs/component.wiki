@@ -306,7 +306,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/delegates](https://github.com/component/delegates) – high level event binding built on `event-manager`
 * [component/event-manager](https://github.com/component/event-manager) – abstract high level event subscription mechanism
 * [javve/events](https://github.com/javve/events) – bind event to a collection of elements
-* [JayceTDE/mouse-inout](https://github.com/JayceTDE/mouse-inout) - mouseenter and mouseleave event binding
 * [component/dom](https://github.com/component/dom) – jQuery inspired DOM traversal / manipulation component
 * [component/matches-selector](https://github.com/component/matches-selector) – Check if an element matches a given selector
 * [ericclemmons/unique-selector](https://github.com/ericclemmons/unique-selector) – Given a DOM node, return a unique CSS selector matching only that element
@@ -404,10 +403,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/empty](https://github.com/yields/empty) - empty an element.
 * [pazguille/is-near](https://github.com/pazguille/is-near) - Calculates if the mouse position is near to a given element.
 * [yields/indexof](https://github.com/yields/indexof) - element indexof.
+* [JayceTDE/mouse-inout](https://github.com/JayceTDE/mouse-inout) - mouseenter and mouseleave event binding
 * [JayceTDE/dom-contains](https://github.com/JayceTDE/dom-contains) - Check if a DOM element is a child of another DOM element
 * [JayceTDE/pend](https://github.com/JayceTDE/pend) - Append and prepend DOM elements
 * [JayceTDE/serialize](https://github.com/JayceTDE/serialize) - Serialize forms into JSON object
 * [JayceTDE/form-disable](https://github.com/JayceTDE/form-disable) - Disable and enable all input inside a form
+* [JayceTDE/text-dimensions](https://github.com/JayceTDE/text-dimensions) - Get width and height of a string of text
 * [jofan/touchy](https://github.com/jofan/Touchy) - custom events for touch and mouse devices
 * [smagch/autosize](https://github.com/smagch/autosize) - jQuery plugin for dynamic textarea sizing. Fork of [jackmoore/autosize](https://github.com/jackmoore/autosize)
 
