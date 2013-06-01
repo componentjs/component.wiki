@@ -286,6 +286,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/clock](https://github.com/MatthewMueller/clock) - swiss railway inspired clock
 * [niclashoyer/drawer](https://github.com/niclashoyer/drawer) - Drawer navigation component. Supports vertical or horizontal drawers.
 * [sunliwen/highlightable](https://github.com/sunliwen/highlightable) - jQuery plugin for making text highlightable.
+* [segmentio/iphone-5-template](https://github.com/segmentio/iphone-5-template) - An HTML template for easily adding an iPhone rendering to your site, which you can then fill with your own content.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
