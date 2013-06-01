@@ -1051,6 +1051,7 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
 * [kaerus-component/sda](https://github.com/kaerus-component/sda) – Self decrypting archive
+* [apily/sha1](https://github.com/apily/sha1) – SHA1 component
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
