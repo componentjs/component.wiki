@@ -30,7 +30,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Shims](#shims)
 * [Testing](#testing)
 * [Styling](#styling)
-* [Rework](#rework)
 * [Templating](#templating)
 * [Audio](#audio)
 * [Other](#other)
@@ -790,6 +789,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
 
+* [visionmedia/styl](https://github.com/visionmedia/styl) – css preprocessor built on rework
+* [visionmedia/rework](https://github.com/visionmedia/rework) – css preprocessor
+* [visionmedia/rework-mixins](https://github.com/visionmedia/rework-mixins) – rework mixins
+- [rework-move-media](https://github.com/jonathanong/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
+- [rework-inherit](https://github.com/jonathanong/rework-inherit) - More robust rule extending
+- [rework-variables](https://github.com/jonathanong/rework-variables) - Variable support using `$`s
+- [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
 * [microjs/css](https://github.com/microjs/css) – Edit css using JavaScript on the client
 * [component/live-css](https://github.com/component/live-css) – see css changes as they happen in development
 * [visionmedia/css-parse](https://github.com/visionmedia/css-parse) – css parser
@@ -817,16 +823,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yyolk/random-palette-color](https://github.com/yyolk/random-palette-color) – Return a random color from [palette](https://github.com/enricomarino/palette)
 * [yyolk/random-border-style](https://github.com/yyolk/random-border-style) – Return a random CSS `border-style`
 * [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
-
-<a name="rework"></a>
-## [Rework](#rework)
-
-* [visionmedia/rework](https://github.com/visionmedia/rework) – css preprocessor
-* [visionmedia/rework-mixins](https://github.com/visionmedia/rework-mixins) – rework mixins
-- [rework-move-media](https://github.com/jonathanong/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
-- [rework-inherit](https://github.com/jonathanong/rework-inherit) - More robust rule extending
-- [rework-variables](https://github.com/jonathanong/rework-variables) - Variable support using `$`s
-- [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
