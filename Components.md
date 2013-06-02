@@ -30,7 +30,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Shims](#shims)
 * [Testing](#testing)
 * [Styling](#styling)
-* [Rework Plugins](#rework-plugins)
+* [Rework](#rework)
 * [Templating](#templating)
 * [Audio](#audio)
 * [Other](#other)
@@ -795,7 +795,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [visionmedia/css-parse](https://github.com/visionmedia/css-parse) – css parser
 * [visionmedia/css-stringify](https://github.com/visionmedia/css-stringify) – css compiler
 * [visionmedia/css](https://github.com/visionmedia/css) – css parser / stringifier
-* [visionmedia/rework](https://github.com/visionmedia/rework) – css preprocessor
 * [component/simple-grid](https://github.com/component/simple-grid) – simple responsive css grids
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) – a modern, html5-ready alternative to css resets
 * [mattcg/css3-translate](https://github.com/mattcg/css3-translate) – A tiny, functional CSS3 translation transforms API
@@ -819,11 +818,11 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yyolk/random-border-style](https://github.com/yyolk/random-border-style) – Return a random CSS `border-style`
 * [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
 
-<a name="rework-plugins"></a>
-## [Rework Plugins](#rework-plugins)
+<a name="rework"></a>
+## [Rework](#rework)
 
-Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied from [rework plugins](https://github.com/visionmedia/rework/wiki/Plugins):
-
+* [visionmedia/rework](https://github.com/visionmedia/rework) – css preprocessor
+* [visionmedia/rework-mixins](https://github.com/visionmedia/rework-mixins) – rework mixins
 - [rework-move-media](https://github.com/jonathanong/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
 - [rework-inherit](https://github.com/jonathanong/rework-inherit) - More robust rule extending
 - [rework-variables](https://github.com/jonathanong/rework-variables) - Variable support using `$`s
