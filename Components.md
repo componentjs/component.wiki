@@ -1197,7 +1197,7 @@ Plugins for [visionmedia/rework](https://github.com/visionmedia/rework). Copied 
 * [esundahl/hinge](https://github.com/esundahl/hinge) – Hinge animation
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) – Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) – Roll-out animation
-* [yyolk/blinkftw](https://github.com/yyolk/blinkftw) – [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
+* [yyolk/blink](https://github.com/yyolk/blinkftw) – [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
 * [anthonyshort/has-transitions](https://github.com/anthonyshort/has-transitions) - Detect support for transitions
 * [anthonyshort/has-animations](https://github.com/anthonyshort/has-animations) - Detect support for animations
 * [anthonyshort/after-transition](https://github.com/anthonyshort/after-transition) - Fire a callback after a transition
