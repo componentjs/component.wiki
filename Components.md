@@ -1073,6 +1073,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
 
+* [brighthas/backbone](https://github.com/brighthas/backbone) – Backbone.js – evented models
 * [solutionio/backbone](https://github.com/solutionio/backbone) – Backbone.js – evented models
 * [timoxley/backbone-events](https://github.com/timoxley/backbone-events) – Backbone.Events component
 * [timoxley/backbone-view](https://github.com/timoxley/backbone-view) – Backbone.View component
