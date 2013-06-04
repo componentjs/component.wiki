@@ -411,6 +411,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [JayceTDE/text-dimensions](https://github.com/JayceTDE/text-dimensions) - Get width and height of a string of text
 * [jofan/touchy](https://github.com/jofan/Touchy) - custom events for touch and mouse devices
 * [smagch/autosize](https://github.com/smagch/autosize) - jQuery plugin for dynamic textarea sizing. Fork of [jackmoore/autosize](https://github.com/jackmoore/autosize)
+* [bmcmahen/append](https://github.com/bmcmahen/append) - append text, html string, or element to the DOM
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
