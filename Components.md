@@ -413,6 +413,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [smagch/autosize](https://github.com/smagch/autosize) - jQuery plugin for dynamic textarea sizing. Fork of [jackmoore/autosize](https://github.com/jackmoore/autosize)
 * [bmcmahen/append](https://github.com/bmcmahen/append) - append text, html string, or element to the DOM.
 * [bmcmahen/html](https://github.com/bmcmahen/html) - replace the html content of an element with text, html string, or element. 
+* [restorando/cornelius](https://github.com/restorando/cornelius) - Draw beautiful Cohort Charts
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
