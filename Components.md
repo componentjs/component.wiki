@@ -1236,4 +1236,5 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="angularjs"></a>
 ## [AngularJS](#angularjs)
 
+* [hugojosefson/require-all-for-angular-modules](https://github.com/hugojosefson/require-all-for-angular-modules) – Requires all `*-for-angular` modules, so we know they have all registered themselves to angular, without specifying each one separately.
 * [hugojosefson/image-url-for-angular](https://github.com/hugojosefson/image-url-for-angular) – AngularJS directive for validating and figuring out width/height from an image url.
