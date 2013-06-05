@@ -633,6 +633,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Nami-Doc/to-camel-case](https://github.com/Nami-Doc/to-camel-case) – Convert string to camel case.
 * [juliangruber/browser-split](https://github.com/juliangruber/browser-split) – Cross browser String#split implementation.
 * [TooTallNate/spotify-uri](https://github.com/TooTallNate/spotify-uri) – Parse the various Spotify URI formats into Objects
+* [mathiasbynens/javascript-string-escape](https://github.com/mathiasbynens/javascript-string-escape) – A JavaScript library for escaping JavaScript strings while generating the shortest possible valid output
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
