@@ -3,3 +3,4 @@
   - [shrinkwrap](https://github.com/code42day/component-shrinkwrap) - save and reload specific versions of the components
   - [npm-post-install](https://github.com/eldargab/component-npm-post-install) - Post-install script for npm(1) which makes a component to be a valid node module.
   - [serve](https://github.com/miscer/component-serve) - Development server that builds your components on every request.
+  - [set](//github.com/jkroso/component-set) - add a dependency to your json
