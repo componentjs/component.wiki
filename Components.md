@@ -1049,6 +1049,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [brighthas/validator](https://github.com/brighthas/validator) - String validation and sanitization in JavaScript
 * [jkroso/viewport](https://github.com/jkroso/viewport) - a minimal reification of the viewport
 * [mathiasbynens/luamin](https://github.com/mathiasbynens/luamin) - A Lua minifier written in JavaScript.
+* [mathiasbynens/brnfckr](https://github.com/mathiasbynens/brnfckr) - A brainfuck minifier written in JavaScript.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
