@@ -635,6 +635,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/browser-split](https://github.com/juliangruber/browser-split) – Cross browser String#split implementation.
 * [TooTallNate/spotify-uri](https://github.com/TooTallNate/spotify-uri) – Parse the various Spotify URI formats into Objects
 * [mathiasbynens/javascript-string-escape](https://github.com/mathiasbynens/javascript-string-escape) – A JavaScript library for escaping JavaScript strings while generating the shortest possible valid output
+* [chenglou/phone-parser](https://github.com/chenglou/phone-parser) – Parse the phone input into an output format of your choice. Good for formatting a user input.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
