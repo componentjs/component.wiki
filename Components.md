@@ -290,6 +290,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 
+* [brighthas/insertAtCursor](https://github.com/brighthas/insertAtCursor) – insert content at cursor for textarea or editable's dom.
 * [cayasso/quojs](https://github.com/cayasso/quojs) – [QuoJS](http://quojs.tapquo.com) as web component. Simplifies HTML document traversing, event handling, and Ajax interactions for rapid mobile web development.
 * [component/onload](https://github.com/component/onload) – DOM element onload transitions (fade in images etc)
 * [markgandolfo/el.js](https://github.com/markgandolfo/el.js) – Create dom elements, quickly and easily
