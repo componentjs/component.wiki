@@ -636,6 +636,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [TooTallNate/spotify-uri](https://github.com/TooTallNate/spotify-uri) – Parse the various Spotify URI formats into Objects
 * [mathiasbynens/javascript-string-escape](https://github.com/mathiasbynens/javascript-string-escape) – A JavaScript library for escaping JavaScript strings while generating the shortest possible valid output
 * [chenglou/phone-parser](https://github.com/chenglou/phone-parser) – Parse the phone input into an output format of your choice. Good for formatting a user input.
+* [mathiasbynens/regenerate](https://github.com/mathiasbynens/regenerate) – Easily generate JavaScript-compatible regular expressions based on a given set of Unicode symbols or code points.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
@@ -1047,7 +1048,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/wrap-map](https://github.com/juliangruber/wrap-map) - Wrap map from jquery.
 * [brighthas/validator](https://github.com/brighthas/validator) - String validation and sanitization in JavaScript
 * [jkroso/viewport](https://github.com/jkroso/viewport) - a minimal reification of the viewport
-
+* [mathiasbynens/luamin](https://github.com/mathiasbynens/luamin) - A Lua minifier written in JavaScript.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
