@@ -288,6 +288,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [sunliwen/highlightable](https://github.com/sunliwen/highlightable) - jQuery plugin for making text highlightable.
 * [segmentio/iphone-5-template](https://github.com/segmentio/iphone-5-template) - An HTML template for easily adding an iPhone rendering to your site, which you can then fill with your own content.
 * [jonykrause/fluid-slider](https://github.com/jonykrause/fluid-slider) - Percentage-based Slider component built on top of [Swipe](https://github.com/component/swipe). Useful for rwd projects because of configurable breakpoints/slides.
+* [JayceTDE/calendar](https://github.com/JayceTDE/calendar) - Simple calendar that only depends on [component/emitter](https://github.com/component/emitter) & [component/in-groups-of](https://github.com/component/in-groups-of)
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
