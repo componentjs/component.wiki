@@ -98,7 +98,7 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
 ## .local
 
-  Local dependencies are already located on disk, these are not installed, but _are_ however included in the builds, thus no versions need to be defined. Local components should located in a directory specified within `.paths`.
+  Local dependencies are already located on disk, these are not installed, but _are_ however included in the builds, thus no versions need to be defined. Local components should be located in a directory specified within `.paths`.
 
 ```json
 {
