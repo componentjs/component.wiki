@@ -733,6 +733,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
+* [component/rotate](https://github.com/component/rotate) – rotation helper with origin support, expressed in rad or deg
 * [component/pipe](https://github.com/component/pipe) – draw a pipe between two points
 * [visionmedia/histogram](https://github.com/visionmedia/histogram) – generate histograms from arbitrary data
 * [component/histogram](https://github.com/component/histogram) – generate photo histograms with canvas
