@@ -1069,6 +1069,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/viewport](https://github.com/jkroso/viewport) - a minimal reification of the viewport
 * [mathiasbynens/luamin](https://github.com/mathiasbynens/luamin) - A Lua minifier written in JavaScript.
 * [mathiasbynens/brnfckr](https://github.com/mathiasbynens/brnfckr) - A brainfuck minifier written in JavaScript.
+* [yields/placeholder](https://github.com/yields/placeholder) - input and textarea placeholder support for older browsers.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
