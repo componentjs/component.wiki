@@ -727,7 +727,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-webgl"></a>
 ## [WebGL](#webgl)
-* [jb55/has-webgl](https://github.com/jb55/has-webgl) – detects if the browser supports webgl
+
 * [cvdlab/three](https://github.com/cvdlab/three) – Three.js component
 * [cvdlab/three-detector](https://github.com/cvdlab/three-detector) – Three.js detector component
 * [cvdlab/three-stats](https://github.com/cvdlab/three-stats) – Three.js stats component
@@ -743,7 +743,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [visionmedia/histogram](https://github.com/visionmedia/histogram) – generate histograms from arbitrary data
 * [component/histogram](https://github.com/component/histogram) – generate photo histograms with canvas
 * [component/chart](https://github.com/component/chart) – charting library
-* [component/has-canvas-jpeg](https://github.com/component/has-canvas-jpeg) – check if toDataURL() supports jpegs
 * [component/rounded-rect](https://github.com/component/rounded-rect) – rounded rectangles
 * [component/sparkline](https://github.com/component/sparkline) – tiny spark line graphs
 * [component/pie](https://github.com/component/pie) – pie charts
@@ -892,7 +891,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component-has/input-placeholder](https://github.com/component-has/input-placeholder) - `true` if input placeholder is supported by the browser.
 * [component-has/textarea-placeholder](https://github.com/component-has/textarea-placeholder) - `true` if textarea placeholder is supported by the browser.
 * [component-has/placeholder](https://github.com/component-has/placeholder) - `true` if placeholder attribute is supported in textarea and input elements.
-
+* [jb55/has-webgl](https://github.com/jb55/has-webgl) – detects if the browser supports webgl
+* [anthonyshort/has-transitions](https://github.com/anthonyshort/has-transitions) - Detect support for transitions
+* [anthonyshort/has-animations](https://github.com/anthonyshort/has-animations) - Detect support for animations
+* [component/has-canvas-jpeg](https://github.com/component/has-canvas-jpeg) – check if toDataURL() supports jpegs
 
 <a name="wiki-other"></a>
 ## [Other](#other)
@@ -1222,8 +1224,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) – Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) – Roll-out animation
 * [yyolk/blink](https://github.com/yyolk/blinkftw) – [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
-* [anthonyshort/has-transitions](https://github.com/anthonyshort/has-transitions) - Detect support for transitions
-* [anthonyshort/has-animations](https://github.com/anthonyshort/has-animations) - Detect support for animations
 * [anthonyshort/after-transition](https://github.com/anthonyshort/after-transition) - Fire a callback after a transition
 
 <a name="fonts"></a>
