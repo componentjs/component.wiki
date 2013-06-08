@@ -32,6 +32,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Styling](#styling)
 * [Templating](#templating)
 * [Audio](#audio)
+* [Feature Detection](#feature-detection)
 * [Other](#other)
 * [Crypto](#crypto)
 * [MVC](#mvc)
@@ -883,6 +884,14 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Contra/whammy](https://github.com/Contra/whammy) – Turn an array of data uris into a WebM video blob
 * [wearefractal/recorder](https://github.com/wearefractal/recorder) – Record video tags and media streams 
 * [yields/video](https://github.com/yields/video) – video api.
+
+<a name='feature-detection'></a>
+## [Feature Detection](#feature-detection)
+
+* [component-has/input-placeholder](https://github.com/component-has/input-placeholder) - `true` if input placeholder is supported by the browser.
+* [component-has/textarea-placeholder](https://github.com/component-has/textarea-placeholder) - `true` if textarea placeholder is supported by the browser.
+* [component-has/placeholder](https://github.com/component-has/placeholder) - `true` if placeholder attribute is supported in textarea and input elements.
+
 
 <a name="wiki-other"></a>
 ## [Other](#other)
