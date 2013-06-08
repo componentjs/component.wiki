@@ -528,6 +528,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/injectable](https://github.com/stagas/injectable) - Inject dependencies to functions.
 * [stagas/along](https://github.com/stagas/along) - Functional `with`.
 * [jkroso/graph](https://github.com/jkroso/graph) - declarative function composition
+* [eldargab/async-memo](https://github.com/eldargab/async-memo) - `memoize` function but without arguments support 
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
