@@ -872,6 +872,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [web-audio-components/comb](https://github.com/web-audio-components/comb) – A lowpass comb filter effect module for the Web Audio API.
 * [web-audio-components/filter](https://github.com/web-audio-components/filter) – A simplification of Web Audio filters.
 * [web-audio-components/simple-reverb](https://github.com/web-audio-components/simple-reverb) – A simple reverb module for the Web Audio API.
+* [web-audio-components/white-noise](https://github.com/web-audio-components/white-noise) – A simple white noise generator for the Web Audio API.
 * [stagas/audio-process](https://github.com/stagas/audio-process) - WebAudio script process input node.
 * [stagas/mod-parser](https://github.com/stagas/mod-parser) - Module (.mod) parser for JavaScript.
 * [stagas/mod-player](https://github.com/stagas/mod-player) - Module (.mod) player for JavaScript.
