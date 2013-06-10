@@ -620,6 +620,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DamonOehlman/formatter](https://github.com/DamonOehlman/formatter) – Simple String Variable Replacement Formatter
 * [yields/wordwrap](https://github.com/yields/wordwrap) – Word wrap utility
 * [yields/capitalize](https://github.com/yields/capitalize) – Capitalize
+* [nbubna/Case](https://github.com/nbubna/Case) - Identify, flip or convert string case (camel, snake, squish, upper, lower, title, capital, sentence). easy to extend with custom case conversions.
 * [ForbesLindesay/base64](https://github.com/ForbesLindesay/base64) – base64 encode/decode
 * [ForbesLindesay/utf8-encode](https://github.com/ForbesLindesay/utf8-encode) – Encode strings in UTF8
 * [ForbesLindesay/utf8-decode](https://github.com/ForbesLindesay/utf8-decode) – Decode strings from UTF8
