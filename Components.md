@@ -428,7 +428,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/element-query](https://github.com/enricomarino/element-query) - query selector plugin for element
 * [enricomarino/element-type](https://github.com/enricomarino/element-type) - type plugin for element
 * [enricomarino/element-value](https://github.com/enricomarino/element-event) - get/set input values plugin for element
-* [rreverser/knockout](https://github.com/rreverser/knockout) - [Knockout.js](http://knockoutjs.com/)
+* [rreverser/knockout](https://github.com/rreverser/knockout) - Knockout.js component version
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
