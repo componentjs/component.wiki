@@ -430,6 +430,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/element-type](https://github.com/enricomarino/element-type) - type plugin for element
 * [enricomarino/element-value](https://github.com/enricomarino/element-event) - get/set input values plugin for element
 * [rreverser/knockout](https://github.com/rreverser/knockout) - Knockout.js component version
+* [yields/editable-placeholder](https://github.com/yields/editable-placeholder) - Editable placeholder a la medium.com
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -446,6 +447,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/parse-attrs](https://github.com/yields/parse-attrs) - `tabindex="1" disabled` > `{ tabindex: "1", disabled: "" }`
 * [yields/hms](https://github.com/yields/hms) - `hms(2400000) => [0, 40, 0, h: 0, m: 40, s: 0]`.
 * [stagas/stringify-attrs](https://github.com/stagas/stringify-attrs) - Html attributes serializer.
+
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
