@@ -1100,6 +1100,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/router](https://github.com/apily/router) – Router component
 * [apily/route](https://github.com/apily/route) – Route component
 * [apily/view](https://github.com/apily/view) – View component
+* [apily/view-select](https://github.com/apily/view) – query selector plugin for view
+* [apily/view-delegate](https://github.com/apily/view) – event delegate plugin for view
 * [apily/viewmodel](https://github.com/apily/viewmodel) – ViewModel component
 * [apily/viewcollection](https://github.com/apily/viewcollection) – ViewCollection component
 * [apily/route-manager](https://github.com/apily/route-manager) – Route manager component
