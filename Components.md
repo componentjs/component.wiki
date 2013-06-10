@@ -372,7 +372,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/dom-event](https://github.com/jkroso/dom-event) – helper for creating dom event objects
 * [jsantell/rotate](https://github.com/jsantell/rotate) – helper for CSS3 rotations
 * [ecarter/css-emitter](https://github.com/ecarter/css-emitter) – Lets you know when css `transition` & `animation` events end
-* [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) – CSS animation event types detection (`start`, `iteration`, `end`)
 * [fat/bean](https://github.com/fat/bean) – An events API for JavaScript
 * [yields/wrap](https://github.com/yields/wrap) – wrap an element.
 * [timoxley/wrap-text](https://github.com/timoxley/wrap-text) – wrap text nodes.
@@ -1226,6 +1225,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/roll-in](https://github.com/esundahl/roll-in) – Roll-in animation
 * [esundahl/roll-out](https://github.com/esundahl/roll-out) – Roll-out animation
 * [yyolk/blink](https://github.com/yyolk/blinkftw) – [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
+* [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) – CSS animation event types detection (`start`, `iteration`, `end`)
 * [anthonyshort/after-transition](https://github.com/anthonyshort/after-transition) - Fire a callback after a transition
 
 <a name="fonts"></a>
