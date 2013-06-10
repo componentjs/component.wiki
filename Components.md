@@ -419,6 +419,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/append](https://github.com/bmcmahen/append) - append text, html string, or element to the DOM.
 * [bmcmahen/html](https://github.com/bmcmahen/html) - replace the html content of an element with text, html string, or element. 
 * [restorando/cornelius](https://github.com/restorando/cornelius) - Draw beautiful Cohort Charts
+* [enricomarino/element](https://github.com/enricomarino/element) - Element component
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
