@@ -157,10 +157,6 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
   Templates __MUST__ be compiled down to regular JavaScript and added to the `scripts` array before publishing a release to Github. For example: Jade, Hogan and many other template engines allow templates to be compiled to a self-contained executable function; they do not require the entire library itself. When possible it is strongly suggested that you use raw HTML and intrinsic DOM manipulation for public components so that contributors feel comfortable. This is often easily possible, as components are focused, for example a tooltip or dialog has very little markup. Your private application may utilize custom properties to auto-compile templates as part of the build, public components must use pre-built templates.
 
-### Vendor-specific styling
-
-  TODO: we should be doing this sort of thing at build-time, so consumers can opt out of unsupported vendors etc... aka we should write prefix-less CSS as much as possible.
-
 # Installation
 
   Tools such as the JavaScript [component(1)](https://github.com/component/component) implementation allow consumers to install, search, and build components. These tools may vary from community to community, however they __SHOULD__:
