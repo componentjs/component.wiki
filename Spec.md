@@ -38,7 +38,7 @@ __WARNING__: please do not edit this page without discussing changes.
 
 ## .version
 
-  The component __MUST__ include a version, this allows other scripts to depend on specific releases of the component.
+  The component __MUST__ include a version, unless used as a local component, allowing other scripts to depend on specific releases of the component.
 
 ## .keywords
 
