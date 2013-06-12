@@ -421,14 +421,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/html](https://github.com/bmcmahen/html) - replace the html content of an element with text, html string, or element. 
 * [restorando/cornelius](https://github.com/restorando/cornelius) - Draw beautiful Cohort Charts
 * [enricomarino/element](https://github.com/enricomarino/element) - Element component
-* [enricomarino/element-event](https://github.com/enricomarino/element-event) - event plugin for element
-* [enricomarino/element-match](https://github.com/enricomarino/element-match) - match selector plugin for element
-* [enricomarino/element-delegate](https://github.com/enricomarino/element-delegate) - event delegate plugin for element
-* [enricomarino/element-style](https://github.com/enricomarino/element-style) - style plugin for element
-* [enricomarino/element-create](https://github.com/enricomarino/element-create) - create plugin for element
-* [enricomarino/element-query](https://github.com/enricomarino/element-query) - query selector plugin for element
-* [enricomarino/element-type](https://github.com/enricomarino/element-type) - type plugin for element
-* [enricomarino/element-value](https://github.com/enricomarino/element-event) - get/set input values plugin for element
+* [enricomarino/element-insert](https://github.com/enricomarino/element-insert) - insert, plugin for element
+* [enricomarino/element-event](https://github.com/enricomarino/element-event) - event, plugin for element
+* [enricomarino/element-match](https://github.com/enricomarino/element-match) - match selector, plugin for element
+* [enricomarino/element-delegate](https://github.com/enricomarino/element-delegate) - event delegate, plugin for element
+* [enricomarino/element-style](https://github.com/enricomarino/element-style) - style, plugin for element
+* [enricomarino/element-create](https://github.com/enricomarino/element-create) - create, plugin for element
+* [enricomarino/element-query](https://github.com/enricomarino/element-query) - query selector, plugin for element
+* [enricomarino/element-type](https://github.com/enricomarino/element-type) - type, plugin for element
+* [enricomarino/element-value](https://github.com/enricomarino/element-value) - get/set input values, plugin for element
 * [rreverser/knockout](https://github.com/rreverser/knockout) - Knockout.js component version
 * [yields/editable-placeholder](https://github.com/yields/editable-placeholder) - Editable placeholder a la medium.com
 
