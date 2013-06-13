@@ -430,6 +430,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/element-query](https://github.com/enricomarino/element-query) - query selector, plugin for element
 * [enricomarino/element-type](https://github.com/enricomarino/element-type) - type, plugin for element
 * [enricomarino/element-value](https://github.com/enricomarino/element-value) - get/set input values, plugin for element
+* [enricomarino/element-text](https://github.com/enricomarino/element-text) - text, plugin for element
 * [rreverser/knockout](https://github.com/rreverser/knockout) - Knockout.js component version
 * [yields/editable-placeholder](https://github.com/yields/editable-placeholder) - Editable placeholder a la medium.com
 
