@@ -4,6 +4,7 @@ This page contains a list of components that may not already exist, anyone who w
 
  - `pipe`: SVG "pipe" between two points, using [matthewmueller/svg](https://github.com/matthewmueller/svg)
  - [devtools](https://developers.google.com/chrome-developer-tools/) plugin that shows some stats like: required but unused components, which components are installed and such..
+ - `super-select`: rewrite [chosen](https://github.com/harvesthq/chosen) or [select2](https://github.com/ivaynberg/select2) for component infrastructure and do it in a nice, clean way :)
 
 ### Tooling
 
