@@ -229,6 +229,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/carousel](https://github.com/ramitos/carousel) – image carousel
 * [ramitos/dots](https://github.com/ramitos/dots) – loading animation with dots
 * [ramitos/rating](https://github.com/ramitos/rating) – rating widget
+* [monstercat/rating](https://github.com/monstercat/rating) – rating widget with svg stars
 * [lauramelos/isotope](https://github.com/lauramelos/isotope) – An exquisite jQuery plugin for magical layouts
 * [bestander/tween.js](https://github.com/bestander/tween.js) – Super simple, fast and easy to use tweening engine which incorporates optimised Robert Penner's equations
 * [pinkTurtle/skrollr](https://github.com/pinkTurtle/skrollr) – Stand-alone parallax scrolling library with zero dependencies
