@@ -513,6 +513,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/once](https://github.com/component/once) – make a function callback only once, otherwise noop
 * [component/to-function](https://github.com/component/to-function) – convert various inputs to a callback function
 * [manuelstofer/foreach](https://github.com/manuelstofer/foreach) – foreach component + npm
+* [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel forEach function.
 * [component/bind](https://github.com/component/bind) – function binding like `Function#bind`
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) – underscore's [debounce](http://underscorejs.org/#debounce) function as a component
 * [jonathanong/debounce-hashed](https://github.com/jonathanong/debounce-hashed) – debounce a function based on a hash created by its arguments
