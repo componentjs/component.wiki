@@ -806,6 +806,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [anthonyshort/symbol](https://github.com/anthonyshort/symbol) – ES6 Symbol polyfill by [Andrea Giammarchi](http://webreflection.blogspot.com.au/2013/03/simulating-es6-symbols-in-es5.html)
 * [mattcg/stopImmediatePropagation](https://github.com/mattcg/stopImmediatePropagation) – Event#stopImmediatePropagation polyfill for Android 2 browser and others
 * [gamtiq/object-create-shim](https://github.com/gamtiq/object-create-shim) – Simple shim for ECMAScript 5 `Object.create`
+* [gamtiq/isarray-shim](https://github.com/gamtiq/isarray-shim) – Shim for ECMAScript 5 `Array.isArray`
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
