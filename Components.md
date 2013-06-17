@@ -605,6 +605,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [javve/natural-sort](https://github.com/javve/natural-sort) – Natural sort algorithm with unicode support.
 * [juliangruber/intersect](https://github.com/juliangruber/intersect) – Find the intersection of two arrays.
 * [esundahl/flatten](https://github.com/esundahl/flatten) – Flattens a nested array.
+* [pazguille/shuffle-array](https://github.com/pazguille/shuffle-array) – Randomize the order of the elements in a given array.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
