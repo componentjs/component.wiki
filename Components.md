@@ -809,6 +809,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mattcg/stopImmediatePropagation](https://github.com/mattcg/stopImmediatePropagation) – Event#stopImmediatePropagation polyfill for Android 2 browser and others
 * [gamtiq/object-create-shim](https://github.com/gamtiq/object-create-shim) – Simple shim for ECMAScript 5 `Object.create`
 * [gamtiq/isarray-shim](https://github.com/gamtiq/isarray-shim) – Shim for ECMAScript 5 `Array.isArray`
+* [gamtiq/es5-micro-shim](https://github.com/gamtiq/es5-micro-shim) - Several shims for ECMAScript 5 functions
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
