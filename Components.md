@@ -332,6 +332,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/removed](https://github.com/component/removed) – invoke a callback when the element is removed from the dom
 * [component/inserted](https://github.com/component/inserted) – invoke a callback when the element is inserted into the dom
 * [component/within-document](https://github.com/component/within-document) – check if an element is within the document
+* [anchorjs/dom](https://github.com/anchorjs/dom) – DOM traversal, manipulation, and more
+* [anchorjs/selector](https://github.com/anchorjs/selector) – DOM query using CSS selectors
 * [discore/closest](https://github.com/discore/closest) – given an element, finds the nearest ancestor that matches a given selector. Synonymous to jQuery's `$.fn.closest` and `$.fn.parents` methods
 * [discore/children](https://github.com/discore/children) – get the children of an element with an optional selector filter
 * [discore/siblings](https://github.com/discore/siblings) – get the siblings of an element with an optional selector, direction (next, prev), and limit
