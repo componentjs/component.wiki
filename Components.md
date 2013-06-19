@@ -1102,6 +1102,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mathiasbynens/brnfckr](https://github.com/mathiasbynens/brnfckr) - A brainfuck minifier written in JavaScript.
 * [yields/placeholder](https://github.com/yields/placeholder) - input and textarea placeholder support for older browsers.
 * [jprichardson/prevent-backspace](https://github.com/jprichardson/prevent-backspace) -  Prevents the backspace from navigating back in the browser.
+* [gamtiq/return-function](https://github.com/gamtiq/return-function) - Set of functions that simply return a value.
+
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
