@@ -1,6 +1,7 @@
 - [rschmukler/component-stylus-plugin](https://github.com/rschmukler/component-stylus-plugin) — Highly configurable stylus transpiler
 - [segmentio/component-jade](https://github.com/segmentio/component-jade) — Jade transpiler for component
 - [anthonyshort/component-string](https://github.com/anthonyshort/component-string) - Require files as strings, eg. templates.
+- [jaredhanson/component-amd](https://github.com/jaredhanson/component-amd) - Require AMD modules as scripts
 - [anthonyshort/component-coffee](https://github.com/anthonyshort/component-coffee) - Require CoffeeScript files as scripts
 - [anthonyshort/component-sass](https://github.com/anthonyshort/component-sass) - Compile Sass files using node-sass
 - [kewah/component-builder-handlebars](https://github.com/kewah/component-builder-handlebars) - Precompile Handlebars templates
