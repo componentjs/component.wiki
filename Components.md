@@ -1007,6 +1007,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [CamShaft/bootstrap-sprites](https://github.com/CamShaft/bootstrap-sprites) – Bootstrap Sprites Component
 * [CamShaft/bootstrap-dropdowns](https://github.com/CamShaft/bootstrap-dropdowns) – Bootstrap Dropdowns Component
 * [CamShaft/bootstrap-buttons](https://github.com/CamShaft/bootstrap-buttons) – Bootstrap Buttons Component
+* [jaredhanson/js-sasl](https://github.com/jaredhanson/js-sasl) – SASL mechanism factory
 * [mbostock/d3](https://github.com/mbostock/d3) – A JavaScript visualization library for HTML and SVG
 * [richthegeek/raphael](https://github.com/richthegeek/raphael) – Raphaël: Cross-browser vector graphics the easy way.
 * [cristiandouce/rickshaw](https://github.com/cristiandouce/rickshaw) – JavaScript toolkit for creating interactive time series graphs.
