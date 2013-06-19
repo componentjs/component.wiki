@@ -684,6 +684,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
 
+* [anchorjs/class](https://github.com/anchorjs/class) – provides object-oriented programming techniques
 * [yields/merge](https://github.com/yields/merge) – merge two objects
 * [gorillatron/extend](https://github.com/gorillatron/extend) – extending/merging objects
 * [component/object](https://github.com/component/object) – object utilities (keys, values, etc)
