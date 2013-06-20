@@ -669,6 +669,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mathiasbynens/regenerate](https://github.com/mathiasbynens/regenerate) – Easily generate JavaScript-compatible regular expressions based on a given set of Unicode symbols or code points.
 * [mathiasbynens/esrever](https://github.com/mathiasbynens/esrever) – Esrever is a Unicode-aware string reverser written in JavaScript. It allows you to easily reverse any string of Unicode symbols, while handling combining marks and astral symbols just fine.
 * [bestiejs/punycode.js](https://github.com/bestiejs/punycode.js) – A robust Punycode converter that fully complies to RFC 3492 and RFC 5891, and works on nearly all JavaScript platforms. 
+* [mathiasbynens/utf8.js](https://github.com/mathiasbynens/utf8.js) – A well-tested UTF-8 encoder/decoder in JavaScript.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
