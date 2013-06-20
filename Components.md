@@ -990,6 +990,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/hammer.js](https://github.com/component/hammer.js) – hammerjs gestures
 * [component/raf](https://github.com/component/raf) – `requestAnimationFrame()` and fallback
 * [component/stack](https://github.com/component/stack) – array of `CallSite` objects
+* [anchorjs/xml](https://github.com/anchorjs/xml) – XML parsing and building
 * [timoxley/element-selector](https://github.com/timoxley/element-selector) – select/highlight DOM elements with the mouse
 * [timoxley/threejs](https://github.com/timoxley/threejs) – 3D Library
 * [alexlawrence/typed](https://github.com/alexlawrence/typed) – Static typing
