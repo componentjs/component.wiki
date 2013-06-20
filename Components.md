@@ -565,6 +565,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/intervals](https://github.com/juliangruber/intervals) – common intervals
 * [segmentio/new-date](https://github.com/segmentio/new-date) – creates a new Date, but accepts a few more input types than normal, like Unix timestamps.
 * [jkroso/now](https://github.com/jkroso/now) - x-browser `performance.now()`
+* [jprichardson/ymd](https://github.com/jprichardson/ymd) - returns `YYYY-MM-dd` from Date object.
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
