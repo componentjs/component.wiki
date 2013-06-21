@@ -507,6 +507,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [itsjoesullivan/event](https://github.com/itsjoesullivan/event) - Basic events: "on", "trigger"
 * [stagas/promisify](https://github.com/stagas/promisify) - Convert a callback based api to promises.
 * [stagas/vomit](https://github.com/stagas/vomit) - Magic scoped promisifier for imperative control flow.
+* [Wizcorp/locks](https://github.com/Wizcorp/locks) - Mutex locks, Read/Write locks, Condition variables and Semaphores for JavaScript
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
