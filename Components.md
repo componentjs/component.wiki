@@ -808,6 +808,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [matthewmueller/svg](https://github.com/MatthewMueller/svg) – low-level svg helper
 * [matthewmueller/time-series](https://github.com/MatthewMueller/time-series) – simple streaming time series with svg
+* [jprichardson/d3-tooltip](https://github.com/jprichardson/d3-tooltip) - a d3 tooltip
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
