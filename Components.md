@@ -438,6 +438,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [rreverser/knockout](https://github.com/rreverser/knockout) - Knockout.js component version
 * [yields/editable-placeholder](https://github.com/yields/editable-placeholder) - Editable placeholder a la medium.com
 * [yields/direction](https://github.com/yields/direction) - automatically adjust input direction based on user language.
+* [yields/submittable](https://github.com/yields/submittable) - check if a form element should be sent.
+* [yields/serialize](https://github.com/yields/serialize) - form to url encoded string.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
