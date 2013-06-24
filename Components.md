@@ -725,6 +725,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pluma/assimilate](https://github.com/pluma/assimilate) – Extend / merge objects, deep or shallow.
 * [enricomarino/globalize](https://github.com/enricomarino/globalize) – Globalize object properties.
 * [timoxley/setter](https://github.com/timoxley/setter) – Create setter functions from paths ala to-function
+* [gamtiq/basespace](https://github.com/gamtiq/basespace) – Functions to create namespaces inside objects.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
