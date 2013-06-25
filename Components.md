@@ -1150,6 +1150,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [apily/guid](https://github.com/apily/guid) – Simple prefixed unique id generator component
 * [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) – Views inspired by backbone, built with components only.
 * [bpierre/webkit-svg-fixer](https://github.com/bpierre/webkit-svg-fixer) – Fix SVG images in WebKit browsers.
+* [tower/tower](https://github.com/tower/tower) – Small components for building apps, manipulating data, and automating a distributed infrastructure.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
