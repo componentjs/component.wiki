@@ -294,6 +294,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jonykrause/fluid-slider](https://github.com/jonykrause/fluid-slider) - Percentage-based Slider component built on top of [Swipe](https://github.com/component/swipe). Useful for rwd projects because of configurable breakpoints/slides.
 * [JayceTDE/calendar](https://github.com/JayceTDE/calendar) - Simple calendar that only depends on [component/emitter](https://github.com/component/emitter) & [component/in-groups-of](https://github.com/component/in-groups-of)
 * [eldargab/persona-buttons](http://github.com/eldargab/persona-buttons) - Branding Mozilla Persona CSS buttons
+* [yields/search](https://github.com/yields/search) - connect input to nodelists for search.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
