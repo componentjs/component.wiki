@@ -440,6 +440,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/direction](https://github.com/yields/direction) - automatically adjust input direction based on user language.
 * [yields/submittable](https://github.com/yields/submittable) - check if a form element should be sent.
 * [yields/serialize](https://github.com/yields/serialize) - form to url encoded string.
+* [mathiasbynens/he](https://github.com/mathiasbynens/he) - Robust HTML entity encoder/decoder.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
