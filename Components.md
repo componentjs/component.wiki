@@ -774,7 +774,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
 
-
+* [brighthas/window2canvas](https://github.com/brighthas/window2canvas) - window mouse position transform to canvas position.
 * [component/flip](https://github.com/component/flip) – flip helper
 * [component/rotate](https://github.com/component/rotate) – rotation helper with origin support, expressed in rad or deg
 * [component/pipe](https://github.com/component/pipe) – draw a pipe between two points
