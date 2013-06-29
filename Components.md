@@ -556,6 +556,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/graph](https://github.com/jkroso/graph) - declarative function composition
 * [eldargab/async-memo](https://github.com/eldargab/async-memo) - `memoize` function but without arguments support 
 * [segmentio/memoize-async](https://github.com/segmentio/memoize-async) - memoizes an async function
+* [kewah/delay](https://github.com/kewah/delay) – Delay a function call (partial application)
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
