@@ -729,6 +729,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/globalize](https://github.com/enricomarino/globalize) – Globalize object properties.
 * [timoxley/setter](https://github.com/timoxley/setter) – Create setter functions from paths ala to-function
 * [gamtiq/basespace](https://github.com/gamtiq/basespace) – Functions to create namespaces inside objects.
+* [kewah/mixin](https://github.com/kewah/mixin) – ES5 compatible mixin.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
