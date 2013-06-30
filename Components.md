@@ -1130,7 +1130,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/async-img](https://github.com/pazguille/async-img) - Asynchronous Image Loader.
 * [oxyc/luaparse](https://github.com/oxyc/luaparse) - A Lua parser written in JavaScript.
 * [gamtiq/extend](https://github.com/gamtiq/extend) - Make one class (constructor function) inherited from another.
-
+* [rabidmachine9/prefetcher](https://github.com/rabidmachine9/prefetcher) - A javascript prefetchrer component
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
