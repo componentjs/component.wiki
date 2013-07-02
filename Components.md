@@ -492,7 +492,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [then/promise](https://github.com/then/promise) – A bare bones promise implementation to build off
 * [then/is-promise](https://github.com/then/is-promise) – A simple function to test whether a variable represents a promise (promises/A+ compliant)
 * [microjs/q](https://github.com/microjs/q) – A heavyweight promise implementation, perfect for serious async work
-* [jkroso/Laissez-faire](https://github.com/jkroso/Laissez-faire) – A Promise class. Simple, Fast, and user friendly
+* [jkroso/result](//github.com/jkroso/result) – A class for reifying results
+* [jkroso/resultify](//github.com/jkroso/resultify) - teach a node API about results
 * [pazguille/jvent](https://github.com/pazguille/jvent) – Event Emitter Class for the browser based on NodeJS EventEmitter
 * [superjoe30/throttled](https://github.com/superjoe30/throttled) – create functions which only run once per event loop
 * [component/rect](https://github.com/component/rect) – abstract `Rect` prototype for canvas, dom selection rects, etc
