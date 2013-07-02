@@ -222,7 +222,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [richthegeek/select2](https://github.com/richthegeek/select2) – The Select2 plugin ([port of ivaynberg's repo](http://ivaynberg.github.com/select2/))
 * [pazguille/editable](https://github.com/pazguille/editable) – Simple and tiny in-place Editor
 * [ericgj/editable-model](https://github.com/ericgj/editable-model) - Simple in-place editing integrated with component/model
-* [ericgj/multi-view](https://github.com/ericgj/multi-view) - Lets you define multiple reactive template/view pairs and easily transition between them from within your views.
+* [ericgj/multi-view](https://github.com/ericgj/multi-view) - Lets you define multiple reactive views and easily transition between them
 * [shaunxcode/marquee](https://github.com/shaunxcode/marquee) – Marquee tool for selecting dom elements
 * [shaunxcode/draggable](https://github.com/shaunxcode/draggable) – Draggable element
 * [shaunxcode/resizable](https://github.com/shaunxcode/resizable) – Resizable element
