@@ -438,6 +438,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/element-type](https://github.com/enricomarino/element-type) - type, plugin for element
 * [enricomarino/element-value](https://github.com/enricomarino/element-value) - get/set input values, plugin for element
 * [enricomarino/element-text](https://github.com/enricomarino/element-text) - text, plugin for element
+* [enricomarino/element-sort](https://github.com/enricomarino/element-sort) - sort, plugin for element
+* [enricomarino/element-classlist](https://github.com/enricomarino/element-classlist) - classlist, plugin for element
+* [enricomarino/element-dataset](https://github.com/enricomarino/element-dataset) - dataset, plugin for element
+* [enricomarino/element-traverse](https://github.com/enricomarino/element-traverse) - traverse, plugin for element
 * [rreverser/knockout](https://github.com/rreverser/knockout) - Knockout.js component version
 * [yields/editable-placeholder](https://github.com/yields/editable-placeholder) - Editable placeholder a la medium.com
 * [yields/direction](https://github.com/yields/direction) - automatically adjust input direction based on user language.
