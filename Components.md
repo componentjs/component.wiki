@@ -444,6 +444,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/submittable](https://github.com/yields/submittable) - check if a form element should be sent.
 * [yields/serialize](https://github.com/yields/serialize) - form to url encoded string.
 * [mathiasbynens/he](https://github.com/mathiasbynens/he) - Robust HTML entity encoder/decoder.
+* [intesso/print-html](https://github.com/intesso/print-html) - prints the actual html document 
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
