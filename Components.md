@@ -521,6 +521,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/promisify](https://github.com/stagas/promisify) - Convert a callback based api to promises.
 * [stagas/vomit](https://github.com/stagas/vomit) - Magic scoped promisifier for imperative control flow.
 * [Wizcorp/locks](https://github.com/Wizcorp/locks) - Mutex locks, Read/Write locks, Condition variables and Semaphores for JavaScript
+* [eldargab/async-reduce](https://github.com/eldargab/async-reduce) - `reduce` function for async reductions on arrays with concurrency support as well
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
