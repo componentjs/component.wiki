@@ -14,6 +14,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DOM Interaction](#dom-interaction)
 * [Conversion Utilities](#conversion-utilities)
 * [Control Flow](#control-flow)
+* [Async Utilities](#async-utilities)
 * [Function Utilities](#function-utilities)
 * [Date Utilities](#date-utilities)
 * [Array Utilities](#array-utilities)
@@ -510,9 +511,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/mediumjs](https://github.com/pazguille/mediumjs) – A small library that implements the Mediator Pattern.
 * [juliangruber/periodic](https://github.com/juliangruber/periodic) – Reliable periodic events.
 * [juliangruber/encounter](https://github.com/juliangruber/encounter) – Flexible reliable counting.
-* [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel (forEach + map) function.
-* [jonathanong/array-parallel](https://github.com/jonathanong/array-parallel) – Call an array of asynchronous functions in parallel
-* [jonathanong/array-series](https://github.com/jonathanong/array-series) – Call an array of asynchronous functions in series
 * [pluma/sublish](https://github.com/pluma/sublish) – Minimalist publish/subscribe
 * [bergie/noflo](https://github.com/bergie/noflo) – Flow-based programming framework
 * [ericgj/bus](https://github.com/ericgj/bus) – A simple, declarative event bus for typical cases
@@ -521,6 +519,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/promisify](https://github.com/stagas/promisify) - Convert a callback based api to promises.
 * [stagas/vomit](https://github.com/stagas/vomit) - Magic scoped promisifier for imperative control flow.
 * [Wizcorp/locks](https://github.com/Wizcorp/locks) - Mutex locks, Read/Write locks, Condition variables and Semaphores for JavaScript
+
+<a name="wiki-async-utilities"></a>
+## [Async utilities](#async-utilities)
+* [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel forEach + map function.
+* [jonathanong/array-parallel](https://github.com/jonathanong/array-parallel) – Call an array of asynchronous functions in parallel
+* [jonathanong/array-series](https://github.com/jonathanong/array-series) – Call an array of asynchronous functions in series
 * [eldargab/async-reduce](https://github.com/eldargab/async-reduce) - `reduce` function for async reductions on arrays with concurrency support as well
 * [es128/async-waterfall](https://github.com/es128/async-waterfall) — Simple, isolated async waterfall. The results of each task are passed in to the next one.
 
