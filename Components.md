@@ -298,6 +298,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [JayceTDE/calendar](https://github.com/JayceTDE/calendar) - Simple calendar that only depends on [component/emitter](https://github.com/component/emitter) & [component/in-groups-of](https://github.com/component/in-groups-of)
 * [eldargab/persona-buttons](http://github.com/eldargab/persona-buttons) - Branding Mozilla Persona CSS buttons
 * [yields/search](https://github.com/yields/search) - connect input to nodelists for search.
+* [ericgj/carousel](https://github.com/ericgj/carousel) - Another lightweight carousel/slideshow component
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
