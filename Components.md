@@ -566,6 +566,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [rowanmanning/asynchronize](https://github.com/rowanmanning/asynchronize) – Make synchronous functions look asynchronous.
 * [pluma/par](https://github.com/pluma/par) – Partial function application (sometimes mislabelled "currying").
 * [yields/delay](https://github.com/yields/delay) – returns a delayed `fn` with `ms`, Useful for ajax keyup search.
+* [jb55/function-name](https://github.com/jb55/function-name) - Cross browser function names
 * [stagas/fan](https://github.com/stagas/fan) - Extracts argument names from a function.
 * [stagas/injectable](https://github.com/stagas/injectable) - Inject dependencies to functions.
 * [stagas/along](https://github.com/stagas/along) - Functional `with`.
