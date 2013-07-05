@@ -9,3 +9,4 @@
 - [segmentio/component-sass](https://github.com/segmentio/component-sass) — Sass transpiler for component
 - [segmentio/component-json](https://github.com/segmentio/component-json) — Require JSON files as Javascript.
 - [queckezz/component-roole](https://github.com/queckezz/component-roole) — Compile [Roole](http://roole.org) files
+- [Wizcorp/component-uglifyjs](https://github.com/Wizcorp/component-uglifyjs) - [UglifyJS](https://github.com/mishoo/UglifyJS2) plugin for component-builder
