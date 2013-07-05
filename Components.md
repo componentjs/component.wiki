@@ -1146,6 +1146,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [oxyc/luaparse](https://github.com/oxyc/luaparse) - A Lua parser written in JavaScript.
 * [gamtiq/extend](https://github.com/gamtiq/extend) - Make one class (constructor function) inherited from another.
 * [rabidmachine9/prefetcher](https://github.com/rabidmachine9/prefetcher) - A javascript prefetchrer component
+* [brighthas/json-to-html](https://github.com/brighthas/json-to-html) - Convert JSON Object to HTML.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
