@@ -942,6 +942,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/audio-process](https://github.com/stagas/audio-process) - WebAudio script process input node.
 * [stagas/mod-parser](https://github.com/stagas/mod-parser) - Module (.mod) parser for JavaScript.
 * [stagas/mod-player](https://github.com/stagas/mod-player) - Module (.mod) player for JavaScript.
+* [sebpiq/WAAClock](https://github.com/sebpiq/WAAClock) - A comprehensive event scheduling tool for Web Audio API.
 
 <a name="wiki-video"></a>
 ## [Video](#video)
