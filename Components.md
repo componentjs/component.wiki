@@ -94,6 +94,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/router](https://github.com/component/router) – simple client-side router
 * [pazguille/route66](https://github.com/pazguille/route66) – Simple and tiny hash router library for web browsers.
 * [yields/unserialize](https://github.com/yields/unserialize) – Unserialize a json string currectly.
+* [tower/client-router](https://github.com/tower/client-router) – simple client-side router
 
 <a name="cqrs"></a>
 ## [CQRS DDD Domain](#cqrs)
@@ -117,6 +118,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pluma/obs-model](https://github.com/pluma/obs-model) – easily extensible observable models
 * [fynyky/reactor.js](https://github.com/fynyky/reactor.js) – Functional reactive programming library
 * [mattly/behold](https://github.com/mattly/behold) - Simple observer / reactive library using ES5
+* [tower/resource](https://github.com/tower/resource) - super tiny data models
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
@@ -925,6 +927,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [simov/sr-json](https://github.com/simov/sr-json) – JSON parser, render and serializer.
 * [simov/sr-pagination](https://github.com/simov/sr-pagination) – Simple pagination generator.
 * [funraiseme/block](https://github.com/funraiseme/block) - Replace block-replace templating
+* [tower/template](https://github.com/tower/template) - client-side reactive templates
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
