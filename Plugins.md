@@ -10,3 +10,4 @@
 - [segmentio/component-json](https://github.com/segmentio/component-json) — Require JSON files as Javascript.
 - [queckezz/component-roole](https://github.com/queckezz/component-roole) — Compile [Roole](http://roole.org) files
 - [Wizcorp/component-uglifyjs](https://github.com/Wizcorp/component-uglifyjs) - [UglifyJS](https://github.com/mishoo/UglifyJS2) plugin for component-builder
+- [Wizcorp/component-less](https://github.com/Wizcorp/component-less) - [LESS](https://github.com/less/less.js) transpiler for component-builder
