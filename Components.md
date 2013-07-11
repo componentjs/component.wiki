@@ -96,6 +96,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/route66](https://github.com/pazguille/route66) – Simple and tiny hash router library for web browsers.
 * [yields/unserialize](https://github.com/yields/unserialize) – Unserialize a json string currectly.
 * [tower/client-router](https://github.com/tower/client-router) – simple client-side router
+* [ianstormtaylor/history](https://github.com/ianstormtaylor/history) — A nicer wrapper around the browser's History API. Push, replace, back, forward, etc.
 
 <a name="cqrs"></a>
 ## [CQRS DDD Domain](#cqrs)
@@ -649,6 +650,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/join](https://github.com/component/join) – join a list in a human readable way (`red, green and blue` etc)
 * [component/pad](https://github.com/component/pad) – string padding utility, left / right / center
 * [component/url](https://github.com/component/url) – url parser
+* [ianstormtaylor/email](https://github.com/ianstormtaylor/email) — email parser
 * [component/querystring](https://github.com/component/querystring) – simple key / value pair query-string parser and formatter
 * [visionmedia/node-querystring](https://github.com/visionmedia/node-querystring) – more advanced nested query-string parser and formatter 
 * [anchorjs/querystring](https://github.com/anchorjs/querystring) – utilities for dealing with query strings 
@@ -707,6 +709,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [eldargab/translit](https://github.com/eldargab/translit) - Text transliteration util
 * [eldargab/print.js](https://github.com/eldargab/print.js) - Format function for printing html, urls, etc 
 * [segmentio/top-domain](https://github.com/segmentio/top-domain) — Finds the "top" domain for a given URL.
+* [ianstormtaylor/closest-match](https://github.com/ianstormtaylor/closest-match) — Find the closest match for a string from an array of matches, using string distance.
+* [ianstormtaylor/correct-email](https://github.com/ianstormtaylor/correct-email) — Correct common misspellings in an email address, based on Kicksend's Mailcheck library.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
