@@ -307,6 +307,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [eldargab/persona-buttons](http://github.com/eldargab/persona-buttons) - Branding Mozilla Persona CSS buttons
 * [yields/search](https://github.com/yields/search) - connect input to nodelists for search.
 * [ericgj/carousel](https://github.com/ericgj/carousel) - Another lightweight carousel/slideshow component
+* [segmentio/toggle](https://github.com/segmentio/toggle) — A toggle UI element.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
