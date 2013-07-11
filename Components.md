@@ -120,6 +120,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [fynyky/reactor.js](https://github.com/fynyky/reactor.js) – Functional reactive programming library
 * [mattly/behold](https://github.com/mattly/behold) - Simple observer / reactive library using ES5
 * [tower/resource](https://github.com/tower/resource) - super tiny data models
+* [segmentio/model-memoize](https://github.com/segmentio/model-memoize) — Memoizes the model objects returned from the server to reduce outbound requests and speed up initial page loading.
+* [segmentio/model-defaults](https://github.com/segmentio/model-defaults) — Lets a model specify default attribute values.
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
@@ -545,6 +547,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/foreach](https://github.com/manuelstofer/foreach) – foreach component + npm
 * [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel forEach function.
 * [component/bind](https://github.com/component/bind) – function binding like `Function#bind`
+* [segmentio/bind-all](https://github.com/segmentio/bind-all) — Component for binding singletons from objects
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) – underscore's [debounce](http://underscorejs.org/#debounce) function as a component
 * [jonathanong/debounce-hashed](https://github.com/jonathanong/debounce-hashed) – debounce a function based on a hash created by its arguments
 * [component/throttle](https://github.com/component/throttle) – throttle a function
@@ -703,6 +706,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mathiasbynens/utf8.js](https://github.com/mathiasbynens/utf8.js) – A well-tested UTF-8 encoder/decoder in JavaScript.
 * [eldargab/translit](https://github.com/eldargab/translit) - Text transliteration util
 * [eldargab/print.js](https://github.com/eldargab/print.js) - Format function for printing html, urls, etc 
+* [segmentio/top-domain](https://github.com/segmentio/top-domain) — Finds the "top" domain for a given URL.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
@@ -1189,6 +1193,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) – Views inspired by backbone, built with components only.
 * [bpierre/webkit-svg-fixer](https://github.com/bpierre/webkit-svg-fixer) – Fix SVG images in WebKit browsers.
 * [tower/tower](https://github.com/tower/tower) – Small components for building apps, manipulating data, and automating a distributed infrastructure.
+* [segmentio/list](https://github.com/segmentio/list) — An abstraction for managing a list of views. Basically, List is to Collection as View is to Model.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
