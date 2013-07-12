@@ -977,6 +977,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [anthonyshort/has-animations](https://github.com/anthonyshort/has-animations) - Detect support for animations
 * [component/has-canvas-jpeg](https://github.com/component/has-canvas-jpeg) – check if toDataURL() supports jpegs
 * [component-has/canvas](https://github.com/component-has/canvas) - check if canvas is supported.
+* [eivindfjeldstad/scrollbar-size](https://github.com/eivindfjeldstad/scrollbar-size) - Detect scrollbar size
 
 <a name="wiki-other"></a>
 ## [Other](#other)
