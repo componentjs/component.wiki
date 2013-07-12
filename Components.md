@@ -461,6 +461,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mathiasbynens/he](https://github.com/mathiasbynens/he) - Robust HTML entity encoder/decoder.
 * [intesso/print-html](https://github.com/intesso/print-html) - prints the actual html document 
 * [twolfson/css-controls](https://github.com/twolfson/css-controls) - Cross-browser stylesheet creation and css rule creation/deletion (includes IE6 support)
+* [yields/traverse](https://github.com/yields/traverse) - low level traverse function, inspired by $.dir.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
