@@ -996,6 +996,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/jpeg-size](https://github.com/component/jpeg-size) – read jpeg dimensions from a `Uint8Array`
 * [component/png-size](https://github.com/component/png-size) – read png dimensions from a `Uint8Array`
 * [discore/image-size](https://github.com/discore/image-size) - read jpeg/png dimensions from a file input
+* [CamShaft/file-hash](https://github.com/CamShaft/file-hash) - MD5 a file using the FileReader api
 * [component/normalized-upload](https://github.com/component/normalized-upload) – less painful upload item handling
 * [component/worker](https://github.com/component/worker) – nicer web worker api 
 * [component/exif](https://github.com/component/exif) – EXIF image meta-data parser based on mattiasw/ExifReader
@@ -1084,6 +1085,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/visibility](https://github.com/yields/visibility) – Sane page visibility API
 * [apily/request](https://github.com/apily/request) – HTTP request library
 * [enyo/md5](https://github.com/enyo/md5) – MD5 algorithm written by Paul Johnston. (Also supports HMAC)
+* [satazor/SparkMD5](https://github.com/satazor/SparkMD5) - Lightning fast normal and incremental md5 for javascript
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) – Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) – Animated typing
 * [component/color](https://github.com/component/color) – RGBA / HSLA color manipulation
