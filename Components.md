@@ -1173,6 +1173,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [brighthas/json-to-html](https://github.com/brighthas/json-to-html) - Convert JSON Object to HTML.
 * [yyx990803/speech](https://github.com/yyx990803/speech) - Wrapper for Chrome's speech recognition API.
 * [yyx990803/workerify](https://github.com/yyx990803/workerify) - Super easy inline web worker.
+* [yields/extensible](https://github.com/yields/extensible) - extensible constructors.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
