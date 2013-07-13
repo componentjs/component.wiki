@@ -194,6 +194,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/dropdown](https://github.com/component/dropdown) – drop-down menu component with structural styling
 * [component/menu](https://github.com/component/menu) – generic menu component (context menu, autocomplete, etc)
 * [brighthas/menu](https://github.com/brighthas/menu) – html5 menu component
+* [segmentio/menu](https://github.com/segmentio/menu) — A menu UI element, with items that can be selected.
 * [colinf/listbox-menu](https://github.com/colinf/listbox-menu) – a listbox menu component built on top of component/menu
 * [component/datepicker](https://github.com/component/datepicker) – Datepicker ui component built on component/calendar
 * [colinf/datepicker](https://github.com/colinf/datepicker) – a date picker component built on top of component/calendar and popover
