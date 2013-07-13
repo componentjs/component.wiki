@@ -996,7 +996,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/jpeg-size](https://github.com/component/jpeg-size) – read jpeg dimensions from a `Uint8Array`
 * [component/png-size](https://github.com/component/png-size) – read png dimensions from a `Uint8Array`
 * [discore/image-size](https://github.com/discore/image-size) - read jpeg/png dimensions from a file input
-* [CamShaft/file-hash](https://github.com/CamShaft/file-hash) - MD5 a file using the FileReader api
+* [CamShaft/hash-file](https://github.com/CamShaft/hash-file) - MD5 a file using the FileReader api
 * [component/normalized-upload](https://github.com/component/normalized-upload) – less painful upload item handling
 * [component/worker](https://github.com/component/worker) – nicer web worker api 
 * [component/exif](https://github.com/component/exif) – EXIF image meta-data parser based on mattiasw/ExifReader
