@@ -439,21 +439,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/append](https://github.com/bmcmahen/append) - append text, html string, or element to the DOM.
 * [bmcmahen/html](https://github.com/bmcmahen/html) - replace the html content of an element with text, html string, or element. 
 * [restorando/cornelius](https://github.com/restorando/cornelius) - Draw beautiful Cohort Charts
-* [enricomarino/element](https://github.com/enricomarino/element) - Element component
-* [enricomarino/element-insert](https://github.com/enricomarino/element-insert) - insert, plugin for element
-* [enricomarino/element-event](https://github.com/enricomarino/element-event) - event, plugin for element
-* [enricomarino/element-match](https://github.com/enricomarino/element-match) - match selector, plugin for element
-* [enricomarino/element-delegate](https://github.com/enricomarino/element-delegate) - event delegate, plugin for element
-* [enricomarino/element-style](https://github.com/enricomarino/element-style) - style, plugin for element
-* [enricomarino/element-create](https://github.com/enricomarino/element-create) - create, plugin for element
-* [enricomarino/element-query](https://github.com/enricomarino/element-query) - query selector, plugin for element
-* [enricomarino/element-type](https://github.com/enricomarino/element-type) - type, plugin for element
-* [enricomarino/element-value](https://github.com/enricomarino/element-value) - get/set input values, plugin for element
-* [enricomarino/element-text](https://github.com/enricomarino/element-text) - text, plugin for element
-* [enricomarino/element-sort](https://github.com/enricomarino/element-sort) - sort, plugin for element
-* [enricomarino/element-classlist](https://github.com/enricomarino/element-classlist) - classlist, plugin for element
-* [enricomarino/element-dataset](https://github.com/enricomarino/element-dataset) - dataset, plugin for element
-* [enricomarino/element-traverse](https://github.com/enricomarino/element-traverse) - traverse, plugin for element
 * [rreverser/knockout](https://github.com/rreverser/knockout) - Knockout.js component version
 * [yields/editable-placeholder](https://github.com/yields/editable-placeholder) - Editable placeholder a la medium.com
 * [yields/direction](https://github.com/yields/direction) - automatically adjust input direction based on user language.
@@ -464,6 +449,23 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [twolfson/css-controls](https://github.com/twolfson/css-controls) - Cross-browser stylesheet creation and css rule creation/deletion (includes IE6 support)
 * [yields/traverse](https://github.com/yields/traverse) - low level traverse function, inspired by $.dir.
 * [jwerle/domstream](https://github.com/jwerle/domstream) - turn DOM element events into streams
+* [enricomarino/element](https://github.com/enricomarino/element) - Element component
+* [enricomarino/element-classlist](https://github.com/enricomarino/element-classlist) - classlist, plugin for element
+* [enricomarino/element-clone](https://github.com/enricomarino/element-clone) - clone, plugin for element
+* [enricomarino/element-create](https://github.com/enricomarino/element-create) - create, plugin for element
+* [enricomarino/element-dataset](https://github.com/enricomarino/element-dataset) - dataset, plugin for element
+* [enricomarino/element-delegate](https://github.com/enricomarino/element-delegate) - event delegate, plugin for element
+* [enricomarino/element-event](https://github.com/enricomarino/element-event) - event, plugin for element
+* [enricomarino/element-insert](https://github.com/enricomarino/element-insert) - insert, plugin for element
+* [enricomarino/element-match](https://github.com/enricomarino/element-match) - match selector, plugin for element
+* [enricomarino/element-offset](https://github.com/enricomarino/element-offset) - offset, plugin for element
+* [enricomarino/element-query](https://github.com/enricomarino/element-query) - query selector, plugin for element
+* [enricomarino/element-sort](https://github.com/enricomarino/element-sort) - sort, plugin for element
+* [enricomarino/element-style](https://github.com/enricomarino/element-style) - style, plugin for element
+* [enricomarino/element-text](https://github.com/enricomarino/element-text) - text, plugin for element
+* [enricomarino/element-traverse](https://github.com/enricomarino/element-traverse) - traverse, plugin for element
+* [enricomarino/element-type](https://github.com/enricomarino/element-type) - type, plugin for element
+* [enricomarino/element-value](https://github.com/enricomarino/element-value) - get/set input values, plugin for element
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
