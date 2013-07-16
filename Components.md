@@ -715,6 +715,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/top-domain](https://github.com/segmentio/top-domain) — Finds the "top" domain for a given URL.
 * [ianstormtaylor/closest-match](https://github.com/ianstormtaylor/closest-match) — Find the closest match for a string from an array of matches, using string distance.
 * [ianstormtaylor/correct-email](https://github.com/ianstormtaylor/correct-email) — Correct common misspellings in an email address, based on Kicksend's Mailcheck library.
+* [jwerle/sregex](https://github.com/jwerle/sregex) - simple string regular expression that exposes matches in defined variables
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
