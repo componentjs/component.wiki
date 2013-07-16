@@ -1175,6 +1175,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yyx990803/speech](https://github.com/yyx990803/speech) - Wrapper for Chrome's speech recognition API.
 * [yyx990803/workerify](https://github.com/yyx990803/workerify) - Super easy inline web worker.
 * [yields/extensible](https://github.com/yields/extensible) - extensible constructors.
+* [yields/uniq-selector](https://github.com/yields/uniq-selector) - get uniq css selector from an element.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
