@@ -810,6 +810,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cvdlab/three-detector](https://github.com/cvdlab/three-detector) – Three.js detector component
 * [cvdlab/three-stats](https://github.com/cvdlab/three-stats) – Three.js stats component
 * [cvdlab/three-trackball](https://github.com/cvdlab/three-trackball) – Three.js trackball component
+* [enricomarino/webgl-context](https://github.com/enricomarino/webgl-context) – WebGL Context component
+* [enricomarino/webgl-attribute](https://github.com/enricomarino/webgl-attribute) – WebGL Attribute component
+* [enricomarino/webgl-uniform](https://github.com/enricomarino/webgl-uniform) – WebGL Uniform component
+* [enricomarino/webgl-shader](https://github.com/enricomarino/webgl-shader) – WebGL Shader component
+* [enricomarino/webgl-program](https://github.com/enricomarino/webgl-program) – WebGL Program component
+* [enricomarino/webgl-model](https://github.com/enricomarino/webgl-model) – WebGL Model component
+
 
 <a name="wiki-canvas"></a>
 ## [Canvas](#canvas)
