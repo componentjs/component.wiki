@@ -455,6 +455,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/element-create](https://github.com/enricomarino/element-create) - create, plugin for element
 * [enricomarino/element-dataset](https://github.com/enricomarino/element-dataset) - dataset, plugin for element
 * [enricomarino/element-delegate](https://github.com/enricomarino/element-delegate) - event delegate, plugin for element
+* [enricomarino/element-display](https://github.com/enricomarino/element-display) - display, plugin for element
 * [enricomarino/element-event](https://github.com/enricomarino/element-event) - event, plugin for element
 * [enricomarino/element-insert](https://github.com/enricomarino/element-insert) - insert, plugin for element
 * [enricomarino/element-match](https://github.com/enricomarino/element-match) - match selector, plugin for element
