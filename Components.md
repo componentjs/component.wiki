@@ -46,6 +46,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Themes](#themes)
 * [AngularJS](#angularjs)
 * [Localization](#localization)
+* [Web APIs](#web-api)
 
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
@@ -1392,3 +1393,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Localization](#localization)
 
 * [gettextlight.js](https://github.com/Wizcorp/gettextlight.js) GetText for Node.js and the browser.
+
+<a name="web-api"></a>
+## [Web APIs](#web-api)
+
+* [viatropos/facebook-script](https://github.com/viatropos/facebook-script) Facebook script loader simplified.
