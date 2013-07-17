@@ -1393,6 +1393,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Localization](#localization)
 
 * [gettextlight.js](https://github.com/Wizcorp/gettextlight.js) GetText for Node.js and the browser.
+* [brighthas/i18next](https://github.com/brighthas/i18next) internationalisation (i18n) with javascript the easy way (incl. jquery plugin)
 
 <a name="web-api"></a>
 ## [Web APIs](#web-api)
