@@ -469,6 +469,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/element-traverse](https://github.com/enricomarino/element-traverse) - traverse, plugin for element
 * [enricomarino/element-type](https://github.com/enricomarino/element-type) - type, plugin for element
 * [enricomarino/element-value](https://github.com/enricomarino/element-value) - get/set input values, plugin for element
+* [bodokaiser/view](https://github.com/bodokaiser/view) - Simple View constructor, setting up a prototype for handling a DOM element.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
