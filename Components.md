@@ -493,6 +493,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [component/queue](https://github.com/component/queue) – job (function) queue with concurrency and timeout support
 * [component/emitter](https://github.com/component/emitter) – an event emitter, similar to the one built into node
+* [anthonyshort/emitter-manager](https://github.com/anthonyshort/emitter-manager) - makes it easier to remove events from groups of emitters, useful for collections of emitters
 * [eldargab/hooks-emitter](https://github.com/eldargab/hooks-emitter) – an event emitter, but for hooks.
 * [js-coder/observable](https://github.com/js-coder/observable) – an event system for JavaScript libraries
 * [matthewmueller/æmitter](https://github.com/MatthewMueller/aemitter) – asynchronous event emitter.
