@@ -141,6 +141,16 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 }
 ```
 
+## .templates
+
+  The templates array __MUST__ provide the contents of each file as a require-able module. For example the following must provide the HTML string via `require('user.html')`.
+
+```json
+{
+  "templates": ["user.html"]
+}
+```
+
 ## .demo
 
   Optional full url for a live demonstration of a component.
@@ -155,7 +165,7 @@ have only one "main" file specified, and it __MUST__ still be listed in the "scr
 
 ## Templates
 
-  Templates __MUST__ be compiled down to regular JavaScript and added to the `scripts` array before publishing a release to Github. For example: Jade, Hogan and many other template engines allow templates to be compiled to a self-contained executable function; they do not require the entire library itself. When possible it is strongly suggested that you use raw HTML and intrinsic DOM manipulation for public components so that contributors feel comfortable. This is often easily possible, as components are focused, for example a tooltip or dialog has very little markup. Your private application may utilize custom properties to auto-compile templates as part of the build, public components must use pre-built templates.
+  Templates __SHOULD__ be compiled down to regular JavaScript and added to the `scripts` array before publishing a release to Github. For example: Jade, Hogan and many other template engines allow templates to be compiled to a self-contained executable function; they do not require the entire library itself. When possible it is strongly suggested that you use raw HTML and intrinsic DOM manipulation for public components so that contributors feel comfortable. This is often easily possible, as components are focused, for example a tooltip or dialog has very little markup. Your private application may utilize custom properties to auto-compile templates as part of the build, public components must use pre-built templates.
 
 # Installation
 
