@@ -900,6 +900,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ericgj/ministub](https://github.com/ericgj/ministub) – Simple test stub utility translated from Ruby's MiniTest
 * [ericgj/minispy](https://github.com/ericgj/minispy) – Simple test spy utilities, framework agnostic. Inspection API similar to sinon.js
 * [ericgj/realish](https://github.com/ericgj/realish) - Data faking/obfuscation library based on real data
+* [geraintluff/tv4](https://github.com/geraintluff/tv4) - Validate objects using JSON Schema draft v4
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
