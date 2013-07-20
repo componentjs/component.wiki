@@ -1005,6 +1005,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-other"></a>
 ## [Other](#other)
 
+* [brighthas/browser-type](https://github.com/brighthas/browser-type) - get browser type and version
 * [componemnt/xhr-image](https://github.com/component/xhr-image) - XHR driven `Image` for progress events
 * [component/object-url](https://github.com/component/object-url) - x-browser object url support
 * [component/each](https://github.com/component/each) - iteration utility
