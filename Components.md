@@ -125,6 +125,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tower/resource](https://github.com/tower/resource) - super tiny data models
 * [segmentio/model-memoize](https://github.com/segmentio/model-memoize) — Memoizes the model objects returned from the server to reduce outbound requests and speed up initial page loading.
 * [segmentio/model-defaults](https://github.com/segmentio/model-defaults) — Lets a model specify default attribute values.
+* [mikanda/schema-validate](https://github.com/mikanda/schema-validate) — Validate your model with json-schemas.
+* [mikanda/form-validate](https://github.com/mikanda/form-validate) — Extends schema-validate to give reasonable error messages.
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
@@ -1228,6 +1230,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bpierre/webkit-svg-fixer](https://github.com/bpierre/webkit-svg-fixer) – Fix SVG images in WebKit browsers.
 * [tower/tower](https://github.com/tower/tower) – Small components for building apps, manipulating data, and automating a distributed infrastructure.
 * [segmentio/list](https://github.com/segmentio/list) — An abstraction for managing a list of views. Basically, List is to Collection as View is to Model.
+* [mikanda/sync-model](https://github.com/mikanda/sync-model) — Synchronize a model with data from a DOM element.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
