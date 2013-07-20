@@ -473,7 +473,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enricomarino/element-value](https://github.com/enricomarino/element-value) - get/set input values, plugin for element
 * [bodokaiser/view](https://github.com/bodokaiser/view) - Simple View constructor, setting up a prototype for handling a DOM element.
 * [stephenmathieson/konami-code](https://github.com/stephenmathieson/konami-code) - Execute a callback when the Konami Code is entered
-* [bodokaiser/binding](https//github.com/bodokaiser/binding) - Similar to reactive but with manual updating.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
