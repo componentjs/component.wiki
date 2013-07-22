@@ -313,6 +313,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/search](https://github.com/yields/search) - connect input to nodelists for search.
 * [ericgj/carousel](https://github.com/ericgj/carousel) - Another lightweight carousel/slideshow component
 * [segmentio/toggle](https://github.com/segmentio/toggle) — A toggle UI element.
+* [twolfson/trunkata](https://github.com/twolfson/trunkata) - Truncation utility which preserves HTML content and can truncate by lines.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
