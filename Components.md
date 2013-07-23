@@ -1234,6 +1234,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tower/tower](https://github.com/tower/tower) – Small components for building apps, manipulating data, and automating a distributed infrastructure.
 * [segmentio/list](https://github.com/segmentio/list) — An abstraction for managing a list of views. Basically, List is to Collection as View is to Model.
 * [mikanda/sync-model](https://github.com/mikanda/sync-model) — Synchronize a model with data from a DOM element.
+* [yields/is-floating](https://github.com/yields/is-floating) - Check if element is floating.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
