@@ -300,6 +300,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/editable](https://github.com/yields/editable) – an attempt to fix `contenteditable`.
 * [eivindfjeldstad/combobox](https://github.com/eivindfjeldstad/combobox) A lightweight select box replacement.
 * [yields/sortable](https://github.com/yields/sortable) - Sortable, built on top of drag and drop API.
+* [yields/sortable-table](https://github.com/yields/sortable-table) - Sortable Table.
 * [chemzqm/movearound](https://github.com/chemzqm/movearound) - Drag and drop element in multiple containers, with dom change support.
 * [jofan/imgAreaSelect](https://github.com/jofan/imgAreaSelect) - Drag and select area on top of DOM element.
 * [yields/cycle](https://github.com/yields/cycle) - modern selectbox.
