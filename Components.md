@@ -476,6 +476,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bodokaiser/view](https://github.com/bodokaiser/view) - Simple View constructor, setting up a prototype for handling a DOM element.
 * [stephenmathieson/konami-code](https://github.com/stephenmathieson/konami-code) - Execute a callback when the Konami Code is entered
 * [twolfson/line-height](https://github.com/twolfson/line-height) - Calculate line-height of an HTML element (IE6 compatible)
+* [jwerle/dom-observer](https://github.com/jwerle/dom-observer) - Observes a DOM Element property for changes with diff support. Uses https://github.com/dominictarr/xdiff for diff output.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
