@@ -784,6 +784,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/traverse-object](https://github.com/stagas/traverse-object) - Breadth & depth first object traversal.
 * [jwerle/draft](https://github.com/jwerle/draft) - Give your objects and models schemas
 * [wryk/properties](https://github.com/wryk/properties) - Defines new or modifies existing properties on an object with descriptor and configured descriptor property
+* [eldargab/json-stable-stringify](https://github.com/eldargab/json-stable-stringify) - deterministic JSON.stringify() to get deterministic hashes from stringified results
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
