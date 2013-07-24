@@ -8,7 +8,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [CQRS](#cqrs)
 * [Data Modelling](#data-modelling)
 * [Data Structures](#data-structures)
-* [DOM Storage](#dom-storage)
+* [Browser Storage](#browser-storage)
 * [Dependency Injection](#dependency-injection)
 * [UI Elements](#ui)
 * [DOM Interaction](#dom-interaction)
@@ -143,14 +143,15 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [philbooth/safemap.js](https://github.com/philbooth/safemap.js) – a tiny, safe, ES3-compliant map/dictionary implementation in JavaScript
 * [codeactual/lru-list](https://github.com/codeactual/lru-list) - storage-agnostic LRU list with async/multi-key operations
 
-<a name="dom-storage"></a>
-## [DOM Storage](#dom-storage)
+<a name="browser-storage"></a>
+## [Browser Storage](#browser-storage)
 
 * [marcuswestin/store.js](https://github.com/marcuswestin/store.js) – localStorage wrapper for all browsers without using cookies or flash
 * [nbubna/store](https://github.com/nbubna/store) - A better way to use localStorage and sessionStorage (JSON, namespacing, extensions, etc)
 * [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
 * [yields/store](https://github.com/yields/store) – minimal store inspired by [component/cookie](https://github.com/component/cookie)
-* [pgherveou/store](https://github.com/pgherveou/store) – sipmle localstorage api
+* [pgherveou/store](https://github.com/pgherveou/store) – simple localstorage api
+* [ask11/indexed](https://github.com/ask11/indexed) - nice high-level wrapper around IndexedDB API with downgrade to localStorage (IndexedDB with fun)
 
 <a name="dependency-injection"></a>
 ## [Dependency Injection](#dependency-injection)
