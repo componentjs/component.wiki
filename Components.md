@@ -1419,3 +1419,4 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [viatropos/facebook-script](https://github.com/viatropos/facebook-script) Facebook script loader simplified.
 * [tomerdmnt/chrome-oauth](https://github.com/tomerdmnt/chrome-oauth) oauth 1.0 component for chrome extensions, using [ohauth](https://github.com/tmcw/ohauth).
+* [alexmingoia/mixpanel](https://github.com/alexmingoia/mixpanel) MixPanel integration library.
