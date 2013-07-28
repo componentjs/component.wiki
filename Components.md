@@ -479,6 +479,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stephenmathieson/konami-code](https://github.com/stephenmathieson/konami-code) - Execute a callback when the Konami Code is entered
 * [twolfson/line-height](https://github.com/twolfson/line-height) - Calculate line-height of an HTML element (IE6 compatible)
 * [jwerle/dom-observer](https://github.com/jwerle/dom-observer) - Observes a DOM Element property for changes with diff support. Uses https://github.com/dominictarr/xdiff for diff output.
+* [pazguille/sticky](https://github.com/pazguille/sticky) - Stick elements to the top of the viewport when the user scrolls down.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
