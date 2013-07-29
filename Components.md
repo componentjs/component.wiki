@@ -748,6 +748,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [adamwdraper/Numeral-js](https://github.com/adamwdraper/Numeral-js) – Library for formatting and manipulating numbers
 * [puckey/pad-number](https://github.com/puckey/pad-number) – convert a number to a string with n leading zeroes.
 * [KenanY/isInteger](https://github.com/KenanY/isInteger) – Check if a number is an integer
+* [nmussy/readint](https://github.com/nmussy/readint) – Localized written number parsing
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
