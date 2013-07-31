@@ -42,6 +42,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Foundation](#foundation)
 * [Gaming](#gaming)
 * [CSS Animations](#css-animations)
+* [Colors](#colors)
 * [Fonts](#fonts)
 * [Themes](#themes)
 * [AngularJS](#angularjs)
@@ -809,7 +810,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [KenanY/lcm](https://github.com/KenanY/lcm) – Least common multiple
 * [pazguille/euclidean](https://github.com/pazguille/euclidean) – Calculates the distance between two points.
 * [bmcmahen/linear-conversion](https://github.com/bmcmahen/linear-conversion) - Simple linear conversions from one number range to another. 
-* [jsantell/interpolate-color](https://github.com/jsantell/interpolate-color) - Simple HSL color interpolation
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
@@ -956,8 +956,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) – Eric Meyer's CSS reset.
 * [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) – An opinionated CSS reset for web _apps_.
 * [yields/skeleton](https://github.com/yields/skeleton) – skeleton's css.
-* [enricomarino/palette](https://github.com/enricomarino/palette) – Color set component.
-* [yyolk/random-palette-color](https://github.com/yyolk/random-palette-color) – Return a random color from [palette](https://github.com/enricomarino/palette)
 * [yyolk/random-border-style](https://github.com/yyolk/random-border-style) – Return a random CSS `border-style`
 * [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
 * [stagas/vendor](https://github.com/stagas/vendor) - Set a css style property with vendor prefixes.
@@ -1131,12 +1129,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [satazor/SparkMD5](https://github.com/satazor/SparkMD5) - Lightning fast normal and incremental md5 for javascript
 * [ftlabs/fastclick](https://github.com/ftlabs/fastclick) – Polyfill to remove click delays on browsers with touch UIs
 * [matthewmueller/typewriter](https://github.com/matthewmueller/typewriter) – Animated typing
-* [component/color](https://github.com/component/color) – RGBA / HSLA color manipulation
-* [component/color-parser](https://github.com/component/color-parser) – Parse CSS color strings
-* [matthewmueller/color](https://github.com/matthewmueller/color) – really basic color tinting
-* [timoxley/colors](https://github.com/timoxley/colors) – map color names to HEX color values
-* [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
-* [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
 * [eldargab/parse-fn-args](https://github.com/eldargab/parse-fn-args) – Parse function arguments
 * [codedoc/redox](https://github.com/codedoc/redox) – JavaScript RegExp based Doc generator
 * [uniba/sound-manager-2](https://github.com/uniba/sound-manager-2) – A JavaScript sound API
@@ -1387,6 +1379,19 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/stately](https://github.com/esundahl/stately) – Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
 * [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) – Font-Awesome Icon font by Fort Awesome. 
 * [yields/alef](https://github.com/yields/alef) – Alef is an open source bilingual web-font
+
+<a name="colors"></a>
+## [Colors](#colors)
+
+* [jsantell/interpolate-color](https://github.com/jsantell/interpolate-color) - Simple HSL color interpolation
+* [enricomarino/palette](https://github.com/enricomarino/palette) – Color set component.
+* [yyolk/random-palette-color](https://github.com/yyolk/random-palette-color) – Return a random color from [palette](https://github.com/enricomarino/palette)
+* [component/color](https://github.com/component/color) – RGBA / HSLA color manipulation
+* [component/color-parser](https://github.com/component/color-parser) – Parse CSS color strings
+* [matthewmueller/color](https://github.com/matthewmueller/color) – really basic color tinting
+* [timoxley/colornames](https://github.com/timoxley/colornames) – map color names to HEX color values
+* [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
+* [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
