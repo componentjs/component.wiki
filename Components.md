@@ -483,6 +483,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jwerle/dom-observer](https://github.com/jwerle/dom-observer) - Observes a DOM Element property for changes with diff support. Uses https://github.com/dominictarr/xdiff for diff output.
 * [pazguille/sticky](https://github.com/pazguille/sticky) - Stick elements to the top of the viewport when the user scrolls down.
 * [segmentio/validate](https://github.com/segmentio/validate) - Validate a DOM element, like a text input, against a set of rules.
+* [ianstormtaylor/next-sibling](https://github.com/ianstormtaylor/next-sibling) - Get the next sibling of an element.
+* [ianstormtaylor/previous-sibling](https://github.com/ianstormtaylor/previous-sibling) - Get the previous sibling of an element.
+* [ianstormtaylor/loading](https://github.com/ianstormtaylor/loading) - Easily toggle a loading classes on an element.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
