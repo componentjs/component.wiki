@@ -112,6 +112,3 @@ other communities could write similar tool-chains in their own native language. 
   If your application shares code between one or more other applications using modules makes it extremely easy to share between the two. If you suddenly decide another application could really use this private module you can simply copy/paste, link, or create a private repo out of what already exists in your codebase. Removing unused code is also another nice benefit since all dependencies, styles, scripts, etc are self-contained within the module you can simply delete the directory. Normally this can be a painstaking process as it's unclear what utilities, styles, images and scripts relate to the module.
 
   One obvious downside of this technique is the bookkeeping overhead of maintaing dependencies within each module instead of at the application-level.
-
-## What is component(1) and what's that weird (1) doing after it?
-
