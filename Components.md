@@ -128,6 +128,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mikanda/schema-validate](https://github.com/mikanda/schema-validate) — Validate your model with json-schemas.
 * [mikanda/form-validate](https://github.com/mikanda/form-validate) — Extends schema-validate to give reasonable error messages.
 * [bmcmahen/session-variables](https://github.com/bmcmahen/session-variables) - Meteor style Session variables saved in local-storage for persistent application states.
+* [ianstormtaylor/get](https://github.com/ianstormtaylor/get) - Get a property from a model or object.
+* [ianstormtaylor/set](https://github.com/ianstormtaylor/set) - Set a property on a model or object.
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
