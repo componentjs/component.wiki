@@ -488,6 +488,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/next-sibling](https://github.com/ianstormtaylor/next-sibling) - Get the next sibling of an element.
 * [ianstormtaylor/previous-sibling](https://github.com/ianstormtaylor/previous-sibling) - Get the previous sibling of an element.
 * [ianstormtaylor/loading](https://github.com/ianstormtaylor/loading) - Easily toggle a loading classes on an element.
+* [lepture/sanitize](https://github.com/lepture/sanitize) - Sanitize html for safety and pretty.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
