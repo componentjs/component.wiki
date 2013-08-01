@@ -1378,6 +1378,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/stately](https://github.com/esundahl/stately) – Stately is a symbol font that makes it easy to create a map of the United States using only HTML and CSS.
 * [timoxley/font-awesome](https://github.com/timoxley/font-awesome/) – Font-Awesome Icon font by Fort Awesome. 
 * [yields/alef](https://github.com/yields/alef) – Alef is an open source bilingual web-font
+* [esundahl/museo](https://github.com/esundahl/museo) – Museo
+* [esundahl/museo-sans](https://github.com/esundahl/museo-sans) – Museo Sans
+* [esundahl/museo-slab](https://github.com/esundahl/museo-slab) – Museo
 
 <a name="colors"></a>
 ## [Colors](#colors)
