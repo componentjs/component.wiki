@@ -321,6 +321,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/toggle](https://github.com/segmentio/toggle) — A toggle UI element.
 * [twolfson/trunkata](https://github.com/twolfson/trunkata) - Truncation utility which preserves HTML content and can truncate by lines.
 * [yields/paper-stack](https://github.com/yields/paper-stack) - Paper stack effect.
+* [lepture/color-picker](https://github.com/lepture/color-picker) - Choose a color like GitHub issue label.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
