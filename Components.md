@@ -914,6 +914,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [solid/client](https://github.com/solid/client) – Solid x-browser continuous integration client
 * [chaijs/chai](https://github.com/chaijs/chai) - Chai assertion library
 * [techjacker/expect.js](https://github.com/techjacker/expect.js) - expect.js assertion library
+* [techjacker/Sinon.JS](https://github.com/techjacker/Sinon.JS) - Sinon.JS test spies, stubs and mocks
 * [component/assert](https://github.com/component/assert) – C-style assertion library
 * [timoxley/assert](https://github.com/timoxley/assert) – node-style assertion library
 * [bestander/jasmine](https://github.com/bestander/jasmine/) – A JavaScript Testing Framework
