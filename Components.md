@@ -819,6 +819,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [kaerus-component/arango](https://github.com/kaerus-component/arango) – ArangoDB ODM client
 * [manuelstofer/qry](https://github.com/manuelstofer/qry) – Creates match functions from MongoDB query objects.
+* [lvivier/firebase](https://github.com/lvivier/firebase) - Loads Firebase client asynchronously as a component
 
 <a name="debugging-utilities"></a>
 ## [Debugging Utilities](#debugging-utilities)
