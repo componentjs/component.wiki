@@ -492,6 +492,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [lepture/sanitize](https://github.com/lepture/sanitize) - Sanitize html for safety and pretty.
 * [stephenmathieson/rndid](https://github.com/stephenmathieson/rndid) - generate a guaranteed unique id 
 * [stephenmathieson/normalize](https://github.com/stephenmathieson/normalize) - Event normalization
+* [juliangruber/container-el](https://github.com/juliangruber/container-el) – A container element.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
