@@ -563,7 +563,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/promisify](https://github.com/stagas/promisify) - Convert a callback based api to promises.
 * [stagas/vomit](https://github.com/stagas/vomit) - Magic scoped promisifier for imperative control flow.
 * [Wizcorp/locks](https://github.com/Wizcorp/locks) - Mutex locks, Read/Write locks, Condition variables and Semaphores for JavaScript
-* [stagas/deep-emit](https://github.com/stagas/deep-emit) - Emit events to every listener in object tree.
+* [stagas/tree-emit](https://github.com/stagas/tree-emit) - Emit events to every listener in object tree.
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
