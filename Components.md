@@ -536,6 +536,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [DmitryBaranovskiy/eve](https://github.com/DmitryBaranovskiy/eve) – Powerful pub-sub eventing supporting wildcard patterns and priority-ordered event handlers
 * [then/promise](https://github.com/then/promise) – A bare bones promise implementation to build off
 * [then/is-promise](https://github.com/then/is-promise) – A simple function to test whether a variable represents a promise (promises/A+ compliant)
+* [techjacker/q](https://github.com/techjacker/q) – Up to date fork of q
 * [microjs/q](https://github.com/microjs/q) – A heavyweight promise implementation, perfect for serious async work
 * [jkroso/result](//github.com/jkroso/result) – A class for reifying results
 * [jkroso/resultify](//github.com/jkroso/resultify) - teach a node API about results
