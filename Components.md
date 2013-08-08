@@ -567,6 +567,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/vomit](https://github.com/stagas/vomit) - Magic scoped promisifier for imperative control flow.
 * [Wizcorp/locks](https://github.com/Wizcorp/locks) - Mutex locks, Read/Write locks, Condition variables and Semaphores for JavaScript
 * [stagas/tree-emit](https://github.com/stagas/tree-emit) - Emit events to every listener in object tree.
+* [kaerus-component/uP](https://github.com/kaerus-component/uP) – A+ compliant micro Promise
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
