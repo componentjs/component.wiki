@@ -1227,6 +1227,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/uniq-selector](https://github.com/yields/uniq-selector) - get uniq css selector from an element.
 * [pazguille/aload](https://github.com/pazguille/aload) - Loads images, scripts, styles, iframes, videos and audio asynchronously.
 * [sindresorhus/detect-indent](https://github.com/sindresorhus/detect-indent) - Detect the indentation of code.
+* [KenanY/champion](https://github.com/KenanY/champion) - Get a League of Legends champion from their key.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
