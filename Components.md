@@ -1229,6 +1229,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/aload](https://github.com/pazguille/aload) - Loads images, scripts, styles, iframes, videos and audio asynchronously.
 * [sindresorhus/detect-indent](https://github.com/sindresorhus/detect-indent) - Detect the indentation of code.
 * [KenanY/champion](https://github.com/KenanY/champion) - Get a League of Legends champion from their key.
+* [gamtiq/chronoman](https://github.com/gamtiq/chronoman) - Utility class to simplify use of timers created by setTimeout.
+
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
