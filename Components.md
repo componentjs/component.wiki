@@ -995,6 +995,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [simov/sr-pagination](https://github.com/simov/sr-pagination) – Simple pagination generator.
 * [funraiseme/block](https://github.com/funraiseme/block) - Replace block-replace templating
 * [tower/template](https://github.com/tower/template) - client-side reactive templates
+* [ericgj/uritemplate](https://github.com/ericgj/uritemplate) - RFC6570 URI Templates
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
