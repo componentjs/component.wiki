@@ -1230,6 +1230,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [sindresorhus/detect-indent](https://github.com/sindresorhus/detect-indent) - Detect the indentation of code.
 * [KenanY/champion](https://github.com/KenanY/champion) - Get a League of Legends champion from their key.
 * [gamtiq/chronoman](https://github.com/gamtiq/chronoman) - Utility class to simplify use of timers created by setTimeout.
+* [bmcmahen/hold](https://github.com/bmcmahen/hold) - Hold event for mouse and touch.
 
 
 <a name="wiki-crypto"></a>
