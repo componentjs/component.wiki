@@ -99,6 +99,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/unserialize](https://github.com/yields/unserialize) – Unserialize a json string currectly.
 * [tower/client-router](https://github.com/tower/client-router) – simple client-side router
 * [ianstormtaylor/history](https://github.com/ianstormtaylor/history) — A nicer wrapper around the browser's History API. Push, replace, back, forward, etc.
+* [ianstormtaylor/router](https://github.com/ianstormtaylor/router) — A nice, simple client-side router.
 * [bodokaiser/router](https://github.com/bodokaiser/router) - A simple hash-based client-side router with common API.
 
 <a name="cqrs"></a>
