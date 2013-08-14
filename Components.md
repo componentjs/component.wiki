@@ -494,6 +494,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stephenmathieson/rndid](https://github.com/stephenmathieson/rndid) - generate a guaranteed unique id 
 * [stephenmathieson/normalize](https://github.com/stephenmathieson/normalize) - Event normalization
 * [juliangruber/container-el](https://github.com/juliangruber/container-el) – A container element.
+* [discore/in-viewport](https://github.com/discore/in-viewport) - Check if an element is inside the viewport.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
