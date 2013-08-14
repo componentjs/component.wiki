@@ -813,6 +813,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [wryk/properties](https://github.com/wryk/properties) - Defines new or modifies existing properties on an object with descriptor and configured descriptor property
 * [eldargab/json-stable-stringify](https://github.com/eldargab/json-stable-stringify) - deterministic JSON.stringify() to get deterministic hashes from stringified results
 * [basicdays/clone](https://github.com/basicdays/clone) - Copies an object into a new one.
+* [ianstormtaylor/map](https://github.com/ianstormtaylor/map) - Map an array or object.
+* [ianstormtaylor/reduce](https://github.com/ianstormtaylor/reduce) - Reduce an array or object.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
