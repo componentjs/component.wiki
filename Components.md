@@ -944,6 +944,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ericgj/minispy](https://github.com/ericgj/minispy) – Simple test spy utilities, framework agnostic. Inspection API similar to sinon.js
 * [ericgj/realish](https://github.com/ericgj/realish) - Data faking/obfuscation library based on real data
 * [geraintluff/tv4](https://github.com/geraintluff/tv4) - Validate objects using JSON Schema draft v4
+* [ianstormtaylor/create-event](https://github.com/ianstormtaylor/create-event) — Create an event object cross browser.
+* [ianstormtaylor/trigger-event](https://github.com/ianstormtaylor/trigger-event) — Programmatically trigger an event on an element cross browser.
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
