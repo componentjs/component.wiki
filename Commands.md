@@ -4,3 +4,4 @@
   - [npm-post-install](https://github.com/eldargab/component-npm-post-install) - Post-install script for npm(1) which makes a component to be a valid node module.
   - [serve](https://github.com/miscer/component-serve) - Development server that builds your components on every request.
   - [set](//github.com/jkroso/component-set) - add a dependency to your json
+  - [render](//github.com/Frapwings/component-render) - Render html file from template file for component
