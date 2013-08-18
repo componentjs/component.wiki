@@ -166,6 +166,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
+* [brighthas/line-number](https://github.com/brighthas/line-number) - html's code tag convert to have line number table tag.
 * [brighthas/editor](https://github.com/brighthas/editor) – HTML5 simple editor , graffiti / bold / image
 * [brighthas/graffiti](https://github.com/brighthas/graffiti) – HTML5 graffiti component.  
 * [cayasso/list](https://github.com/cayasso/list) – HTML lists and tables super flexible, searchable, sortable and filterable.
