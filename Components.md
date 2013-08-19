@@ -1242,7 +1242,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [KenanY/champion](https://github.com/KenanY/champion) - Get a League of Legends champion from their key.
 * [gamtiq/chronoman](https://github.com/gamtiq/chronoman) - Utility class to simplify use of timers created by setTimeout.
 * [bmcmahen/hold](https://github.com/bmcmahen/hold) - Hold event for mouse and touch.
-
+* [chrisbuttery/luhn](https://github.com/chrisbuttery/luhn) - Luhn (mod 10) algorithm.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
