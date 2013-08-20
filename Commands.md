@@ -5,3 +5,4 @@
   - [serve](https://github.com/miscer/component-serve) - Development server that builds your components on every request.
   - [set](//github.com/jkroso/component-set) - add a dependency to your json
   - [render](//github.com/Frapwings/component-render) - Render html file from template file for component
+  - [assets](//github.com/anthonyshort/component-assets) - Easily add all your scripts, styles, images and files to your component.json file
