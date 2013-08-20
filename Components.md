@@ -40,6 +40,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Backbone](#backbone)
 * [Ember](#ember)
 * [Foundation](#foundation)
+* [SUIT](#suit)
 * [Gaming](#gaming)
 * [CSS Animations](#css-animations)
 * [Colors](#colors)
@@ -1305,6 +1306,33 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jofan/foundation-block-grid](https://github.com/jofan/foundation-block-grid) – Block grid CSS component
 * [jofan/foundation-visibility](https://github.com/jofan/foundation-visibility) – Visibility CSS component
 * [enricomarino/foundation](https://github.com/enricomarino/foundation) – Zurb Foundation CSS framework 
+
+<a name="wiki-suit"></a>
+## [SUIT](#suit)
+
+* [suitcss/suit](https://github.com/suitcss/suit) – HTML/CSS framework for creating loosely coupled UI components
+* [suitcss/base](https://github.com/suitcss/base) – SUIT base styles for web apps
+
+### Utilities
+
+* [suitcss/utils](https://github.com/suitcss/utils) – SUIT utility classes for common, reusable CSS traits
+* [suitcss/utils-dimension](https://github.com/suitcss/utils-dimension) – SUIT utility classes for CSS dimension traits
+* [suitcss/utils-display](https://github.com/suitcss/utils-display) – SUIT utility classes for CSS display traits
+* [suitcss/utils-layout](https://github.com/suitcss/utils-layout) – SUIT utility classes for CSS layout traits
+* [suitcss/utils-link](https://github.com/suitcss/utils-link) – SUIT utility classes for CSS link traits
+* [suitcss/utils-offset](https://github.com/suitcss/utils-offset) – SUIT utility classes CSS offsetting elements
+* [suitcss/utils-space](https://github.com/suitcss/utils-space) – SUIT utility classes for CSS spacing traits
+* [suitcss/utils-state](https://github.com/suitcss/utils-state) – SUIT utility classes for global CSS states
+* [suitcss/utils-text](https://github.com/suitcss/utils-text) – SUIT utility classes for CSS text traits 
+
+### Components
+
+* [suitcss/arrange](https://github.com/suitcss/arrange) – SUIT utility classes for CSS text traits 
+* [suitcss/button](https://github.com/suitcss/button) – A SUIT component for buttons
+* [suitcss/button-group](https://github.com/suitcss/button-group) – A SUIT component for button groups
+* [suitcss/flex-embed](https://github.com/suitcss/flex-embed) – A SUIT component for intrinsic ratio embeds 
+* [suitcss/grid](https://github.com/suitcss/grid) – A SUIT component for CSS grids 
+* [suitcss/grid-layouts](https://github.com/suitcss/grid-layouts) – A SUIT grid modifier for responsive CSS grid layouts
 
 <a name="wiki-gaming"></a>
 ## [Gaming](#gaming)
