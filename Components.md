@@ -903,6 +903,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [scottcorbett/photopop](https://github.com/scottcorbett/photopop) – Extensible image editing component.
 * [weiyongqing123/createjs](https://github.com/weiyongqing123/createjs) – createjs component,include EASELJS TWEENJS SOUNDJS PRELOADJS.
 * [bmcmahen/canvas-text-wrap](https://github.com/bmcmahen/canvas-text-wrap) - Text wrapping for canvas.
+* [code42day/plumper](https://github.com/code42day/plumper) - make your polylines look fat using routeboxer
 
 <a name="svg"></a>
 ## [SVG](#svg)
