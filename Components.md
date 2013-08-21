@@ -327,6 +327,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/paper-stack](https://github.com/yields/paper-stack) - Paper stack effect.
 * [lepture/color-picker](https://github.com/lepture/color-picker) - Choose a color like GitHub issue label.
 * [rstacruz/nprogress](https://github.com/rstacruz/nprogress) - Slim page-wide progress bars for AJAX apps.
+* [audreyr/rotatingnav](https://github.com/audreyr/rotatingnav) - A nav menu that rotates through infinite links, allowing for more nav menu links than can normally fit.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
