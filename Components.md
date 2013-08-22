@@ -693,7 +693,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
-
+* [brighthas/baseurl](https://github.com/brighthas/baseurl) – get resoure base url for component
 * [component/join](https://github.com/component/join) – join a list in a human readable way (`red, green and blue` etc)
 * [component/pad](https://github.com/component/pad) – string padding utility, left / right / center
 * [component/url](https://github.com/component/url) – url parser
