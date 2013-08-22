@@ -517,6 +517,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/hms](https://github.com/yields/hms) - `hms(2400000) => [0, 40, 0, h: 0, m: 40, s: 0]`.
 * [stagas/stringify-attrs](https://github.com/stagas/stringify-attrs) - Html attributes serializer.
 * [jwerle/to-csv](https://github.com/jwerle/to-csv) - Convert objects to CSV format
+* [sindresorhus/srcset](https://github.com/sindresorhus/srcset) - Parse and stringify the HTML `<img>` srcset attribute
 
 
 <a name="wiki-control-flow"></a>
