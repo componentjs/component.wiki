@@ -6,6 +6,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [WebSocket](#websocket)
 * [Routing](#routing)
 * [CQRS](#cqrs)
+* [Huskies](#huskies)
 * [Data Modelling](#data-modelling)
 * [Data Structures](#data-structures)
 * [Browser Storage](#browser-storage)
@@ -107,6 +108,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [CQRS DDD Domain](#cqrs)
 * [brighthas/jsdm](https://github.com/brighthas/jsdm) – Domain development , DDD-CRS framework.
 * [brighthas/jsdm.proxy](https://github.com/brighthas/jsdm.proxy) – jsdm proxy access server domain for component/component framework.
+
+<a name="huskies"></a>
+## [Huskies](#huskies)
+* [huskies/huskies](https://github.com/huskies/huskies) – method or function processor before execution
+* [huskies/lock](https://github.com/huskies/lock) - Lock method according to options, is huskies framework's middle
+* [huskies/strict](https://github.com/huskies/strict) - strict method ,convert and validate arguments, is huskies middleware.
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
