@@ -164,6 +164,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Dependency Injection](#dependency-injection)
 
 * [eldargab/easy-app](https://github.com/eldargab/easy-app) – simple and powerful container for applications
+* [brighthas/resource](https://github.com/brighthas/resource) – get component's resource for component/component
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
