@@ -339,6 +339,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [audreyr/rotatingnav](https://github.com/audreyr/rotatingnav) - A nav menu that rotates through infinite links, allowing for more nav menu links than can normally fit.
 * [ghinda/css-toggle-switch](https://github.com/ghinda/css-toggle-switch) - Accessible, CSS-only toggle switches with full keyboard access and mobile support, using standard form controls.
 * [gregwym/choosable](https://github.com/gregwym/choosable) – make DOM elements choosable.
+* [pazguille/flipload](https://github.com/pazguille/flipload) – Flipping elements and show a loading indicator easily.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
