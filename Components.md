@@ -338,6 +338,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [rstacruz/nprogress](https://github.com/rstacruz/nprogress) - Slim page-wide progress bars for AJAX apps.
 * [audreyr/rotatingnav](https://github.com/audreyr/rotatingnav) - A nav menu that rotates through infinite links, allowing for more nav menu links than can normally fit.
 * [ghinda/css-toggle-switch](https://github.com/ghinda/css-toggle-switch) - Accessible, CSS-only toggle switches with full keyboard access and mobile support, using standard form controls.
+* [gregwym/choosable](https://github.com/gregwym/choosable) – make DOM elements choosable.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
