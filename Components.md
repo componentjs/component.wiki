@@ -1266,6 +1266,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [gamtiq/chronoman](https://github.com/gamtiq/chronoman) - Utility class to simplify use of timers created by setTimeout.
 * [bmcmahen/hold](https://github.com/bmcmahen/hold) - Hold event for mouse and touch.
 * [chrisbuttery/luhn](https://github.com/chrisbuttery/luhn) - Luhn (mod 10) algorithm.
+* [pazguille/ask](https://github.com/pazguille/ask) - A JavaScript library to ask basic questions.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
