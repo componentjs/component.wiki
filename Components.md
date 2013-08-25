@@ -1026,6 +1026,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [funraiseme/block](https://github.com/funraiseme/block) - Replace block-replace templating
 * [tower/template](https://github.com/tower/template) - client-side reactive templates
 * [ericgj/uritemplate](https://github.com/ericgj/uritemplate) - RFC6570 URI Templates
+* [rich-harris/ractive](https://github.com/rich-harris/ractive) – Next-generation DOM manipulation
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
