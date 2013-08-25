@@ -103,6 +103,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/history](https://github.com/ianstormtaylor/history) — A nicer wrapper around the browser's History API. Push, replace, back, forward, etc.
 * [ianstormtaylor/router](https://github.com/ianstormtaylor/router) — A nice, simple client-side router.
 * [bodokaiser/router](https://github.com/bodokaiser/router) - A simple hash-based client-side router with common API.
+* [pazguille/path](https://github.com/pazguille/path) - Simple routing library using HTML5 history.pushState or hashbang for web browsers.
 
 <a name="cqrs"></a>
 ## [CQRS DDD Domain](#cqrs)
