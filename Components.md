@@ -341,6 +341,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ghinda/css-toggle-switch](https://github.com/ghinda/css-toggle-switch) - Accessible, CSS-only toggle switches with full keyboard access and mobile support, using standard form controls.
 * [gregwym/choosable](https://github.com/gregwym/choosable) – make DOM elements choosable.
 * [pazguille/flipload](https://github.com/pazguille/flipload) – Flipping elements and show a loading indicator easily.
+* [segmentio/form](https://github.com/segmentio/form) - Dynamically generate a form by adding fields from a schema.
+* [segmentio/modal](https://github.com/segmentio/modal) - A simple modal UI component.
+* [segmentio/overlay](https://github.com/segmentio/overlay) - A simple overlay UI component.
+* [segmentio/sheet](https://github.com/segmentio/sheet) - A special modal that slides out from the right or left side of the screen.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -504,7 +508,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [twolfson/line-height](https://github.com/twolfson/line-height) - Calculate line-height of an HTML element (IE6 compatible)
 * [jwerle/dom-observer](https://github.com/jwerle/dom-observer) - Observes a DOM Element property for changes with diff support. Uses https://github.com/dominictarr/xdiff for diff output.
 * [pazguille/sticky](https://github.com/pazguille/sticky) - Stick elements to the top of the viewport when the user scrolls down.
-* [segmentio/validate](https://github.com/segmentio/validate) - Validate a DOM element, like a text input, against a set of rules.
+* [segmentio/validate](https://github.com/segmentio/validate) - Validate a form against a set of rules.
 * [ianstormtaylor/next-sibling](https://github.com/ianstormtaylor/next-sibling) - Get the next sibling of an element.
 * [ianstormtaylor/previous-sibling](https://github.com/ianstormtaylor/previous-sibling) - Get the previous sibling of an element.
 * [ianstormtaylor/loading](https://github.com/ianstormtaylor/loading) - Easily toggle a loading classes on an element.
@@ -516,6 +520,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jkroso/flowtype](//github.com/jkroso/flowtype) - keep font-size in proportion with its containers size
 * [jkroso/top-most](//github.com/jkroso/top-most) - respond to the top most visible DOM element in a collection
 * [jkroso/presenter](//github.com/jkroso/presenter) - a "view" class, as in MVC view, with a nice sub-class factory API
+* [ianstormtaylor/redraw](https://github.com/ianstormtaylor/redraw) - Force a redraw on an element.
+* [segmentio/on-escape](https://github.com/segmentio/on-escape) -Simply attach an escape key handler.
+* [segmentio/on-enter](https://github.com/segmentio/on-enter) -Simply attach an enter key handler.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -836,6 +843,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [basicdays/clone](https://github.com/basicdays/clone) - Copies an object into a new one.
 * [ianstormtaylor/map](https://github.com/ianstormtaylor/map) - Map an array or object.
 * [ianstormtaylor/reduce](https://github.com/ianstormtaylor/reduce) - Reduce an array or object.
+* [segmentio/obj-case](https://github.com/segmentio/obj-case) - Work with objects of different cased keys.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
@@ -1220,6 +1228,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [benatkin/codemirror-mode-htmlmixed](https://github.com/benatkin/codemirror-mode-htmlmixed) – an HTML mode for CodeMirror with support for highlighting inside style and script tags
 * [stagas/select](https://github.com/stagas/select) – Cross-browser input selection range
 * [segmentio/is-email](https://github.com/segmentio/is-email) – loosely validate an email address.
+* [segmentio/is-url](https://github.com/segmentio/is-url) – loosely validate a URL.
 * [segmentio/load-script](https://github.com/segmentio/load-script) – loads a Javascript file by appending a script tag to the DOM.
 * [pazguille/selfstorage](https://github.com/pazguille/selfstorage) – Library for caching JavaScript resources in the localStorage.
 * [segmentio/canonical](https://github.com/segmentio/canonical) – returns the canonical URL for the page.
@@ -1267,6 +1276,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/hold](https://github.com/bmcmahen/hold) - Hold event for mouse and touch.
 * [chrisbuttery/luhn](https://github.com/chrisbuttery/luhn) - Luhn (mod 10) algorithm.
 * [pazguille/ask](https://github.com/pazguille/ask) - A JavaScript library to ask basic questions.
+* [ianstormtaylor/firepad](https://github.com/ianstormtaylor/firepad) - Firepad repackaged as a component.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
@@ -1301,6 +1311,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mikanda/sync-model](https://github.com/mikanda/sync-model) — Synchronize a model with data from a DOM element.
 * [yields/is-floating](https://github.com/yields/is-floating) - Check if element is floating.
 * [yyx990803/seed](https://github.com/yyx990803/seed) - Mini MVVM framework
+* [ianstormtaylor/classes](https://github.com/ianstormtaylor/classes) - Quickly mixin class helper methods to a view.
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
