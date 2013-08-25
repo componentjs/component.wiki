@@ -1310,6 +1310,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [spini/backbone-history](https://github.com/spini/backbone-history) – Backbone.History component
 * [chaplinjs/downloads](https://github.com/chaplinjs/downloads) — Chaplin, HTML5 application framework on top of Backbone.js.
 * [manuelstofer/backbone-pflock](https://github.com/manuelstofer/backbone-pflock) –  Two way data bindings adapter for Pflock
+* [smagch/backbone](https://github.com/smagch/backbone) - Backbone with no explicit dependencies specified.
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
