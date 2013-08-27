@@ -1103,6 +1103,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mattcg/exiflocation](https://github.com/mattcg/exiflocation) – Extract lat long data and build Google Maps URLs from EXIF data in images
 * [marcelklehr/prism.io](https://github.com/marcelklehr/prism.io) – Share and edit documents in real-time. Lightweight and modular alternative to shareJS.
 * [component/datauri-dimensions](https://github.com/component/datauri-dimensions) – get dimensions of a data uri image.
+* [jDataView/jDataView](https://github.com/jDataView/jDataView) - DataView. Extended. Anywhere. A unique way to work with a binary file in JavaScript.
+* [jDataView/jBinary](https://github.com/jDataView/jBinary) - High-level I/O for binary data. Allows to easily work with complicated binary structures and file formats.
 * [component/data-uri-to-u8](https://github.com/component/data-uri-to-u8) – get a `Uint8Array` from a data uri
 * [component/data-uri-to-blob](https://github.com/component/data-uri-to-blob) – get a `Blob` from a data uri
 * [component/fullscreen](https://github.com/component/fullscreen) – display document or element fullscreen
