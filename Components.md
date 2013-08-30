@@ -800,6 +800,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [KenanY/isInteger](https://github.com/KenanY/isInteger) – Check if a number is an integer
 * [nmussy/readint](https://github.com/nmussy/readint) – Localized written number parsing
 * [marcusandre/zeroize](https://github.com/marcusandre/zeroize) – Prepend numbers with a leading-zero
+* [helplet/number-range](https://github.com/helplet/number-range) – Make sure a number is in range
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
