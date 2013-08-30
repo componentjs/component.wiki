@@ -714,6 +714,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/flatten](https://github.com/esundahl/flatten) – Flattens a nested array.
 * [pazguille/shuffle-array](https://github.com/pazguille/shuffle-array) – Randomize the order of the elements in a given array.
 * [marcusandre/unite](https://github.com/marcusandre/unite) – Easily merge arrays into one.
+* [helplet/array-range](https://github.com/helplet/array-range) – Python-like range(from, to, steps) to fill arrays.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
