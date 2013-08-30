@@ -345,6 +345,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/modal](https://github.com/segmentio/modal) - A simple modal UI component.
 * [segmentio/overlay](https://github.com/segmentio/overlay) - A simple overlay UI component.
 * [segmentio/sheet](https://github.com/segmentio/sheet) - A special modal that slides out from the right or left side of the screen.
+* [audreyr/topbar](https://github.com/audreyr/topbar) - A top bar for notifications. Dismiss it by clicking the x.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
