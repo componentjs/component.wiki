@@ -313,6 +313,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ericgj/accordion](https://github.com/ericgj/accordion) – Simple vertical accordion
 * [ericgj/accordion-tree](https://github.com/ericgj/accordion-tree) – No-frills "Tree View" component
 * [kaerus-component/carousel](https://github.com/kaerus-component/carousel) – Carousel 
+* [kaerus-component/slideshow](https://github.com/kaerus-component/slideshow) - Slideshow
 * [Ensighten/jqueryp](https://github.com/Ensighten/jqueryp) – Quickly create new jQuery plugins and chain together jQuery plugin requires
 * [rabidmachine9/tagcloud](https://github.com/rabidmachine9/tagcloud) – A tagcloud component
 * [yields/sidebar](https://github.com/yields/sidebar) – Sidebar implementation inspired by OSX notification center.
