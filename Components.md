@@ -71,6 +71,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [enyo/dropzone](https://github.com/enyo/dropzone) – Easy to use drag'n'drop library for file uploads with image previews
 * [jofan/get-file](https://github.com/jofan/get-file) – Get file locally or on server. Good for when developing iOS web content stored locally
 * [yields/download](https://github.com/yields/download) – Download a file with `xhr`. let's you implement [https://mega.co.nz](https://mega.co.nz) style downloads.
+* [bencevans/jquery-pjax](https://github.com/bencevans/jquery-pjax) - Component bundled jQuery PJAX plugin
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
