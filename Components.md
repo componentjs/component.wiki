@@ -158,6 +158,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [philbooth/safemap.js](https://github.com/philbooth/safemap.js) – a tiny, safe, ES3-compliant map/dictionary implementation in JavaScript
 * [codeactual/lru-list](https://github.com/codeactual/lru-list) - storage-agnostic LRU list with async/multi-key operations
 * [jwerle/bitflag](https://github.com/jwerle/bitflag) - Manage bit flags
+* [wryk/map](https://github.com/wryk/map) - es6 like map data structure
+* [wryk/hash](https://github.com/wryk/hash) - es6 like map data structure with only string-based keys
 
 <a name="browser-storage"></a>
 ## [Browser Storage](#browser-storage)
