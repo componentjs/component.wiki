@@ -142,6 +142,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/session-variables](https://github.com/bmcmahen/session-variables) - Meteor style Session variables saved in local-storage for persistent application states.
 * [ianstormtaylor/get](https://github.com/ianstormtaylor/get) - Get a property from a model or object.
 * [ianstormtaylor/set](https://github.com/ianstormtaylor/set) - Set a property on a model or object.
+* [scttnlsn/observable](https://github.com/scttnlsn/observable) - Add observable attributes to an object
+* [scttnlsn/listable](https://github.com/scttnlsn/listable) - Add an ordered list of items to on object
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
@@ -603,6 +605,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Wizcorp/locks](https://github.com/Wizcorp/locks) - Mutex locks, Read/Write locks, Condition variables and Semaphores for JavaScript
 * [stagas/tree-emit](https://github.com/stagas/tree-emit) - Emit events to every listener in object tree.
 * [kaerus-component/uP](https://github.com/kaerus-component/uP) – A+ compliant micro Promise
+* [scttnlsn/listenable](https://github.com/scttnlsn/listenable) - Add event handler tracking to an object
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
@@ -657,6 +660,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [eldargab/async-memo](https://github.com/eldargab/async-memo) - `memoize` function but without arguments support 
 * [segmentio/memoize-async](https://github.com/segmentio/memoize-async) - memoizes an async function
 * [kewah/delay](https://github.com/kewah/delay) – Delay a function call (partial application)
+* [scttnlsn/advice](https://github.com/scttnlsn/advice) - Augment an object by adding functionality before, after or around a method
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
@@ -1044,6 +1048,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ericgj/uritemplate](https://github.com/ericgj/uritemplate) - RFC6570 URI Templates
 * [rich-harris/ractive](https://github.com/rich-harris/ractive) – Next-generation DOM manipulation
 * [components/handlebars.js](https://github.com/components/handlebars.js) - Handlebars templates
+* [scttnlsn/reactable](https://github.com/scttnlsn/reactable) - Add reactive element to an object
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
@@ -1322,6 +1327,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/is-floating](https://github.com/yields/is-floating) - Check if element is floating.
 * [yyx990803/seed](https://github.com/yyx990803/seed) - Mini MVVM framework
 * [ianstormtaylor/classes](https://github.com/ianstormtaylor/classes) - Quickly mixin class helper methods to a view.
+* [scttnlsn/viewable](https://github.com/scttnlsn/viewable) - Add view methods to an object
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
