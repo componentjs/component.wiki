@@ -627,7 +627,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/bind](https://github.com/component/bind) – function binding like `Function#bind`
 * [segmentio/bind-all](https://github.com/segmentio/bind-all) — Component for binding singletons from objects
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) – underscore's [debounce](http://underscorejs.org/#debounce) function as a component
-* [jonathanong/debounce-hashed](https://github.com/jonathanong/debounce-hashed) – debounce a function based on a hash created by its arguments
 * [component/throttle](https://github.com/component/throttle) – throttle a function
 * [matthewmueller/throttle](https://github.com/matthewmueller/throttle) – underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 * [bestiejs/lodash](https://github.com/bestiejs/lodash) – A low-level utility library delivering consistency, customization, performance, and extra features
@@ -1072,7 +1071,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-video"></a>
 ## [Video](#video)
 
-* [discore/fit-video-frame](https://github.com/discore/fit-video-frame) – Fit a video within specified dimensions/container while maintaining 16x9 aspect ratio
 * [xufeng123/jekyll-video](https://github.com/xufeng123/jekyll-video) – Video support for jekyll template based web page
 * [Contra/whammy](https://github.com/Contra/whammy) – Turn an array of data uris into a WebM video blob
 * [wearefractal/recorder](https://github.com/wearefractal/recorder) – Record video tags and media streams 
@@ -1258,14 +1256,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/load-image](https://github.com/yields/load-image) – load and create an image.
 * [kaerus-component/tumblrPosts](https://github.com/kaerus-component/tumblrPosts) – Tumblr posts
 * [juliangruber/offline](https://github.com/juliangruber/offline) – Check if offline.
-* [jonathanong/imagesLoaded](https://github.com/jonathanong/imagesLoaded) – Fire a callback when a container's images are loaded
 * [juliangruber/jsp](https://github.com/juliangruber/jsp) – A nicer JSON.parse() with convenient error handling.
 * [matthewmueller/qr-code](https://github.com/MatthewMueller/qr-code) - Easily create QR codes
 * [jonathanong/github-buttons](https://github.com/jonathanong/github-buttons) - GitHub watch/follow/fork buttons
 * [yields/scan-html](https://github.com/yields/scan-html) - tiny html lexer.
 * [yields/dom](https://github.com/yields/dom) - create dom like structure from html string.
 * [hugojosefson/update-bower-from-component](https://github.com/hugojosefson/update-bower-from-component) – Updates or creates `bower.json` based on `repo`, `version` and `main` in `component.json`.
-* [discore/iproxy](https://github.com/discore/iproxy) - Full-stack, connect-mountable image proxy.
 * [danzajdband/latlng](https://github.com/danzajdband/latlng) – Geographical point data structure extracted from LeafletJS
 * [juliangruber/wrap-map](https://github.com/juliangruber/wrap-map) - Wrap map from jquery.
 * [brighthas/validator](https://github.com/brighthas/validator) - String validation and sanitization in JavaScript
