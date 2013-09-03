@@ -1505,6 +1505,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/colornames](https://github.com/timoxley/colornames) – map color names to HEX color values
 * [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
 * [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
+* [jankuca/hsb2rgb](https://github.com/jankuca/hsb2rgb) – HSB (HSB) to RGB color converter
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
