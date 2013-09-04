@@ -1553,3 +1553,4 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tomerdmnt/chrome-oauth](https://github.com/tomerdmnt/chrome-oauth) oauth 1.0 component for chrome extensions, using [ohauth](https://github.com/tmcw/ohauth).
 * [alexmingoia/mixpanel](https://github.com/alexmingoia/mixpanel-component) MixPanel integration library.
 * [alexmingoia/olark](https://github.com/alexmingoia/olark-component) Olark integration library.
+* [LearnBoost/gravatar-component](https://github.com/LearnBoost/gravatar-component) Generate client-side gravatars.
