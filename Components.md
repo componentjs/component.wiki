@@ -1289,6 +1289,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [chrisbuttery/luhn](https://github.com/chrisbuttery/luhn) - Luhn (mod 10) algorithm.
 * [pazguille/ask](https://github.com/pazguille/ask) - A JavaScript library to ask basic questions.
 * [ianstormtaylor/firepad](https://github.com/ianstormtaylor/firepad) - Firepad repackaged as a component.
+* [code42day/furkot-trip](https://github.com/code42day/furkot-trip) – add stops to [Furkot](http://furkot.com) trips 
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
