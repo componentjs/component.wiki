@@ -855,6 +855,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/map](https://github.com/ianstormtaylor/map) - Map an array or object.
 * [ianstormtaylor/reduce](https://github.com/ianstormtaylor/reduce) - Reduce an array or object.
 * [segmentio/obj-case](https://github.com/segmentio/obj-case) - Work with objects of different cased keys.
+* [eivindfjeldstad/dot](https://github.com/eivindfjeldstad/dot) - Get and set nested object properties with a string path
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
