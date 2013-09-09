@@ -144,6 +144,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/set](https://github.com/ianstormtaylor/set) - Set a property on a model or object.
 * [scttnlsn/observable](https://github.com/scttnlsn/observable) - Add observable attributes to an object
 * [scttnlsn/listable](https://github.com/scttnlsn/listable) - Add an ordered list of items to on object
+* [treygriffith/model-setters](https://github.com/treygriffith/model-setters) - Create custom getters and setters for Model attributes.
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
