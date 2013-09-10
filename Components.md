@@ -858,6 +858,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/reduce](https://github.com/ianstormtaylor/reduce) - Reduce an array or object.
 * [segmentio/obj-case](https://github.com/segmentio/obj-case) - Work with objects of different cased keys.
 * [eivindfjeldstad/dot](https://github.com/eivindfjeldstad/dot) - Get and set nested object properties with a string path
+* [lisandropodesta/type-tool](https://github.com/lisandropodesta/type-tool) – Flexible type checking
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
@@ -944,6 +945,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [weiyongqing123/createjs](https://github.com/weiyongqing123/createjs) – createjs component,include EASELJS TWEENJS SOUNDJS PRELOADJS.
 * [bmcmahen/canvas-text-wrap](https://github.com/bmcmahen/canvas-text-wrap) - Text wrapping for canvas.
 * [code42day/plumper](https://github.com/code42day/plumper) - make your polylines look fat using routeboxer
+* [lisandropodesta/polygons](https://github.com/lisandropodesta/polygons) – Polygons painting
+* [lisandropodesta/canvas-tool](https://github.com/lisandropodesta/canvas-tool) – Canvas helper and primitives serializer
 
 <a name="svg"></a>
 ## [SVG](#svg)
