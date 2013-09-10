@@ -532,7 +532,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/redraw](https://github.com/ianstormtaylor/redraw) - Force a redraw on an element.
 * [segmentio/on-escape](https://github.com/segmentio/on-escape) -Simply attach an escape key handler.
 * [segmentio/on-enter](https://github.com/segmentio/on-enter) -Simply attach an enter key handler.
-
+* [cristiandouce/replace-with](https://github.com/cristiandouce/replace-with) - Document `replaceWith()` utility.
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
 
