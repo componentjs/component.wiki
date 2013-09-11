@@ -329,6 +329,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/sortable](https://github.com/yields/sortable) - Sortable, built on top of drag and drop API.
 * [yields/sortable-table](https://github.com/yields/sortable-table) - Sortable Table.
 * [chemzqm/movearound](https://github.com/chemzqm/movearound) - Drag and drop element in multiple containers, with dom change support.
+* [chemzqm/editable](https://github.com/chemzqm/editable) - Simple inline editing with key bindings.
 * [jofan/imgAreaSelect](https://github.com/jofan/imgAreaSelect) - Drag and select area on top of DOM element.
 * [yields/cycle](https://github.com/yields/cycle) - modern selectbox.
 * [matthewmueller/clock](https://github.com/MatthewMueller/clock) - swiss railway inspired clock
