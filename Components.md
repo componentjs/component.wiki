@@ -1490,7 +1490,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yyolk/blink](https://github.com/yyolk/blinkftw) – [mrdoob/blinkftw](https://github.com/mrdoob/blinkftw) rolled into a component
 * [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) – CSS animation event types detection (`start`, `iteration`, `end`)
 * [anthonyshort/after-transition](https://github.com/anthonyshort/after-transition) - Fire a callback after a transition
-
+* [chemzqm/textillate](https://github.com/chemzqm/textillate) - Textillate.js combines some awesome libraries to provide an easy-to-use plugin for applying CSS3 animations to any text.
 <a name="fonts"></a>
 ## [Fonts](#fonts)
 
