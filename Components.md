@@ -358,6 +358,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
+* [brighthas/bootstrap](https://github.com/brighthas/bootstrap) – bootstrap 3
 * [brighthas/cp-attr](https://github.com/brighthas/cp-attr) – copy a html element attrs to another.
 * [brighthas/insertAtCursor](https://github.com/brighthas/insertAtCursor) – insert content at cursor for textarea or editable's dom.
 * [cayasso/quojs](https://github.com/cayasso/quojs) – [QuoJS](http://quojs.tapquo.com) as web component. Simplifies HTML document traversing, event handling, and Ajax interactions for rapid mobile web development.
