@@ -356,6 +356,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/sheet](https://github.com/segmentio/sheet) - A special modal that slides out from the right or left side of the screen.
 * [audreyr/topbar](https://github.com/audreyr/topbar) - A top bar for notifications. Dismiss it by clicking the x.
 * [yields/select](https://github.com/yields/select) - modern `<select>`
+* [yields/select-reflect](https://github.com/yields/select-reflect) - reflect `<select>` with [Select](https://github.com/yields/select) instance.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
