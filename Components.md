@@ -1565,3 +1565,4 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [alexmingoia/mixpanel](https://github.com/alexmingoia/mixpanel-component) MixPanel integration library.
 * [alexmingoia/olark](https://github.com/alexmingoia/olark-component) Olark integration library.
 * [LearnBoost/gravatar-component](https://github.com/LearnBoost/gravatar-component) Generate client-side gravatars.
+* [Bloodhound/intercom](https://github.com/bloodhound/intercom) Intercom.io library.
