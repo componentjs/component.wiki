@@ -878,6 +878,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/euclidean](https://github.com/pazguille/euclidean) – Calculates the distance between two points.
 * [bmcmahen/linear-conversion](https://github.com/bmcmahen/linear-conversion) - Simple linear conversions from one number range to another. 
 * [jonathanong/linear-partition](https://github.com/jonathanong/linear-partition) - Linear bin-packing algorithm
+* [KenanY/factorial](https://github.com/KenanY/factorial) – Get factorial of a number
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
