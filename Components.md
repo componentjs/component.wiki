@@ -1307,6 +1307,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/ask](https://github.com/pazguille/ask) - A JavaScript library to ask basic questions.
 * [ianstormtaylor/firepad](https://github.com/ianstormtaylor/firepad) - Firepad repackaged as a component.
 * [code42day/furkot-trip](https://github.com/code42day/furkot-trip) – add stops to [Furkot](http://furkot.com) trips 
+* [KenanY/is-finite](https://github.com/KenanY/is-finite) – Check if something is finite.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
