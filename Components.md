@@ -7,6 +7,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Routing](#routing)
 * [CQRS](#cqrs)
 * [Huskies](#huskies)
+* [Access Control](#access-control)
 * [Data Modelling](#data-modelling)
 * [Data Structures](#data-structures)
 * [Browser Storage](#browser-storage)
@@ -116,6 +117,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [huskies/huskies](https://github.com/huskies/huskies) – method or function processor before execution
 * [huskies/lock](https://github.com/huskies/lock) - Lock method according to options, is huskies framework's middle
 * [huskies/strict](https://github.com/huskies/strict) - strict method ,convert and validate arguments, is huskies middleware.
+
+<a name="access-control"></a>
+## [Access Control](#access-control)
+* [bloodhound/context-access](https://github.om/bloodhound/context-access) Powerful access control with a dead simple API.
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
