@@ -1308,6 +1308,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/firepad](https://github.com/ianstormtaylor/firepad) - Firepad repackaged as a component.
 * [code42day/furkot-trip](https://github.com/code42day/furkot-trip) – add stops to [Furkot](http://furkot.com) trips 
 * [KenanY/is-finite](https://github.com/KenanY/is-finite) – Check if something is finite.
+* [KenanY/is-nan](https://github.com/KenanY/is-nan) – Check if `NaN`.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
