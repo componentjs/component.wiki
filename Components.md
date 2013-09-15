@@ -120,7 +120,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="access-control"></a>
 ## [Access Control](#access-control)
-* [bloodhound/context-access](https://github.om/bloodhound/context-access) Powerful access control with a dead simple API.
+* [bloodhound/context-access](https://github.com/bloodhound/context-access) Powerful access control with a dead simple API.
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
