@@ -1,4 +1,5 @@
 - [rschmukler/component-stylus-plugin](https://github.com/rschmukler/component-stylus-plugin) — Highly configurable stylus transpiler
+- [deedubs/component-stylus](https://github.com/deedubs/component-stylus) - Configured stylus+nib compiler
 - [segmentio/component-jade](https://github.com/segmentio/component-jade) — Jade transpiler for component
 - [anthonyshort/component-string](https://github.com/anthonyshort/component-string) - Require files as strings, eg. templates.
 - [jaredhanson/component-amd](https://github.com/jaredhanson/component-amd) - Require AMD modules as scripts
