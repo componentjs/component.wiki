@@ -623,6 +623,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
 * [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel forEach + map function.
+* [jb55/async-series](https://github.com/jb55/async-series) — Ultra small async-series implementation
 * [jonathanong/array-parallel](https://github.com/jonathanong/array-parallel) – Call an array of asynchronous functions in parallel
 * [jonathanong/array-series](https://github.com/jonathanong/array-series) – Call an array of asynchronous functions in series
 * [eldargab/async-reduce](https://github.com/eldargab/async-reduce) - `reduce` function for async reductions on arrays with concurrency support as well
