@@ -1506,6 +1506,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) – CSS animation event types detection (`start`, `iteration`, `end`)
 * [anthonyshort/after-transition](https://github.com/anthonyshort/after-transition) - Fire a callback after a transition
 * [chemzqm/textillate](https://github.com/chemzqm/textillate) - Textillate.js combines some awesome libraries to provide an easy-to-use plugin for applying CSS3 animations to any text.
+
 <a name="fonts"></a>
 ## [Fonts](#fonts)
 
@@ -1515,6 +1516,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/museo](https://github.com/esundahl/museo) – Museo
 * [esundahl/museo-sans](https://github.com/esundahl/museo-sans) – Museo Sans
 * [esundahl/museo-slab](https://github.com/esundahl/museo-slab) – Museo
+* [typefaces/source-sans](https://github.com/typefaces/source-sans) - Source Sans
+* [typefaces/source-code](https://github.com/typefaces/source-code) - Source Code
 
 <a name="colors"></a>
 ## [Colors](#colors)
