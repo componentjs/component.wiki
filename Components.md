@@ -568,6 +568,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Control Flow](#control-flow)
 
 * [component/queue](https://github.com/component/queue) – job (function) queue with concurrency and timeout support
+* [hij1nx/EventEmitter2](https://github.com/hij1nx/EventEmitter2) - A nodejs event emitter implementation with namespaces, wildcards, TTL, works in the browser
 * [component/emitter](https://github.com/component/emitter) – an event emitter, similar to the one built into node
 * [anthonyshort/emitter-manager](https://github.com/anthonyshort/emitter-manager) - makes it easier to remove events from groups of emitters, useful for collections of emitters
 * [eldargab/hooks-emitter](https://github.com/eldargab/hooks-emitter) – an event emitter, but for hooks.
