@@ -809,6 +809,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/correct-email](https://github.com/ianstormtaylor/correct-email) — Correct common misspellings in an email address, based on Kicksend's Mailcheck library.
 * [jwerle/sregex](https://github.com/jwerle/sregex) - simple string regular expression that exposes matches in defined variables
 * [ianstormtaylor/case](https://github.com/ianstormtaylor/case) - Simple case detection and conversion for strings.
+* [ianstormtaylor/to-no-case](https://github.com/ianstormtaylor/to-no-case) - Remove an existing case from a string.
 * [ianstormtaylor/to-camel-case](https://github.com/ianstormtaylor/to-camel-case) - Convert a string to camel-case.
 * [ianstormtaylor/to-capital-case](https://github.com/ianstormtaylor/to-capital-case) - Convert a string to capital-case.
 * [ianstormtaylor/to-constant-case](https://github.com/ianstormtaylor/to-constant-case) - Convert a string to constant-case.
