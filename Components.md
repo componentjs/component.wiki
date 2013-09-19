@@ -808,6 +808,19 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/closest-match](https://github.com/ianstormtaylor/closest-match) — Find the closest match for a string from an array of matches, using string distance.
 * [ianstormtaylor/correct-email](https://github.com/ianstormtaylor/correct-email) — Correct common misspellings in an email address, based on Kicksend's Mailcheck library.
 * [jwerle/sregex](https://github.com/jwerle/sregex) - simple string regular expression that exposes matches in defined variables
+* [ianstormtaylor/case](https://github.com/ianstormtaylor/case) - Simple case detection and conversion for strings.
+* [ianstormtaylor/to-camel-case](https://github.com/ianstormtaylor/to-camel-case) - Convert a string to camel-case.
+* [ianstormtaylor/to-capital-case](https://github.com/ianstormtaylor/to-capital-case) - Convert a string to capital-case.
+* [ianstormtaylor/to-constant-case](https://github.com/ianstormtaylor/to-constant-case) - Convert a string to constant-case.
+* [ianstormtaylor/to-dot-case](https://github.com/ianstormtaylor/to-dot-case) - Convert a string to dot-case.
+* [ianstormtaylor/to-lower-case](https://github.com/ianstormtaylor/to-lower-case) - Convert a string to lower-case.
+* [ianstormtaylor/to-sentence-case](https://github.com/ianstormtaylor/to-sentence-case) - Convert a string to sentence-case.
+* [ianstormtaylor/to-slug-case](https://github.com/ianstormtaylor/to-slug-case) - Convert a string to slug-case.
+* [ianstormtaylor/to-snake-case](https://github.com/ianstormtaylor/to-snake-case) - Convert a string to casnakeel-case.
+* [ianstormtaylor/to-space-case](https://github.com/ianstormtaylor/to-space-case) - Convert a string to space-case.
+* [ianstormtaylor/to-title-case](https://github.com/ianstormtaylor/to-title-case) - Convert a string to title-case.
+* [ianstormtaylor/to-upper-case](https://github.com/ianstormtaylor/to-upper-case) - Convert a string to upper-case.
+* [ianstormtaylor/to-inverse-case](https://github.com/ianstormtaylor/to-inverse-case) - Inverse the case of a string.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
