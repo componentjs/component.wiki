@@ -1118,6 +1118,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component-has/textarea-placeholder](https://github.com/component-has/textarea-placeholder) - `true` if textarea placeholder is supported by the browser.
 * [component-has/placeholder](https://github.com/component-has/placeholder) - `true` if placeholder attribute is supported in textarea and input elements.
 * [jb55/has-webgl](https://github.com/jb55/has-webgl) – detects if the browser supports webgl
+* [jb55/has-box-sizing](https://github.com/jb55/has-box-sizing) - detects if the browsers supports box-sizing
+* [jb55/is-box-sizing-reliable](https://github.com/jb55/is-box-sizing-reliable) - checks to see if box-sizing is reliable
 * [anthonyshort/has-transitions](https://github.com/anthonyshort/has-transitions) - Detect support for transitions
 * [anthonyshort/has-animations](https://github.com/anthonyshort/has-animations) - Detect support for animations
 * [component/has-canvas-jpeg](https://github.com/component/has-canvas-jpeg) – check if toDataURL() supports jpegs
