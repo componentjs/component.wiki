@@ -364,6 +364,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [audreyr/topbar](https://github.com/audreyr/topbar) - A top bar for notifications. Dismiss it by clicking the x.
 * [yields/select](https://github.com/yields/select) - modern `<select>`
 * [yields/select-reflect](https://github.com/yields/select-reflect) - reflect `<select>` with [Select](https://github.com/yields/select) instance.
+* [hkjels/input-search](https://github.com/hkjels/input-search) - A clever, animated, search input-field.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
