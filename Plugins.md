@@ -16,3 +16,4 @@
 - [segmentio/component-markdown](https://github.com/segmentio/component-markdown) - Compile Markdown templates and make them available as Javascript strings.
 - [segmentio/component-html](https://github.com/segmentio/component-html) - Make HTML templates available as Javascript strings.
 - [gingkoapp/component-minify](https://github.com/gingkoapp/component-minify) - Minify js/css output with uglify-js and clean-css
+- [hkjels/autoprefixer](https://github.com/hkjels/component-autoprefixer) - Adds vendor-prefixes to your styles
