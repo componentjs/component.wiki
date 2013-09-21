@@ -624,6 +624,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/tree-emit](https://github.com/stagas/tree-emit) - Emit events to every listener in object tree.
 * [kaerus-component/uP](https://github.com/kaerus-component/uP) – A+ compliant micro Promise
 * [scttnlsn/listenable](https://github.com/scttnlsn/listenable) - Add event handler tracking to an object
+* [philbooth/trier.js](https://github.com/philbooth/trier.js) – Because everyone loves a trier! Conditional and repeated function invocation.
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
