@@ -38,3 +38,8 @@
 ## Versioning
  
   Use the `<major>.<minor>.<patch>` convention with [semver](http://semver.org/), for example "1.2.0", not "v1.2.0" etc. Bump `<patch>` when only fixes are applied, bump `<minor>` when fixes and/or features are added, and bump `<major>` for any combination of the former and changes that break compatibility with previous releases.
+
+## Preview
+
+  Having to try components to distinguish them can often be tedious. Create a Github-page with an example of your component in use.
+
