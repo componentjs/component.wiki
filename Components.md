@@ -173,6 +173,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="browser-storage"></a>
 ## [Browser Storage](#browser-storage)
 
+* [wejendorp/local-collection](https://github.com/wejendorp/local-collection) - localStorage powered collections for component/model.
 * [marcuswestin/store.js](https://github.com/marcuswestin/store.js) – localStorage wrapper for all browsers without using cookies or flash
 * [nbubna/store](https://github.com/nbubna/store) - A better way to use localStorage and sessionStorage (JSON, namespacing, extensions, etc)
 * [js-coder/loStorage.js](https://github.com/js-coder/loStorage.js) – Client-side storage the way it should be: Store arrays, plain objects and primitives using localStorage
