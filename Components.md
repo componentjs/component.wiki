@@ -1337,6 +1337,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [KenanY/is-nan](https://github.com/KenanY/is-nan) – Check if `NaN`.
 * [calvinmetcalf/catiline](https://github.com/calvinmetcalf/catiline) JavaScript library to take the pain out of web workers.
 * [calvinmetcalf/setImmediate](https://github.com/calvinmetcalf/setImmediate) A cross-browser implementation of the new setImmediate API.
+* [petrofeed/legit](https://github.com/petrofeed/legit) An easy to use validation library that works well with Backbone.js (although it doesn't require that you use Backbone).
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
