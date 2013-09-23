@@ -1591,6 +1591,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [hugojosefson/require-all-for-angular-modules](https://github.com/hugojosefson/require-all-for-angular-modules) – Requires all `*-for-angular` modules, so we know they have all registered themselves to angular, without specifying each one separately.
 * [hugojosefson/image-url-for-angular](https://github.com/hugojosefson/image-url-for-angular) – AngularJS directive for validating and figuring out width/height from an image url.
 * [hugojosefson/apply-safely-for-angular](https://github.com/hugojosefson/apply-safely-for-angular) – Calls `fn` with or without `scope.$apply()`, depending on if current thread is already inside `$apply()`. For AngularJS.
+* [angular-ui/ui-router](https://github.com/angular-ui/ui-router) – AngularJS module for routing and state management, by the AngularUI team (available as a Component as of 0.3.0)
+
 
 <a name="localization"></a>
 ## [Localization](#localization)
