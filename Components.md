@@ -169,6 +169,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [wryk/set](https://github.com/wryk/set) - es6 like set data structure
 * [wryk/map](https://github.com/wryk/map) - es6 like map data structure
 * [wryk/hash](https://github.com/wryk/hash) - es6 like map data structure with only string-based keys
+* [smagch/simple-lru](https://github.com/smagch/simple-lru) - minimal LRU cache implementation
 
 <a name="browser-storage"></a>
 ## [Browser Storage](#browser-storage)
