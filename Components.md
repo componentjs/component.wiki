@@ -1535,6 +1535,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kewah/css-animation-event-types](https://github.com/kewah/css-animation-event-types) – CSS animation event types detection (`start`, `iteration`, `end`)
 * [anthonyshort/after-transition](https://github.com/anthonyshort/after-transition) - Fire a callback after a transition
 * [chemzqm/textillate](https://github.com/chemzqm/textillate) - Textillate.js combines some awesome libraries to provide an easy-to-use plugin for applying CSS3 animations to any text.
+* [visionmedia/move.js](https://github.com/visionmedia/move.js) - CSS3 JavaScript animation framework.
 
 <a name="fonts"></a>
 ## [Fonts](#fonts)
