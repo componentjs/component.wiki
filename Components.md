@@ -643,6 +643,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [es128/async-waterfall](https://github.com/es128/async-waterfall) — Simple, isolated async waterfall. The results of each task are passed in to the next one.
 * [chemzqm/parallel](https://github.com/chemzqm/parallel) - A simple way for management of parallel async/sync callbacks, works on both nodejs and browser.
 * [chemzqm/serial](https://github.com/chemzqm/serial) - A simple way for management of serial async/sync callbacks, works on both nodejs and browser.
+* [stagas/async-map](https://github.com/stagas/async-map) - Asynchronous map.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
