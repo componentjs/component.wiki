@@ -639,6 +639,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jonathanong/array-series](https://github.com/jonathanong/array-series) – Call an array of asynchronous functions in series
 * [eldargab/async-reduce](https://github.com/eldargab/async-reduce) - `reduce` function for async reductions on arrays with concurrency support as well
 * [es128/async-waterfall](https://github.com/es128/async-waterfall) — Simple, isolated async waterfall. The results of each task are passed in to the next one.
+* [chemzqm/parallel](https://github.com/chemzqm/parallel) - A simple way for management of parallel async call, test covered on both nodejs and browser.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
