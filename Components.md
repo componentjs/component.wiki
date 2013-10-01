@@ -572,6 +572,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/stringify-attrs](https://github.com/stagas/stringify-attrs) - Html attributes serializer.
 * [jwerle/to-csv](https://github.com/jwerle/to-csv) - Convert objects to CSV format
 * [sindresorhus/srcset](https://github.com/sindresorhus/srcset) - Parse and stringify the HTML `<img>` srcset attribute
+* [yields/ago](https://github.com/yields/ago) - `ago(Date(now - 1e3)) => "a second ago"`.
 
 
 <a name="wiki-control-flow"></a>
