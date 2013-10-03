@@ -1103,6 +1103,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [rich-harris/ractive](https://github.com/rich-harris/ractive) – Next-generation DOM manipulation
 * [components/handlebars.js](https://github.com/components/handlebars.js) - Handlebars templates
 * [scttnlsn/reactable](https://github.com/scttnlsn/reactable) - Add reactive element to an object
+* [yuanchuan/tiny-template](https://github.com/yuanchuan/tiny-template) - A tiny template engine without using `eval` or `new Function`
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
