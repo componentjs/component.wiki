@@ -371,6 +371,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/select-reflect](https://github.com/yields/select-reflect) - reflect `<select>` with [Select](https://github.com/yields/select) instance.
 * [hkjels/input-search](https://github.com/hkjels/input-search) - A clever, animated, search input-field.
 * [alexmingoia/reactive-table](https://github.com/alexmingoia/reactive-table) - Create a reactive table from a given collection and view. Each row in the table is created by applying the view to each model, and then passing that to reactive.
+* [jheytompkins/wheel](https://github.com/jheytompkins/wheel) - An animated wheel/carousel component that can be populated with a DOM structure or from passing in an array of elements. Can be configured to roll vertically or horizontally.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
