@@ -57,6 +57,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [learnboost/jsonp](https://github.com/learnboost/jsonp) – super simple JSONP client
 * [ForbesLindesay/ajax](https://github.com/ForbesLindesay/ajax) – jQuery style ajax in a component form without the huge dependencies
+* [jakutis/httpinvoke](https://github.com/jakutis/httpinvoke) - supports promises, binary files and progress events, a wide range of browser versions, nicely treats HTTP status codes
 * [visionmedia/superagent](https://github.com/visionmedia/superagent) – simple fluent HTTP client
 * [Swatinem/superagent-queue](https://github.com/Swatinem/superagent-queue) – Multiple concurrent queues for superagent
 * [ForbesLindesay/submit](https://github.com/ForbesLindesay/submit) – submit a multi-part form and get progress events
