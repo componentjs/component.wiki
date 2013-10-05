@@ -649,6 +649,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [chemzqm/parallel](https://github.com/chemzqm/parallel) - A simple way for management of parallel async/sync callbacks, works on both nodejs and browser.
 * [chemzqm/serial](https://github.com/chemzqm/serial) - A simple way for management of serial async/sync callbacks, works on both nodejs and browser.
 * [stagas/async-map](https://github.com/stagas/async-map) - Asynchronous map.
+* [wilsonpage/fastdom](http://github.com/wilsonpage/fastdom) - Eliminates 'Layout Thrashing' by batching DOM read/write operations.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
