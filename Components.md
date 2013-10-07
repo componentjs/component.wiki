@@ -1564,6 +1564,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [esundahl/museo-slab](https://github.com/esundahl/museo-slab) – Museo
 * [typefaces/source-sans](https://github.com/typefaces/source-sans) - Source Sans
 * [typefaces/source-code](https://github.com/typefaces/source-code) - Source Code
+* [typefaces/fira-sans](https://github.com/typefaces/fira-sans) - Fira Sans
+* [typefaces/fira-mono](https://github.com/typefaces/fira-mono) - Fira Mono
 
 <a name="colors"></a>
 ## [Colors](#colors)
