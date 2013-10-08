@@ -195,6 +195,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
+
+* [jheytompkins/wheel](https://github.com/jheytompkins/wheel) - An animated wheel/carousel component that can be populated with a DOM structure or from passing in an array of elements. Can be configured to roll vertically or horizontally.
+* [jheytompkins/formation](https://github.com/jheytompkins/formation) - A configurable animated form component using configurable CSS animations to navigate through form fields.
 * [brighthas/line-number](https://github.com/brighthas/line-number) - html's code tag convert to have line number table tag.
 * [brighthas/editor](https://github.com/brighthas/editor) – HTML5 simple editor , graffiti / bold / image
 * [brighthas/graffiti](https://github.com/brighthas/graffiti) – HTML5 graffiti component.  
@@ -373,7 +376,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/select-reflect](https://github.com/yields/select-reflect) - reflect `<select>` with [Select](https://github.com/yields/select) instance.
 * [hkjels/input-search](https://github.com/hkjels/input-search) - A clever, animated, search input-field.
 * [alexmingoia/reactive-table](https://github.com/alexmingoia/reactive-table) - Create a reactive table from a given collection and view. Each row in the table is created by applying the view to each model, and then passing that to reactive.
-* [jheytompkins/wheel](https://github.com/jheytompkins/wheel) - An animated wheel/carousel component that can be populated with a DOM structure or from passing in an array of elements. Can be configured to roll vertically or horizontally.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -1478,6 +1480,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="css-animations"></a>
 ## [CSS Animations](#css-animations)
 
+
+* [jheytompkins/animate](https://github.com/jheytompkins/animate) - A component version of [animate.css](http://daneden.me/animate/).
 * [component/translate](https://github.com/component/translate) – Hardware accelerated translations with fallback support
 * [mciparelli/animate](https://github.com/mciparelli/animate) – Component for handling CSS3 animations easily with Javascript
 * [esundahl/animations](https://github.com/esundahl/animations) – Collection of CSS3 animations
