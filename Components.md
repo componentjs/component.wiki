@@ -844,6 +844,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/to-title-case](https://github.com/ianstormtaylor/to-title-case) - Convert a string to title-case.
 * [ianstormtaylor/to-upper-case](https://github.com/ianstormtaylor/to-upper-case) - Convert a string to upper-case.
 * [ianstormtaylor/to-inverse-case](https://github.com/ianstormtaylor/to-inverse-case) - Inverse the case of a string.
+* [sindresorhus/slash](https://github.com/sindresorhus/slash) - Convert Windows backslash paths to slash paths
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
@@ -1233,7 +1234,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [elving/wait](https://github.com/elving/wait) – Syntactic sugar for setTimeout and setInterval
 * [DamonOehlman/geojs](https://github.com/DamonOehlman/geojs) – Simple Geospatial Types and Tools for Javascript
 * [DamonOehlman/addressit](https://github.com/DamonOehlman/addressit) – Freeform Street Address Parser 
-* [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) – Algorithmically equivalent but more Javascripty version of the Washington $1 Unistroke Regognizer
+* [DamonOehlman/unistroke](https://github.com/DamonOehlman/unistroke) – Algorithmically equivalent but more Javascripty version of the Washington  Unistroke Regognizer
 * [DamonOehlman/matchme](https://github.com/DamonOehlman/matchme) – Simple Object Query Language
 * [btknorr/bootstrap](https://github.com/btknorr/bootstrap) – Component version of the full twitter bootstrap framework
 * [layerssss/todc-bootstrap](https://github.com/layerssss/todc-bootstrap) – Google-styled theme for Twitter Bootstrap.
