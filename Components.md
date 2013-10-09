@@ -923,6 +923,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jonathanong/linear-partition](https://github.com/jonathanong/linear-partition) - Linear bin-packing algorithm
 * [KenanY/factorial](https://github.com/KenanY/factorial) – Get factorial of a number
 * [jprichardson/least-squares](https://github.com/jprichardson/least-squares) - linear least squares regression analysis
+* [bmcmahen/scale-to-bounds](https://github.com/bmcmahen/scale-to-bounds) - scale to maximum dimensions while maintaining the original aspect ratio. 
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
