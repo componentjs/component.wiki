@@ -1254,6 +1254,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [carlmw/widget-init](http://github.com/carlmw/widget-init) – Initialise widgets through the DOM
 * [topcoat/topcoat](https://github.com/topcoat/topcoat) – TopCoat theme
 * [pazguille/viewport](https://github.com/pazguille/viewport/) – Gets the dimensions of the Viewport and beyond
+* [bmcmahen/viewport](https://github.com/bmcmahen/viewport) - Simple cross-browser viewport dimensions.
 * [gjohnson/uuid](https://github.com/gjohnson/uuid) – Generates a v4 uuid
 * [matthewmueller/uid](https://github.com/matthewmueller/uid) – Generates a uid of any length
 * [yields/visibility](https://github.com/yields/visibility) – Sane page visibility API
