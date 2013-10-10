@@ -847,6 +847,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/to-upper-case](https://github.com/ianstormtaylor/to-upper-case) - Convert a string to upper-case.
 * [ianstormtaylor/to-inverse-case](https://github.com/ianstormtaylor/to-inverse-case) - Inverse the case of a string.
 * [sindresorhus/slash](https://github.com/sindresorhus/slash) - Convert Windows backslash paths to slash paths
+* [rabidmachine9/reverse-regex](https://github.com/rabidmachine9/reverse-regex) - Produce valid strings from regex
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
