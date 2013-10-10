@@ -1300,6 +1300,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [marcelklehr/toposort](https://github.com/marcelklehr/toposort) – Topologically sort directed acyclic graphs (such as dependency lists).
 * [marcelklehr/changesets](https://github.com/marcelklehr/changesets) – The all-in-one changeset library for node.js including operational transformation!
 * [yields/prevent](https://github.com/yields/prevent) – Cross-browser `.preventDefault()`.
+* [bmcmahen/target](https://github.com/bmcmahen/target) - Cross-browser `e.target()`.
 * [yields/stop](https://github.com/yields/stop) – Cross-browser `.stopPropagation()`.
 * [yields/is-touch](https://github.com/yields/is-touch) – Check if touch is supported.
 * [benatkin/codemirror](https://github.com/benatkin/codemirror) – a syntax highlighting editor for browsers
