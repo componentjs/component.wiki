@@ -6,3 +6,4 @@
   - [set](//github.com/jkroso/component-set) - add a dependency to your json
   - [render](//github.com/Frapwings/component-render) - Render html file from template file for component
   - [assets](//github.com/anthonyshort/component-assets) - Easily add all your scripts, styles, images and files to your component.json file
+  - [outdated](//github.com/ianstormtaylor/component-outdated) - list outdated dependencies
