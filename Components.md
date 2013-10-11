@@ -866,6 +866,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [nmussy/readint](https://github.com/nmussy/readint) – Localized written number parsing
 * [marcusandre/zeroize](https://github.com/marcusandre/zeroize) – Prepend numbers with a leading-zero
 * [helplet/number-range](https://github.com/helplet/number-range) – Make sure a number is in range
+* [jprichardson/stochasm](https://github.com/jprichardson/stochasm) - Generate stochastic (random) functions governed by the normal distribution.
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
