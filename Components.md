@@ -153,6 +153,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [scttnlsn/listable](https://github.com/scttnlsn/listable) - Add an ordered list of items to on object
 * [treygriffith/model-setters](https://github.com/treygriffith/model-setters) - Create custom getters and setters for Model attributes.
 * [wejendorp/model-dirty](https://github.com/wejendorp/model-dirty) - Make model send only dirty fields on save/update.
+* [btd/moco](https://github.com/btd/moco) - Small idiomatic model and collection for modern browsers.
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
