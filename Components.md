@@ -930,6 +930,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jprichardson/least-squares](https://github.com/jprichardson/least-squares) - linear least squares regression analysis
 * [bmcmahen/scale-to-bounds](https://github.com/bmcmahen/scale-to-bounds) - scale to maximum dimensions while maintaining the original aspect ratio. 
 * [jonathanong/cumulative-moving-average](https://github.com/jonathanong/cumulative-moving-average)
+* [jonathanong/wilson-score](https://github.com/jonathanong/wilson-score) - better than just averages
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
