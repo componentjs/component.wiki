@@ -952,6 +952,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/trace](https://github.com/component/trace) – client-side tracing for performance analysis in production 
 * [component/network](https://github.com/component/network) – measure network latency to make dynamic adjustments to the content served
 * [whirlibulf/stats.js](https://github.com/whirlibulf/stats.js) - mrdoob's stats.js as a component
+* [lsvx/postpone](https://github.com/lsvx/postpone) - postpone the loading of resources that are not visible on screen
 
 <a name="wiki-webgl"></a>
 ## [WebGL](#webgl)
