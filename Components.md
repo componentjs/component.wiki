@@ -1433,6 +1433,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kelonye/ember](https://github.com/kelonye/ember) – Ember
 * [kelonye/ember-data](https://github.com/kelonye/ember-data) – Ember data
 * [kelonye/ember-validate](https://github.com/kelonye/ember-validate) – Ember validate
+* [joinspoton/ember-calendar](https://github.com/joinspoton/ember-calendar) - ember-calendar
 
 <a name="wiki-foundation"></a>
 ## [Foundation](#foundation)
