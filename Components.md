@@ -158,7 +158,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
 
-* [brighthas/tree-data](https://github.com/brighthas/tree-data) – tree data structure for javascript.
+* [brighthas/tree-node](https://github.com/brighthas/tree-node) – Tree Node link HTML Node.
 * [component/set](https://github.com/component/set) – create sets
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) – create frequency lists
 * [publicclass/stash](https://github.com/publicclass/stash) – a dense stash of values
