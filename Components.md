@@ -765,6 +765,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pazguille/shuffle-array](https://github.com/pazguille/shuffle-array) – Randomize the order of the elements in a given array.
 * [marcusandre/unite](https://github.com/marcusandre/unite) – Easily merge arrays into one.
 * [helplet/array-range](https://github.com/helplet/array-range) – Python-like range(from, to, steps) to fill arrays.
+* [jprichardson/rr](https://github.com/jprichardson/rr) - iterate an array round robin
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
