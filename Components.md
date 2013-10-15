@@ -1105,6 +1105,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yyolk/random-border-style](https://github.com/yyolk/random-border-style) – Return a random CSS `border-style`
 * [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
 * [stagas/vendor](https://github.com/stagas/vendor) - Set a css style property with vendor prefixes.
+* [jeffcarp/fungible](https://github.com/jeffcarp/fungible) - A simple collection of base CSS classes that let you scaffold HTML pages without writing CSS.
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
