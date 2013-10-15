@@ -154,6 +154,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [treygriffith/model-setters](https://github.com/treygriffith/model-setters) - Create custom getters and setters for Model attributes.
 * [wejendorp/model-dirty](https://github.com/wejendorp/model-dirty) - Make model send only dirty fields on save/update.
 * [btd/moco](https://github.com/btd/moco) - Small idiomatic model and collection for modern browsers.
+* [ericgj/json-schema-suite](https://github.com/ericgj/json-schema-suite) - JSON (Hyper)-Schema tools suite
+* [ericgj/json-schema-agent](https://github.com/ericgj/json-schema-agent) - JSON (Hyper)-Schema http agent
+* [ericgj/json-schema-valid](https://github.com/ericgj/json-schema-valid) - JSON Schema validator (v4)
+* [ericgj/json-schema-core](https://github.com/ericgj/json-schema-core) - JSON Schema core data structures
+* [ericgj/json-schema-hyper](https://github.com/ericgj/json-schema-hyper) - JSON Schema hypermedia data structures
+* [ericgj/json-schema-uri](https://github.com/ericgj/json-schema-uri) - JSON Schema URI parsing
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
