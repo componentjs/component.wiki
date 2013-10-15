@@ -916,6 +916,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/obj-case](https://github.com/segmentio/obj-case) - Work with objects of different cased keys.
 * [eivindfjeldstad/dot](https://github.com/eivindfjeldstad/dot) - Get and set nested object properties with a string path
 * [lisandropodesta/type-tool](https://github.com/lisandropodesta/type-tool) – Flexible type checking
+* [cristiandouce/merge-util](https://github.com/cristiandouce/merge-util) – Deep merge object utility
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
