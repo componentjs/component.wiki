@@ -196,10 +196,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
-
+* [jheytompkins/draggable](https://github.com/jheytompkins/draggable) - Make your element draggable by simply creating a new draggable with the element passed in. Can be configured to snap to elements, be contained or show ghosting.
+* [jheytompkins/resizable](https://github.com/jheytompkins/resizable) - Make your element resizable by simply by creating a new resizable with the element passed in. Can be configured to resize in configured directions that can be changed dynamically.
 * [jheytompkins/wheel](https://github.com/jheytompkins/wheel) - An animated wheel/carousel component that can be populated with a DOM structure or from passing in an array of elements. Can be configured to roll vertically or horizontally.
 * [jheytompkins/formation](https://github.com/jheytompkins/formation) - A configurable animated form component using configurable CSS animations to navigate through form fields.
-* [jheytompkins/draggable](https://github.com/jheytompkins/draggable) - Make your element draggable by simply creating a new draggable with the element passed in.
 * [brighthas/line-number](https://github.com/brighthas/line-number) - html's code tag convert to have line number table tag.
 * [brighthas/editor](https://github.com/brighthas/editor) – HTML5 simple editor , graffiti / bold / image
 * [brighthas/graffiti](https://github.com/brighthas/graffiti) – HTML5 graffiti component.  
