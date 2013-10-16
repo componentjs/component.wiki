@@ -9,3 +9,4 @@
   - [size](//github.com/ianstormtaylor/component-size) - list the file sizes of all dependencies.
   - [outdated](//github.com/ianstormtaylor/component-outdated) - list outdated dependencies.
   - [update](//github.com/ianstormtaylor/component-update) - update outdated dependencies.
+  - [bundle](/yields/component-bundle) - separate builds for multi page apps.
