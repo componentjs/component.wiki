@@ -1388,6 +1388,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [petrofeed/legit](https://github.com/petrofeed/legit) An easy to use validation library that works well with Backbone.js (although it doesn't require that you use Backbone).
 * [gingkoapp/object-id](https://github.com/gingkoapp/object-id) Generates unique MongoDB's ObjectId
 * [cristiandouce/timeago](https://github.com/critiandouce/timeago) Simple timeago component with moment.js i18n support
+* [ianstormtaylor/mailto](https://github.com/ianstormtaylor/mailto) - Programmatically open the user's email client.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
