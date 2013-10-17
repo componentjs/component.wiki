@@ -938,12 +938,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [KenanY/lcm](https://github.com/KenanY/lcm) – Least common multiple
 * [pazguille/euclidean](https://github.com/pazguille/euclidean) – Calculates the distance between two points.
 * [bmcmahen/linear-conversion](https://github.com/bmcmahen/linear-conversion) - Simple linear conversions from one number range to another. 
-* [jonathanong/linear-partition](https://github.com/jonathanong/linear-partition) - Linear bin-packing algorithm
+* [math-utils/linear-partition](https://github.com/math-utils/linear-partition) - Linear bin-packing algorithm
 * [KenanY/factorial](https://github.com/KenanY/factorial) – Get factorial of a number
 * [jprichardson/least-squares](https://github.com/jprichardson/least-squares) - linear least squares regression analysis
 * [bmcmahen/scale-to-bounds](https://github.com/bmcmahen/scale-to-bounds) - scale to maximum dimensions while maintaining the original aspect ratio. 
-* [jonathanong/cumulative-moving-average](https://github.com/jonathanong/cumulative-moving-average)
-* [jonathanong/wilson-score](https://github.com/jonathanong/wilson-score) - better than just averages
+* [math-utils/cumulative-moving-average](https://github.com/math-utils/cumulative-moving-average)
+* [math-utils/wilson-score](https://github.com/math-utils/wilson-score) - better than just averages
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
@@ -1074,9 +1074,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [visionmedia/styl](https://github.com/visionmedia/styl) – css preprocessor built on rework
 * [visionmedia/rework](https://github.com/visionmedia/rework) – css preprocessor
 * [visionmedia/rework-mixins](https://github.com/visionmedia/rework-mixins) – rework mixins
-- [rework-move-media](https://github.com/jonathanong/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
-- [rework-inherit](https://github.com/jonathanong/rework-inherit) - More robust rule extending
-- [rework-variables](https://github.com/jonathanong/rework-variables) - Variable support using `$`s
+- [rework-move-media](https://github.com/reworkcss/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
+- [rework-inherit](https://github.com/reworkcss/rework-inherit) - More robust rule extending
+- [rework-variables](https://github.com/reworkcss/rework-variables) - Variable support using `$`s
 - [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
 * [microjs/css](https://github.com/microjs/css) – Edit css using JavaScript on the client
 * [component/live-css](https://github.com/component/live-css) – see css changes as they happen in development
