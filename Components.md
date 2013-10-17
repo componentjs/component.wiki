@@ -945,7 +945,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/scale-to-bounds](https://github.com/bmcmahen/scale-to-bounds) - scale to maximum dimensions while maintaining the original aspect ratio. 
 * [math-utils/cumulative-moving-average](https://github.com/math-utils/cumulative-moving-average)
 * [math-utils/wilson-score](https://github.com/math-utils/wilson-score) - better than just averages
-
+* [math-utils/area-polygon](https://github.com/math-utils/area-polygon) - calculate the area of a simple 2D polygon given its vertices
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
 
