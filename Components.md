@@ -1390,6 +1390,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [gingkoapp/object-id](https://github.com/gingkoapp/object-id) Generates unique MongoDB's ObjectId
 * [cristiandouce/timeago](https://github.com/critiandouce/timeago) Simple timeago component with moment.js i18n support
 * [ianstormtaylor/mailto](https://github.com/ianstormtaylor/mailto) - Programmatically open the user's email client.
+* [yields/lru-cache](https://github.com/yields/lru-cache) - lru cache.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
