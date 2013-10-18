@@ -4,3 +4,4 @@ When building something you should be able to see the product as you work, and w
 * __[sublime-component](https://gist.github.com/4700806)__ - a tiny plugin for [st3](http://www.sublimetext.com/). runs `make` on `post_save`.
 * __[watch](https://github.com/visionmedia/watch)__ - periodically execute a command
 * __[sublime-reload](https://github.com/yields/st3-refresh-on-save)__ - reloads all styles on sublime post save, this works on safari, chrome and chrome canary. works only on macs.
+* __[calce/packrat](https://github.com/calce/packrat)__ - Watch and rebuild components, live css update on css file changes or reload page on js file changes.
