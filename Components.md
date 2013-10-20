@@ -1030,6 +1030,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jprichardson/d3-dragrect](https://github.com/jprichardson/d3-dragrect) - a D3 behavior to create rectangles upon dragging
 * [jprichardson/d3-chart](https://github.com/jprichardson/d3-chart) - a simple D3.js chart that supports scatter, bar, and line
 * [jprichardson/d3-measure-text](https://github.com/jprichardson/d3-measure-text) - measure the the width and height of SVG text
+* [yields/svg-create](https://github.com/yields/svg-create) - create svg elements.
 
 <a name="wiki-shims"></a>
 ## [Shims](#shims)
