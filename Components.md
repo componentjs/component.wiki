@@ -1443,6 +1443,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/backbone-pflock](https://github.com/manuelstofer/backbone-pflock) –  Two way data bindings adapter for Pflock
 * [smagch/backbone](https://github.com/smagch/backbone) - Backbone with no explicit dependencies specified.
 * [sonicradish/backbone.marionette](https://github.com/sonicradish/backbone.marionette) - Backbone.Marionette component
+* [gingkoapp/backbone-component](https://github.com/gingkoapp/backbone-component) - Abstraction for Backbone.js to encapsulate some functionality to independent module.
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
