@@ -417,6 +417,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [microjs/DOMinate](https://github.com/microjs/DOMinate) – parse json to create DOM elements
 * [component/escape-html](https://github.com/component/escape-html) – escape HTML entities in a string
 * [component/classes](https://github.com/component/classes) – cross-browser element class manipulation (add, remove, toggle, etc)
+* [gingkoapp/fast-classes](https://github.com/gingkoapp/fast-classes) - async and fast elements class manipulations
 * [component/zest](https://github.com/component/zest) – a fast, lightweight, and extensible CSS selector engine
 * [component/query](https://github.com/component/query) – unified dom query interface with fallback support
 * [component/query-zest](https://github.com/component/query-zest) – zest support for `query`
