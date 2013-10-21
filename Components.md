@@ -1353,7 +1353,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/offline](https://github.com/juliangruber/offline) – Check if offline.
 * [juliangruber/jsp](https://github.com/juliangruber/jsp) – A nicer JSON.parse() with convenient error handling.
 * [matthewmueller/qr-code](https://github.com/MatthewMueller/qr-code) - Easily create QR codes
-* [jonathanong/github-buttons](https://github.com/jonathanong/github-buttons) - GitHub watch/follow/fork buttons
+* [component/github-buttons](https://github.com/component/github-buttons) - GitHub watch/follow/fork buttons
 * [yields/scan-html](https://github.com/yields/scan-html) - tiny html lexer.
 * [yields/dom](https://github.com/yields/dom) - create dom like structure from html string.
 * [hugojosefson/update-bower-from-component](https://github.com/hugojosefson/update-bower-from-component) – Updates or creates `bower.json` based on `repo`, `version` and `main` in `component.json`.
