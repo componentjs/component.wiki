@@ -559,7 +559,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stephenmathieson/rndid](https://github.com/stephenmathieson/rndid) - generate a guaranteed unique id 
 * [stephenmathieson/normalize](https://github.com/stephenmathieson/normalize) - Event normalization
 * [juliangruber/container-el](https://github.com/juliangruber/container-el) – A container element.
-* [discore/in-viewport](https://github.com/discore/in-viewport) - Check if an element is inside the viewport.
+* [component/in-viewport](https://github.com/component/in-viewport) - Check if an element is inside the viewport.
 * [jkroso/flowtype](//github.com/jkroso/flowtype) - keep font-size in proportion with its containers size
 * [jkroso/top-most](//github.com/jkroso/top-most) - respond to the top most visible DOM element in a collection
 * [jkroso/presenter](//github.com/jkroso/presenter) - a "view" class, as in MVC view, with a nice sub-class factory API
