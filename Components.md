@@ -839,6 +839,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [mathiasbynens/esrever](https://github.com/mathiasbynens/esrever) – Esrever is a Unicode-aware string reverser written in JavaScript. It allows you to easily reverse any string of Unicode symbols, while handling combining marks and astral symbols just fine.
 * [bestiejs/punycode.js](https://github.com/bestiejs/punycode.js) – A robust Punycode converter that fully complies to RFC 3492 and RFC 5891, and works on nearly all JavaScript platforms. 
 * [mathiasbynens/utf8.js](https://github.com/mathiasbynens/utf8.js) – A well-tested UTF-8 encoder/decoder in JavaScript.
+* [mathiasbynens/strip-combining-marks](https://github.com/mathiasbynens/strip-combining-marks) - Easily remove Unicode combining marks from strings.
 * [eldargab/translit](https://github.com/eldargab/translit) - Text transliteration util
 * [eldargab/print.js](https://github.com/eldargab/print.js) - Format function for printing html, urls, etc 
 * [segmentio/top-domain](https://github.com/segmentio/top-domain) — Finds the "top" domain for a given URL.
