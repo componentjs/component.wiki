@@ -1071,6 +1071,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [geraintluff/tv4](https://github.com/geraintluff/tv4) - Validate objects using JSON Schema draft v4
 * [ianstormtaylor/create-event](https://github.com/ianstormtaylor/create-event) — Create an event object cross browser.
 * [ianstormtaylor/trigger-event](https://github.com/ianstormtaylor/trigger-event) — Programmatically trigger an event on an element cross browser.
+* [jprichardson/terst](https://github.com/jprichardson/terst) - Testing component with a terse syntax.
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
