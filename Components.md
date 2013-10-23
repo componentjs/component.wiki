@@ -569,6 +569,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cristiandouce/replace-with](https://github.com/cristiandouce/replace-with) - Document `replaceWith()` utility.
 * [anthonyshort/dom-walk](https://github.com/anthonyshort/dom-walk) - Walk down a DOM tree
 * [yields/visit-nodes](https://github.com/yields/visit-nodes) - Visit all nodes within `node`.
+* [cristiandouce/sizzle](https://github.com/cristiandouce/sizzle) - A sizzlin' hot selector engine by jquery team.
+* [cristiandouce/query](https://github.com/cristiandouce/query) - X-Browser DOM element query supported by jquery/sizzle.
 * [stephenmathieson/is-focusable](https://github.com/stephenmathieson/is-focusable) - Check if a new can receive focus
 * [code42day/hilo](https://github.com/code42day/hilo) - Add CSS classes depending on scroll position
 
