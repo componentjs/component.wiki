@@ -202,6 +202,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
+* [jheytompkins/display](https://github.com/jheytompkins/display) - A UI component for displaying different types of content in your web applications/sites. Animated and configurable with themes.
 * [jheytompkins/draggable](https://github.com/jheytompkins/draggable) - Make your element draggable by simply creating a new draggable with the element passed in. Can be configured to snap to elements, be contained or show ghosting.
 * [jheytompkins/resizable](https://github.com/jheytompkins/resizable) - Make your element resizable by simply by creating a new resizable with the element passed in. Can be configured to resize in configured directions that can be changed dynamically.
 * [jheytompkins/wheel](https://github.com/jheytompkins/wheel) - An animated wheel/carousel component that can be populated with a DOM structure or from passing in an array of elements. Can be configured to roll vertically or horizontally.
@@ -1651,6 +1652,16 @@ The eventual goal of components is that you use only the pieces that you need, n
  * [colinf/darktone-tip](https://github.com/colinf/darktone-tip) – dark tone tip theme
  * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) – darktone popover theme
  * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) – dark tone calendar theme
+
+### [Display component](https://github.com/jheytompkins/display) themes
+
+ * [side-slide](https://github.com/jheytompkins/display-side-slide.theme) - Side sliding theme for display.
+ * [top-slide](https://github.com/jheytompkins/display-top-slide.theme) - Top sliding theme for display.
+ * [carousel](https://github.com/jheytompkins/display-carousel.theme) - Carousel theme for display.
+ * [vertical-carousel](https://github.com/jheytompkins/display-vertical-carousel.theme) - Vertical carousel theme for display.
+ * [scaled-gallery](https://github.com/jheytompkins/display-scaled-gallery.theme) - Scaled gallery theme for display.
+ * [scaled-gallery-less](https://github.com/jheytompkins/display-scaled-gallery-less.theme) - Reduced scaled gallery theme for display.
+ * [bridge](https://github.com/jheytompkins/display-bridge.theme) - Bridge theme for display.
 
 <a name="angularjs"></a>
 ## [AngularJS](#angularjs)
