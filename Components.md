@@ -384,8 +384,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/select-reflect](https://github.com/yields/select-reflect) - reflect `<select>` with [Select](https://github.com/yields/select) instance.
 * [hkjels/input-search](https://github.com/hkjels/input-search) - A clever, animated, search input-field.
 * [alexmingoia/reactive-table](https://github.com/alexmingoia/reactive-table) - Create a reactive table from a given collection and view. Each row in the table is created by applying the view to each model, and then passing that to reactive.
-* [bmcmahen/image-zoom](https://github.com/bmcmahen/image-zoom) iOS, Medium.com style thumbnail to full-screen image zoomer.
-* [auchenberg/slotcount.js](https://github.com/auchenberg/slotcount.js) Simple slot machine-like counter, inspired by Google Plus.
+* [bmcmahen/image-zoom](https://github.com/bmcmahen/image-zoom) - iOS, Medium.com style thumbnail to full-screen image zoomer.
+* [auchenberg/slotcount.js](https://github.com/auchenberg/slotcount.js) - Simple slot machine-like counter, inspired by Google Plus.
+* [lsvx/hide-bars](https://github.com/lsvx/hide-bars) - Hide the horizontal and vertical scrollbars on any element.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -950,6 +951,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [math-utils/cumulative-moving-average](https://github.com/math-utils/cumulative-moving-average)
 * [math-utils/wilson-score](https://github.com/math-utils/wilson-score) - better than just averages
 * [math-utils/area-polygon](https://github.com/math-utils/area-polygon) - calculate the area of a simple 2D polygon given its vertices
+
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
 
