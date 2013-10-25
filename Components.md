@@ -575,6 +575,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cristiandouce/query](https://github.com/cristiandouce/query) - X-Browser DOM element query supported by jquery/sizzle.
 * [stephenmathieson/is-focusable](https://github.com/stephenmathieson/is-focusable) - Check if a new can receive focus
 * [code42day/hilo](https://github.com/code42day/hilo) - Add CSS classes depending on scroll position
+* [yields/merge-attrs](https://github.com/yields/merge-attrs) - merge / carry over attributes from one element to another.
+* [yields/carry](https://github.com/yields/carry) - carry over attributes and classes from one element to another.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
