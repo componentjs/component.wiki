@@ -203,6 +203,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
 * [jheytompkins/display](https://github.com/jheytompkins/display) - A UI component for displaying different types of content in your web applications/sites. Animated and configurable with themes.
+* [jheytompkins/progress](https://github.com/jheytompkins/progress) - Create a simple progress line to use in your applications/sites. Basic and similar to those seen in modern UIs.
 * [jheytompkins/draggable](https://github.com/jheytompkins/draggable) - Make your element draggable by simply creating a new draggable with the element passed in. Can be configured to snap to elements, be contained or show ghosting.
 * [jheytompkins/resizable](https://github.com/jheytompkins/resizable) - Make your element resizable by simply by creating a new resizable with the element passed in. Can be configured to resize in configured directions that can be changed dynamically.
 * [jheytompkins/wheel](https://github.com/jheytompkins/wheel) - An animated wheel/carousel component that can be populated with a DOM structure or from passing in an array of elements. Can be configured to roll vertically or horizontally.
