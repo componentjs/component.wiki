@@ -144,6 +144,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [tower/resource](https://github.com/tower/resource) - super tiny data models
 * [segmentio/model-memoize](https://github.com/segmentio/model-memoize) — Memoizes the model objects returned from the server to reduce outbound requests and speed up initial page loading.
 * [segmentio/model-defaults](https://github.com/segmentio/model-defaults) — Lets a model specify default attribute values.
+* [maiah/modelfire](https://github.com/maiah/modelfire) — Model with Firebase data source.
 * [mikanda/schema-validate](https://github.com/mikanda/schema-validate) — Validate your model with json-schemas.
 * [mikanda/form-validate](https://github.com/mikanda/form-validate) — Extends schema-validate to give reasonable error messages.
 * [bmcmahen/session-variables](https://github.com/bmcmahen/session-variables) - Meteor style Session variables saved in local-storage for persistent application states.
