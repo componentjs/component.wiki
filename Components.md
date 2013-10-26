@@ -389,6 +389,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/image-zoom](https://github.com/bmcmahen/image-zoom) - iOS, Medium.com style thumbnail to full-screen image zoomer.
 * [auchenberg/slotcount.js](https://github.com/auchenberg/slotcount.js) - Simple slot machine-like counter, inspired by Google Plus.
 * [lsvx/hide-bars](https://github.com/lsvx/hide-bars) - Hide the horizontal and vertical scrollbars on any element.
+* [Swatinem/scrollbars](https://github.com/Swatinem/scrollbars) - An efficient overflow area with custom scrollbars.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
