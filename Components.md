@@ -1223,6 +1223,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/fullscreen](https://github.com/component/fullscreen) – display document or element fullscreen
 * [mafintosh/json-markup](https://github.com/mafintosh/json-markup) – Prettyprint JSON to HTML
 * [component/user-agent-parser](https://github.com/component/user-agent-parser) – user-agent string parser
+* [slifszyc/user-agent](https://github.com/slifszyc/user-agent) – simplified user-agent API for IE, Chrome, FF, Safari, Opera
 * [component/os](https://github.com/component/os) – return the operating system name
 * [component/title](https://github.com/component/title) – manipulate and reset the document title
 * [javascript/augment](https://github.com/javascript/augment "augment") – The world's smallest and fastest classical JavaScript inheritance pattern
