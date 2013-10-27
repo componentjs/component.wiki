@@ -889,6 +889,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [marcusandre/zeroize](https://github.com/marcusandre/zeroize) – Prepend numbers with a leading-zero
 * [helplet/number-range](https://github.com/helplet/number-range) – Make sure a number is in range
 * [jprichardson/stochasm](https://github.com/jprichardson/stochasm) - Generate stochastic (random) functions governed by the normal distribution.
+* [hkjels/is-fibonacci](https://github.com/hkjels/is-fibonacci) - Fibonacci number validation.
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
