@@ -580,6 +580,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [code42day/hilo](https://github.com/code42day/hilo) - Add CSS classes depending on scroll position
 * [yields/merge-attrs](https://github.com/yields/merge-attrs) - merge / carry over attributes from one element to another.
 * [yields/carry](https://github.com/yields/carry) - carry over attributes and classes from one element to another.
+* [ianstormtaylor/on-load](https://github.com/ianstormtaylor/on-load) - Callback when the document has loaded.
+* [ianstormtaylor/parent](https://github.com/ianstormtaylor/parent) - Get the parent of an element.
+* [segmentio/submit-form](https://github.com/segmentio/submit-form) - Submit a form programmatically and trigger its submit handlers, which the native .submit() doesn't do.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -662,6 +665,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [scttnlsn/listenable](https://github.com/scttnlsn/listenable) - Add event handler tracking to an object
 * [philbooth/trier.js](https://github.com/philbooth/trier.js) – Because everyone loves a trier! Conditional and repeated function invocation.
 * [wilsonpage/fastdom](http://github.com/wilsonpage/fastdom) - Eliminates 'Layout Thrashing' by batching DOM read/write operations.
+* [segmentio/ware](https://github.com/segmentio/ware) - Easily create your own middleware layer.
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
@@ -674,6 +678,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [chemzqm/parallel](https://github.com/chemzqm/parallel) - A simple way for management of parallel async/sync callbacks, works on both nodejs and browser.
 * [chemzqm/serial](https://github.com/chemzqm/serial) - A simple way for management of serial async/sync callbacks, works on both nodejs and browser.
 * [stagas/async-map](https://github.com/stagas/async-map) - Asynchronous map.
+* [ianstormtaylor/parallel](https://github.com/ianstormtaylor/parallel) - A simple API for running async functions in parallel.
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
@@ -720,6 +725,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/memoize-async](https://github.com/segmentio/memoize-async) - memoizes an async function
 * [kewah/delay](https://github.com/kewah/delay) – Delay a function call (partial application)
 * [scttnlsn/advice](https://github.com/scttnlsn/advice) - Augment an object by adding functionality before, after or around a method
+* [ianstormtaylor/bind](https://github.com/ianstormtaylor/bind) - A clear API for function binding helpers.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
@@ -736,6 +742,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/new-date](https://github.com/segmentio/new-date) – creates a new Date, but accepts a few more input types than normal, like Unix timestamps.
 * [jkroso/now](https://github.com/jkroso/now) - x-browser `performance.now()`
 * [jprichardson/ymd](https://github.com/jprichardson/ymd) - returns `YYYY-MM-dd` from Date object.
+* [segmentio/convert-dates](https://github.com/segmentio/convert-dates) - Convert all Date instances in an object.
+* [segmentio/isodate-traverse](https://github.com/segmentio/isodate-traverse) - Traverse an object, converting all ISO strings to real Dates.
+* [segmentio/to-unix-timestamp](https://github.com/segmentio/to-unix-timestamp) - Convert a date to a Unix timestamp.
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
@@ -871,6 +880,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/to-inverse-case](https://github.com/ianstormtaylor/to-inverse-case) - Inverse the case of a string.
 * [sindresorhus/slash](https://github.com/sindresorhus/slash) - Convert Windows backslash paths to slash paths
 * [rabidmachine9/reverse-regex](https://github.com/rabidmachine9/reverse-regex) - Produce valid strings from regex
+* [segmentio/is-hsl-color](https://github.com/segmentio/is-hsl-color) - Loosely check whether a string is an HSL(A) color string.
+* [segmentio/is-rbg-color](https://github.com/segmentio/is-rbg-color) - Loosely check whether a string is an RGB(A) color string.
+* [segmentio/is-hex-color](https://github.com/segmentio/is-hex-color) - Check whether a string is a hex color.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
@@ -1083,6 +1095,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/create-event](https://github.com/ianstormtaylor/create-event) — Create an event object cross browser.
 * [ianstormtaylor/trigger-event](https://github.com/ianstormtaylor/trigger-event) — Programmatically trigger an event on an element cross browser.
 * [jprichardson/terst](https://github.com/jprichardson/terst) - Testing component with a terse syntax.
+* [segmentio/protocol](https://github.com/segmentio/protocol) - Testing component used to fake different protocols from the browser.
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
@@ -1123,6 +1136,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
 * [stagas/vendor](https://github.com/stagas/vendor) - Set a css style property with vendor prefixes.
 * [jeffcarp/fungible](https://github.com/jeffcarp/fungible) - A simple collection of base CSS classes that let you scaffold HTML pages without writing CSS.
+* [ianstormtaylor/css](https://github.com/ianstormtaylor/css) - Simple CSS manipulation.
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
@@ -1352,6 +1366,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/is-email](https://github.com/segmentio/is-email) – loosely validate an email address.
 * [segmentio/is-url](https://github.com/segmentio/is-url) – loosely validate a URL.
 * [segmentio/load-script](https://github.com/segmentio/load-script) – loads a Javascript file by appending a script tag to the DOM.
+* [segmentio/load-script-once](https://github.com/segmentio/load-script-once) - Load a Javascript file asynchronously if it hasn't been loaded.
 * [pazguille/selfstorage](https://github.com/pazguille/selfstorage) – Library for caching JavaScript resources in the localStorage.
 * [segmentio/canonical](https://github.com/segmentio/canonical) – returns the canonical URL for the page.
 * [kaerus-component/hawk](https://github.com/kaerus-component/hawk) – Hawk Authentication
@@ -1407,6 +1422,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cristiandouce/timeago](https://github.com/critiandouce/timeago) Simple timeago component with moment.js i18n support
 * [ianstormtaylor/mailto](https://github.com/ianstormtaylor/mailto) - Programmatically open the user's email client.
 * [yields/lru-cache](https://github.com/yields/lru-cache) - lru cache.
+* [segmentio/validator](https://github.com/segmentio/validator) - Validate a value against a set of rules.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
