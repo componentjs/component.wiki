@@ -391,6 +391,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [auchenberg/slotcount.js](https://github.com/auchenberg/slotcount.js) - Simple slot machine-like counter, inspired by Google Plus.
 * [lsvx/hide-bars](https://github.com/lsvx/hide-bars) - Hide the horizontal and vertical scrollbars on any element.
 * [Swatinem/scrollbars](https://github.com/Swatinem/scrollbars) - An efficient overflow area with custom scrollbars.
+* [pazguille/scrolling](https://github.com/pazguille/scrolling) - Decouple the scroll event from the callback functions.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
