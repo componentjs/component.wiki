@@ -698,6 +698,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/throttle](https://github.com/matthewmueller/throttle) – underscore's [throttle](http://underscorejs.org/#throttle) function as a component
 * [bestiejs/lodash](https://github.com/bestiejs/lodash) – A low-level utility library delivering consistency, customization, performance, and extra features
 * [component/underscore](https://github.com/component/underscore) – helpers for writing functional JavaScript
+* [jakutis/esdash](https://github.com/jakutis/esdash) - Functional programming helper library that is aware of (does not duplicate) the latest ECMAScript features, which are polyfillable in all ECMA-262 (even oldest browsers)
 * [timoxley/get](https://github.com/timoxley/get) – use map/reduce/etc with properties without anonymous function wrappers
 * [ForbesLindesay/curry](https://github.com/ForbesLindesay/curry) – Curry a function in JavaScript
 * [ForbesLindesay/to-bool-function](https://github.com/ForbesLindesay/to-bool-function) – Convert things to functions for use in some/filter/every etc
