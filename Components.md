@@ -802,6 +802,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [helplet/array-range](https://github.com/helplet/array-range) – Python-like range(from, to, steps) to fill arrays.
 * [jprichardson/rr](https://github.com/jprichardson/rr) - iterate an array round robin
 * [yields/reduce](https://github.com/yields/reduce) - reduce arrays, objects and strings.
+* [bmcmahen/cycle](https://github.com/bmcmahen/cycle) - Cycle through an array to select only a particular index and a specified number of neighbours.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
