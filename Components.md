@@ -396,6 +396,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/multiple-choice](https://github.com/bmcmahen/multiple-choice) - Generate multiple-choice forms.
 * [bmcmahen/popup-video](https://github.com/bmcmahen/popup-video) - Display information at particular points during video playback. 
 * [bmcmahen/magazine](https://github.com/bmcmahen/magazine) - create horizontal, swipe-able, magazine style layouts, with plugin support.
+* [bmcmahen/modal](https://github.com/bmcmahen/modal) - Bootstrap inspired modal-dialogue. 
 
 
 <a name="wiki-dom-interaction"></a>
