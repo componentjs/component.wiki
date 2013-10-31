@@ -393,6 +393,10 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [lsvx/hide-bars](https://github.com/lsvx/hide-bars) - Hide the horizontal and vertical scrollbars on any element.
 * [Swatinem/scrollbars](https://github.com/Swatinem/scrollbars) - An efficient overflow area with custom scrollbars.
 * [pazguille/scrolling](https://github.com/pazguille/scrolling) - Decouple the scroll event from the callback functions.
+* [bmcmahen/multiple-choice](https://github.com/bmcmahen/multiple-choice) - Generate multiple-choice forms.
+* [bmcmahen/popup-video](https://github.com/bmcmahen/popup-video) - Display information at particular points during video playback. 
+* [bmcmahen/magazine](https://github.com/bmcmahen/magazine) - create horizontal, swipe-able, magazine style layouts, with plugin support.
+
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -585,6 +589,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/on-load](https://github.com/ianstormtaylor/on-load) - Callback when the document has loaded.
 * [ianstormtaylor/parent](https://github.com/ianstormtaylor/parent) - Get the parent of an element.
 * [segmentio/submit-form](https://github.com/segmentio/submit-form) - Submit a form programmatically and trigger its submit handlers, which the native .submit() doesn't do.
+* [bmcmahen/video-emitter](https://github.com/bmcmahen/video-emitter) - Emit an event when video playback reaches a specified point.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
