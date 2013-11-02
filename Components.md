@@ -340,7 +340,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/cast](https://github.com/bmcmahen/cast) – Create animated, grid-based layouts. 
 * [bmcmahen/dropdown](https://github.com/bmcmahen/dropdown) – Bootstrap-inspired, vanilla javascript dropdown.
 * [bmcmahen/confirmation](https://github.com/bmcmahen/confirmation) – UI-kit inspired confirmation dialog, in pure javascript
-* [discore/dropdown-toggle](https://github.com/discore/dropdown-toggle) - Delegated version of Bootstrap's Dropdown
 * [kaerus-component/menu](https://github.com/kaerus-component/menu) – Nested menu
 * [xufeng123/api-stability-indicator](https://github.com/xufeng123/api-stability-indicator) – API Stability Indicator
 * [enricomarino/deck](https://github.com/enricomarino/deck) – Deck component
@@ -442,9 +441,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [anchorjs/dom](https://github.com/anchorjs/dom) – DOM traversal, manipulation, and more
 * [anchorjs/selector](https://github.com/anchorjs/selector) – DOM query using CSS selectors
 * [discore/closest](https://github.com/discore/closest) – given an element, finds the nearest ancestor that matches a given selector. Synonymous to jQuery's `$.fn.closest` and `$.fn.parents` methods
-* [discore/children](https://github.com/discore/children) – get the children of an element with an optional selector filter
-* [discore/siblings](https://github.com/discore/siblings) – get the siblings of an element with an optional selector, direction (next, prev), and limit
-* [discore/remove](https://github.com/discore/remove) – remove elements from the document
 * [adamsanderson/trigger-event](https://github.com/adamsanderson/trigger-event) – trigger native DOM events
 * [componitable/editable](https://github.com/componitable/editable) – provides an API for developing in-line editing controls (click to edit, blur to save)
 * [timoxley/xpath](https://github.com/timoxley/xpath) – generate xpaths from dom elements
