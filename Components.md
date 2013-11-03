@@ -194,6 +194,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pgherveou/store](https://github.com/pgherveou/store) – simple localstorage api
 * [ask11/indexed](https://github.com/ask11/indexed) - nice high-level wrapper around IndexedDB API with downgrade to localStorage (IndexedDB with fun)
 * [semfact/dexdis](https://github.com/semfact/dexdis) - the simplest way to use IndexedDB in the browser with a redis inspired interface
+* [yields/dex](https://github.com/yields/dex) - Lightweight IndexedDB Wrapper
 
 <a name="dependency-injection"></a>
 ## [Dependency Injection](#dependency-injection)
