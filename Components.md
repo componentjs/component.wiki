@@ -608,7 +608,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/approximate-time](https://github.com/yields/approximate-time) - `time(+new Date * 8.64e+7 * 7); // => "a week"`
 * [yields/ago](https://github.com/yields/ago) - `ago(Date(now - 1e3)) => "a second ago"`.
 * [yields/within](https://github.com/yields/within) - `within(+new Date + 8.64e+7 * 7); // => "in a week"`
-
+* [lvivier/meters](https://github.com/lvivier/meters) - Converts string distances to meters
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
@@ -1430,6 +1430,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/mailto](https://github.com/ianstormtaylor/mailto) - Programmatically open the user's email client.
 * [yields/lru-cache](https://github.com/yields/lru-cache) - lru cache.
 * [segmentio/validator](https://github.com/segmentio/validator) - Validate a value against a set of rules.
+* [lvivier/error](https://github.com/lvivier/error) - Custom error constructors.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
