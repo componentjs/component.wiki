@@ -16,3 +16,6 @@
 - [segmentio/component-html](https://github.com/segmentio/component-html) - Make HTML templates available as Javascript strings.
 - [gingkoapp/component-minify](https://github.com/gingkoapp/component-minify) - Minify js/css output with uglify-js and clean-css
 - [hkjels/autoprefixer](https://github.com/hkjels/component-autoprefixer) - Adds vendor-prefixes to your styles
+- [ianstormtaylor/component-outdated](https://github.com/ianstormtaylor/component-outdated) - list outdated dependencies.
+- [ianstormtaylor/component-size](https://github.com/ianstormtaylor/component-size) -  list the sizes of all your component's dependencies.
+- [ianstormtaylor/component-update](https://github.com/ianstormtaylor/component-update) - update out of date dependencies.
