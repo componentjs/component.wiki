@@ -1287,6 +1287,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/gesture](https://github.com/component/gesture) – multi-touch gestures
 * [component/hammer.js](https://github.com/component/hammer.js) – hammerjs gestures
 * [component/raf](https://github.com/component/raf) – `requestAnimationFrame()` and fallback
+* [kof/animationFrame](https://github.com/kof/animationFrame) – an even better requestAnimationFrame 
 * [component/stack](https://github.com/component/stack) – array of `CallSite` objects
 * [anchorjs/xml](https://github.com/anchorjs/xml) – XML parsing and building
 * [timoxley/element-selector](https://github.com/timoxley/element-selector) – select/highlight DOM elements with the mouse
