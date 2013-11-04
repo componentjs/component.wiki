@@ -687,6 +687,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
+* [brighthas/underscore](https://github.com/brighthas/underscore) – helpers for writing functional JavaScript (version 1.5.2)
 * [brighthas/strict-method](https://github.com/brighthas/strict-method) – create strict method.
 * [gorillatron/funcmatch](https://github.com/gorillatron/funcmatch) – Pattern matching. Create typed functions.
 * [jb55/ap](https://github.com/jb55/ap) – apply function, otherwise return value
@@ -1472,7 +1473,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
-
+* [brighthas/backbone](https://github.com/brighthas/backbone) –  Backbone.js – evented models (version 1.1.0)
 * [components/backbone](https://github.com/components/backbone) – Backbone.js – evented models
 * [solutionio/backbone](https://github.com/solutionio/backbone) – Backbone.js – evented models (out-of-date)
 * [timoxley/backbone-events](https://github.com/timoxley/backbone-events) – Backbone.Events component
