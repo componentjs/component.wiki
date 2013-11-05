@@ -1438,6 +1438,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/validator](https://github.com/segmentio/validator) - Validate a value against a set of rules.
 * [lvivier/error](https://github.com/lvivier/error) - Custom error constructors.
 * [bmcmahen/auto-save](https://github.com/bmcmahen/auto-save) - A simple timer wrapper that is useful for implementing delayed autosave in text-based web applications, like Google Docs.
+* [lepture/semantic-ui](https://github.com/lepture/semantic-ui) - A component for Semantic-UI.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
