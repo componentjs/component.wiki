@@ -7,6 +7,8 @@ This page contains a list of components that may not already exist, anyone who w
  - [devtools](https://developers.google.com/chrome-developer-tools/) plugin that shows some stats like: required but unused components, which components are installed and such..
  - `super-select`: rewrite [chosen](https://github.com/harvesthq/chosen) or [select2](https://github.com/ivaynberg/select2) for component infrastructure and do it in a nice, clean way :)
  - component to report `window.performance.getEntries()` once per client to help report latencies
+ - crypto functions that work on strings as well as `ArrayBuffer`s similar to `require('crypto').createHash(algorithm)`
+ - encode and decode HTML entities similar to https://github.com/substack/node-ent
 
 ### Tooling
 
