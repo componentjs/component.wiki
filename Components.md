@@ -589,6 +589,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/parent](https://github.com/ianstormtaylor/parent) - Get the parent of an element.
 * [segmentio/submit-form](https://github.com/segmentio/submit-form) - Submit a form programmatically and trigger its submit handlers, which the native .submit() doesn't do.
 * [bmcmahen/video-emitter](https://github.com/bmcmahen/video-emitter) - Emit an event when video playback reaches a specified point.
+* [jasonkuhrt/force-redraw](https://github.com/jasonkuhrt/force-redraw) - Force the browser to repaint an element
+
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
