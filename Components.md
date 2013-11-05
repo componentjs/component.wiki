@@ -167,6 +167,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [brighthas/tree-node](https://github.com/brighthas/tree-node) – Tree Node link HTML Node.
 * [component/set](https://github.com/component/set) – create sets
+* [gingkoapp/set](https://github.com/gingkoapp/set) - ES6 Set Polyfill
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) – create frequency lists
 * [publicclass/stash](https://github.com/publicclass/stash) – a dense stash of values
 * [matthewmueller/index](https://github.com/MatthewMueller/index) – create a simple index for fuzzy search
@@ -430,7 +431,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [microjs/DOMinate](https://github.com/microjs/DOMinate) – parse json to create DOM elements
 * [component/escape-html](https://github.com/component/escape-html) – escape HTML entities in a string
 * [component/classes](https://github.com/component/classes) – cross-browser element class manipulation (add, remove, toggle, etc)
-* [gingkoapp/fast-classes](https://github.com/gingkoapp/fast-classes) - async and fast elements class manipulations
 * [component/zest](https://github.com/component/zest) – a fast, lightweight, and extensible CSS selector engine
 * [component/query](https://github.com/component/query) – unified dom query interface with fallback support
 * [component/query-zest](https://github.com/component/query-zest) – zest support for `query`
@@ -1489,7 +1489,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [manuelstofer/backbone-pflock](https://github.com/manuelstofer/backbone-pflock) –  Two way data bindings adapter for Pflock
 * [smagch/backbone](https://github.com/smagch/backbone) - Backbone with no explicit dependencies specified.
 * [sonicradish/backbone.marionette](https://github.com/sonicradish/backbone.marionette) - Backbone.Marionette component
-* [gingkoapp/backbone-component](https://github.com/gingkoapp/backbone-component) - Abstraction for Backbone.js to encapsulate some functionality to independent module.
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
