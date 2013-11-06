@@ -643,6 +643,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [then/is-promise](https://github.com/then/is-promise) – A simple function to test whether a variable represents a promise (promises/A+ compliant)
 * [techjacker/q](https://github.com/techjacker/q) – Up to date fork of q
 * [microjs/q](https://github.com/microjs/q) – A heavyweight promise implementation, perfect for serious async work
+* [brighthas/q](https://github.com/brighthas/q) – A heavyweight promise implementation, perfect for serious async work
 * [jkroso/result](//github.com/jkroso/result) – A class for reifying results
 * [jkroso/resultify](//github.com/jkroso/resultify) - teach a node API about results
 * [pazguille/jvent](https://github.com/pazguille/jvent) – Event Emitter Class for the browser based on NodeJS EventEmitter
