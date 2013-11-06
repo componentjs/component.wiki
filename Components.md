@@ -399,6 +399,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/popup-video](https://github.com/bmcmahen/popup-video) - Display information at particular points during video playback. 
 * [bmcmahen/magazine](https://github.com/bmcmahen/magazine) - create horizontal, swipe-able, magazine style layouts, with plugin support.
 * [bmcmahen/modal](https://github.com/bmcmahen/modal) - Bootstrap inspired modal-dialogue. 
+* [yields/delegate-events](https://github.com/yields/delegate-events) - delegate events from emitter `a` to `b`
 
 
 <a name="wiki-dom-interaction"></a>
