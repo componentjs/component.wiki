@@ -1425,7 +1425,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [KenanY/champion](https://github.com/KenanY/champion) - Get a League of Legends champion from their key.
 * [gamtiq/chronoman](https://github.com/gamtiq/chronoman) - Utility class to simplify use of timers created by setTimeout.
 * [bmcmahen/hold](https://github.com/bmcmahen/hold) - Hold event for mouse and touch.
-* [chrisbuttery/luhn](https://github.com/chrisbuttery/luhn) - Luhn (mod 10) algorithm.
+* [chrisbuttery/luhn](https://github.com/chrisbuttery/luhn) - Luhn modulus 10 credit card validation algorithm.
 * [pazguille/ask](https://github.com/pazguille/ask) - A JavaScript library to ask basic questions.
 * [ianstormtaylor/firepad](https://github.com/ianstormtaylor/firepad) - Firepad repackaged as a component.
 * [code42day/furkot-trip](https://github.com/code42day/furkot-trip) – add stops to [Furkot](http://furkot.com) trips 
