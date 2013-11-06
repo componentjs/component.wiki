@@ -409,6 +409,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [cayasso/quojs](https://github.com/cayasso/quojs) – [QuoJS](http://quojs.tapquo.com) as web component. Simplifies HTML document traversing, event handling, and Ajax interactions for rapid mobile web development.
 * [component/onload](https://github.com/component/onload) – DOM element onload transitions (fade in images etc)
 * [markgandolfo/el.js](https://github.com/markgandolfo/el.js) – Create dom elements, quickly and easily
+* [component/inputarea](https://github.com/component/inputarea) – hybrid single-line / multi-line input
 * [component/sort](https://github.com/component/sort) – sort dom elements
 * [jb55/tablesort](https://github.com/jb55/tablesort) – sortable tables using component/sort
 * [component/css](https://github.com/component/css) – element css manipulation helper
