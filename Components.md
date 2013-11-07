@@ -693,6 +693,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
+* [jashkenas/underscore](https://github.com/jashkenas/underscore) — A utility function library.
 * [brighthas/underscore](https://github.com/brighthas/underscore) – helpers for writing functional JavaScript (version 1.5.2)
 * [brighthas/strict-method](https://github.com/brighthas/strict-method) – create strict method.
 * [gorillatron/funcmatch](https://github.com/gorillatron/funcmatch) – Pattern matching. Create typed functions.
