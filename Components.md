@@ -1449,6 +1449,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Crypto](#crypto)
 * [kaerus-component/sda](https://github.com/kaerus-component/sda) – Self decrypting archive
 * [apily/sha1](https://github.com/apily/sha1) – SHA1 component
+* [jprichardson/secure-random](https://github.com/jprichardson/secure-random) – Normalize behavior to create arrays of secure random numbers in Node.js or the browser.
+
 
 <a name="wiki-mvc"></a>
 ## [MVC](#mvc)
