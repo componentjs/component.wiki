@@ -898,6 +898,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/is-hsl-color](https://github.com/segmentio/is-hsl-color) - Loosely check whether a string is an HSL(A) color string.
 * [segmentio/is-rbg-color](https://github.com/segmentio/is-rbg-color) - Loosely check whether a string is an RGB(A) color string.
 * [segmentio/is-hex-color](https://github.com/segmentio/is-hex-color) - Check whether a string is a hex color.
+* [oncletom/tld](https://github.com/oncletom/tld.js) - JavaScript API to work against complex domain names, subdomains and URIs.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
