@@ -1482,6 +1482,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
+* [jashkenas/backbone](https://github.com/jashkenas/backbone) — Backbone.js
 * [brighthas/backbone-view](https://github.com/brighthas/backbone-view) –  backbone's view (version 1.1.0)
 * [brighthas/backbone-router](https://github.com/brighthas/backbone-router) –  backbone's router (version 1.1.0)
 * [brighthas/backbone-history](https://github.com/brighthas/backbone-history) –  backbone's history (version 1.1.0)
