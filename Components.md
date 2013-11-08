@@ -356,6 +356,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/sidebar](https://github.com/yields/sidebar) – Sidebar implementation inspired by OSX notification center.
 * [yields/colorpicker](https://github.com/yields/colorpicker) – minimal colorpicker, inspired by [http://color.hailpixel.com/](http://color.hailpixel.com/).
 * [yields/editable](https://github.com/yields/editable) – an attempt to fix `contenteditable`.
+* [yields/redact-popover](https://github.com/yields/redact-popover) - medium inspired editor popover.
 * [eivindfjeldstad/combobox](https://github.com/eivindfjeldstad/combobox) A lightweight select box replacement.
 * [yields/sortable](https://github.com/yields/sortable) - Sortable, built on top of drag and drop API.
 * [yields/sortable-table](https://github.com/yields/sortable-table) - Sortable Table.
@@ -593,6 +594,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/submit-form](https://github.com/segmentio/submit-form) - Submit a form programmatically and trigger its submit handlers, which the native .submit() doesn't do.
 * [bmcmahen/video-emitter](https://github.com/bmcmahen/video-emitter) - Emit an event when video playback reaches a specified point.
 * [jasonkuhrt/force-redraw](https://github.com/jasonkuhrt/force-redraw) - Force the browser to repaint an element
+* [yields/on-select](https://github.com/yields/on-select) - Invoke a callback when the user selects some text.
 
 
 <a name="wiki-conversion-utilities"></a>
