@@ -696,7 +696,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Function Utilities](#function-utilities)
 * [lodash/lodash](https://github.com/lodash/lodash) – A utility library delivering consistency, customization, performance, & extras
 * [jashkenas/underscore](https://github.com/jashkenas/underscore) — A utility function library.
-* [brighthas/underscore](https://github.com/brighthas/underscore) – helpers for writing functional JavaScript (version 1.5.2)
 * [brighthas/strict-method](https://github.com/brighthas/strict-method) – create strict method.
 * [gorillatron/funcmatch](https://github.com/gorillatron/funcmatch) – Pattern matching. Create typed functions.
 * [jb55/ap](https://github.com/jb55/ap) – apply function, otherwise return value
@@ -706,10 +705,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel forEach function.
 * [component/bind](https://github.com/component/bind) – function binding like `Function#bind`
 * [segmentio/bind-all](https://github.com/segmentio/bind-all) — Component for binding singletons from objects
-* [matthewmueller/debounce](https://github.com/matthewmueller/debounce) – underscore's [debounce](http://underscorejs.org/#debounce) function as a component
 * [component/throttle](https://github.com/component/throttle) – throttle a function
-* [matthewmueller/throttle](https://github.com/matthewmueller/throttle) – underscore's [throttle](http://underscorejs.org/#throttle) function as a component
-* [component/underscore](https://github.com/component/underscore) – helpers for writing functional JavaScript
+* [component/debounce](https://github.com/component/debounce) - debounce a function
 * [jakutis/esdash](https://github.com/jakutis/esdash) - Functional programming helper library that is aware of (does not duplicate) the latest ECMAScript features, which are polyfillable in all ECMA-262 (even oldest browsers)
 * [timoxley/get](https://github.com/timoxley/get) – use map/reduce/etc with properties without anonymous function wrappers
 * [ForbesLindesay/curry](https://github.com/ForbesLindesay/curry) – Curry a function in JavaScript
