@@ -1715,10 +1715,11 @@ http://fontawesome.io
 <a name="angularjs"></a>
 ## [AngularJS](#angularjs)
 
-* [alexmingoia/angular](https://github.com/alexmingoia/angular-component) - Requires angular as a component.
+* [leostera/angular.js](https://github.com/leostera/angular.js) - Require angular.js as component (automatically kept up to date)
 * [hugojosefson/require-all-for-angular-modules](https://github.com/hugojosefson/require-all-for-angular-modules) – Requires all `*-for-angular` modules, so we know they have all registered themselves to angular, without specifying each one separately.
 * [hugojosefson/image-url-for-angular](https://github.com/hugojosefson/image-url-for-angular) – AngularJS directive for validating and figuring out width/height from an image url.
 * [hugojosefson/apply-safely-for-angular](https://github.com/hugojosefson/apply-safely-for-angular) – Calls `fn` with or without `scope.$apply()`, depending on if current thread is already inside `$apply()`. For AngularJS.
+
 * [angular-ui/ui-router](https://github.com/angular-ui/ui-router) – AngularJS module for routing and state management, by the AngularUI team (available as a Component as of 0.3.0)
 [goinstant/go-angular](https://github.com/goinstant/goangular) - GoAngular is an open source integration of GoInstant with AngularJS. GoAngular is officially supported by GoInstant.
 
