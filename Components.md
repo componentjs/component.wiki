@@ -694,6 +694,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
+* [lodash/lodash](https://github.com/lodash/lodash) – A utility library delivering consistency, customization, performance, & extras
 * [jashkenas/underscore](https://github.com/jashkenas/underscore) — A utility function library.
 * [brighthas/underscore](https://github.com/brighthas/underscore) – helpers for writing functional JavaScript (version 1.5.2)
 * [brighthas/strict-method](https://github.com/brighthas/strict-method) – create strict method.
@@ -708,7 +709,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/debounce](https://github.com/matthewmueller/debounce) – underscore's [debounce](http://underscorejs.org/#debounce) function as a component
 * [component/throttle](https://github.com/component/throttle) – throttle a function
 * [matthewmueller/throttle](https://github.com/matthewmueller/throttle) – underscore's [throttle](http://underscorejs.org/#throttle) function as a component
-* [bestiejs/lodash](https://github.com/bestiejs/lodash) – A low-level utility library delivering consistency, customization, performance, and extra features
 * [component/underscore](https://github.com/component/underscore) – helpers for writing functional JavaScript
 * [jakutis/esdash](https://github.com/jakutis/esdash) - Functional programming helper library that is aware of (does not duplicate) the latest ECMAScript features, which are polyfillable in all ECMA-262 (even oldest browsers)
 * [timoxley/get](https://github.com/timoxley/get) – use map/reduce/etc with properties without anonymous function wrappers
