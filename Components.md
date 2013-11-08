@@ -400,6 +400,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/magazine](https://github.com/bmcmahen/magazine) - create horizontal, swipe-able, magazine style layouts, with plugin support.
 * [bmcmahen/modal](https://github.com/bmcmahen/modal) - Bootstrap inspired modal-dialogue. 
 * [yields/delegate-events](https://github.com/yields/delegate-events) - delegate events from emitter `a` to `b`
+* [knicklabs/lorem-ipsum.js](https://github.com/knicklabs/lorem-ipsum.js) - Generate lorem ipsum placeholder text.
 
 
 <a name="wiki-dom-interaction"></a>
