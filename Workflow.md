@@ -5,3 +5,4 @@ When building something you should be able to see the product as you work, and w
 * __[watch](https://github.com/visionmedia/watch)__ - periodically execute a command
 * __[sublime-reload](https://github.com/yields/st3-refresh-on-save)__ - reloads all styles on sublime post save, this works on safari, chrome and chrome canary. works only on macs.
 * __[calce/packrat](https://github.com/calce/packrat)__ - Watch and rebuild components, live css update on css file changes or reload page on js file changes.
+* __[jprichardson/tin](https://github.com/jprichardson/tin)__ - Easily manage NPM, component, and bower package files so that your components can be used with other JavaScript dependency managers and module loaders.
