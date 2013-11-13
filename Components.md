@@ -818,7 +818,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/email](https://github.com/ianstormtaylor/email) — email parser
 * [component/querystring](https://github.com/component/querystring) – simple key / value pair query-string parser and formatter
 * [visionmedia/node-querystring](https://github.com/visionmedia/node-querystring) – more advanced nested query-string parser and formatter 
-* [anchorjs/querystring](https://github.com/anchorjs/querystring) – utilities for dealing with query strings 
+* [anchorjs/querystring](https://github.com/anchorjs/querystring) – utilities for dealing with query strings
+* [sindresorhus/query-string](https://github.com/sindresorhus/query-string) - parse and stringify URL query strings 
 * [retrofox/deromanize](https://github.com/retrofox/deromanize) – convert a roman number string to a number
 * [component/trim](https://github.com/component/trim) – string trimming utilities
 * [jprichardson/string.js](https://github.com/jprichardson/string.js) – string library to strip tags, escape HTML, and decode HTML entities
