@@ -920,6 +920,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jprichardson/stochasm](https://github.com/jprichardson/stochasm) - Generate stochastic (random) functions governed by the normal distribution.
 * [hkjels/fibonacci](https://github.com/hkjels/fibonacci) - Generate first nth integers of the Fibonacci sequence
 * [hkjels/is-fibonacci](https://github.com/hkjels/is-fibonacci) - Fibonacci number validation
+* [sindresorhus/unique-random](https://github.com/sindresorhus/unique-random) - Generate random numbers that are consecutively unique
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
