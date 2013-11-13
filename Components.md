@@ -74,7 +74,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jofan/get-file](https://github.com/jofan/get-file) – Get file locally or on server. Good for when developing iOS web content stored locally
 * [yields/download](https://github.com/yields/download) – Download a file with `xhr`. let's you implement [https://mega.co.nz](https://mega.co.nz) style downloads.
 * [bencevans/jquery-pjax](https://github.com/bencevans/jquery-pjax) - Component bundled jQuery PJAX plugin
-
+* [jasonkuhrt/uri-monitor](https://github.com/jasonkuhrt/uri-monitor) - Monitor a URI's connectivity
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
 
