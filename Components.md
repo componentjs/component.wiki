@@ -808,6 +808,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jprichardson/rr](https://github.com/jprichardson/rr) - iterate an array round robin
 * [yields/reduce](https://github.com/yields/reduce) - reduce arrays, objects and strings.
 * [bmcmahen/cycle](https://github.com/bmcmahen/cycle) - Cycle through an array to select only a particular index and a specified number of neighbours.
+* [sindresorhus/negative-array](https://github.com/sindresorhus/negative-array) - Negative array index support using ES6 Proxy. `var a=[1,2,3]; a[-1] //=> 3`
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
