@@ -680,6 +680,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [philbooth/trier.js](https://github.com/philbooth/trier.js) – Because everyone loves a trier! Conditional and repeated function invocation.
 * [wilsonpage/fastdom](http://github.com/wilsonpage/fastdom) - Eliminates 'Layout Thrashing' by batching DOM read/write operations.
 * [segmentio/ware](https://github.com/segmentio/ware) - Easily create your own middleware layer.
+* [jasonkuhrt/maybe](https://github.com/jasonkuhrt/maybe) - Correct implementation of the Maybe monad in JavaScript
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
@@ -693,7 +694,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [chemzqm/serial](https://github.com/chemzqm/serial) - A simple way for management of serial async/sync callbacks, works on both nodejs and browser.
 * [stagas/async-map](https://github.com/stagas/async-map) - Asynchronous map.
 * [ianstormtaylor/parallel](https://github.com/ianstormtaylor/parallel) - A simple API for running async functions in parallel.
-* [jasonkuhrt/maybe](https://github.com/jasonkuhrt/maybe) - Correct implementation of the Maybe monad in JavaScript
+
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
 * [lodash/lodash](https://github.com/lodash/lodash) – A utility library delivering consistency, customization, performance, & extras
