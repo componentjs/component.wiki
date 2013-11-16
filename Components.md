@@ -1583,6 +1583,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [CSS Animations](#css-animations)
 
 
+* [queckezz/animation] (https://github.com/queckezz/animation) - Simple css3 animation utility which provides hooks when an animation starts, ends and when a cycle is done.
 * [jheytompkins/animate](https://github.com/jheytompkins/animate) - A component version of [animate.css](http://daneden.me/animate/).
 * [component/translate](https://github.com/component/translate) – Hardware accelerated translations with fallback support
 * [mciparelli/animate](https://github.com/mciparelli/animate) – Component for handling CSS3 animations easily with Javascript
