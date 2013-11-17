@@ -1457,7 +1457,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [OptimusLime/cppnjs](https://github.com/OptimusLime/cppnjs) - A component for artificial neural networks.
 * [OptimusLime/neatjs](https://github.com/OptimusLime/neatjs) - NeuroEvolution of Augmenting Topologies (NEAT) algorithm in component.
 * [sindresorhus/strip-json-comments](https://github.com/sindresorhus/strip-json-comments) - Strip comments from JSON. Lets you use comments in your JSON files!
-
+* [juliangruber/get-user-media](https://github.com/juliangruber/get-user-media) - Cross browser navigator.getUserMedia with a node api.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
