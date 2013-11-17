@@ -1456,6 +1456,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [lepture/semantic-ui](https://github.com/lepture/semantic-ui) - A component for Semantic-UI.
 * [OptimusLime/cppnjs](https://github.com/OptimusLime/cppnjs) - A component for artificial neural networks.
 * [OptimusLime/neatjs](https://github.com/OptimusLime/neatjs) - NeuroEvolution of Augmenting Topologies (NEAT) algorithm in component.
+* [sindresorhus/strip-json-comments](https://github.com/sindresorhus/strip-json-comments) - Strip comments from JSON. Lets you use comments in your JSON files!
+
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
