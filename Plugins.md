@@ -19,3 +19,4 @@
 - [ianstormtaylor/component-outdated](https://github.com/ianstormtaylor/component-outdated) - list outdated dependencies.
 - [ianstormtaylor/component-size](https://github.com/ianstormtaylor/component-size) -  list the sizes of all your component's dependencies.
 - [ianstormtaylor/component-update](https://github.com/ianstormtaylor/component-update) - update out of date dependencies.
+- [Frapwings/component-jscoverage](https://github.com/Frapwings/component-jscoverage) - jscoverage plugin for component-builder
