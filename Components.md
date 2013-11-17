@@ -1455,6 +1455,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/auto-save](https://github.com/bmcmahen/auto-save) - A simple timer wrapper that is useful for implementing delayed autosave in text-based web applications, like Google Docs.
 * [lepture/semantic-ui](https://github.com/lepture/semantic-ui) - A component for Semantic-UI.
 * [OptimusLime/cppnjs](https://github.com/OptimusLime/cppnjs) - A component for artificial neural networks.
+* [OptimusLime/neatjs](https://github.com/OptimusLime/neatjs) - NeuroEvolution of Augmenting Topologies (NEAT) algorithm in component.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
