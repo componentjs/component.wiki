@@ -595,6 +595,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/video-emitter](https://github.com/bmcmahen/video-emitter) - Emit an event when video playback reaches a specified point.
 * [jasonkuhrt/force-redraw](https://github.com/jasonkuhrt/force-redraw) - Force the browser to repaint an element
 * [yields/on-select](https://github.com/yields/on-select) - Invoke a callback when the user selects some text.
+* [ramitos/detach](https://github.com/ramitos/detach) - detach element from DOM (from on [cowboy/ba-detach.js](https://gist.github.com/cowboy/938767))
+* [ramitos/children](https://github.com/ramitos/children) - get the children of an element (inspired by jQuery)
+* [ramitos/siblings](https://github.com/ramitos/siblings) - get the siblings of an element (fork of [regular/siblings](https://github.com/regular/siblings))
 
 
 <a name="wiki-conversion-utilities"></a>
@@ -923,6 +926,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [hkjels/fibonacci](https://github.com/hkjels/fibonacci) - Generate first nth integers of the Fibonacci sequence
 * [hkjels/is-fibonacci](https://github.com/hkjels/is-fibonacci) - Fibonacci number validation
 * [sindresorhus/unique-random](https://github.com/sindresorhus/unique-random) - Generate random numbers that are consecutively unique
+* [ramitos/abbr_number](https://github.com/ramitos/abbr_number) - abbreviate a number (ex 1000 == '1k') (based on [Numeral.js](https://github.com/adamwdraper/Numeral-js))
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
