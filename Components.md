@@ -465,6 +465,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [shaunxcode/bounding-dimensions](https://github.com/shaunxcode/bounding-dimensions) – get bounding dimensions for elements
 * [ramitos/iseventsupported](https://github.com/ramitos/iseventsupported) – detect event support in browsers ([kangax/iseventsupported](https://github.com/kangax/iseventsupported) fork)
 * [ramitos/mousewheel](https://github.com/ramitos/mousewheel) – cross-browser `wheel` event handling based on [Mozilla wheel shim](https://developer.mozilla.org/en-US/docs/Mozilla_event_reference/wheel#Listening_to_this_event_across_browser)
+* [ramitos/wheel](https://github.com/ramitos/wheel)  - builds on  top of [ramitos/mousewheel](https://github.com/ramitos/mousewheel) to normalize mousewheel delta values based on [brandonaaron/jquery-mousewheel](https://github.com/brandonaaron/jquery-mousewheel)
 * [richthegeek/jquery-mousewheel](https://github.com/richthegeek/jquery-mousewheel) – A jQuery plugin that adds cross-browser mouse wheel support.
 * [matthewmueller/helix](https://github.com/matthewmueller/helix) – jQuery-like DOM manipulation. Tiny (1kb)
 * [ramitos/resize](https://github.com/ramitos/resize) – resize event for any DOM element with polling
