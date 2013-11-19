@@ -161,6 +161,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ericgj/json-schema-core](https://github.com/ericgj/json-schema-core) - JSON Schema core data structures
 * [ericgj/json-schema-hyper](https://github.com/ericgj/json-schema-hyper) - JSON Schema hypermedia data structures
 * [ericgj/json-schema-uri](https://github.com/ericgj/json-schema-uri) - JSON Schema URI parsing
+* [pgherveou/modelfactory](https://github.com/pgherveou/modelfactory) - Data models with schema definition, and event propagation inspired by Mongoose & Backbone.js
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
