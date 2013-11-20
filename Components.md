@@ -908,7 +908,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/is-rbg-color](https://github.com/segmentio/is-rbg-color) - Loosely check whether a string is an RGB(A) color string.
 * [segmentio/is-hex-color](https://github.com/segmentio/is-hex-color) - Check whether a string is a hex color.
 * [oncletom/tld](https://github.com/oncletom/tld.js) - JavaScript API to work against complex domain names, subdomains and URIs.
-* [wilmoore/brackets2dots.js](https://github.com/wilmoore/brackets2dots.js) - Convert string with bracket notation to dot property notation for Node.js and the browser..
+* [wilmoore/brackets2dots.js](https://github.com/wilmoore/brackets2dots.js) - Convert string with bracket notation to dot property notation for Node.js and the browser.
+* [wilmoore/dotsplit.js](https://github.com/wilmoore/dotsplit.js) - Transform dot (`.`) delimited strings to array of strings for Node.js and the browser.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
