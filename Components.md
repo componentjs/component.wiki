@@ -910,6 +910,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [oncletom/tld](https://github.com/oncletom/tld.js) - JavaScript API to work against complex domain names, subdomains and URIs.
 * [wilmoore/brackets2dots.js](https://github.com/wilmoore/brackets2dots.js) - Convert string with bracket notation to dot property notation for Node.js and the browser.
 * [wilmoore/dotsplit.js](https://github.com/wilmoore/dotsplit.js) - Transform dot (`.`) delimited strings to array of strings for Node.js and the browser.
+* [javve/to-string](https://github.com/javve/to-string) - A minimal Javascript component for converting anything to a string.
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
