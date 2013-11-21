@@ -601,6 +601,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/detach](https://github.com/ramitos/detach) - detach element from DOM (from on [cowboy/ba-detach.js](https://gist.github.com/cowboy/938767))
 * [ramitos/children](https://github.com/ramitos/children) - get the children of an element (inspired by jQuery)
 * [ramitos/siblings](https://github.com/ramitos/siblings) - get the siblings of an element (fork of [regular/siblings](https://github.com/regular/siblings))
+* [yields/to-element](https://github.com/yields/to-element) - get a node from value
 
 
 <a name="wiki-conversion-utilities"></a>
