@@ -1007,6 +1007,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
 
+* [iwillwen/mindb](https://github.com/iwillwen/mindb) - Database on JavaScript
 * [kaerus-component/arango](https://github.com/kaerus-component/arango) – ArangoDB ODM client
 * [manuelstofer/qry](https://github.com/manuelstofer/qry) – Creates match functions from MongoDB query objects.
 * [lvivier/firebase](https://github.com/lvivier/firebase) - Loads Firebase client asynchronously as a component
