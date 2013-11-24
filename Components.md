@@ -936,6 +936,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [hkjels/is-fibonacci](https://github.com/hkjels/is-fibonacci) - Fibonacci number validation
 * [sindresorhus/unique-random](https://github.com/sindresorhus/unique-random) - Generate random numbers that are consecutively unique
 * [ramitos/abbr_number](https://github.com/ramitos/abbr_number) - abbreviate a number (ex 1000 == '1k') (based on [Numeral.js](https://github.com/adamwdraper/Numeral-js))
+* [gamtiq/numgen](https://github.com/gamtiq/numgen) - Creates objects that generate number sequences
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
