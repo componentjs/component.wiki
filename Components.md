@@ -1223,6 +1223,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [stagas/mod-player](https://github.com/stagas/mod-player) - Module (.mod) player for JavaScript.
 * [sebpiq/WAAClock](https://github.com/sebpiq/WAAClock) - A comprehensive event scheduling tool for Web Audio API.
 * [sebpiq/AudioParam](https://github.com/sebpiq/AudioParam) - Instantiate a real web audio API AudioParam.
+* [amasad/howler.js](https://github.com/amasad/howler.js) - JavaScript audio library for the modern web.
 
 <a name="wiki-video"></a>
 ## [Video](#video)
