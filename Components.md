@@ -209,13 +209,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
-* [jheytompkins/display](https://github.com/jheytompkins/display) - A UI component for displaying different types of content in your web applications/sites. Animated and configurable with themes.
-* [jheytompkins/progress](https://github.com/jheytompkins/progress) - Create a simple progress line to use in your applications/sites. Basic and similar to those seen in modern UIs.
-* [jheytompkins/draggable](https://github.com/jheytompkins/draggable) - Make your element draggable by simply creating a new draggable with the element passed in. Can be configured to snap to elements, be contained or show ghosting.
-* [jheytompkins/resizable](https://github.com/jheytompkins/resizable) - Make your element resizable by simply by creating a new resizable with the element passed in. Can be configured to resize in configured directions that can be changed dynamically.
-* [jheytompkins/wheel](https://github.com/jheytompkins/wheel) - An animated wheel/carousel component that can be populated with a DOM structure or from passing in an array of elements. Can be configured to roll vertically or horizontally.
-* [jheytompkins/flip](https://github.com/jheytompkins/flip) - A flip card component for displaying flippable content.
-* [jheytompkins/formation](https://github.com/jheytompkins/formation) - A configurable animated form component using configurable CSS animations to navigate through form fields.
+* [jh3y/display](https://github.com/jh3y/display) - A UI component for displaying different types of content in your web applications/sites. Animated and configurable with themes.
+* [jh3y/progress](https://github.com/jh3y/progress) - Create a simple progress line to use in your applications/sites. Basic and similar to those seen in modern UIs.
+* [jh3y/draggable](https://github.com/jh3y/draggable) - Make your element draggable by simply creating a new draggable with the element passed in. Can be configured to snap to elements, be contained or show ghosting.
+* [jh3y/resizable](https://github.com/jh3y/resizable) - Make your element resizable by simply by creating a new resizable with the element passed in. Can be configured to resize in configured directions that can be changed dynamically.
+* [jh3y/wheel](https://github.com/jh3y/wheel) - An animated wheel/carousel component that can be populated with a DOM structure or from passing in an array of elements. Can be configured to roll vertically or horizontally.
+* [jh3y/flip](https://github.com/jh3y/flip) - A flip card component for displaying flippable content.
+* [jh3y/formation](https://github.com/jh3y/formation) - A configurable animated form component using configurable CSS animations to navigate through form fields.
 * [brighthas/line-number](https://github.com/brighthas/line-number) - html's code tag convert to have line number table tag.
 * [brighthas/editor](https://github.com/brighthas/editor) – HTML5 simple editor , graffiti / bold / image
 * [brighthas/graffiti](https://github.com/brighthas/graffiti) – HTML5 graffiti component.  
@@ -1735,15 +1735,15 @@ http://fontawesome.io
  * [colinf/darktone-popover](https://github.com/colinf/darktone-popover) – darktone popover theme
  * [colinf/darktone-calendar](https://github.com/colinf/darktone-calendar) – dark tone calendar theme
 
-### [Display component](https://github.com/jheytompkins/display) themes
+### [Display component](https://github.com/jh3y/display) themes
 
- * [side-slide](https://github.com/jheytompkins/display-side-slide.theme) - Side sliding theme for display.
- * [top-slide](https://github.com/jheytompkins/display-top-slide.theme) - Top sliding theme for display.
- * [carousel](https://github.com/jheytompkins/display-carousel.theme) - Carousel theme for display.
- * [vertical-carousel](https://github.com/jheytompkins/display-vertical-carousel.theme) - Vertical carousel theme for display.
- * [scaled-gallery](https://github.com/jheytompkins/display-scaled-gallery.theme) - Scaled gallery theme for display.
- * [scaled-gallery-less](https://github.com/jheytompkins/display-scaled-gallery-less.theme) - Reduced scaled gallery theme for display.
- * [bridge](https://github.com/jheytompkins/display-bridge.theme) - Bridge theme for display.
+ * [side-slide](https://github.com/jh3y/display-side-slide.theme) - Side sliding theme for display.
+ * [top-slide](https://github.com/jh3y/display-top-slide.theme) - Top sliding theme for display.
+ * [carousel](https://github.com/jh3y/display-carousel.theme) - Carousel theme for display.
+ * [vertical-carousel](https://github.com/jh3y/display-vertical-carousel.theme) - Vertical carousel theme for display.
+ * [scaled-gallery](https://github.com/jh3y/display-scaled-gallery.theme) - Scaled gallery theme for display.
+ * [scaled-gallery-less](https://github.com/jh3y/display-scaled-gallery-less.theme) - Reduced scaled gallery theme for display.
+ * [bridge](https://github.com/jh3y/display-bridge.theme) - Bridge theme for display.
 
 <a name="angularjs"></a>
 ## [AngularJS](#angularjs)
