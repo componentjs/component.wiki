@@ -1226,6 +1226,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [sebpiq/WAAClock](https://github.com/sebpiq/WAAClock) - A comprehensive event scheduling tool for Web Audio API.
 * [sebpiq/AudioParam](https://github.com/sebpiq/AudioParam) - Instantiate a real web audio API AudioParam.
 * [amasad/howler.js](https://github.com/amasad/howler.js) - JavaScript audio library for the modern web.
+* [juliangruber/analyzer](https://github.com/juliangruber/analyzer) - A WebAudio analyzer that does all the nasty plumbing for you.
 
 <a name="wiki-video"></a>
 ## [Video](#video)
