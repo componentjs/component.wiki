@@ -755,6 +755,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [scttnlsn/advice](https://github.com/scttnlsn/advice) - Augment an object by adding functionality before, after or around a method
 * [ianstormtaylor/bind](https://github.com/ianstormtaylor/bind) - A clear API for function binding helpers.
 * [sindresorhus/function-name](https://github.com/sindresorhus/function-name) - Get the name of a named function
+* [sindresorhus/onetime](https://github.com/sindresorhus/onetime) - Only call a function once
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
