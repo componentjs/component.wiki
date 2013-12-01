@@ -18,4 +18,11 @@ Using component in your app is easy.
 } 
 ```
 
+Inside `app.js`:
+
+```javascript
+  Backbone = require('Backbone')
+  # app code
+```
+
 Component recommends using `Make` for building your application.
