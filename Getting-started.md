@@ -22,7 +22,7 @@ Inside `app.js`:
 
 ```javascript
   Backbone = require('Backbone')
-  # app code
+  // app code
 ```
 
 Component recommends using `Make` for building your application.
