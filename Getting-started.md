@@ -1,6 +1,6 @@
 Using component in your app is easy. 
 
-* Add a `component.json` for your application. It's like a `package.json`:
+Add a `component.json` for your application. It's like a `package.json`:
 
 ```json
 {
