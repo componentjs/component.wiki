@@ -21,7 +21,7 @@ Add a `component.json` for your application. It's like a `package.json`:
 Inside `app.js`:
 
 ```javascript
-  Backbone = require('Backbone')
+  Backbone = require('backbone')
   // app code
 ```
 
