@@ -1,5 +1,6 @@
  - [[Components]] - our listing of all existing components
  - [[F.A.Q]] - common questions and concerns
+ - [[Getting Started]] - using components in your application
  - [[Spec]] - the spec-ish for implementing the component build-chain
  - [[Building better components]] - tips and tricks for building better web components
  - [[Workflow]] - tools to use while developing with components
