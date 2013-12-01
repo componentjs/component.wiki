@@ -11,7 +11,7 @@ Add a `component.json` for your application. It's like a `package.json`:
   ],
   "styles": [
     "app.css"
-  ]
+  ],
   "dependencies": {
     "components/backbone": "~1.0"
   }
