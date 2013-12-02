@@ -551,6 +551,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [twolfson/css-controls](https://github.com/twolfson/css-controls) - Cross-browser stylesheet creation and css rule creation/deletion (includes IE6 support)
 * [yields/traverse](https://github.com/yields/traverse) - low level traverse function, inspired by $.dir.
 * [jwerle/domstream](https://github.com/jwerle/domstream) - turn DOM element events into streams
+* [jwerle/node-stream](https://github.com/jwerle/node-stream) - DOM Nodes as streams
 * [enricomarino/element](https://github.com/enricomarino/element) - Element component
 * [enricomarino/element-classlist](https://github.com/enricomarino/element-classlist) - classlist, plugin for element
 * [enricomarino/element-clone](https://github.com/enricomarino/element-clone) - clone, plugin for element
