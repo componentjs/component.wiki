@@ -408,6 +408,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pgherveou/touchscaler](https://github.com/pgherveou/touchscaler) - load and scale picture on touch device.
 * [jonathanong/tap-event](https://github.com/jonathanong/tap-event) - convert a `click` event listener to a `tap` one
 * [redbadger/word-counter](https://github.com/redbadger/word-counter) - watch a text field and live update word count
+* [javve/list.js](https://github.com/javve/list.js) - The perfect library for adding search, sort, filters & flexibility to tables, lists, or anything
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
