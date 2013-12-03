@@ -409,6 +409,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jonathanong/tap-event](https://github.com/jonathanong/tap-event) - convert a `click` event listener to a `tap` one
 * [redbadger/word-counter](https://github.com/redbadger/word-counter) - watch a text field and live update word count
 * [javve/list.js](https://github.com/javve/list.js) - The perfect library for adding search, sort, filters & flexibility to tables, lists, or anything
+* [ramitos/midway](https://github.com/ramitos/midway) - Automatically center responsive elements (converted to component from [brandonjacoby/Midway.js](https://github.com/brandonjacoby/Midway.js))
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
