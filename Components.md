@@ -1147,6 +1147,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jprichardson/terst](https://github.com/jprichardson/terst) - Testing component with a terse syntax.
 * [segmentio/protocol](https://github.com/segmentio/protocol) - Testing component used to fake different protocols from the browser.
 * [victorquinn/chancejs](https://github.com/victorquinn/chancejs) - Minimalist generator of random strings, numbers, and much more.
+* [yields/coverage](https://github.com/yields/coverage) - code coverage on the client
+* [yields/instrument](https://github.com/yields/instrument) - code coverage instrumentation on the client
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
