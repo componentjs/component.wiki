@@ -312,7 +312,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [pinkTurtle/skrollr](https://github.com/pinkTurtle/skrollr) – Stand-alone parallax scrolling library with zero dependencies
 * [vicapow/digital-clock](https://github.com/vicapow/digital-clock) – a simple retro digital clock
 * [vastandendless/gplus-widget](https://github.com/vastandendless/gplus-widget) – google+ widget similar to Twitter's
-* [discore/fluid-modal](https://github.com/discore/fluid-modal) – Facebook inspired fluid-modal that is both vertically and horizontally centered
 * [stagas/infinite-carousel](https://github.com/stagas/infinite-carousel) – Infinite carousel / slider
 * [anthonyshort/calendar](https://github.com/anthonyshort/calendar) – Calendar with no template. Bring your own and just add some class hooks
 * [jkroso/satellite](https://github.com/jkroso/satellite) – Position one thing around another
@@ -407,6 +406,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [knicklabs/lorem-ipsum.js](https://github.com/knicklabs/lorem-ipsum.js) - Generate lorem ipsum placeholder text.
 * [pgherveou/touchscaler](https://github.com/pgherveou/touchscaler) - load and scale picture on touch device.
 * [jonathanong/tap-event](https://github.com/jonathanong/tap-event) - convert a `click` event listener to a `tap` one
+- [jonathanong/clickable](https://github.com/jonathanong/clickable) - check whether a `click` or `touchstart` event is considered "clickable"
 * [redbadger/word-counter](https://github.com/redbadger/word-counter) - watch a text field and live update word count
 * [javve/list.js](https://github.com/javve/list.js) - The perfect library for adding search, sort, filters & flexibility to tables, lists, or anything
 * [ramitos/midway](https://github.com/ramitos/midway) - Automatically center responsive elements (converted to component from [brandonjacoby/Midway.js](https://github.com/brandonjacoby/Midway.js))
@@ -517,6 +517,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/script](https://github.com/kaerus-component/script) – Script injection
 * [timoxley/script-loader](https://github.com/timoxley/script-loader) – simple on-demand script loader
 * [eldargab/load-script](https://github.com/eldargab/load-script) – cross browser load script function
+* [jonathanong/load-script](https://github.com/jonathanong/load-script) - script loading without the complexity of callbacks
 * [matthewmueller/remember](https://github.com/matthewmueller/remember) – Use localstorage to remember input values. Supports textareas and inputs including radio buttons and checkboxes.
 * [puckey/dot-dev](https://github.com/puckey/dot-dev) – Tells you whether the document is being served from a .dev domain.
 * [puckey/is-retina](https://github.com/puckey/is-retina) – Detects whether the device has a retina display.
@@ -767,6 +768,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [samsonjs/strftime](https://github.com/samsonjs/strftime) – c-style strftime date formatting utility
 * [component/date-range](https://github.com/component/date-range) – normalized object representation of a date range
 * [component/relative-date](https://github.com/component/relative-date) – relative date in words
+* [jonathanong/relative-date](https://github.com/jonathanong/relative-date) - relative date in words with better estimation and includes the "ago" part. fork of [azer/relative-date](https://github.com/azer/relative-date).
 * [component/moment](https://github.com/component/moment) – parse, manipulate, and display dates
 * [colinf/datecalc](https://github.com/colinf/datecalc) – date calculation utility (age, daysInMonth)
 * [DamonOehlman/timelord](https://github.com/DamonOehlman/timelord) – JS duration functions and parser, focused on ISO8601 format
@@ -954,6 +956,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [anchorjs/class](https://github.com/anchorjs/class) – provides object-oriented programming techniques
 * [yields/merge](https://github.com/yields/merge) – merge two objects
+* [jonathanong/merge-descriptors](https://github.com/jonathanong/merge-descriptors) - merge two objects using their descriptors
 * [gorillatron/extend](https://github.com/gorillatron/extend) – extending/merging objects
 * [component/object](https://github.com/component/object) – object utilities (keys, values, etc)
 * [component/clone](https://github.com/component/clone) – object clone utility
