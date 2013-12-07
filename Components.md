@@ -768,6 +768,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [samsonjs/strftime](https://github.com/samsonjs/strftime) – c-style strftime date formatting utility
 * [component/date-range](https://github.com/component/date-range) – normalized object representation of a date range
 * [component/relative-date](https://github.com/component/relative-date) – relative date in words
+* [chemzqm/moment-range](https://github.com/chemzqm/moment-range) - date range utility with moment
 * [jonathanong/relative-date](https://github.com/jonathanong/relative-date) - relative date in words with better estimation and includes the "ago" part. fork of [azer/relative-date](https://github.com/azer/relative-date).
 * [component/moment](https://github.com/component/moment) – parse, manipulate, and display dates
 * [colinf/datecalc](https://github.com/colinf/datecalc) – date calculation utility (age, daysInMonth)
