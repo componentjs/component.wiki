@@ -1248,7 +1248,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Contra/whammy](https://github.com/Contra/whammy) – Turn an array of data uris into a WebM video blob
 * [wearefractal/recorder](https://github.com/wearefractal/recorder) – Record video tags and media streams 
 * [yields/video](https://github.com/yields/video) – video api.
-* [gwintrob/video](https://github.com/gwintrob/background-video) – Add a video background to an element
+* [gwintrob/background-video](https://github.com/gwintrob/background-video) – Add a video background to an element
 
 <a name='feature-detection'></a>
 ## [Feature Detection](#feature-detection)
