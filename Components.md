@@ -1128,6 +1128,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [gamtiq/isarray-shim](https://github.com/gamtiq/isarray-shim) – Shim for ECMAScript 5 `Array.isArray`
 * [gamtiq/es5-micro-shim](https://github.com/gamtiq/es5-micro-shim) - Several shims for ECMAScript 5 functions
 * [federicobond/small-datalist-polyfill](https://github.com/federicobond/small-datalist-polyfill) - HTML5 Datalist polyfill
+* [gamtiq/array-indexof-shim](https://github.com/gamtiq/array-indexof-shim) – Shim for ECMAScript 5 `Array.prototype.indexOf`
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
