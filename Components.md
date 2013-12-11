@@ -713,6 +713,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/parallel](https://github.com/ianstormtaylor/parallel) - A simple API for running async functions in parallel.
 * [ramitos/map-series](https://github.com/ramitos/map-series) - iterate asynchronously in series through an array.
 * [sindresorhus/each-async](https://github.com/sindresorhus/each-async) - Async parallel iterator
+* [juliangruber/async-debounce](https://github.com/juliangruber/async-debounce) - Debounce asynchronous functions
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
