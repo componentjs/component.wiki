@@ -1391,7 +1391,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) – Test whether you're a component in browser or a package in npm
 * [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) – Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API
 * [matthewp/fs](https://github.com/matthewp/fs) – File system abstraction for the browser in the spirit of Node's [fs module](http://nodejs.org/api/fs.html).
-* [code42day/ga](https://github.com/code42day/ga) – Google Analytics tracking snippet
+* [code42day/ga](https://github.com/code42day/ga) – Google Analytics tracking snippet (ga.js)
+* [code42day/ua](https://github.com/code42day/ua) – Google Universal Analytics tracking snippet (analytics.js)
 * [code42day/cse](https://github.com/code42day/cse) – Google custom search engine snippet
 * [code42day/disqus](https://github.com/code42day/disqus) – Disqus thread on your page
 * [stagas/hover](https://github.com/stagas/hover) – Hover elements
