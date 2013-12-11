@@ -448,8 +448,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/query](https://github.com/component/query) – unified dom query interface with fallback support
 * [component/query-zest](https://github.com/component/query-zest) – zest support for `query`
 * [jamischarles/query-qwery](https://github.com/jamischarles/query-qwery) – qwery support for `query`
-* [component/jquery](https://github.com/component/jquery) – the jQuery you already know
-* [component/zepto](https://github.com/component/zepto) – the smaller webkit-only jQuery
+* [components/jquery](https://github.com/components/jquery) – the jQuery you already know
+* [components/zepto](https://github.com/components/zepto) – the smaller webkit-only jQuery
 * [component/removed](https://github.com/component/removed) – invoke a callback when the element is removed from the dom
 * [component/inserted](https://github.com/component/inserted) – invoke a callback when the element is inserted into the dom
 * [component/within-document](https://github.com/component/within-document) – check if an element is within the document
@@ -1206,7 +1206,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) – hogan.js as a component
 * [btknorr/ejs](https://github.com/btknorr/ejs) – visionmedia/ejs as a Component
 * [colinf/distal](https://github.com/colinf/distal) – distal as a component
-* [component/marked](https://github.com/component/marked) – fast markdown parser / compiler
+* [chjj/marked](https://github.com/chjj/marked) – fast markdown parser / compiler
 * [microjs/plates](https://github.com/microjs/plates) – Light-weight, logic-less, DSL-free, templates for all javascript environments!
 * [component/format-parser](https://github.com/component/format-parser) – declarative format string parser (`created_at | date:"%Y %M %d"` etc)
 * [discore/create-element](https://github.com/discore/create-element) – Create HTML strings programatically
