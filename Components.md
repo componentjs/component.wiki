@@ -33,6 +33,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Shims](#shims)
 * [Testing](#testing)
 * [Styling](#styling)
+* [CSS Resets](#css-resets)
 * [Templating](#templating)
 * [Audio](#audio)
 * [Feature Detection](#feature-detection)
@@ -1174,7 +1175,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [visionmedia/css-stringify](https://github.com/visionmedia/css-stringify) – css compiler
 * [visionmedia/css](https://github.com/visionmedia/css) – css parser / stringifier
 * [component/simple-grid](https://github.com/component/simple-grid) – simple responsive css grids
-* [necolas/normalize.css](https://github.com/necolas/normalize.css) – a modern, html5-ready alternative to css resets
 * [mattcg/css3-translate](https://github.com/mattcg/css3-translate) – A tiny, functional CSS3 translation transforms API
 * [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) – Cross browser CSS manipulation
 * [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) – CSS3 Transforms Parser and Manipulator
@@ -1186,16 +1186,22 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [jasonkuhrt/uncollapse](https://github.com/jasonkuhrt/uncollapse) – Class utility for undoing css margin collapsing
 * [wilsonpage/sass-import-once](https://github.com/wilsonpage/sass-import-once) – Stops modules being @imported more than once, so that each module can state dependencies
 * [enricomarino/foundation](https://github.com/enricomarino/foundation) – Zurb Foundation CSS framework component
-* [enricomarino/css-reset](https://github.com/enricomarino/css-reset) – CSS reset component
 * [yuanchuan/style](https://github.com/yuanchuan/style) – Create stylesheets dynamically in javascript
-* [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) – Eric Meyer's CSS reset.
-* [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) – An opinionated CSS reset for web _apps_.
 * [yields/skeleton](https://github.com/yields/skeleton) – skeleton's css.
 * [yyolk/random-border-style](https://github.com/yyolk/random-border-style) – Return a random CSS `border-style`
 * [premasagar/cleanslate](https://github.com/premasagar/cleanslate) – Extreme CSS reset stylesheet, for embedded apps
 * [stagas/vendor](https://github.com/stagas/vendor) - Set a css style property with vendor prefixes.
 * [jeffcarp/fungible](https://github.com/jeffcarp/fungible) - A simple collection of base CSS classes that let you scaffold HTML pages without writing CSS.
 * [ianstormtaylor/css](https://github.com/ianstormtaylor/css) - Simple CSS manipulation.
+
+<a name="wiki-css-resets"></a>
+## [CSS Resets](#css-resets)
+
+* [necolas/normalize.css](https://github.com/necolas/normalize.css) – a modern, html5-ready alternative to css resets
+* [enricomarino/css-reset](https://github.com/enricomarino/css-reset) – CSS reset component
+* [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) – Eric Meyer's CSS reset.
+* [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) – An opinionated CSS reset for web _apps_.
+* [jonathanong/button-reset](https://github.com/jonathanong/button-reset) - reset button styles from default browser fugliness
 
 <a name="wiki-templating"></a>
 ## [Templating](#templating)
