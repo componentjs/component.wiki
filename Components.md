@@ -1505,6 +1505,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [viatropos/print](https://github.com/viatropos/print) - Print HTML elements on a printer.
 * [viatropos/share](https://github.com/viatropos/share) - Social Share component
 * [sindresorhus/html-tags](https://github.com/sindresorhus/html-tags) - List of standard HTML tags
+* [sindresorhus/is-html](https://github.com/sindresorhus/is-html) - Check if a string is HTML
 
 
 <a name="wiki-crypto"></a>
