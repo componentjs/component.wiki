@@ -1504,6 +1504,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/get-user-media](https://github.com/juliangruber/get-user-media) - Cross browser navigator.getUserMedia with a node api.
 * [viatropos/print](https://github.com/viatropos/print) - Print HTML elements on a printer.
 * [viatropos/share](https://github.com/viatropos/share) - Social Share component
+* [sindresorhus/html-tags](https://github.com/sindresorhus/html-tags) - List of standard HTML tags
+
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
