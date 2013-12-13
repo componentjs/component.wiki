@@ -764,6 +764,9 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ianstormtaylor/bind](https://github.com/ianstormtaylor/bind) - A clear API for function binding helpers.
 * [sindresorhus/function-name](https://github.com/sindresorhus/function-name) - Get the name of a named function
 * [sindresorhus/onetime](https://github.com/sindresorhus/onetime) - Only call a function once
+* [nk-components/request-interval](https://github.com/nk-components/request-interval) - Like setInterval() but with requestAnimationFrame()
+* [nk-components/request-timeout](https://github.com/nk-components/request-timeout) - Like setTimeout() but with requestAnimationFrame()
+
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
