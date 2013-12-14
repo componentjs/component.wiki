@@ -556,6 +556,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/traverse](https://github.com/yields/traverse) - low level traverse function, inspired by $.dir.
 * [jwerle/domstream](https://github.com/jwerle/domstream) - turn DOM element events into streams
 * [jwerle/node-stream](https://github.com/jwerle/node-stream) - DOM Nodes as streams
+* [jwerle/console-stream](https://github.com/jwerle/console-stream) - Stream interface around console methods
+* [jwerle/worker-stream](https://github.com/jwerle/worker-stream) - Stream interface for web workers
 * [enricomarino/element](https://github.com/enricomarino/element) - Element component
 * [enricomarino/element-classlist](https://github.com/enricomarino/element-classlist) - classlist, plugin for element
 * [enricomarino/element-clone](https://github.com/enricomarino/element-clone) - clone, plugin for element
