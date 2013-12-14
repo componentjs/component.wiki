@@ -406,8 +406,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/delegate-events](https://github.com/yields/delegate-events) - delegate events from emitter `a` to `b`
 * [knicklabs/lorem-ipsum.js](https://github.com/knicklabs/lorem-ipsum.js) - Generate lorem ipsum placeholder text.
 * [pgherveou/touchscaler](https://github.com/pgherveou/touchscaler) - load and scale picture on touch device.
-* [jonathanong/tap-event](https://github.com/jonathanong/tap-event) - convert a `click` event listener to a `tap` one
-- [jonathanong/clickable](https://github.com/jonathanong/clickable) - check whether a `click` or `touchstart` event is considered "clickable"
+* [component/tap-event](https://github.com/component/tap-event) - convert a `click` event listener to a `tap` one
+- [component/clickable](https://github.com/component/clickable) - check whether a `click` or `touchstart` event is considered "clickable"
 * [redbadger/word-counter](https://github.com/redbadger/word-counter) - watch a text field and live update word count
 * [javve/list.js](https://github.com/javve/list.js) - The perfect library for adding search, sort, filters & flexibility to tables, lists, or anything
 * [ramitos/midway](https://github.com/ramitos/midway) - Automatically center responsive elements (converted to component from [brandonjacoby/Midway.js](https://github.com/brandonjacoby/Midway.js))
@@ -519,7 +519,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [kaerus-component/script](https://github.com/kaerus-component/script) – Script injection
 * [timoxley/script-loader](https://github.com/timoxley/script-loader) – simple on-demand script loader
 * [eldargab/load-script](https://github.com/eldargab/load-script) – cross browser load script function
-* [jonathanong/load-script](https://github.com/jonathanong/load-script) - script loading without the complexity of callbacks
+* [component/load-script](https://github.com/component/load-script) - script loading without the complexity of callbacks
 * [matthewmueller/remember](https://github.com/matthewmueller/remember) – Use localstorage to remember input values. Supports textareas and inputs including radio buttons and checkboxes.
 * [puckey/dot-dev](https://github.com/puckey/dot-dev) – Tells you whether the document is being served from a .dev domain.
 * [puckey/is-retina](https://github.com/puckey/is-retina) – Detects whether the device has a retina display.
@@ -704,8 +704,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Async utilities](#async-utilities)
 * [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel forEach + map function.
 * [jb55/async-series](https://github.com/jb55/async-series) — Ultra small async-series implementation
-* [jonathanong/array-parallel](https://github.com/jonathanong/array-parallel) – Call an array of asynchronous functions in parallel
-* [jonathanong/array-series](https://github.com/jonathanong/array-series) – Call an array of asynchronous functions in series
+* [component/array-parallel](https://github.com/component/array-parallel) – Call an array of asynchronous functions in parallel
+* [component/array-series](https://github.com/component/array-series) – Call an array of asynchronous functions in series
 * [eldargab/async-reduce](https://github.com/eldargab/async-reduce) - `reduce` function for async reductions on arrays with concurrency support as well
 * [es128/async-waterfall](https://github.com/es128/async-waterfall) — Simple, isolated async waterfall. The results of each task are passed in to the next one.
 * [chemzqm/parallel](https://github.com/chemzqm/parallel) - A simple way for management of parallel async/sync callbacks, works on both nodejs and browser.
@@ -963,7 +963,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 * [anchorjs/class](https://github.com/anchorjs/class) – provides object-oriented programming techniques
 * [yields/merge](https://github.com/yields/merge) – merge two objects
-* [jonathanong/merge-descriptors](https://github.com/jonathanong/merge-descriptors) - merge two objects using their descriptors
+* [component/merge-descriptors](https://github.com/component/merge-descriptors) - merge two objects using their descriptors
 * [gorillatron/extend](https://github.com/gorillatron/extend) – extending/merging objects
 * [component/object](https://github.com/component/object) – object utilities (keys, values, etc)
 * [component/clone](https://github.com/component/clone) – object clone utility
@@ -1219,12 +1219,12 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [chjj/marked](https://github.com/chjj/marked) – fast markdown parser / compiler
 * [microjs/plates](https://github.com/microjs/plates) – Light-weight, logic-less, DSL-free, templates for all javascript environments!
 * [component/format-parser](https://github.com/component/format-parser) – declarative format string parser (`created_at | date:"%Y %M %d"` etc)
-* [discore/create-element](https://github.com/discore/create-element) – Create HTML strings programatically
+* [component/create-element](https://github.com/component/create-element) – Create HTML strings programatically
 * [avanwago/stencil](https://github.com/avanwago/stencil) – async ejs style templating
 * [manuelstofer/richardparker](https://github.com/manuelstofer/richardparker) – Simple template engine for two way bindings
 * [simov/sr-json](https://github.com/simov/sr-json) – JSON parser, render and serializer.
 * [simov/sr-pagination](https://github.com/simov/sr-pagination) – Simple pagination generator.
-* [funraiseme/block](https://github.com/funraiseme/block) - Replace block-replace templating
+* [component/block](https://github.com/component/block) - Replace block-replace templating
 * [tower/template](https://github.com/tower/template) - client-side reactive templates
 * [ericgj/uritemplate](https://github.com/ericgj/uritemplate) - RFC6570 URI Templates
 * [rich-harris/ractive](https://github.com/rich-harris/ractive) – Next-generation DOM manipulation
@@ -1294,7 +1294,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/struct](https://github.com/component/struct) – C style structs for reading and writing to `Uint8Array`s
 * [component/jpeg-size](https://github.com/component/jpeg-size) – read jpeg dimensions from a `Uint8Array`
 * [component/png-size](https://github.com/component/png-size) – read png dimensions from a `Uint8Array`
-* [discore/image-size](https://github.com/discore/image-size) - read jpeg/png dimensions from a file input
+* [component/image-size](https://github.com/component/image-size) - read jpeg/png dimensions from a file input
 * [CamShaft/hash-file](https://github.com/CamShaft/hash-file) - MD5 a file using the FileReader api
 * [component/normalized-upload](https://github.com/component/normalized-upload) – less painful upload item handling
 * [component/worker](https://github.com/component/worker) – nicer web worker api 
