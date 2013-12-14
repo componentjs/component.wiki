@@ -1510,7 +1510,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [viatropos/share](https://github.com/viatropos/share) - Social Share component
 * [sindresorhus/html-tags](https://github.com/sindresorhus/html-tags) - List of standard HTML tags
 * [sindresorhus/is-html](https://github.com/sindresorhus/is-html) - Check if a string is HTML
-
+* [sindresorhus/globals](https://github.com/sindresorhus/globals) - Global identifiers from different JavaScript environments
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
