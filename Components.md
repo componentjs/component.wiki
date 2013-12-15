@@ -841,6 +841,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [bmcmahen/cycle](https://github.com/bmcmahen/cycle) - Cycle through an array to select only a particular index and a specified number of neighbours.
 * [sindresorhus/negative-array](https://github.com/sindresorhus/negative-array) - Negative array index support using ES6 Proxy. `var a=[1,2,3]; a[-1] //=> 3`
 * [wilmoore/to-array.js](https://github.com/wilmoore/to-array.js) - Converts primitives and objects (plain or array-like) to a sensible array representation for Node.js and the browser.
+* [wilmoore/sum.js](https://github.com/wilmoore/sum.js) - Sum a list of number literals, nested object property values, or values returned from a custom function for Node.js and the browser.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
@@ -1029,6 +1030,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [math-utils/cumulative-moving-average](https://github.com/math-utils/cumulative-moving-average)
 * [math-utils/wilson-score](https://github.com/math-utils/wilson-score) - better than just averages
 * [math-utils/area-polygon](https://github.com/math-utils/area-polygon) - calculate the area of a simple 2D polygon given its vertices
+* [wilmoore/sum.js](https://github.com/wilmoore/sum.js) - Sum a list of number literals, nested object property values, or values returned from a custom function for Node.js and the browser.
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
