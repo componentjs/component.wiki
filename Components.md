@@ -1517,6 +1517,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [sindresorhus/is-html](https://github.com/sindresorhus/is-html) - Check if a string is HTML
 * [sindresorhus/globals](https://github.com/sindresorhus/globals) - Global identifiers from different JavaScript environments
 * [pazguille/voix](https://github.com/pazguille/voix) - A JavaScript library to add voice commands to your sites, apps or games.
+* [juliangruber/key-pressed](https://github.com/juliangruber/key-pressed) - Check if one or more keys are currently pressed.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
