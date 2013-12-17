@@ -616,7 +616,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/siblings](https://github.com/ramitos/siblings) - get the siblings of an element (fork of [regular/siblings](https://github.com/regular/siblings))
 * [yields/to-element](https://github.com/yields/to-element) - get a node from value
 * [maxhoffmann/bindings](https://github.com/maxhoffmann/bindings) - a minimal binding library for the DOM
-
+* [juliangruber/command-click](https://github.com/juliangruber/command-click) - Make links in a text command-click-able.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
