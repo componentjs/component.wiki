@@ -412,6 +412,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [javve/list.js](https://github.com/javve/list.js) - The perfect library for adding search, sort, filters & flexibility to tables, lists, or anything
 * [ramitos/midway](https://github.com/ramitos/midway) - Automatically center responsive elements (converted to component from [brandonjacoby/Midway.js](https://github.com/brandonjacoby/Midway.js))
 * [zhaoda/spa](https://github.com/zhaoda/spa) - A webapp framework for routing control and view transitions
+* [abpetkov/switchery](https://github.com/abpetkov/switchery) - turning your default HTML checkboxes into beautiful iOS 7 style switches
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
