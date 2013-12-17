@@ -413,6 +413,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [ramitos/midway](https://github.com/ramitos/midway) - Automatically center responsive elements (converted to component from [brandonjacoby/Midway.js](https://github.com/brandonjacoby/Midway.js))
 * [zhaoda/spa](https://github.com/zhaoda/spa) - A webapp framework for routing control and view transitions
 * [abpetkov/switchery](https://github.com/abpetkov/switchery) - turning your default HTML checkboxes into beautiful iOS 7 style switches
+* [code42day/pager](https://github.com/code42day/pager) - minimal pager with optional numbers or symbols
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -521,6 +522,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [timoxley/script-loader](https://github.com/timoxley/script-loader) – simple on-demand script loader
 * [eldargab/load-script](https://github.com/eldargab/load-script) – cross browser load script function
 * [component/load-script](https://github.com/component/load-script) - script loading without the complexity of callbacks
+* [code42day/load](https://github.com/code42day/load) - basic script loader
 * [matthewmueller/remember](https://github.com/matthewmueller/remember) – Use localstorage to remember input values. Supports textareas and inputs including radio buttons and checkboxes.
 * [puckey/dot-dev](https://github.com/puckey/dot-dev) – Tells you whether the document is being served from a .dev domain.
 * [puckey/is-retina](https://github.com/puckey/is-retina) – Detects whether the device has a retina display.
@@ -617,6 +619,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/to-element](https://github.com/yields/to-element) - get a node from value
 * [maxhoffmann/bindings](https://github.com/maxhoffmann/bindings) - a minimal binding library for the DOM
 * [juliangruber/command-click](https://github.com/juliangruber/command-click) - Make links in a text command-click-able.
+* [code42day/el](https://github.com/code42day/el) - create HTML from jade like expressions
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
