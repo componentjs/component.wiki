@@ -262,6 +262,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/datepicker](https://github.com/component/datepicker) – Datepicker ui component built on component/calendar
 * [colinf/datepicker](https://github.com/colinf/datepicker) – a date picker component built on top of component/calendar and popover
 * [component/counter](https://github.com/component/counter) – a counter, great for displaying number of downloads etc
+* [tanem/tweening-counter](https://github.com/tanem/tweening-counter) - a counter that uses a timing function to move towards it's destination
 * [component/grow](https://github.com/component/grow) – grow text areas as the user types
 * [matthewmueller/grow](https://github.com/matthewmueller/grow) – grow textareas. Will work with any input, including long lines that don't have spaces
 * [yields/grow-width](https://github.com/yields/grow-width) - similiar to matt's "grow", but grows input width.
