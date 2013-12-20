@@ -1309,7 +1309,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component/normalized-upload](https://github.com/component/normalized-upload) – less painful upload item handling
 * [component/worker](https://github.com/component/worker) – nicer web worker api 
 * [component/exif](https://github.com/component/exif) – EXIF image meta-data parser based on mattiasw/ExifReader
-* [mattiasw/ExifReader](https://github.com/mattiasw/ExifReader) – EXIF image meta-data parser 
+* [mattiasw/ExifReader](https://github.com/mattiasw/ExifReader) – EXIF image meta-data parser
+* [chemzqm/xlsx.js](https://github.com/chemzqm/xlsx.js) – Generate xlsx file or parse xlsx file in base64 encoding
 * [mattcg/exiflocation](https://github.com/mattcg/exiflocation) – Extract lat long data and build Google Maps URLs from EXIF data in images
 * [marcelklehr/prism.io](https://github.com/marcelklehr/prism.io) – Share and edit documents in real-time. Lightweight and modular alternative to shareJS.
 * [component/datauri-dimensions](https://github.com/component/datauri-dimensions) – get dimensions of a data uri image.
