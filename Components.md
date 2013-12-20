@@ -1290,6 +1290,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [component-has/canvas](https://github.com/component-has/canvas) - check if canvas is supported.
 * [eivindfjeldstad/scrollbar-size](https://github.com/eivindfjeldstad/scrollbar-size) - Detect scrollbar size
 * [yields/has-transitions](https://github.com/yields/has-transitions) - detect css3 transition support.
+* [slajax/device](https://github.com/slajax/device) - Simple device detection (inspired by express-device)
 
 <a name="wiki-other"></a>
 ## [Other](#other)
