@@ -643,6 +643,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/ago](https://github.com/yields/ago) - `ago(Date(now - 1e3)) => "a second ago"`.
 * [yields/within](https://github.com/yields/within) - `within(+new Date + 8.64e+7 * 7); // => "in a week"`
 * [lvivier/meters](https://github.com/lvivier/meters) - Converts string distances to meters
+* [ramitos/hexrgb](https://github.com/ramitos/hexrgb) - convert a hex string to a rgb array and back
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
