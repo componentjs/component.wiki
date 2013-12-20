@@ -643,7 +643,6 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/ago](https://github.com/yields/ago) - `ago(Date(now - 1e3)) => "a second ago"`.
 * [yields/within](https://github.com/yields/within) - `within(+new Date + 8.64e+7 * 7); // => "in a week"`
 * [lvivier/meters](https://github.com/lvivier/meters) - Converts string distances to meters
-* [ramitos/hexrgb](https://github.com/ramitos/hexrgb) - convert a hex string to a rgb array and back
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
@@ -1757,6 +1756,8 @@ http://fontawesome.io
 * [timoxley/color-convert](https://github.com/timoxley/color-convert) – RGB, HSL & HSV color conversion
 * [timoxley/colorspaces](https://github.com/timoxley/colorspaces) – CIELAB, CIELCH, sRGB, etc color conversion
 * [jankuca/hsb2rgb](https://github.com/jankuca/hsb2rgb) – HSB (HSB) to RGB color converter
+* [ramitos/hexrgb](https://github.com/ramitos/hexrgb) - convert a hex string to a rgb array and back
+* [ramitos/luminosity](https://github.com/ramitos/luminosity) - color luminosity tools
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
