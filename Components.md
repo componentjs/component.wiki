@@ -1132,6 +1132,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 ## [Shims](#shims)
 
 * [paulmillr/es6-shim](https://github.com/paulmillr/es6-shim) – ECMAScript 6 (Harmony) compatibility shims for legacy JavaScript engines
+* [paulmillr/Array.prototype.find](https://github.com/paulmillr/Array.prototype.find) – ECMAScript 6  `Array.prototype.find` polyfill.
+* [paulmillr/Array.prototype.findIndex](https://github.com/paulmillr/Array.prototype.findIndex) – ECMAScript 6 `Array.prototype.findIndex` polyfill.
 * [eriwen/smap.js](https://github.com/eriwen/smap.js) – A forward polyfill for ES6 Maps
 * [eriwen/es6-map-shim](https://github.com/eriwen/es6-map-shim) – Destructive, slow ES6 Map shim that follows the very latest spec
 * [paulmillr/console-polyfill](https://github.com/paulmillr/console-polyfill) – Shim for all browser console methods. Makes it safe to do `console.log()`s etc always
