@@ -1411,6 +1411,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/hasflash](https://github.com/yields/hasflash) – Wether or not the browser has flash plugin enabled
 * [cgarvis/validator](https://github.com/cgarvis/validator) – Lightweight validator utility
 * [rowanmanning/chic](https://github.com/rowanmanning/chic) – simple class-like interface to prototypal inheritance
+* [code42day/tweet-html](https://github.com/code42day/tweet-html) – reparse tweets returned by twitter API to HTML
 * [code42day/twitter-timeline](https://github.com/code42day/twitter-timeline) – simple style-able twitter timeline
 * [ForbesLindesay/is-browser](https://github.com/ForbesLindesay/is-browser) – Test whether you're a component in browser or a package in npm
 * [matthewmueller/fullscreen](https://github.com/matthewmueller/fullscreen) – Faux fullscreen implementation. Cross-browser, faster, and less restrictive than actual API
