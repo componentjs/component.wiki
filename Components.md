@@ -1275,6 +1275,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [wearefractal/recorder](https://github.com/wearefractal/recorder) – Record video tags and media streams 
 * [yields/video](https://github.com/yields/video) – video api.
 * [gwintrob/background-video](https://github.com/gwintrob/background-video) – Add a video background to an element
+* [fredsterss/embed-youtube](https://github.com/fredsterss/embed-youtube) - Embed a youtube video with js API support
 
 <a name='feature-detection'></a>
 ## [Feature Detection](#feature-detection)
