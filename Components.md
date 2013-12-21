@@ -37,6 +37,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [Templating](#templating)
 * [Audio](#audio)
 * [Feature Detection](#feature-detection)
+* [Video](#video)
 * [Other](#other)
 * [Crypto](#crypto)
 * [MVC](#mvc)
