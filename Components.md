@@ -796,6 +796,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [segmentio/convert-dates](https://github.com/segmentio/convert-dates) - Convert all Date instances in an object.
 * [segmentio/isodate-traverse](https://github.com/segmentio/isodate-traverse) - Traverse an object, converting all ISO strings to real Dates.
 * [segmentio/to-unix-timestamp](https://github.com/segmentio/to-unix-timestamp) - Convert a date to a Unix timestamp.
+* [gamtiq/duratiform](https://github.com/gamtiq/duratiform) – Utility to separate into parts and to format time duration in milliseconds.
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
