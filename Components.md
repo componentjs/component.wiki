@@ -622,6 +622,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [maxhoffmann/bindings](https://github.com/maxhoffmann/bindings) - a minimal binding library for the DOM
 * [juliangruber/command-click](https://github.com/juliangruber/command-click) - Make links in a text command-click-able.
 * [code42day/el](https://github.com/code42day/el) - create HTML from jade like expressions
+* [abpetkov/transitionize](https://github.com/abpetkov/transitionize) - Create CSS3 transitions dynamically with JavaScript
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
