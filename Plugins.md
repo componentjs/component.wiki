@@ -1,3 +1,13 @@
+This is a list of `component-builder` plugins. They can be installed using npm:
+
+    npm install component-<plugin>
+
+And, once installed, they can be used during build by listing them as `--use` option parameters:
+
+    component build --use component-<plugin>
+
+You might also be interested in some 3rd party component commands - they have [their own page](Commands) 
+
 - [rschmukler/component-stylus-plugin](https://github.com/rschmukler/component-stylus-plugin) — Highly configurable stylus transpiler
 - [deedubs/component-stylus](https://github.com/deedubs/component-stylus) - Configured stylus+nib compiler
 - [segmentio/component-jade](https://github.com/segmentio/component-jade) — Jade transpiler for component
@@ -15,9 +25,5 @@
 - [segmentio/component-markdown](https://github.com/segmentio/component-markdown) - Compile Markdown templates and make them available as Javascript strings.
 - [segmentio/component-html](https://github.com/segmentio/component-html) - Make HTML templates available as Javascript strings.
 - [gingkoapp/component-minify](https://github.com/gingkoapp/component-minify) - Minify js/css output with uglify-js and clean-css
-- [hkjels/autoprefixer](https://github.com/hkjels/component-autoprefixer) - Adds vendor-prefixes to your styles
-- [ianstormtaylor/component-outdated](https://github.com/ianstormtaylor/component-outdated) - list outdated dependencies.
-- [ianstormtaylor/component-size](https://github.com/ianstormtaylor/component-size) -  list the sizes of all your component's dependencies.
-- [ianstormtaylor/component-update](https://github.com/ianstormtaylor/component-update) - update out of date dependencies.
+- [hkjels/component-autoprefixer](https://github.com/hkjels/component-autoprefixer) - Adds vendor-prefixes to your styles
 - [Frapwings/component-jscoverage](https://github.com/Frapwings/component-jscoverage) - jscoverage plugin for component-builder
-- [jkroso/component-set](https://github.com/jkroso/component-set) - add dependencies to component.json
