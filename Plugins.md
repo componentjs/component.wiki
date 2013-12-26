@@ -27,3 +27,4 @@ You might also be interested in some 3rd party component commands - they have [t
 - [gingkoapp/component-minify](https://github.com/gingkoapp/component-minify) - Minify js/css output with uglify-js and clean-css
 - [hkjels/component-autoprefixer](https://github.com/hkjels/component-autoprefixer) - Adds vendor-prefixes to your styles
 - [Frapwings/component-jscoverage](https://github.com/Frapwings/component-jscoverage) - jscoverage plugin for component-builder
+- [code42day/component-autoboot](https://github.com/code42day/component-autoboot) - automatically require boot module at the end of the output script
