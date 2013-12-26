@@ -1,3 +1,13 @@
+Third-party component sub-commands to be used from terminal. Modules below follow `component-<name>` naming convention. They should be install-able through npm:
+
+    npm install -g component-<name>
+
+And, once installed, they can be used like this:
+
+    component name
+
+You might also be interested in component builder plugins - they have [their own page](Plugins)
+
   - [graph](https://github.com/component/component-graph) - output a dependency graph
   - [compile](https://github.com/btknorr/component-compile) - pre-compile all your .ejs files to requirable js files. Sorry does not work on Windows :(
   - [shrinkwrap](https://github.com/code42day/component-shrinkwrap) - save and reload specific versions of the components
