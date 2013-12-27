@@ -1407,6 +1407,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [gjohnson/uuid](https://github.com/gjohnson/uuid) – Generates a v4 uuid
 * [matthewmueller/uid](https://github.com/matthewmueller/uid) – Generates a uid of any length
 * [yields/visibility](https://github.com/yields/visibility) – Sane page visibility API
+* [juliangruber/visible](https://github.com/juliangruber/visible) - Check if the page is currently visible
 * [apily/request](https://github.com/apily/request) – HTTP request library
 * [enyo/md5](https://github.com/enyo/md5) – MD5 algorithm written by Paul Johnston. (Also supports HMAC)
 * [satazor/SparkMD5](https://github.com/satazor/SparkMD5) - Lightning fast normal and incremental md5 for javascript
