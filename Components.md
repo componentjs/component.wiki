@@ -1618,19 +1618,13 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [njpatel/pure](https://github.com/njpatel/pure) – Pure CSS component (all modules, responsive)
 * [njpatel/pure-nr](https://github.com/njpatel/pure-nr) – Pure CSS component (all modules, non-responsive)
 
-### Base Modules
-
 * [njpatel/pure-base](https://github.com/njpatel/pure-base) – Pure CSS Base Component (http://purecss.io/base)
 * [njpatel/pure-buttons](https://github.com/njpatel/pure-buttons) – Pure CSS Buttons Component (http://purecss.io/buttons)
 * [njpatel/pure-tables](https://github.com/njpatel/pure-tables) – Pure CSS Tables Component (http://purecss.io/tables)
 
-### Responsive Modules
-
 * [njpatel/pure-grids](https://github.com/njpatel/pure-grids) – Pure CSS Grids Component (http://purecss.io/grids). This is the responsive version.
 * [njpatel/pure-forms](https://github.com/njpatel/pure-forms) – Pure CSS Forms Component (http://purecss.io/forms). This is the responsive version.
 * [njpatel/pure-menus](https://github.com/njpatel/pure-menus) – Pure CSS Menus Component (http://purecss.io/menus). This is the responsive version.
-
-### Non-Responsive Modules
 
 * [njpatel/pure-grids-nr](https://github.com/njpatel/pure-grids-nr) – Pure CSS Grids Component (http://purecss.io/grids). This is the non-responsive version.
 * [njpatel/pure-forms-nr](https://github.com/njpatel/pure-forms-nr) – Pure CSS Forms Component (http://purecss.io/forms). This is the non-responsive version.
