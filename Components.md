@@ -416,6 +416,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [zhaoda/spa](https://github.com/zhaoda/spa) - A webapp framework for routing control and view transitions
 * [abpetkov/switchery](https://github.com/abpetkov/switchery) - turning your default HTML checkboxes into beautiful iOS 7 style switches
 * [code42day/pager](https://github.com/code42day/pager) - minimal pager with optional numbers or symbols
+* [eternicode/bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker) – Bootstrap Datepicker
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
