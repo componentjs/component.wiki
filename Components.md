@@ -625,6 +625,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [juliangruber/command-click](https://github.com/juliangruber/command-click) - Make links in a text command-click-able.
 * [code42day/el](https://github.com/code42day/el) - create HTML from jade like expressions
 * [abpetkov/transitionize](https://github.com/abpetkov/transitionize) - Create CSS3 transitions dynamically with JavaScript
+* [kupriyanenko/jbone](https://github.com/kupriyanenko/jbone) - Library for DOM manipulation. Replacement jQuery for Backbone in browsers (2.5kb gzipped)
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
