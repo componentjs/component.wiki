@@ -108,11 +108,15 @@ router('/login', function(){
 
 Finally, we need to actually install all of our external dependencies and build our application into parts that we can easily serve alongside our html document. Navigate to your application folder where the root `component.json` file is contained. Use the `component` command-line tool to install all of the dependencies for your entire application.
 
-  $ component install
+```
+$ component install
+```
 
 When installation finishes, you need to build the files that will be served to the client. Again, in the terminal:
 
-  $ component build
+```
+$ component build
+```
 
 This create a single `build.js` and `build.css` file within the `build` folder. You need to attach these to the HTML documents that you intend to serve to the user. At the end of your HTML file, import `build.js` and require the boot module to initiate the booting procedure. 
 
