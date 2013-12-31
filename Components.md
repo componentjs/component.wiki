@@ -650,6 +650,8 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [yields/ago](https://github.com/yields/ago) - `ago(Date(now - 1e3)) => "a second ago"`.
 * [yields/within](https://github.com/yields/within) - `within(+new Date + 8.64e+7 * 7); // => "in a week"`
 * [lvivier/meters](https://github.com/lvivier/meters) - Converts string distances to meters
+* [njpatel/react](https://github.com/njpatel/react) - React.js (http://facebook.github.io/react/)
+* [njpatel/react-with-addons](https://github.com/njpatel/react-with-addons) - React.js (http://facebook.github.io/react/) compiled -with-addons. 
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
