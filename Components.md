@@ -418,6 +418,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [abpetkov/switchery](https://github.com/abpetkov/switchery) - turning your default HTML checkboxes into beautiful iOS 7 style switches
 * [code42day/pager](https://github.com/code42day/pager) - minimal pager with optional numbers or symbols
 * [eternicode/bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker) – Bootstrap Datepicker
+* [amasad/console](https://github.com/amasad/console) - textarea-based browser console, similar to Chrome dev tools console
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
