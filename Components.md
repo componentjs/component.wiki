@@ -131,6 +131,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
+* [bredele/store](https://github.com/bredele/store) – A single wrapper for data models and collections
 * [component/collection](https://github.com/component/collection) – enumerable data models
 * [component/model](https://github.com/component/model) – tiny, flexible, extensibly data models
 * [component/model-timestamps](https://github.com/component/model-timestamps) – `created_at` / `updated_at` for model
