@@ -716,6 +716,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
+* [bredele/doors](https://github.com/bredele/doors) — asynchronous operation with the door design pattern
 * [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel forEach + map function.
 * [jb55/async-series](https://github.com/jb55/async-series) — Ultra small async-series implementation
 * [component/array-parallel](https://github.com/component/array-parallel) – Call an array of asynchronous functions in parallel
