@@ -1628,7 +1628,7 @@ The eventual goal of components is that you use only the pieces that you need, n
 * [njpatel/pure-grids-nr](https://github.com/njpatel/pure-grids-nr) – Pure CSS Grids Component (http://purecss.io/grids). This is the non-responsive version.
 * [njpatel/pure-forms-nr](https://github.com/njpatel/pure-forms-nr) – Pure CSS Forms Component (http://purecss.io/forms). This is the non-responsive version.
 * [njpatel/pure-menus-nr](https://github.com/njpatel/pure-menus-nr) – Pure CSS Menus Component (http://purecss.io/menus). This is the non-responsive version.
-* [amasad/boostrap-css](https://github.com/amasad/bootstrap-css) Bootstrap - just the css.
+* [amasad/bootstrap-css](https://github.com/amasad/bootstrap-css) Bootstrap - just the css.
 
 <a name="wiki-suit"></a>
 ## [SUIT](#suit)
