@@ -2,6 +2,8 @@ This page acts as our "registry". When you add a component to this list it becom
 
 The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery or underscore, these should be application-level dependencies, if used at all. However if you must use them for now, design your APIs in such a way that these are merely implementation details, for example `$(selector).mylibrary(options)` is _not_ a good choice, so that they can be phased out. Try your best to create components _everyone_ may use, _then_ create `backbone-<name>` based on that code when possible, otherwise the community will remain fragmented.
 
+If you would like to help maintain any `component/*` components, please ping [@jongleberry](https://twitter.com/jongleberry)!
+
 * [AJAX](#ajax)
 * [WebSocket](#websocket)
 * [Routing](#routing)
