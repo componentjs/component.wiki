@@ -6,6 +6,8 @@ And, once installed, they can be used during build by listing them as `--use` op
 
     component build --use component-<plugin>
 
+Or if you prefer, they can be used directly with [builder.js](https://github.com/component/builder.js)
+
 You might also be interested in some 3rd party component commands - they have [their own page](Commands) 
 
 - [rschmukler/component-stylus-plugin](https://github.com/rschmukler/component-stylus-plugin) — Highly configurable stylus transpiler
