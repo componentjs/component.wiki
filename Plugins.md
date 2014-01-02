@@ -17,7 +17,6 @@ You might also be interested in some 3rd party component commands - they have [t
 - [jaredhanson/component-amd](https://github.com/jaredhanson/component-amd) - Require AMD modules as scripts
 - [anthonyshort/component-coffee](https://github.com/anthonyshort/component-coffee) - Require CoffeeScript files as scripts
 - [anthonyshort/component-sass](https://github.com/anthonyshort/component-sass) - Compile Sass files using node-sass
-- [kewah/component-builder-handlebars](https://github.com/kewah/component-builder-handlebars) - Precompile Handlebars templates
 - [ericgj/component-hogan](https://github.com/ericgj/component-hogan) - Mustache transpiler for component (using Hogan)
 - [segmentio/component-sass](https://github.com/segmentio/component-sass) — Sass transpiler for component
 - [segmentio/component-json](https://github.com/segmentio/component-json) — Require JSON files as Javascript.
