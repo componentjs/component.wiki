@@ -1032,6 +1032,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
 
+* [josdejong/mathjs](https://github.com/josdejong/mathjs) – An extensive math library for JavaScript and Node.js
 * [DamonOehlman/isomath](https://github.com/DamonOehlman/isomath) – Isometric Math Helpers
 * [component/ellipse](https://github.com/component/ellipse) – Generates an array of the coordinate points into the given area along ellipse
 * [cvdlab/simplexn](https://github.com/cvdlab/simplexn) – dimension-independent geometric kernel based on simplicial complex
