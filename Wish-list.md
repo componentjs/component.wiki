@@ -16,6 +16,6 @@ not components themselves but things which help you work with components.
 
 - `component-composer` compose with components using flow-based programming. This will require somewhat more stricter interfaces, so not all components will work immediately of-course.
 
-- ~~`component-serve(1)` like `component-build(1)` but instead of saving the build to disk it compiles it with each request. Its therefore a static file server with two special paths "build/build.js" and "build/build.css". This saves you having to rebuild after each change.~~ [component-serve](miscer/component-serve)
+- ~~`component-serve(1)` like `component-build(1)` but instead of saving the build to disk it compiles it with each request. Its therefore a static file server with two special paths "build/build.js" and "build/build.css". This saves you having to rebuild after each change.~~ [component-serve](https://github.com/miscer/component-serve)
 
 - `Rework` as a plugin. Being able to use `Rework` and `autoprefixer` without setting up a node-middleware would be cool. Could possibly be on by default even and turned off with a flag.
