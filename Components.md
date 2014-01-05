@@ -1365,6 +1365,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [component/countries](https://github.com/component/countries) – an object containing countries
 * [component/regexps](https://github.com/component/regexps) – a collection of regular expressions
 * [component/history](https://github.com/component/history) – keep track of and cycle through capped history (chat messages, REPL command-lines etc)
+* [juliangruber/history](https://github.com/juliangruber/history) - Browser-like history object
 * [component/indexof](https://github.com/component/indexof) – find the index of an element in an array because ie-sucks
 * [component/escape-regexp](https://github.com/component/escape-regexp) – escape regular expression special characters
 * [component/thumb](https://github.com/component/thumb) – scale an image or data uri within the given dimensions
