@@ -1768,6 +1768,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [anthonyshort/after-transition](https://github.com/anthonyshort/after-transition) - Fire a callback after a transition
 * [chemzqm/textillate](https://github.com/chemzqm/textillate) - Textillate.js combines some awesome libraries to provide an easy-to-use plugin for applying CSS3 animations to any text.
 * [visionmedia/move.js](https://github.com/visionmedia/move.js) - CSS3 JavaScript animation framework.
+* [juliangruber/fade](https://github.com/juliangruber/fade) - Fade a HTML element using CSS transitions.
 
 <a name="fonts"></a>
 ## [Fonts](#fonts)
