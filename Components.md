@@ -654,6 +654,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [lvivier/meters](https://github.com/lvivier/meters) - Converts string distances to meters
 * [njpatel/react](https://github.com/njpatel/react) - React.js (http://facebook.github.io/react/)
 * [njpatel/react-with-addons](https://github.com/njpatel/react-with-addons) - React.js (http://facebook.github.io/react/) compiled -with-addons. 
+* [juliangruber/prefixed](https://github.com/juliangruber/prefixed) - CSS vendor prefix helpers
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
