@@ -503,6 +503,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [code42day/dataset](https://github.com/code42day/dataset) – Cross browser DOM dataset manipulation.
 * [anthonyshort/waypoints](https://github.com/anthonyshort/waypoints) – Fire methods when points on the page are reached. Useful for adding animations when scrolling down the page
 * [jb55/domready](https://github.com/jb55/domready) – Lets you know when the dom is ready
+* [enyo/domready](https://github.com/enyo/domready) - A domready component.
 * [jamischarles/node-ready](https://github.com/jamischarles/node-ready) – Fires callback when a specified node is ready in the DOM for access.
 * [jkroso/position](https://github.com/jkroso/position) – provides useful information when working with positioned elements
 * [jkroso/dom-event](https://github.com/jkroso/dom-event) – helper for creating dom event objects
