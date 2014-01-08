@@ -422,6 +422,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [code42day/pager](https://github.com/code42day/pager) - minimal pager with optional numbers or symbols
 * [eternicode/bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker) – Bootstrap Datepicker
 * [amasad/console](https://github.com/amasad/console) - textarea-based browser console, similar to Chrome dev tools console
+* [chrisbuttery/gcse](https://github.com/chrisbuttery/gcse) - Google Custom Search Element tag.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
