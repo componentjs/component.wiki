@@ -29,6 +29,4 @@ You might also be interested in some 3rd party component commands - they have [t
 - [hkjels/component-autoprefixer](https://github.com/hkjels/component-autoprefixer) - Adds vendor-prefixes to your styles
 - [Frapwings/component-jscoverage](https://github.com/Frapwings/component-jscoverage) - jscoverage plugin for component-builder
 - [code42day/component-autoboot](https://github.com/code42day/component-autoboot) - automatically require boot module at the end of the output script
-- [njpatel/component-react](https://github.com/njpatel/component-react) - component-builder module for transpiling React .jsx files 
-- [gingkoapp/component-testem](https://github.com/gingkoapp/component-testem) - configured local test runner on top of [testem](https://github.com/airportyh/testem).
-- [MatthewMueller/component-test](https://github.com/MatthewMueller/component-test) - Minimal configuration component test runner supporting browser testing, phantomjs, and saucelabs.
+- [njpatel/component-react](https://github.com/njpatel/component-react) - component-builder module for transpiling React .jsx files
