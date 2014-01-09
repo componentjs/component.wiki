@@ -20,3 +20,5 @@ You might also be interested in component builder plugins - they have [their own
   - [outdated](//github.com/ianstormtaylor/component-outdated) - list outdated dependencies.
   - [update](//github.com/ianstormtaylor/component-update) - update outdated dependencies.
   - [bundle](/yields/component-bundle) - separate builds for multi page apps.
+  - [testem](https://github.com/gingkoapp/component-testem) - configured local test runner on top of [testem](https://github.com/airportyh/testem).
+  - [test](https://github.com/MatthewMueller/component-test) - minimal configuration component test runner supporting browser testing, phantomjs, and saucelabs.
