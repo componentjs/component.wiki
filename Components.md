@@ -753,6 +753,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [segmentio/bind-all](https://github.com/segmentio/bind-all) — Component for binding singletons from objects
 * [component/throttle](https://github.com/component/throttle) – throttle a function
 * [component/debounce](https://github.com/component/debounce) - debounce a function
+* [component/per-frame](https://github.com/component/per-frame) - throttle a function once per animation frame
 * [jakutis/esdash](https://github.com/jakutis/esdash) - Functional programming helper library that is aware of (does not duplicate) the latest ECMAScript features, which are polyfillable in all ECMA-262 (even oldest browsers)
 * [timoxley/get](https://github.com/timoxley/get) – use map/reduce/etc with properties without anonymous function wrappers
 * [ForbesLindesay/curry](https://github.com/ForbesLindesay/curry) – Curry a function in JavaScript
