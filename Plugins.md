@@ -30,4 +30,4 @@ You might also be interested in some 3rd party component commands - they have [t
 - [Frapwings/component-jscoverage](https://github.com/Frapwings/component-jscoverage) - jscoverage plugin for component-builder
 - [code42day/component-autoboot](https://github.com/code42day/component-autoboot) - automatically require boot module at the end of the output script
 - [njpatel/component-react](https://github.com/njpatel/component-react) - component-builder module for transpiling React .jsx files 
-- [gingkoapp/component-test](https://github.com/gingkoapp/component-test) - configured local test runner on top of [testem](https://github.com/airportyh/testem).
+- [gingkoapp/component-testem](https://github.com/gingkoapp/component-testem) - configured local test runner on top of [testem](https://github.com/airportyh/testem).
