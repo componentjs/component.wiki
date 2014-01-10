@@ -720,6 +720,8 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [wilsonpage/fastdom](http://github.com/wilsonpage/fastdom) - Eliminates 'Layout Thrashing' by batching DOM read/write operations.
 * [segmentio/ware](https://github.com/segmentio/ware) - Easily create your own middleware layer.
 * [jasonkuhrt/maybe](https://github.com/jasonkuhrt/maybe) - Correct implementation of the Maybe monad in JavaScript
+* [postal.js](https://github.com/postaljs/postal.js) - JavaScript messaging/eventing library loosely based on AMQP concepts.
+* [machina.js](https://github.com/ifandelse/machina.js) - JavaScript finite state machine utility library, very loosely inspired by Erlang gen_fsm behaviors.
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
