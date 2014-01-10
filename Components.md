@@ -405,6 +405,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [lsvx/hide-bars](https://github.com/lsvx/hide-bars) - Hide the horizontal and vertical scrollbars on any element.
 * [Swatinem/scrollbars](https://github.com/Swatinem/scrollbars) - An efficient overflow area with custom scrollbars.
 * [pazguille/scrolling](https://github.com/pazguille/scrolling) - Decouple the scroll event from the callback functions.
+* [ilsken/scrollspy](https://github.com/ilsken/scrollspy) - Trigger events when an element is at a certain offset on the screen
 * [bmcmahen/multiple-choice](https://github.com/bmcmahen/multiple-choice) - Generate multiple-choice forms.
 * [bmcmahen/popup-video](https://github.com/bmcmahen/popup-video) - Display information at particular points during video playback. 
 * [bmcmahen/magazine](https://github.com/bmcmahen/magazine) - create horizontal, swipe-able, magazine style layouts, with plugin support.
