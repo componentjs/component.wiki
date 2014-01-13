@@ -1582,6 +1582,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [apily/delegate-manager](https://github.com/apily/delegate-manager) – Delegate manager
 * [apily/selectors-map](https://github.com/apily/selectors-map) – Element selectors map
 * [apily/guid](https://github.com/apily/guid) – Simple prefixed unique id generator component
+* [BriteSnow/brite](https://github.com/BriteSnow/brite) - Simple but powerful DOM centric MVC (D-MVC) framework.
 * [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) – Views inspired by backbone, built with components only.
 * [bpierre/webkit-svg-fixer](https://github.com/bpierre/webkit-svg-fixer) – Fix SVG images in WebKit browsers.
 * [tower/tower](https://github.com/tower/tower) – Small components for building apps, manipulating data, and automating a distributed infrastructure.
