@@ -1553,6 +1553,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [sindresorhus/globals](https://github.com/sindresorhus/globals) - Global identifiers from different JavaScript environments
 * [pazguille/voix](https://github.com/pazguille/voix) - A JavaScript library to add voice commands to your sites, apps or games.
 * [juliangruber/key-pressed](https://github.com/juliangruber/key-pressed) - Check if one or more keys are currently pressed.
+* [segmentio/sse](https://github.com/segmentio/sse) - A nice Server-Sent Events api
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
