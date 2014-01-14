@@ -424,6 +424,9 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [eternicode/bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker) – Bootstrap Datepicker
 * [amasad/console](https://github.com/amasad/console) - textarea-based browser console, similar to Chrome dev tools console
 * [chrisbuttery/gcse](https://github.com/chrisbuttery/gcse) - Google Custom Search Element tag.
+* [lepture/ed](https://github.com/lepture/ed) - A wysiwgy editor without configuration.
+* [yuehu/switch](https://github.com/yuehu/switch) - A switch UI for checkbox.
+
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
@@ -792,7 +795,8 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [sindresorhus/onetime](https://github.com/sindresorhus/onetime) - Only call a function once
 * [nk-components/request-interval](https://github.com/nk-components/request-interval) - Like setInterval() but with requestAnimationFrame()
 * [nk-components/request-timeout](https://github.com/nk-components/request-timeout) - Like setTimeout() but with requestAnimationFrame()
-
+* [lepture/format](https://github.com/lepture/format) - An easy way for formatting in content editable.
+* [lepture/caret](https://github.com/lepture/caret) - Manipulate caret, selection and range. 
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
@@ -1554,6 +1558,8 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [pazguille/voix](https://github.com/pazguille/voix) - A JavaScript library to add voice commands to your sites, apps or games.
 * [juliangruber/key-pressed](https://github.com/juliangruber/key-pressed) - Check if one or more keys are currently pressed.
 * [segmentio/sse](https://github.com/segmentio/sse) - A nice Server-Sent Events api
+* [lepture/onepage](https://github.com/lepture/onepage) - Onepage scroll webpage in component.
+* [lepture/gaussian-blur](https://github.com/lepture/gaussian-blur) - Gaussian blur effect for images.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
