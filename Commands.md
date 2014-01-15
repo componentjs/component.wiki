@@ -6,7 +6,7 @@ And, once installed, they can be used like this:
 
     component name
 
-You might also be interested in component builder plugins - they have [their own page](Plugins)
+You might also be interested in component builder plugins - they have [their own page](Custom-builds)
 
   - [graph](https://github.com/component/component-graph) - output a dependency graph
   - [compile](https://github.com/btknorr/component-compile) - pre-compile all your .ejs files to requirable js files. Sorry does not work on Windows :(
