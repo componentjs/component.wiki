@@ -1,10 +1,10 @@
  - [[Components]] - our listing of all existing components (also try `component search <keyword>`)
  - [[Getting Started]] - using components in your application
+ - [[Custom builds]] - Customizing the build process with builder.js plugins
  - [[F.A.Q]] - common questions and concerns
  - [[Spec]] - component.json spec and implementation guidelines for third-party component build-chains
  - [[Building better components]] - tips and tricks for building better web components
  - [[Workflow]] - tools to use while developing with components
- - [[Plugins]] - component builder plugins
  - [[Commands]] - third-party component sub-commands
  - [[Wish list]] - wish list of components
  - [[Examples]] - examples of component in action
