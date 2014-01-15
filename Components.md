@@ -371,6 +371,9 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [yields/sortable-table](https://github.com/yields/sortable-table) - Sortable Table.
 * [chemzqm/movearound](https://github.com/chemzqm/movearound) - Drag and drop element in multiple containers, with dom change support.
 * [chemzqm/editable](https://github.com/chemzqm/editable) - Simple inline editing with key bindings.
+* [chemzqm/list](https://github.com/chemzqm/list) - list view component for model add, remove, filter, sort, reactive etc.
+* [chemzqm/tabs](https://github.com/chemzqm/tabs) - Dynamic tabs component with add, remove and order support.
+* [chemzqm/tree](https://github.com/chemzqm/tree) - Lightweight tree component, with dynamic node, event and D&D support. 
 * [jofan/imgAreaSelect](https://github.com/jofan/imgAreaSelect) - Drag and select area on top of DOM element.
 * [yields/cycle](https://github.com/yields/cycle) - modern selectbox.
 * [matthewmueller/clock](https://github.com/MatthewMueller/clock) - swiss railway inspired clock
