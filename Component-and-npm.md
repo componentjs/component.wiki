@@ -10,4 +10,4 @@ If you still want to try to either use components in Node, or npm packages with 
 
 4. Use a special module that augments Component's `require()`. Pass in two different names, and the augmented `require()` will try to resolve each of them internally. This is basically a nicer API for the try/catch method. See [CamShaft/require-component](https://github.com/CamShaft/require-component).
 
-5. Help write an npm alternative that uses component-style owner/repo namespaces, and falls back to checking the npm repository when dependencies don't contain a `/`.
+5. Use [forbeslindesay/is-browser](https://github.com/ForbesLindesay/is-browser) which lets you decide yourself which name you should require with a ternary like `isBrowser ? require('a') : require('b')`.
