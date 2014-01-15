@@ -1,6 +1,7 @@
  - [[Components]] - our listing of all existing components (also try `component search <keyword>`)
  - [[Getting Started]] - using components in your application
  - [[Examples]] - examples of component in action
+ - [[Component and npm]] - how to use components with npm or npm packages with components in the browser
  - [[Commands]] - Advanced, third-party commands
  - [[Workflow]] - tools to use while developing with components - like auto-refresh
  - [[Custom builds]] - Customizing the build process with builder.js plugins
