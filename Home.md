@@ -1,7 +1,7 @@
- - [[Components]] - our listing of all existing components
- - [[F.A.Q]] - common questions and concerns
+ - [[Components]] - our listing of all existing components (also try `component search <keyword>`)
  - [[Getting Started]] - using components in your application
- - [[Spec]] - the spec-ish for implementing the component build-chain
+ - [[F.A.Q]] - common questions and concerns
+ - [[Spec]] - component.json spec and implementation guidelines for third-party component build-chains
  - [[Building better components]] - tips and tricks for building better web components
  - [[Workflow]] - tools to use while developing with components
  - [[Plugins]] - component builder plugins
