@@ -1,4 +1,4 @@
-This is a list of `component-builder` plugins. They can be installed using npm:
+Component uses `component-builder` which supports plugins. They can be installed using npm:
 
     npm install component-<plugin>
 
