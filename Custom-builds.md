@@ -16,6 +16,7 @@ You might also be interested in some 3rd party component commands - they have [t
 - [anthonyshort/component-string](https://github.com/anthonyshort/component-string) - Require files as strings, eg. templates.
 - [jaredhanson/component-amd](https://github.com/jaredhanson/component-amd) - Require AMD modules as scripts
 - [anthonyshort/component-coffee](https://github.com/anthonyshort/component-coffee) - Require CoffeeScript files as scripts
+- [wryk/component-livescript](https://github.com/wryk/component-livescript) - Require LiveScript files as scripts
 - [anthonyshort/component-sass](https://github.com/anthonyshort/component-sass) - Compile Sass files using node-sass
 - [ericgj/component-hogan](https://github.com/ericgj/component-hogan) - Mustache transpiler for component (using Hogan)
 - [segmentio/component-sass](https://github.com/segmentio/component-sass) — Sass transpiler for component
