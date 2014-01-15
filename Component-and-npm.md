@@ -2,7 +2,7 @@ Many developers are drawn to Component, because they see it as a way of easily r
 
 If you still want to try to either use components in Node, or npm packages with browser components, here are your options:
 
-1. Don’t publish to npm. Instead just name the np package the exact same as component (in `package.json`) and use the lesser known [npm feature that lets you reference Github repositories directly](https://npmjs.org/doc/json.html#dependencies). You can see this in action at [ianstormtaylor/is](https://github.com/ianstormtaylor/is) which installs by `npm install ianstormtaylor/is`. The downside is you have to pin dependenciess with the `#x.x.x` syntax, and your versions in your package.json aren’t ideal.
+1. Don’t publish to npm. Instead name the npm package (in `package.json`) exactly the same as the component (in `component.json`) and use the lesser known [npm feature that lets you reference Github repositories directly](https://npmjs.org/doc/json.html#dependencies). You can see this in action at [ianstormtaylor/is](https://github.com/ianstormtaylor/is) which installs by `npm install ianstormtaylor/is`. The downside is you have to pin dependenciess with the `#x.x.x` syntax, and your versions in your package.json aren’t ideal.
 
 2. Publish to npm with the owner-repo name (e.g. component-model), which means you can require it in component with the same owner-repo name because of how the aliases work.
 
