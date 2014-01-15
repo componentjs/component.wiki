@@ -975,6 +975,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 ## [Number Utilities](#number-utilities)
 
 * [component/humanize-number](https://github.com/component/humanize-number) – humanize numbers (`1000 -> 1,000`)
+* [jb55/humanize-string](https://github.com/jb55/humanize-string) – humanize strings (`camelCase -> Camel case`)
 * [componitable/format-number](https://github.com/componitable/format-number) – format numbers as strings with ',' separators and currency etc
 * [danzajdband/random](https://github.com/danzajdband/random) – generate random numbers
 * [ForbesLindesay/seed-random](https://github.com/ForbesLindesay/seed-random) – generate random numbers with a seed
