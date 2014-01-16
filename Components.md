@@ -1656,6 +1656,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [njpatel/pure-forms-nr](https://github.com/njpatel/pure-forms-nr) – Pure CSS Forms Component (http://purecss.io/forms). This is the non-responsive version.
 * [njpatel/pure-menus-nr](https://github.com/njpatel/pure-menus-nr) – Pure CSS Menus Component (http://purecss.io/menus). This is the non-responsive version.
 * [amasad/bootstrap-css](https://github.com/amasad/bootstrap-css) Bootstrap - just the css.
+* [jb55/label](https://github.com/jb55/label) Bootstrap labels
 
 <a name="wiki-suit"></a>
 ## [SUIT](#suit)
