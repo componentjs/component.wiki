@@ -827,6 +827,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 ## [Array Utilities](#array-utilities)
 
 * [javascript/sorted-array](https://github.com/javascript/sorted-array) - An implementation of John von Neumann's sorted arrays in JavaScript. Implements insertion sort and binary search for fast insertion and deletion.
+* [jb55/last](https://github.com/jb55/last) - return the last element of an array
 * [jb55/pickrand](https://github.com/jb55/pickrand) - pick a random element
 * [component/enumerable](https://github.com/component/enumerable) – enumerable mixin
 * [component/range](https://github.com/component/range) – return a range of integers
