@@ -442,6 +442,8 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [component/inputarea](https://github.com/component/inputarea) – hybrid single-line / multi-line input
 * [component/sort](https://github.com/component/sort) – sort dom elements
 * [jb55/tablesort](https://github.com/jb55/tablesort) – sortable tables using component/sort
+* [jb55/hide](https://github.com/jb55/hide) – hide an element
+* [jb55/show](https://github.com/jb55/show) – show an element
 * [component/css](https://github.com/component/css) – element css manipulation helper
 * [component/filter](https://github.com/component/filter) – dynamic dom filtering via callback (inline search, etc)
 * [nbubna/trigger](https://github.com/nbubna/trigger) - Rich, declarative custom events for your elements
