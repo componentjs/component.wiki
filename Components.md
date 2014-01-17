@@ -1569,6 +1569,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [segmentio/sse](https://github.com/segmentio/sse) - A nice Server-Sent Events api
 * [lepture/onepage](https://github.com/lepture/onepage) - Onepage scroll webpage in component.
 * [lepture/gaussian-blur](https://github.com/lepture/gaussian-blur) - Gaussian blur effect for images.
+* [sindresorhus/devtools-detect](https://github.com/sindresorhus/devtools-detect) - Detect if DevTools is open
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
