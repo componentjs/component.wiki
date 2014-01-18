@@ -975,7 +975,8 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [wilmoore/dotsplit.js](https://github.com/wilmoore/dotsplit.js) - Transform dot (`.`) delimited strings to array of strings for Node.js and the browser.
 * [javve/to-string](https://github.com/javve/to-string) - A minimal Javascript component for converting anything to a string.
 * [juliangruber/find-urls](https://github.com/juliangruber/find-urls) - Find all urls in a string
-* [sindresorhus/normalize-quotes](https://github.com/sindresorhus/normalize-quotes) - Normalize matching quotes to single or double: `I "love" unicorns` => `I 'love' unicorns`
+* [sindresorhus/to-single-quotes](https://github.com/sindresorhus/to-single-quotes) - Convert matching double-quotes to single-quotes: `I "love" unicorns` => `I 'love' unicorns`
+* [sindresorhus/to-double-quotes](https://github.com/sindresorhus/to-double-quotes) - Convert matching single-quotes to double-quotes: `I 'love' unicorns` => `I "love" unicorns`
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
