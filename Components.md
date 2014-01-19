@@ -803,7 +803,8 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [nk-components/request-interval](https://github.com/nk-components/request-interval) - Like setInterval() but with requestAnimationFrame()
 * [nk-components/request-timeout](https://github.com/nk-components/request-timeout) - Like setTimeout() but with requestAnimationFrame()
 * [lepture/format](https://github.com/lepture/format) - An easy way for formatting in content editable.
-* [lepture/caret](https://github.com/lepture/caret) - Manipulate caret, selection and range. 
+* [lepture/caret](https://github.com/lepture/caret) - Manipulate caret, selection and range.
+* [yuehu/on-stop](https://github.com/yuehu/on-stop) - Execute function on stop typing. 
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
