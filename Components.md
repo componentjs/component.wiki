@@ -171,6 +171,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [ericgj/json-schema-uri](https://github.com/ericgj/json-schema-uri) - JSON Schema URI parsing
 * [pgherveou/modelfactory](https://github.com/pgherveou/modelfactory) - Data models with schema definition, and event propagation inspired by Mongoose & Backbone.js
 * [yuehu/password-strength](https://github.com/yuehu/password-strength) - Check it the given password is strong enough.
+* [yuehu/valid-email](https://github.com/yuehu/valid-email) - Validate email address, with hint powered by Mailgun.
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
