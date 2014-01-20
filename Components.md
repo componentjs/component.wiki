@@ -261,6 +261,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [component/popover](https://github.com/component/popover) – popover component built on top of tip
 * [component/notification](https://github.com/component/notification) – growl-style notifications
 * [component/pillbox](https://github.com/component/pillbox) – tokenized or "tag" input
+* [redbadger/pillbox](https://github.com/redbadger/pillbox) – tokenized or "tag" input with autocomplete
 * [component/dropdown](https://github.com/component/dropdown) – drop-down menu component with structural styling
 * [component/menu](https://github.com/component/menu) – generic menu component (context menu, autocomplete, etc)
 * [brighthas/menu](https://github.com/brighthas/menu) – html5 menu component
