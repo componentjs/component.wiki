@@ -431,7 +431,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [chrisbuttery/gcse](https://github.com/chrisbuttery/gcse) - Google Custom Search Element tag.
 * [lepture/ed](https://github.com/lepture/ed) - A wysiwgy editor without configuration.
 * [yuehu/switch](https://github.com/yuehu/switch) - A switch UI for checkbox.
-
+* [tanemorgan/realtime-bar-graph](https://github.com/tanem/realtime-bar-graph) - A bar graph that displays information in real time using canvas.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
