@@ -268,6 +268,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [segmentio/menu](https://github.com/segmentio/menu) — A menu UI element, with items that can be selected.
 * [colinf/listbox-menu](https://github.com/colinf/listbox-menu) – a listbox menu component built on top of component/menu
 * [component/datepicker](https://github.com/component/datepicker) – Datepicker ui component built on component/calendar
+* [redbadger/datepicker](https://github.com/redbadger/datepicker) – More complete Datepicker UI  foreked from component/datepicker
 * [colinf/datepicker](https://github.com/colinf/datepicker) – a date picker component built on top of component/calendar and popover
 * [component/counter](https://github.com/component/counter) – a counter, great for displaying number of downloads etc
 * [tanem/tweening-counter](https://github.com/tanem/tweening-counter) - a counter that uses a timing function to move towards it's destination
