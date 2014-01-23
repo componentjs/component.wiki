@@ -1187,6 +1187,8 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [federicobond/small-datalist-polyfill](https://github.com/federicobond/small-datalist-polyfill) - HTML5 Datalist polyfill
 * [gamtiq/array-indexof-shim](https://github.com/gamtiq/array-indexof-shim) – Shim for ECMAScript 5 `Array.prototype.indexOf`
 * [fredsterss/swfobject](https://github.com/fredsterss/swfobject) - swfobject component.
+* [timoxley/polyfill-webcomponents](https://github.com/timoxley/polyfill-webcomponents) - Custom Elements, ShadowDOM, Templates, Node binding, HTML Imports, etc for Evergreen Browsers.
+
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
