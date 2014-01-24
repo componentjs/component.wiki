@@ -1158,6 +1158,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 <a name="svg"></a>
 ## [SVG](#svg)
 
+* [wout/svg.js](https://github.com/wout/svg.js) - A lightweight library for manipulating and animating SVG.
 * [matthewmueller/svg](https://github.com/MatthewMueller/svg) – low-level svg helper
 * [matthewmueller/time-series](https://github.com/MatthewMueller/time-series) – simple streaming time series with svg
 * [jprichardson/d3-tooltip](https://github.com/jprichardson/d3-tooltip) - a d3 tooltip
