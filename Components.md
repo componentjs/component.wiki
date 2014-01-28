@@ -435,6 +435,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [yuehu/switch](https://github.com/yuehu/switch) - A switch UI for checkbox.
 * [tanemorgan/realtime-bar-graph](https://github.com/tanem/realtime-bar-graph) - A bar graph that displays information in real time using canvas.
 * [monkeecreate/jquery.simpleWeather](https://github.com/monkeecreate/jquery.simpleWeather) - A simple jQuery plugin to display the weather information for any location.
+* [dbushell/Pikaday](https://github.com/dbushell/Pikaday) - A refreshing JavaScript Datepicker — lightweight, no dependencies, modular CSS
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
