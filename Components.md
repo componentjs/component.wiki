@@ -332,6 +332,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [jsantell/button](https://github.com/jsantell/button) – A UI on/off button
 * [silvinci/infinite](https://github.com/silvinci/infinite) – make an element/page infinitely scrollable
 * [stagas/tabify](https://github.com/stagas/tabify) – Convert a list to tabs
+* [fredsterss/tabify](https://github.com/fredsterss/tabify) - Convert a list to tabs (works in IE, no DOM config required)
 * [educabilia/gmap](https://github.com/educabilia/gmap) – Friendlier Google Maps
 * [eldargab/google-maps](https://github.com/eldargab/google-maps) – Load google maps from JavaScript
 * [juliangruber/supersize](https://github.com/juliangruber/supersize) – make text as big as possible in its parent element
