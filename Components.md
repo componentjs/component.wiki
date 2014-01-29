@@ -193,6 +193,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [wryk/map](https://github.com/wryk/map) - es6 like map data structure
 * [wryk/hash](https://github.com/wryk/hash) - es6 like map data structure with only string-based keys
 * [smagch/simple-lru](https://github.com/smagch/simple-lru) - minimal LRU cache implementation
+* [wooorm/linked-list](https://github.com/wooorm/linked-list) - minimalistic linked lists
 
 <a name="browser-storage"></a>
 ## [Browser Storage](#browser-storage)
