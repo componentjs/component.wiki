@@ -1056,6 +1056,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [eivindfjeldstad/dot](https://github.com/eivindfjeldstad/dot) - Get and set nested object properties with a string path
 * [lisandropodesta/type-tool](https://github.com/lisandropodesta/type-tool) – Flexible type checking
 * [cristiandouce/merge-util](https://github.com/cristiandouce/merge-util) – Deep merge object utility
+* [yeoman/stringify-object](https://github.com/yeoman/stringify-object) - Stringify an object/array like JSON.stringify just without all the double-quotes
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
