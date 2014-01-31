@@ -984,6 +984,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [juliangruber/find-urls](https://github.com/juliangruber/find-urls) - Find all urls in a string
 * [sindresorhus/to-single-quotes](https://github.com/sindresorhus/to-single-quotes) - Convert matching double-quotes to single-quotes: `I "love" unicorns` => `I 'love' unicorns`
 * [sindresorhus/to-double-quotes](https://github.com/sindresorhus/to-double-quotes) - Convert matching single-quotes to double-quotes: `I 'love' unicorns` => `I "love" unicorns`
+* [segmentio/substitute](https://github.com/segmentio/substitute) - `('name: :name', { name: 'john' }) // => "name: john"`
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
