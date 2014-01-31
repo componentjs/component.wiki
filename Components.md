@@ -1082,6 +1082,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [math-utils/area-polygon](https://github.com/math-utils/area-polygon) - calculate the area of a simple 2D polygon given its vertices
 * [wilmoore/sum.js](https://github.com/wilmoore/sum.js) - Sum a list of number literals, nested object property values, or values returned from a custom function for Node.js and the browser.
 * [abpetkov/percentage-calc](https://github.com/abpetkov/percentage-calc) - Make percentage calculations with ease
+* [xcoderzach/touch-velocity](https://github.com/xcoderzach/touch-velocity) - Calculate the velocity of things
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
