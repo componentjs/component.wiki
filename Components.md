@@ -1197,6 +1197,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [fredsterss/swfobject](https://github.com/fredsterss/swfobject) - swfobject component.
 * [timoxley/polyfill-webcomponents](https://github.com/timoxley/polyfill-webcomponents) - Custom Elements, ShadowDOM, Templates, Node binding, HTML Imports, etc for Evergreen Browsers.
 * [code42day/es5-shim](https://github.com/code42day/es5-shim) - ECMAScript 5 compatibility shims for legacy JavaScript engines
+* [sindresorhus/object-assign](https://github.com/sindresorhus/object-assign) - ES6 Object.assign() ponyfill
 
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
