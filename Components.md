@@ -1061,6 +1061,7 @@ http://www.idangero.us/sliders/swiper/
 * [lisandropodesta/type-tool](https://github.com/lisandropodesta/type-tool) – Flexible type checking
 * [cristiandouce/merge-util](https://github.com/cristiandouce/merge-util) – Deep merge object utility
 * [yeoman/stringify-object](https://github.com/yeoman/stringify-object) - Stringify an object/array like JSON.stringify just without all the double-quotes
+* [sindresorhus/object-values](https://github.com/sindresorhus/object-values) - Get the values of an object
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
