@@ -1013,6 +1013,7 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/unique-random](https://github.com/sindresorhus/unique-random) - Generate random numbers that are consecutively unique
 * [ramitos/abbr_number](https://github.com/ramitos/abbr_number) - abbreviate a number (ex 1000 == '1k') (based on [Numeral.js](https://github.com/adamwdraper/Numeral-js))
 * [gamtiq/numgen](https://github.com/gamtiq/numgen) - Creates objects that generate number sequences
+* [anthonyshort/number-price](https://github.com/anthonyshort/number-price) - Takes a number and returns a short or long format price eg. 1.5 -> $1.50
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
