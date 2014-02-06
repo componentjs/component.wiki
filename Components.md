@@ -836,6 +836,7 @@ http://www.idangero.us/sliders/swiper/
 * [segmentio/isodate-traverse](https://github.com/segmentio/isodate-traverse) - Traverse an object, converting all ISO strings to real Dates.
 * [segmentio/to-unix-timestamp](https://github.com/segmentio/to-unix-timestamp) - Convert a date to a Unix timestamp.
 * [gamtiq/duratiform](https://github.com/gamtiq/duratiform) – Utility to separate into parts and to format time duration in milliseconds.
+* [anthonyshort/date-suffix](https://github.com/anthonyshort/date-suffix) – Give it a number and it will return the suffixed version. eg. 1st, 2nd, 3rd etc.
 
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
