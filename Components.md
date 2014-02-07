@@ -321,7 +321,9 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [ramitos/rating](https://github.com/ramitos/rating) – rating widget
 * [monstercat/rating](https://github.com/monstercat/rating) – rating widget with svg stars
 * [code42day/rating](https://github.com/code42day/rating) – stars based on numeric rating (read-only)
-* [lauramelos/isotope](https://github.com/lauramelos/isotope) – An exquisite jQuery plugin for magical layouts
+* [lauramelos/isotope](https://github.com/lauramelos/isotope) – An exquisite jQuery plugin for magical
+layouts
+* [zhang-ning/thubnail-3d](https://github.com/zhang-ning/thubnail-3d) - thubnail with 3d effect 
 * [bestander/tween.js](https://github.com/bestander/tween.js) – Super simple, fast and easy to use tweening engine which incorporates optimised Robert Penner's equations
 * [pinkTurtle/skrollr](https://github.com/pinkTurtle/skrollr) – Stand-alone parallax scrolling library with zero dependencies
 * [vicapow/digital-clock](https://github.com/vicapow/digital-clock) – a simple retro digital clock
