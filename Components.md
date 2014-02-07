@@ -177,6 +177,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 ## [Data Structures](#data-structures)
 
 * [bemson/genData](https://github.com/bemson/genData) - An iteration utility with a rich callback environment.
+* [bemson/Panzer](https://github.com/bemson/Panzer) - A comprehensive node-tree solution, for smart data.
 * [brighthas/tree-node](https://github.com/brighthas/tree-node) – Tree Node link HTML Node.
 * [component/set](https://github.com/component/set) – create sets
 * [gingkoapp/set](https://github.com/gingkoapp/set) - ES6 Set Polyfill
