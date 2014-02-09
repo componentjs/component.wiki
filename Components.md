@@ -657,6 +657,7 @@ http://www.idangero.us/sliders/swiper/
 * [code42day/el](https://github.com/code42day/el) - create HTML from jade like expressions
 * [abpetkov/transitionize](https://github.com/abpetkov/transitionize) - Create CSS3 transitions dynamically with JavaScript
 * [kupriyanenko/jbone](https://github.com/kupriyanenko/jbone) - Library for DOM manipulation. Replacement jQuery for Backbone in browsers (2.5kb gzipped)
+* [eivindfjeldstad/insert](https://github.com/eivindfjeldstad/insert) - easy element insertion.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
