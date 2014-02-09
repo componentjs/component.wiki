@@ -683,6 +683,7 @@ http://www.idangero.us/sliders/swiper/
 * [njpatel/react](https://github.com/njpatel/react) - React.js (http://facebook.github.io/react/)
 * [njpatel/react-with-addons](https://github.com/njpatel/react-with-addons) - React.js (http://facebook.github.io/react/) compiled -with-addons. 
 * [juliangruber/prefixed](https://github.com/juliangruber/prefixed) - CSS vendor prefix helpers
+* [sindresorhus/pretty-bytes](https://github.com/sindresorhus/pretty-bytes) - Convert bytes to a human readable string: `1337` → `1.34 kB`
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
@@ -1020,7 +1021,7 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/unique-random](https://github.com/sindresorhus/unique-random) - Generate random numbers that are consecutively unique
 * [ramitos/abbr_number](https://github.com/ramitos/abbr_number) - abbreviate a number (ex 1000 == '1k') (based on [Numeral.js](https://github.com/adamwdraper/Numeral-js))
 * [gamtiq/numgen](https://github.com/gamtiq/numgen) - Creates objects that generate number sequences
-* [anthonyshort/number-price](https://github.com/anthonyshort/number-price) - Takes a number and returns a short or long format price eg. 1.5 -> $1.50
+* [anthonyshort/number-price](https://github.com/anthonyshort/number-price) - Takes a number and returns a short or long format price eg. 1.5 -> 
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
