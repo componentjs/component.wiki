@@ -1277,6 +1277,7 @@ http://www.idangero.us/sliders/swiper/
 ## [CSS Resets](#css-resets)
 
 * [necolas/normalize.css](https://github.com/necolas/normalize.css) – a modern, html5-ready alternative to css resets
+* [johnalbin/normalize-scss](https://github.com/JohnAlbin/normalize-scss) – A Sass/Compass version of Necolas' amazing normalize.css.
 * [enricomarino/css-reset](https://github.com/enricomarino/css-reset) – CSS reset component
 * [ianstormtaylor/meyer-reset](https://github.com/ianstormtaylor/meyer-reset) – Eric Meyer's CSS reset.
 * [ianstormtaylor/reset](https://github.com/ianstormtaylor/reset) – An opinionated CSS reset for web _apps_.
