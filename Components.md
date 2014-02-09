@@ -1022,6 +1022,7 @@ http://www.idangero.us/sliders/swiper/
 * [ramitos/abbr_number](https://github.com/ramitos/abbr_number) - abbreviate a number (ex 1000 == '1k') (based on [Numeral.js](https://github.com/adamwdraper/Numeral-js))
 * [gamtiq/numgen](https://github.com/gamtiq/numgen) - Creates objects that generate number sequences
 * [anthonyshort/number-price](https://github.com/anthonyshort/number-price) - Takes a number and returns a short or long format price eg. 1.5 -> 
+* [bmcustodio/pretty-exponential](https://github.com/bmcustodio/pretty-exponential) - [`Number.prototype.toExponential`](http://goo.gl/pcx1Tl) made beautiful: `-1.243e+21` ⇒ `-1.243×10²¹`.
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
