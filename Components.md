@@ -1272,6 +1272,7 @@ http://www.idangero.us/sliders/swiper/
 * [stagas/vendor](https://github.com/stagas/vendor) - Set a css style property with vendor prefixes.
 * [jeffcarp/fungible](https://github.com/jeffcarp/fungible) - A simple collection of base CSS classes that let you scaffold HTML pages without writing CSS.
 * [ianstormtaylor/css](https://github.com/ianstormtaylor/css) - Simple CSS manipulation.
+* [johnalbin/zen-grids](https://github.com/JohnAlbin/zen-grids) - A Sass-based semantic grid system builder.
 
 <a name="wiki-css-resets"></a>
 ## [CSS Resets](#css-resets)
