@@ -81,6 +81,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [bencevans/jquery-pjax](https://github.com/bencevans/jquery-pjax) - Component bundled jQuery PJAX plugin
 * [jasonkuhrt/uri-monitor](https://github.com/jasonkuhrt/uri-monitor) - Monitor a URI's connectivity
 * [Wizcorp/cachepuncher](https://github.com/Wizcorp/cachepuncher) - Punch browser caching straight in the cache!
+* [eivindfjeldstad/iframe-multipart](https://github.com/eivindfjeldstad/iframe-multipart) - Multipart transport for old browsers.
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
