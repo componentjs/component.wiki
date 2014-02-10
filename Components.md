@@ -1864,6 +1864,7 @@ http://fontawesome.io
 * [jankuca/hsb2rgb](https://github.com/jankuca/hsb2rgb) – HSB (HSB) to RGB color converter
 * [ramitos/hexrgb](https://github.com/ramitos/hexrgb) - convert a hex string to a rgb array and back
 * [ramitos/luminosity](https://github.com/ramitos/luminosity) - color luminosity tools
+* [bmcustodio/flat-ui-colors](https://github.com/bmcustodio/flat-ui-colors) - Flat UI's color palette in CSS/LESS/SASS.
 
 <a name="wiki-themes"></a>
 ## [Themes](#themes)
