@@ -822,7 +822,8 @@ http://www.idangero.us/sliders/swiper/
 * [nk-components/request-timeout](https://github.com/nk-components/request-timeout) - Like setTimeout() but with requestAnimationFrame()
 * [lepture/format](https://github.com/lepture/format) - An easy way for formatting in content editable.
 * [lepture/caret](https://github.com/lepture/caret) - Manipulate caret, selection and range.
-* [yuehu/on-stop](https://github.com/yuehu/on-stop) - Execute function on stop typing. 
+* [yuehu/on-stop](https://github.com/yuehu/on-stop) - Execute function on stop typing.
+* [chrissrogers/noop](https://github.com/chrissrogers/noop) - A function that will do nothing.
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
