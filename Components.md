@@ -1109,6 +1109,7 @@ http://www.idangero.us/sliders/swiper/
 
 * [iwillwen/mindb](https://github.com/iwillwen/mindb) - Database on JavaScript
 * [kaerus-component/arango](https://github.com/kaerus-component/arango) – ArangoDB ODM client
+* [triAGENS/ArangoDB-JavaScript](https://github.com/triAGENS/ArangoDB-JavaScript) – ArangoDB Javascript/NodeJS Client
 * [manuelstofer/qry](https://github.com/manuelstofer/qry) – Creates match functions from MongoDB query objects.
 * [lvivier/firebase](https://github.com/lvivier/firebase) - Loads Firebase client asynchronously as a component
 
