@@ -1369,7 +1369,7 @@ http://www.idangero.us/sliders/swiper/
 
 <a name="wiki-other"></a>
 ## [Other](#other)
-
+* [HydraJS/HydraJS](https://github.com/HydraJS/HydraJS) - Modular Architecture.
 * [brighthas/browser-type](https://github.com/brighthas/browser-type) - get browser type and version
 * [componemnt/xhr-image](https://github.com/component/xhr-image) - XHR driven `Image` for progress events
 * [component/object-url](https://github.com/component/object-url) - x-browser object url support
