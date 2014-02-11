@@ -465,6 +465,7 @@ http://www.idangero.us/sliders/swiper/
 * [component/css](https://github.com/component/css) – element css manipulation helper
 * [component/filter](https://github.com/component/filter) – dynamic dom filtering via callback (inline search, etc)
 * [nbubna/trigger](https://github.com/nbubna/trigger) - Rich, declarative custom events for your elements
+* [nbubna/Eventi](https://github.com/nbubna/Eventi) - powerful,declarative event emitting and handling for all purposes
 * [nbubna/HTML](https://github.com/nbubna/HTML) - Lightweight, intuitive, powerful DOM traversal and manipulation.
 * [component/event](https://github.com/component/event) – low-level event binding
 * [component/events](https://github.com/component/events) – high level event binding built on `event-manager`
