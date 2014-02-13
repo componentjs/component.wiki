@@ -661,6 +661,7 @@ http://www.idangero.us/sliders/swiper/
 * [abpetkov/transitionize](https://github.com/abpetkov/transitionize) - Create CSS3 transitions dynamically with JavaScript
 * [kupriyanenko/jbone](https://github.com/kupriyanenko/jbone) - Library for DOM manipulation. Replacement jQuery for Backbone in browsers (2.5kb gzipped)
 * [eivindfjeldstad/insert](https://github.com/eivindfjeldstad/insert) - easy element insertion (before/after/prepend/append).
+* [airportyh/hyperscript](https://github.com/airportyh/hyperscript) - Simple DOM builder.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -1282,6 +1283,7 @@ http://www.idangero.us/sliders/swiper/
 * [jeffcarp/fungible](https://github.com/jeffcarp/fungible) - A simple collection of base CSS classes that let you scaffold HTML pages without writing CSS.
 * [ianstormtaylor/css](https://github.com/ianstormtaylor/css) - Simple CSS manipulation.
 * [johnalbin/zen-grids](https://github.com/JohnAlbin/zen-grids) - A Sass-based semantic grid system builder.
+* [airportyh/barber](https://github.com/airportyh/barber) - Write CSS in JavaScript.
 
 <a name="wiki-css-resets"></a>
 ## [CSS Resets](#css-resets)
