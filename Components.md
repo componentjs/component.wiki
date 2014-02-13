@@ -1093,8 +1093,7 @@ http://www.idangero.us/sliders/swiper/
 * [KenanY/lcm](https://github.com/KenanY/lcm) – Least common multiple
 * [pazguille/euclidean](https://github.com/pazguille/euclidean) – Calculates the distance between two points.
 * [bmcmahen/linear-conversion](https://github.com/bmcmahen/linear-conversion) - Simple linear conversions from one number range to another. 
-* [math-utils/linear-partition](https://github.com/math-utils/linear-partition) - Linear bin-packing algorithm
-* [math-utils/linear-partitioning](https://github.com/math-utils/linear-partitioning) - Same as above, but a better, vanilla JS version based on [the-swerve/linear-partitioning](https://github.com/the-swerve/linear-partitioning)
+* [the-swerve/linear-partitioning](https://github.com/the-swerve/linear-partitioning) - Linear bin-packing algorithm
 * [KenanY/factorial](https://github.com/KenanY/factorial) – Get factorial of a number
 * [jprichardson/least-squares](https://github.com/jprichardson/least-squares) - linear least squares regression analysis
 * [bmcmahen/scale-to-bounds](https://github.com/bmcmahen/scale-to-bounds) - scale to maximum dimensions while maintaining the original aspect ratio. 
