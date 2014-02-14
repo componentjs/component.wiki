@@ -877,6 +877,7 @@ http://www.idangero.us/sliders/swiper/
 * [yields/uniq](https://github.com/yields/uniq) – produce duplicate free array from array
 * [timoxley/to-array](https://github.com/timoxley/to-array)  – convert an array-like (e.g. arguments) to an array
 * [yields/take](https://github.com/yields/take) – `take([1, 2, 3], 2)` > `[1, 2]`
+* [jb55/takeUntil](https://github.com/jb55/take-until) – `take([1, 2, 3], function(x){ return x === 3; })` > `[1, 2]`
 * [redventures/reduce](https://github.com/redventures/reduce) – array reduce
 * [Nami-Doc/contains](https://github.com/Nami-Doc/contains) – checks whether an element is in an array
 * [Nami-Doc/unique](https://github.com/Nami-Doc/unique) – filters an array by uniqueness
