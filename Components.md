@@ -309,6 +309,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [btknorr/bootbox](https://github.com/btknorr/bootbox) – Twitter Bootstrap powered alert, confirm and flexible dialog boxes
 * [matthewmueller/autocomplete](https://github.com/matthewmueller/autocomplete) – Flexible autocomplete component
 * [jonathanong/autocomplete](https://github.com/jonathanong/autocomplete) - Mobile-first autocomplete implementation
+* [jonathanong/textcomplete](https://github.com/jonathanong/textcomplete) - Mobile-first textcomplete for #hashtags and @mention completions
 * [richthegeek/select2](https://github.com/richthegeek/select2) – The Select2 plugin ([port of ivaynberg's repo](http://ivaynberg.github.com/select2/))
 * [pazguille/editable](https://github.com/pazguille/editable) – Simple and tiny in-place Editor
 * [ericgj/editable-model](https://github.com/ericgj/editable-model) - Simple in-place editing integrated with component/model
