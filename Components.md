@@ -1911,7 +1911,7 @@ http://fontawesome.io
 <a name="angularjs"></a>
 ## [AngularJS](#angularjs)
 
-* [leostera/angular.js](https://github.com/leostera/angular.js) - Require angular.js as component (automatically kept up to date)
+* [componentizr/angular.js](https://github.com/componentizr/angular.js) - Require angular.js as component (automatically kept up to date)
 * [hugojosefson/require-all-for-angular-modules](https://github.com/hugojosefson/require-all-for-angular-modules) – Requires all `*-for-angular` modules, so we know they have all registered themselves to angular, without specifying each one separately.
 * [hugojosefson/image-url-for-angular](https://github.com/hugojosefson/image-url-for-angular) – AngularJS directive for validating and figuring out width/height from an image url.
 * [hugojosefson/apply-safely-for-angular](https://github.com/hugojosefson/apply-safely-for-angular) – Calls `fn` with or without `scope.$apply()`, depending on if current thread is already inside `$apply()`. For AngularJS.
