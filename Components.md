@@ -1107,6 +1107,7 @@ http://www.idangero.us/sliders/swiper/
 * [abpetkov/percentage-calc](https://github.com/abpetkov/percentage-calc) - Make percentage calculations with ease
 * [xcoderzach/touch-velocity](https://github.com/xcoderzach/touch-velocity) - Calculate the velocity of things
 * [abpetkov/closest-num](https://github.com/abpetkov/closest-num) - Find the closest number in an array
+* [llinares/angle-convert](https://github.com/llinares/angle-convert) - Convert radians to degrees and back.
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
