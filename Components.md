@@ -56,6 +56,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [AngularJS](#angularjs)
 * [Localization](#localization)
 * [Web APIs](#web-api)
+* [Chrome APIs](#chrome-api)
 
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
@@ -1936,3 +1937,9 @@ http://fontawesome.io
 * [alexmingoia/olark](https://github.com/alexmingoia/olark-component) Olark integration library.
 * [LearnBoost/gravatar-component](https://github.com/LearnBoost/gravatar-component) Generate client-side gravatars.
 * [Bloodhound/intercom](https://github.com/bloodhound/intercom) Intercom.io library.
+
+<a name="chrome-api"></a>
+## [Chrome APIs](#chrome-api)
+
+* [segmentio/chrome-events](https://github.com/segmentio/chrome-events) Tiny wrapper around chrome events, inspired by component/events
+* [segmentio/chrome-store](https://github.com/segmentio/chrome-store) Fluent storage api for chrome.storage api.
