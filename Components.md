@@ -1414,6 +1414,7 @@ http://www.idangero.us/sliders/swiper/
 * [component/datauri-dimensions](https://github.com/component/datauri-dimensions) – get dimensions of a data uri image.
 * [jDataView/jDataView](https://github.com/jDataView/jDataView) - DataView. Extended. Anywhere. A unique way to work with a binary file in JavaScript.
 * [jDataView/jBinary](https://github.com/jDataView/jBinary) - High-level I/O for binary data. Allows to easily work with complicated binary structures and file formats.
+* [viatropos/mol-parser](https://github.com/viatropos/mol-parser) – Chemical `.mol` file parser.
 * [component/data-uri-to-u8](https://github.com/component/data-uri-to-u8) – get a `Uint8Array` from a data uri
 * [component/data-uri-to-blob](https://github.com/component/data-uri-to-blob) – get a `Blob` from a data uri
 * [component/fullscreen](https://github.com/component/fullscreen) – display document or element fullscreen
