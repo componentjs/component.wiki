@@ -12,6 +12,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [Access Control](#access-control)
 * [Data Modelling](#data-modelling)
 * [Data Structures](#data-structures)
+* [Algorithms](#algorithms)
 * [Browser Storage](#browser-storage)
 * [Dependency Injection](#dependency-injection)
 * [UI Elements](#ui)
@@ -40,7 +41,6 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [Audio](#audio)
 * [Feature Detection](#feature-detection)
 * [Video](#video)
-* [Algorithms](#algorithms)
 * [Other](#other)
 * [Crypto](#crypto)
 * [MVC](#mvc)
@@ -200,6 +200,11 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [wryk/hash](https://github.com/wryk/hash) - es6 like map data structure with only string-based keys
 * [smagch/simple-lru](https://github.com/smagch/simple-lru) - minimal LRU cache implementation
 * [wooorm/linked-list](https://github.com/wooorm/linked-list) - minimalistic linked lists
+
+<a name="wiki-algorithms"></a>
+## [Algorithms](#algorithms)
+
+* [viatropos/hanser-ring-finder](https://github.com/HydraJS/HydraJS) - Find ring structures in molecular graphs. Fast implementation of the Hanser ring-finding algorithm.
 
 <a name="browser-storage"></a>
 ## [Browser Storage](#browser-storage)
@@ -1381,11 +1386,6 @@ http://www.idangero.us/sliders/swiper/
 * [eivindfjeldstad/scrollbar-size](https://github.com/eivindfjeldstad/scrollbar-size) - Detect scrollbar size
 * [yields/has-transitions](https://github.com/yields/has-transitions) - detect css3 transition support.
 * [slajax/device](https://github.com/slajax/device) - Simple device detection (inspired by express-device)
-
-<a name="wiki-algorithms"></a>
-## [Algorithms](#algorithms)
-
-* [viatropos/hanser-ring-finder](https://github.com/HydraJS/HydraJS) - Find ring structures in molecular graphs. Fast implementation of the Hanser ring-finding algorithm.
 
 <a name="wiki-other"></a>
 ## [Other](#other)
