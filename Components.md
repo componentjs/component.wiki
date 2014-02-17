@@ -174,6 +174,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [pgherveou/modelfactory](https://github.com/pgherveou/modelfactory) - Data models with schema definition, and event propagation inspired by Mongoose & Backbone.js
 * [yuehu/password-strength](https://github.com/yuehu/password-strength) - Check it the given password is strong enough.
 * [yuehu/valid-email](https://github.com/yuehu/valid-email) - Validate email address, with hint powered by Mailgun.
+* [ripplejs/model](https://github.com/ripplejs/model) - A simple model for managing view state and watching keypaths
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
@@ -664,6 +665,7 @@ http://www.idangero.us/sliders/swiper/
 * [kupriyanenko/jbone](https://github.com/kupriyanenko/jbone) - Library for DOM manipulation. Replacement jQuery for Backbone in browsers (2.5kb gzipped)
 * [eivindfjeldstad/insert](https://github.com/eivindfjeldstad/insert) - easy element insertion (before/after/prepend/append).
 * [airportyh/hyperscript](https://github.com/airportyh/hyperscript) - Simple DOM builder.
+* [ripplejs/map-attributes](https://github.com/ripplejs/map-attributes) - Map on a nodes attributes
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
@@ -907,6 +909,7 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/negative-array](https://github.com/sindresorhus/negative-array) - Negative array index support using ES6 Proxy. `var a=[1,2,3]; a[-1] //=> 3`
 * [wilmoore/to-array.js](https://github.com/wilmoore/to-array.js) - Converts primitives and objects (plain or array-like) to a sensible array representation for Node.js and the browser.
 * [wilmoore/sum.js](https://github.com/wilmoore/sum.js) - Sum a list of number literals, nested object property values, or values returned from a custom function for Node.js and the browser.
+* [ripplejs/array-observer](https://github.com/ripplejs/array-observer) - Watch an array for changes and emit events
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
@@ -1006,6 +1009,8 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/to-double-quotes](https://github.com/sindresorhus/to-double-quotes) - Convert matching single-quotes to double-quotes: `I 'love' unicorns` => `I "love" unicorns`
 * [segmentio/substitute](https://github.com/segmentio/substitute) - `('name: :name', { name: 'john' }) // => "name: john"`
 * [sindresorhus/get-urls](https://github.com/sindresorhus/get-urls) - Get all urls in a string
+* [ripplejs/interpolate](https://github.com/ripplejs/interpolate) - Interpolate a string using data, params, filters 
+* [ripplejs/expression](https://github.com/ripplejs/expression) - Run JS expressions and pass in context
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
@@ -1083,6 +1088,8 @@ http://www.idangero.us/sliders/swiper/
 * [cristiandouce/merge-util](https://github.com/cristiandouce/merge-util) – Deep merge object utility
 * [yeoman/stringify-object](https://github.com/yeoman/stringify-object) - Stringify an object/array like JSON.stringify just without all the double-quotes
 * [sindresorhus/object-values](https://github.com/sindresorhus/object-values) - Get the values of an object
+* [ripplejs/path-observer](https://github.com/ripplejs/path-observer) - Watch an objects keypath for changes and emit events 
+* [ripplejs/keypath](https://github.com/ripplejs/keypath) - Get a value from an object using a keypath eg. 'foo.bar.baz'
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
