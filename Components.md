@@ -40,6 +40,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [Audio](#audio)
 * [Feature Detection](#feature-detection)
 * [Video](#video)
+* [Algorithms](#algorithms)
 * [Other](#other)
 * [Crypto](#crypto)
 * [MVC](#mvc)
@@ -1380,6 +1381,11 @@ http://www.idangero.us/sliders/swiper/
 * [eivindfjeldstad/scrollbar-size](https://github.com/eivindfjeldstad/scrollbar-size) - Detect scrollbar size
 * [yields/has-transitions](https://github.com/yields/has-transitions) - detect css3 transition support.
 * [slajax/device](https://github.com/slajax/device) - Simple device detection (inspired by express-device)
+
+<a name="wiki-algorithms"></a>
+## [Algorithms](#algorithms)
+
+* [viatropos/hanser-ring-finder](https://github.com/HydraJS/HydraJS) - Find ring structures in molecular graphs. Fast implementation of the Hanser ring-finding algorithm.
 
 <a name="wiki-other"></a>
 ## [Other](#other)
