@@ -176,6 +176,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [yuehu/password-strength](https://github.com/yuehu/password-strength) - Check it the given password is strong enough.
 * [yuehu/valid-email](https://github.com/yuehu/valid-email) - Validate email address, with hint powered by Mailgun.
 * [ripplejs/model](https://github.com/ripplejs/model) - A simple model for managing view state and watching keypaths
+* [trevorgerhardt/model-query](https://github.com/trevorgerhardt/model-query) — Pass params to [superagent](https://github.com/visionmedia/superagent)'s `query` when requesting a collection.
 
 <a name="data-structures"></a>
 ## [Data Structures](#data-structures)
