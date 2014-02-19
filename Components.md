@@ -652,6 +652,7 @@ http://www.idangero.us/sliders/swiper/
 * [cristiandouce/sizzle](https://github.com/cristiandouce/sizzle) - A sizzlin' hot selector engine by jquery team.
 * [cristiandouce/query](https://github.com/cristiandouce/query) - X-Browser DOM element query supported by jquery/sizzle.
 * [stephenmathieson/is-focusable](https://github.com/stephenmathieson/is-focusable) - Check if a new can receive focus
+* [stephenmathieson/next-tabbable-element](https://github.com/stephenmathieson/next-tabbable-element) - Get the next element in the tab order
 * [code42day/hilo](https://github.com/code42day/hilo) - Add CSS classes depending on scroll position
 * [yields/merge-attrs](https://github.com/yields/merge-attrs) - merge / carry over attributes from one element to another.
 * [yields/carry](https://github.com/yields/carry) - carry over attributes and classes from one element to another.
