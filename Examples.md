@@ -6,6 +6,7 @@ Some of the bigger, open-source examples of component in action, for inspiration
 - [component/todo](https://github.com/component/todo) - simple to-do list application example
 - [yields/component-graph](https://github.com/yields/component-graph) ([live](http://component-graph.herokuapp.com/segmentio/analytics.js)) - visualize dependencies. 
 - [code42day/liftie](https://github.com/code42day/liftie) ([live](http://liftie.info)) - simple, easy to read, fast ski resort lift status
+- [kewah/component-example](https://github.com/kewah/component-example) - simple app example (router + transition between pages)
 
 ### Libraries
 - [segmentio/analytics.js](https://github.com/segmentio/analytics.js) - an analytics abstraction library
