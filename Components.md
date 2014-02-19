@@ -674,6 +674,7 @@ http://www.idangero.us/sliders/swiper/
 * [eivindfjeldstad/insert](https://github.com/eivindfjeldstad/insert) - easy element insertion (before/after/prepend/append).
 * [airportyh/hyperscript](https://github.com/airportyh/hyperscript) - Simple DOM builder.
 * [ripplejs/map-attributes](https://github.com/ripplejs/map-attributes) - Map on a nodes attributes
+* [airportyh/on-mouse-left-window](https://github.com/airportyh/on-mouse-left-window) - Event handler for when the user's mouse has left the window.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
