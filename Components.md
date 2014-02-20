@@ -96,6 +96,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [stagas/websocket](https://github.com/stagas/websocket) - Thin layer on top of WebSockets with reconnection.
 * [fisch42/xbmc-client](https://github.com/fisch42/xbmc-client) - XBMC Client using WebSockets
 * [jprichardson/jsock](https://github.com/jprichardson/jsock) - easy JSON over WebSockets
+* [manuelstofer/websocket-multiplexer](https://github.com/manuelstofer/websocket-multiplexer) - Multiple channels over a single WebSocket.
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
