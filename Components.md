@@ -1246,6 +1246,7 @@ http://www.idangero.us/sliders/swiper/
 <a name="wiki-testing"></a>
 ## [Testing](#testing)
 
+* [jb55/component-testling-ci-example](https://github.com/jb55/component-testling-ci-example) - test components across all browsers on `git push` with testling-ci
 * [visionmedia/mocha](https://github.com/visionmedia/mocha) – mocha test framework
 * [solid/client](https://github.com/solid/client) – Solid x-browser continuous integration client
 * [chaijs/chai](https://github.com/chaijs/chai) - Chai assertion library
