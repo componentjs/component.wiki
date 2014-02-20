@@ -658,6 +658,7 @@ http://www.idangero.us/sliders/swiper/
 * [yields/carry](https://github.com/yields/carry) - carry over attributes and classes from one element to another.
 * [ianstormtaylor/on-load](https://github.com/ianstormtaylor/on-load) - Callback when the document has loaded.
 * [ianstormtaylor/parent](https://github.com/ianstormtaylor/parent) - Get the parent of an element.
+* [jb55/parents](https://github.com/jb55/parents) - Get all parents of an element.
 * [segmentio/submit-form](https://github.com/segmentio/submit-form) - Submit a form programmatically and trigger its submit handlers, which the native .submit() doesn't do.
 * [bmcmahen/video-emitter](https://github.com/bmcmahen/video-emitter) - Emit an event when video playback reaches a specified point.
 * [jasonkuhrt/force-redraw](https://github.com/jasonkuhrt/force-redraw) - Force the browser to repaint an element
