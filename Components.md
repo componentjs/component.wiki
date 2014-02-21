@@ -1700,6 +1700,7 @@ http://www.idangero.us/sliders/swiper/
 * [manuelstofer/backbone-pflock](https://github.com/manuelstofer/backbone-pflock) –  Two way data bindings adapter for Pflock
 * [smagch/backbone](https://github.com/smagch/backbone) - Backbone with no explicit dependencies specified.
 * [sonicradish/backbone.marionette](https://github.com/sonicradish/backbone.marionette) - Backbone.Marionette component
+* [vidigami/backbone-orm](https://vidigami/backbone-orm) — A polystore ORM for Node.js and the browser
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
