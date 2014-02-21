@@ -1187,8 +1187,10 @@ http://www.idangero.us/sliders/swiper/
 * [component/sketch](https://github.com/component/sketch) – turn a canvas into a sketch pad
 * [component/convolve](https://github.com/component/convolve) – canvas convolution filter (sharpen, blur, emboss etc) 
 * [danzajdband/zelig](https://github.com/danzajdband/zelig) – classic convolution filters on top of component/convolve
-* [graphicsjs/draw-rect](https://github.com/graphicsjs/draw-rect) – draw rectangle on canvas
 * [graphicsjs/draw-circle](https://github.com/graphicsjs/draw-circle) – draw circle on canvas
+* [graphicsjs/draw-rect](https://github.com/graphicsjs/draw-rect) – draw rectangle on canvas
+* [graphicsjs/draw-round-rect](https://github.com/graphicsjs/draw-round-rect) – draw rounded rectangle on canvas
+* [graphicsjs/draw-ellipse](https://github.com/graphicsjs/draw-ellipse) – draw ellipse on canvas
 * [component/focus](https://github.com/component/focus) – image focal point detection
 * [component/style](https://github.com/component/style) – style canvas renders using CSS
 * [Swatinem/style-canvas](https://github.com/Swatinem/style-canvas) – style canvas renders using CSS with common SVG properties
