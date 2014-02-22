@@ -1146,6 +1146,7 @@ http://www.idangero.us/sliders/swiper/
 * [component/dev](https://github.com/component/dev) – associate objects to DOM elements in development for web inspector inspection
 * [juliangruber/stream-debug](https://github.com/juliangruber/stream-debug) – Debug streams.
 * [philbooth/get-off-my-log](https://github.com/philbooth/get-off-my-log) – JavaScript logging library for node and browser.
+* [ddo/dlog](http://ddo.github.io/dlog) – a Simple & Beautiful Logging for Browser.
 
 <a name="performance-utilities"></a>
 ## [Performance Utilities](#performance-utilities)
