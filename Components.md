@@ -457,6 +457,7 @@ layouts
 * [dbushell/Pikaday](https://github.com/dbushell/Pikaday) - A refreshing JavaScript Datepicker — lightweight, no dependencies, modular CSS
 * [nolimits4web/Swiper](https://github.com/nolimits4web/Swiper) - Mobile touch slider and framework with hardware accelerated transitions 
 http://www.idangero.us/sliders/swiper/
+* [sloria/AreYouSure.js](https://github.com/sloria/AreYouSure.js) - Inline confirmation dialogs.
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
