@@ -23,3 +23,4 @@ You might also be interested in component builder plugins - they have [their own
   - [testem](https://github.com/gingkoapp/component-testem) - configured local test runner on top of [testem](https://github.com/airportyh/testem).
   - [test](https://github.com/MatthewMueller/component-test) - minimal configuration component test runner supporting browser testing, phantomjs, and saucelabs.
   - [uninstall](https://github.com/kewah/component-uninstall) - uninstall dependencies from component.json.
+  - [remove](https://github.com/kewah/component-remove) - remove files from component.json.
