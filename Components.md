@@ -1693,6 +1693,7 @@ http://www.idangero.us/sliders/swiper/
 <a name="wiki-backbone"></a>
 ## [Backbone](#backbone)
 * [jashkenas/backbone](https://github.com/jashkenas/backbone) — Backbone.js
+* [marionettejs/backbone.marionette](https://github.com/marionettejs/backbone.marionette) — Make your Backbone.js apps dance with a composite application architecture!
 * [brighthas/backbone-view](https://github.com/brighthas/backbone-view) –  backbone's view (version 1.1.0)
 * [brighthas/backbone-router](https://github.com/brighthas/backbone-router) –  backbone's router (version 1.1.0)
 * [brighthas/backbone-history](https://github.com/brighthas/backbone-history) –  backbone's history (version 1.1.0)
