@@ -1146,6 +1146,7 @@ http://www.idangero.us/sliders/swiper/
 <a name="debugging-utilities"></a>
 ## [Debugging Utilities](#debugging-utilities)
 
+* [mperdeck/jsnlog.js](https://github.com/mperdeck/jsnlog.js) – Tiny JavaScript logging library, simple and well documented. Lots of options to filter logging data. Sends log data to the server using AJAX.
 * [visionmedia/debug](https://github.com/visionmedia/debug) – conditional debugging instrumentation
 * [component/dev](https://github.com/component/dev) – associate objects to DOM elements in development for web inspector inspection
 * [juliangruber/stream-debug](https://github.com/juliangruber/stream-debug) – Debug streams.
