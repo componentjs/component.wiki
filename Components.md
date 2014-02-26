@@ -711,6 +711,7 @@ http://www.idangero.us/sliders/swiper/
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
 
+* [bredele/post](https://github.com/bredele/post) – Emitter-like component that enables safe cross origin communication.
 * [bemson/salt](https://github.com/bemson/salt) - State And Logic Traversal, for today's infinite-application.
 * [component/queue](https://github.com/component/queue) – job (function) queue with concurrency and timeout support
 * [hij1nx/EventEmitter2](https://github.com/hij1nx/EventEmitter2) - A nodejs event emitter implementation with namespaces, wildcards, TTL, works in the browser
