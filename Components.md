@@ -956,6 +956,7 @@ http://www.idangero.us/sliders/swiper/
 * [nbubna/Case](https://github.com/nbubna/Case) - Identify, flip or convert string case (camel, snake, squish, upper, lower, title, capital, sentence). easy to extend with custom case conversions.
 * [jb55/base64](https://github.com/jb55/base64) – window.{btoa,atob} compatible base64 encode/decode
 * [ForbesLindesay/base64](https://github.com/ForbesLindesay/base64) – base64 encode/decode
+* [jb55/utf8](https://github.com/jb55/utf8) – Base64 encoded utf8 strings
 * [ForbesLindesay/utf8-encode](https://github.com/ForbesLindesay/utf8-encode) – Encode strings in UTF8
 * [ForbesLindesay/utf8-decode](https://github.com/ForbesLindesay/utf8-decode) – Decode strings from UTF8
 * [ForbesLindesay/base64-encode](https://github.com/ForbesLindesay/base64-encode) – base-64 encode strings
