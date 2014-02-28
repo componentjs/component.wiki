@@ -25,3 +25,4 @@ You might also be interested in component builder plugins - they have [their own
   - [uninstall](https://github.com/kewah/component-uninstall) - uninstall dependencies from component.json.
   - [remove](https://github.com/kewah/component-remove) - remove files from component.json.
   - [generate](https://github.com/kewah/component-generate) - generator for component.
+  - [link](https://github.com/camshaft/component-link) - symlink components between projects in development
