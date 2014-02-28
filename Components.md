@@ -1135,6 +1135,7 @@ http://www.idangero.us/sliders/swiper/
 * [xcoderzach/touch-velocity](https://github.com/xcoderzach/touch-velocity) - Calculate the velocity of things
 * [abpetkov/closest-num](https://github.com/abpetkov/closest-num) - Find the closest number in an array
 * [llinares/angle-convert](https://github.com/llinares/angle-convert) - Convert radians to degrees and back.
+* [llinares/isometric-convert](https://github.com/llinares/isometric-convert) - Convert isometric to cartesian coordinates and back.
 
 <a name="database-utilities"></a>
 ## [Database Utilities](#database-utilities)
