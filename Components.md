@@ -707,6 +707,7 @@ http://www.idangero.us/sliders/swiper/
 * [njpatel/react-with-addons](https://github.com/njpatel/react-with-addons) - React.js (http://facebook.github.io/react/) compiled -with-addons. 
 * [juliangruber/prefixed](https://github.com/juliangruber/prefixed) - CSS vendor prefix helpers
 * [sindresorhus/pretty-bytes](https://github.com/sindresorhus/pretty-bytes) - Convert bytes to a human readable string: `1337` → `1.34 kB`
+* [bengourley/slugg](https://github.com/bengourley/slugg) – Make strings url safe
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
