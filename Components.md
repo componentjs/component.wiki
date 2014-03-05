@@ -1417,7 +1417,7 @@ http://www.idangero.us/sliders/swiper/
 ## [Other](#other)
 * [HydraJS/HydraJS](https://github.com/HydraJS/HydraJS) - Modular Architecture.
 * [brighthas/browser-type](https://github.com/brighthas/browser-type) - get browser type and version
-* [componemnt/xhr-image](https://github.com/component/xhr-image) - XHR driven `Image` for progress events
+* [component/xhr-image](https://github.com/component/xhr-image) - XHR driven `Image` for progress events
 * [component/object-url](https://github.com/component/object-url) - x-browser object url support
 * [component/each](https://github.com/component/each) - iteration utility
 * [component/timeout](https://github.com/component/timeout) - timeout function decorator
