@@ -1112,6 +1112,7 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/object-values](https://github.com/sindresorhus/object-values) - Get the values of an object
 * [ripplejs/path-observer](https://github.com/ripplejs/path-observer) - Watch an objects keypath for changes and emit events 
 * [ripplejs/keypath](https://github.com/ripplejs/keypath) - Get a value from an object using a keypath eg. 'foo.bar.baz'
+* [mikeric/sightglass](https://github.com/mikeric/sightglass) – Observable keypath engine.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
@@ -1341,7 +1342,7 @@ http://www.idangero.us/sliders/swiper/
 
 * [cayasso/doT](https://github.com/cayasso/doT) – The fastest + concise javascript template engine for nodejs and browsers. Partials, custom delimiters and more.
 * [component/reactive](https://github.com/component/reactive) – tiny reactive template engine
-* [mikeric/rivets](https://github.com/mikeric/rivets) – declarative data bindings template engine
+* [mikeric/rivets](https://github.com/mikeric/rivets) – Lightweight and powerful data binding + templating engine.
 * [visionmedia/minstache](https://github.com/visionmedia/minstache) – minimal mustache templating
 * [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) – hogan.js as a component
 * [btknorr/ejs](https://github.com/btknorr/ejs) – visionmedia/ejs as a Component
