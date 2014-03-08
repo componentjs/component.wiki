@@ -1385,7 +1385,7 @@ http://www.idangero.us/sliders/swiper/
 * [amasad/howler.js](https://github.com/amasad/howler.js) - JavaScript audio library for the modern web.
 * [juliangruber/analyzer](https://github.com/juliangruber/analyzer) - A WebAudio analyzer that does all the nasty plumbing for you.
 * [juliangruber/audio-context](https://github.com/juliangruber/audio-context) - A WebAudio Context singleton
-* [pazguille/musique](https://github.com/pazguille/musique) - A JavaScript Music Player API without UI.
+* [pazguille/musique](https://github.com/pazguille/musique) - A JavaScript Music Player API to create custom players.
 
 <a name="wiki-video"></a>
 ## [Video](#video)
