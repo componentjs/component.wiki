@@ -1289,7 +1289,7 @@ http://www.idangero.us/sliders/swiper/
 * [victorquinn/chancejs](https://github.com/victorquinn/chancejs) - Minimalist generator of random strings, numbers, and much more.
 * [yields/coverage](https://github.com/yields/coverage) - code coverage on the client
 * [yields/instrument](https://github.com/yields/instrument) - code coverage instrumentation on the client
-* [wilmoore/sinon-browser.js](https://github.com/wilmoore/sinon-browser.js) - SinonJS browser only build.
+* [wilmoore/sinon-browser-only](https://github.com/wilmoore/sinon-browser-only) - SinonJS browser build.
 
 <a name="wiki-styling"></a>
 ## [Styling](#styling)
