@@ -1417,6 +1417,7 @@ http://www.idangero.us/sliders/swiper/
 
 <a name="wiki-other"></a>
 ## [Other](#other)
+* [davidjbradshaw/iframe-resizer](https://github.com/davidjbradshaw/iframe-resizer) - Keep iframes sized to content (Same and cross domain).
 * [HydraJS/HydraJS](https://github.com/HydraJS/HydraJS) - Modular Architecture.
 * [brighthas/browser-type](https://github.com/brighthas/browser-type) - get browser type and version
 * [component/xhr-image](https://github.com/component/xhr-image) - XHR driven `Image` for progress events
