@@ -1697,7 +1697,7 @@ http://www.idangero.us/sliders/swiper/
 * [segmentio/list](https://github.com/segmentio/list) — An abstraction for managing a list of views. Basically, List is to Collection as View is to Model.
 * [mikanda/sync-model](https://github.com/mikanda/sync-model) — Synchronize a model with data from a DOM element.
 * [yields/is-floating](https://github.com/yields/is-floating) - Check if element is floating.
-* [yyx990803/seed](https://github.com/yyx990803/seed) - Mini MVVM framework
+* [yyx990803/vue](https://github.com/yyx990803/vue) - Intuitive MVVM for building interactive interfaces
 * [ianstormtaylor/classes](https://github.com/ianstormtaylor/classes) - Quickly mixin class helper methods to a view.
 * [scttnlsn/viewable](https://github.com/scttnlsn/viewable) - Add view methods to an object
 
