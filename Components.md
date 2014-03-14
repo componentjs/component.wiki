@@ -355,6 +355,7 @@ layouts
 * [eldargab/google-maps](https://github.com/eldargab/google-maps) – Load google maps from JavaScript
 * [juliangruber/supersize](https://github.com/juliangruber/supersize) – make text as big as possible in its parent element
 * [brighthas/textarea-indent](https://github.com/brighthas/textarea-indent) – html textarea tag auto indentation
+* [component/textarea-caret-position](https://github.com/component/textarea-caret-position) - get the `top` and `left` position of a textarea's caret
 * [stagas/schedule](https://github.com/stagas/schedule) – A multi-layered weekly-view type schedule calendar
 * [ui-component/resizable](https://github.com/ui-component/resizable) – make any dom element resizable.
 * [ui-component/draggable](https://github.com/ui-component/draggable) – make any dom element draggable.
