@@ -399,6 +399,7 @@ layouts
 * [chemzqm/list](https://github.com/chemzqm/list) - list view component for model add, remove, filter, sort, reactive etc.
 * [chemzqm/tabs](https://github.com/chemzqm/tabs) - Dynamic tabs component with add, remove and order support.
 * [chemzqm/tree](https://github.com/chemzqm/tree) - Lightweight tree component, with dynamic node, event and D&D support. 
+* [chemzqm/affix](https://github.com/chemzqm/affix) - Fix an element in the viewport but not overlap the header and footer.
 * [jofan/imgAreaSelect](https://github.com/jofan/imgAreaSelect) - Drag and select area on top of DOM element.
 * [yields/cycle](https://github.com/yields/cycle) - modern selectbox.
 * [matthewmueller/clock](https://github.com/MatthewMueller/clock) - swiss railway inspired clock
