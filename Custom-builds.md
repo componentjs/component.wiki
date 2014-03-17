@@ -24,6 +24,7 @@ You might also be interested in some 3rd party component commands - they have [t
 - [queckezz/component-roole](https://github.com/queckezz/component-roole) — Compile [Roole](http://roole.org) files
 - [Wizcorp/component-uglifyjs](https://github.com/Wizcorp/component-uglifyjs) - [UglifyJS](https://github.com/mishoo/UglifyJS2) plugin for component-builder
 - [Wizcorp/component-less](https://github.com/Wizcorp/component-less) - [LESS](https://github.com/less/less.js) transpiler for component-builder
+- [Wizcorp/component-hint](https://github.com/Wizcorp/component-hint) - Linting tool for components projects and packages
 - [segmentio/component-markdown](https://github.com/segmentio/component-markdown) - Compile Markdown templates and make them available as Javascript strings.
 - [segmentio/component-html](https://github.com/segmentio/component-html) - Make HTML templates available as Javascript strings.
 - [gingkoapp/component-minify](https://github.com/gingkoapp/component-minify) - Minify js/css output with uglify-js and clean-css
