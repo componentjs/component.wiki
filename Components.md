@@ -228,7 +228,6 @@ If you would like to help maintain any `component/*` components, please ping [@j
 ## [Dependency Injection](#dependency-injection)
 
 * [eldargab/easy-app](https://github.com/eldargab/easy-app) – simple and powerful container for applications
-* [brighthas/resource](https://github.com/brighthas/resource) – get component's resource for component/component
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
