@@ -462,6 +462,7 @@ layouts
 * [nolimits4web/Swiper](https://github.com/nolimits4web/Swiper) - Mobile touch slider and framework with hardware accelerated transitions 
 http://www.idangero.us/sliders/swiper/
 * [sloria/AreYouSure.js](https://github.com/sloria/AreYouSure.js) - Inline confirmation dialogs.
+* [abpetkov/powerange](https://github.com/abpetkov/powerange) - iOS 7 style range slider
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
