@@ -1665,6 +1665,7 @@ http://www.idangero.us/sliders/swiper/
 * [lepture/gaussian-blur](https://github.com/lepture/gaussian-blur) - Gaussian blur effect for images.
 * [sindresorhus/devtools-detect](https://github.com/sindresorhus/devtools-detect) - Detect if DevTools is open
 * [ianstormtaylor/is-empty](https://github.com/ianstormtaylor/is-empty) - Check whether a value is empty.
+* [dennistimmermann/block-ipsum](https://github.com/dennistimmermann/block-ipsum) - Insert placeholders for simple mockups instead of lorem ipsum.
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
