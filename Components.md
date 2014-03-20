@@ -1064,6 +1064,7 @@ http://www.idangero.us/sliders/swiper/
 * [gamtiq/numgen](https://github.com/gamtiq/numgen) - Creates objects that generate number sequences
 * [anthonyshort/number-price](https://github.com/anthonyshort/number-price) - Takes a number and returns a short or long format price eg. 1.5 -> 
 * [bmcustodio/pretty-exponential](https://github.com/bmcustodio/pretty-exponential) - [`Number.prototype.toExponential`](http://goo.gl/pcx1Tl) made beautiful: `-1.243e+21` ⇒ `-1.243×10²¹`.
+* [sindresorhus/pretty-ms](https://github.com/sindresorhus/pretty-ms) - Convert milliseconds to a human readable string: `1337000000` ➔ `15d 11h 23m 20s`
 
 <a name="wiki-object-utilities"></a>
 ## [Object Utilities](#object-utilities)
