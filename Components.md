@@ -853,6 +853,7 @@ http://www.idangero.us/sliders/swiper/
 * [lepture/caret](https://github.com/lepture/caret) - Manipulate caret, selection and range.
 * [yuehu/on-stop](https://github.com/yuehu/on-stop) - Execute function on stop typing.
 * [chrissrogers/noop](https://github.com/chrissrogers/noop) - A function that will do nothing.
+* [sindresorhus/fn-args](https://github.com/sindresorhus/fn-args) - Get the arguments of a function
 
 <a name="wiki-date-utilities"></a>
 ## [Date Utilities](#date-utilities)
