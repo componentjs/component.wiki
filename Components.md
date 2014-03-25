@@ -685,6 +685,7 @@ http://www.idangero.us/sliders/swiper/
 * [airportyh/on-mouse-left-window](https://github.com/airportyh/on-mouse-left-window) - Event handler for when the user's mouse has left the window.
 * [kmalakoff/knockback](https://github.com/kmalakoff/knockback) - Knockback.js provides Knockout.js magic for Backbone.js Models and Collections.
 * [nk-components/dom-transform](https://github.com/nk-components/dom-transform) - Applies CSS transform properties on an element.
+* [pushchris/textarea-height](https://github.com/pushchris/textarea-height) – Be updated of textarea height change
 
 
 <a name="wiki-conversion-utilities"></a>
@@ -1669,6 +1670,9 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/devtools-detect](https://github.com/sindresorhus/devtools-detect) - Detect if DevTools is open
 * [ianstormtaylor/is-empty](https://github.com/ianstormtaylor/is-empty) - Check whether a value is empty.
 * [dennistimmermann/block-ipsum](https://github.com/dennistimmermann/block-ipsum) - Insert placeholders for simple mockups instead of lorem ipsum.
+* [pushchris/fountain](https://github.com/pushchris/fountain) – A JavaScript parser for the screenplay format Fountain
+* [pushchris/isMobile](https://github.com/pushchris/is-mobile) – Return a boolean value determining if a device is mobile or not
+* [pushchris/post](https://github.com/pushchris/post) – Non AJAX post
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
