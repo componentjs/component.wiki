@@ -1641,8 +1641,9 @@ http://www.idangero.us/sliders/swiper/
 * [pazguille/ask](https://github.com/pazguille/ask) - A JavaScript library to ask basic questions.
 * [ianstormtaylor/firepad](https://github.com/ianstormtaylor/firepad) - Firepad repackaged as a component.
 * [code42day/furkot-trip](https://github.com/code42day/furkot-trip) – add stops to [Furkot](http://furkot.com) trips 
-* [KenanY/is-finite](https://github.com/KenanY/is-finite) – Check if something is finite.
+* [KenanY/is-finite](https://github.com/KenanY/is-finite) – Check if finite.
 * [KenanY/is-nan](https://github.com/KenanY/is-nan) – Check if `NaN`.
+* [KenanY/is-number](https://github.com/KenanY/is-number) – Check if a number.
 * [calvinmetcalf/catiline](https://github.com/calvinmetcalf/catiline) JavaScript library to take the pain out of web workers.
 * [calvinmetcalf/setImmediate](https://github.com/calvinmetcalf/setImmediate) A cross-browser implementation of the new setImmediate API.
 * [petrofeed/legit](https://github.com/petrofeed/legit) An easy to use validation library that works well with Backbone.js (although it doesn't require that you use Backbone).
