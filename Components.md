@@ -686,6 +686,7 @@ http://www.idangero.us/sliders/swiper/
 * [kmalakoff/knockback](https://github.com/kmalakoff/knockback) - Knockback.js provides Knockout.js magic for Backbone.js Models and Collections.
 * [nk-components/dom-transform](https://github.com/nk-components/dom-transform) - Applies CSS transform properties on an element.
 * [pushchris/textarea-height](https://github.com/pushchris/textarea-height) – Be updated of textarea height change
+* [ramitos/dimensions](https://github.com/ramitos/dimensions) – jquery based dimensions getters and setters (innerHeight, innerWidth, height, width, outerHeight and outerWidth)
 
 
 <a name="wiki-conversion-utilities"></a>
