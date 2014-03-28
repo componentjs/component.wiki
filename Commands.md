@@ -26,4 +26,4 @@ You might also be interested in component builder plugins - they have [their own
   - [remove](https://github.com/kewah/component-remove) - remove files from component.json.
   - [generate](https://github.com/kewah/component-generate) - generator for component.
   - [link](https://github.com/camshaft/component-link) - symlink components between projects in development
-  - [hint](https://github.com/wizcorp/component-hint) - linting tool for components projects and packages
+  - [hint](https://github.com/wizcorp/component-hint) - linting tool for component projects and packages
