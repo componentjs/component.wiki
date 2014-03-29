@@ -1040,6 +1040,7 @@ http://www.idangero.us/sliders/swiper/
 * [ripplejs/interpolate](https://github.com/ripplejs/interpolate) - Interpolate a string using data, params, filters 
 * [ripplejs/expression](https://github.com/ripplejs/expression) - Run JS expressions and pass in context
 * [sindresorhus/multiline](https://github.com/sindresorhus/multiline) - Multiline strings in JavaScript
+* [sindresorhus/strip-indent](https://github.com/sindresorhus/strip-indent) - Strip leading whitespace from every line in a string
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
