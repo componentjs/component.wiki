@@ -1708,7 +1708,7 @@ http://www.idangero.us/sliders/swiper/
 * [apily/selectors-map](https://github.com/apily/selectors-map) – Element selectors map
 * [apily/guid](https://github.com/apily/guid) – Simple prefixed unique id generator component
 * [BriteSnow/brite](https://github.com/BriteSnow/brite) - Simple but powerful DOM centric MVC (D-MVC) framework.
-* [lhorie.mithril](https://github.com/lhorie/mithril) - A Javascript framework for building brilliant applications.
+* [lhorie/mithril](https://github.com/lhorie/mithril) - A Javascript framework for building brilliant applications.
 * [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) – Views inspired by backbone, built with components only.
 * [nbubna/Eventi](https://github.com/nbubna/Eventi) - Feature-packed event library (for DOM or pure JS)
 * [bpierre/webkit-svg-fixer](https://github.com/bpierre/webkit-svg-fixer) – Fix SVG images in WebKit browsers.
