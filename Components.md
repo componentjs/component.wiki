@@ -1376,6 +1376,7 @@ http://www.idangero.us/sliders/swiper/
 * [scttnlsn/reactable](https://github.com/scttnlsn/reactable) - Add reactive element to an object
 * [yuanchuan/tiny-template](https://github.com/yuanchuan/tiny-template) - A tiny template engine without using `eval` or `new Function`
 * [tjb1982/hoquet](https://github.com/tjb1982/hoquet) - simple (client- and server-side) templating based on Clojure's hiccup
+* [cristiandouce/render](https://github.com/cristiandouce/render) - Template render utility
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
