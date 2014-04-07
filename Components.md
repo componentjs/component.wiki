@@ -746,6 +746,8 @@ http://www.idangero.us/sliders/swiper/
 * [then/is-promise](https://github.com/then/is-promise) – A simple function to test whether a variable represents a promise (promises/A+ compliant)
 * [techjacker/q](https://github.com/techjacker/q) – Up to date fork of q
 * [microjs/q](https://github.com/microjs/q) – A heavyweight promise implementation, perfect for serious async work
+* [bredele/promise](https://github.com/bredele/promise) Promise A+ implementation based on Emitter
+* [bredele/states](https://github.com/bredele/states) Finite state machine based on Emitter
 * [jkroso/result](//github.com/jkroso/result) – A class for reifying results
 * [jkroso/resultify](//github.com/jkroso/resultify) - teach a node API about results
 * [pazguille/jvent](https://github.com/pazguille/jvent) – Event Emitter Class for the browser based on NodeJS EventEmitter
