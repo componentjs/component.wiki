@@ -724,6 +724,7 @@ http://www.idangero.us/sliders/swiper/
 * [component/queue](https://github.com/component/queue) – job (function) queue with concurrency and timeout support
 * [hij1nx/EventEmitter2](https://github.com/hij1nx/EventEmitter2) - A nodejs event emitter implementation with namespaces, wildcards, TTL, works in the browser
 * [component/emitter](https://github.com/component/emitter) – an event emitter, similar to the one built into node
+* [bredele/emitter-queue](https://github.com/bredele/emitter-queue) - a plugin for Emitter-like objects to queue events
 * [anthonyshort/emitter-manager](https://github.com/anthonyshort/emitter-manager) - makes it easier to remove events from groups of emitters, useful for collections of emitters
 * [eldargab/hooks-emitter](https://github.com/eldargab/hooks-emitter) – an event emitter, but for hooks.
 * [js-coder/observable](https://github.com/js-coder/observable) – an event system for JavaScript libraries
@@ -746,8 +747,8 @@ http://www.idangero.us/sliders/swiper/
 * [then/is-promise](https://github.com/then/is-promise) – A simple function to test whether a variable represents a promise (promises/A+ compliant)
 * [techjacker/q](https://github.com/techjacker/q) – Up to date fork of q
 * [microjs/q](https://github.com/microjs/q) – A heavyweight promise implementation, perfect for serious async work
-* [bredele/promise](https://github.com/bredele/promise) Promise A+ implementation based on Emitter
-* [bredele/states](https://github.com/bredele/states) Finite state machine based on Emitter
+* [bredele/promise](https://github.com/bredele/promise) - Promise A+ implementation based on Emitter
+* [bredele/states](https://github.com/bredele/states) - Finite state machine based on Emitter
 * [bredele/doors](https://github.com/bredele/doors) — asynchronous operation with the door design pattern
 * [jkroso/result](//github.com/jkroso/result) – A class for reifying results
 * [jkroso/resultify](//github.com/jkroso/resultify) - teach a node API about results
