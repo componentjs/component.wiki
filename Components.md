@@ -137,7 +137,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 
 <a name="data-modelling"></a>
 ## [Data Modelling](#data-modelling)
-* [bredele/store](https://github.com/bredele/store) – A single wrapper for data models and collections
+* [bredele/datastore](https://github.com/bredele/datastore) – A pluggable and adaptive interface to store your data
 * [component/collection](https://github.com/component/collection) – enumerable data models
 * [component/model](https://github.com/component/model) – tiny, flexible, extensibly data models
 * [component/model-timestamps](https://github.com/component/model-timestamps) – `created_at` / `updated_at` for model
