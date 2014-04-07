@@ -748,6 +748,7 @@ http://www.idangero.us/sliders/swiper/
 * [microjs/q](https://github.com/microjs/q) – A heavyweight promise implementation, perfect for serious async work
 * [bredele/promise](https://github.com/bredele/promise) Promise A+ implementation based on Emitter
 * [bredele/states](https://github.com/bredele/states) Finite state machine based on Emitter
+* [bredele/doors](https://github.com/bredele/doors) — asynchronous operation with the door design pattern
 * [jkroso/result](//github.com/jkroso/result) – A class for reifying results
 * [jkroso/resultify](//github.com/jkroso/resultify) - teach a node API about results
 * [pazguille/jvent](https://github.com/pazguille/jvent) – Event Emitter Class for the browser based on NodeJS EventEmitter
@@ -786,7 +787,6 @@ http://www.idangero.us/sliders/swiper/
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
-* [bredele/doors](https://github.com/bredele/doors) — asynchronous operation with the door design pattern
 * [paulmillr/async-each](https://github.com/paulmillr/async-each) — No-bullshit, ultra-simple, 35-lines-of-code async parallel forEach + map function.
 * [jb55/async-series](https://github.com/jb55/async-series) — Ultra small async-series implementation
 * [jb55/async-each-series](https://github.com/jb55/async-each-series) — Apply an async function to each Array element in series
