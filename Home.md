@@ -1,3 +1,5 @@
+## Deprecated
+
 This wiki is deprecated. Please make PRs to http://github.com/component/guide instead!
 
  - [[Components]] - our listing of all existing components (also try `component search <keyword>`)
