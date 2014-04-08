@@ -1486,6 +1486,7 @@ http://www.idangero.us/sliders/swiper/
 * [component/type](https://github.com/component/type) – a less broken `typeof` (supports date, regexp, arguments and array)
 * [philbooth/check-types.js](https://github.com/philbooth/check-types.js) – Check types and throw exceptions if they're wrong
 * [manuelstofer/is](https://github.com/manuelstofer/is) – type checking functions (is.array, is.string, is.function etc)
+* [airportyh/is-type](https://github.com/airportyh/is-type) - yet another type checking component. Based on the npm module `is-type`.
 * [component/favicon](https://github.com/component/favicon) – dynamically change a favicon using a data uri string, typically from `canvas.toDataURL()`
 * [component/states](https://github.com/component/states) – an object containing states
 * [component/countries](https://github.com/component/countries) – an object containing countries
