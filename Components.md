@@ -1342,6 +1342,7 @@ http://www.idangero.us/sliders/swiper/
 * [ianstormtaylor/css](https://github.com/ianstormtaylor/css) - Simple CSS manipulation.
 * [johnalbin/zen-grids](https://github.com/JohnAlbin/zen-grids) - A Sass-based semantic grid system builder.
 * [airportyh/barber](https://github.com/airportyh/barber) - Write CSS in JavaScript.
+* [airportyh/set-styles](https://github.com/airportyh/set-styles) - Batch-set CSS properties on an element.
 
 <a name="wiki-css-resets"></a>
 ## [CSS Resets](#css-resets)
