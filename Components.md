@@ -146,6 +146,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [ericgj/model-queries](https://github.com/ericgj/model-queries) - Custom collection endpoints for `component/model`
 * [ericgj/model-undoable](https://github.com/ericgj/model-undoable) - Undo/redo behavior for `component/model`
 * [timoxley/react](https://github.com/timoxley/react) – Fire `change` events whenever objects change. Instantly make any object compatible with `component/reactive`
+* [Nami-Doc/reactive-watchers](https://github.com/Nami-Doc/reactive-watchers) Reactive+Model(la) functions generators to use on your reactive `input`s
 * [js-coder/Strukt](https://github.com/js-coder/Strukt) – Minimalistic Ruby inspired Structs for JavaScript
 * [wearefractal/mixer](https://github.com/wearefractal/mixer) – A simple observable model that fits the Stapes and Backbone API
 * [wizcorp/node-tomes.js](https://github.com/Wizcorp/node-tomes) – Evented, storage agnostic, data API
