@@ -688,7 +688,7 @@ http://www.idangero.us/sliders/swiper/
 * [nk-components/dom-transform](https://github.com/nk-components/dom-transform) - Applies CSS transform properties on an element.
 * [pushchris/textarea-height](https://github.com/pushchris/textarea-height) – Be updated of textarea height change
 * [ramitos/dimensions](https://github.com/ramitos/dimensions) – jquery based dimensions getters and setters (innerHeight, innerWidth, height, width, outerHeight and outerWidth)
-
+* [poying/inline-css](https://github.com/poying/inline-style) - handle inline-style
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
