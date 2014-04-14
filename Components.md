@@ -689,6 +689,7 @@ http://www.idangero.us/sliders/swiper/
 * [pushchris/textarea-height](https://github.com/pushchris/textarea-height) – Be updated of textarea height change
 * [ramitos/dimensions](https://github.com/ramitos/dimensions) – jquery based dimensions getters and setters (innerHeight, innerWidth, height, width, outerHeight and outerWidth)
 * [poying/inline-css](https://github.com/poying/inline-style) - handle inline-style
+* [airportyh/bug](https://github.com/airportyh/bug) - A tiny Javascript library that conviniently handles event binding between objects. It works with the event apis for DOM elements, Node style event emitters api (on/removeListener), and the jQuery/Backbone style on/off api.
 
 <a name="wiki-conversion-utilities"></a>
 ## [Conversion Utilities](#conversion-utilities)
