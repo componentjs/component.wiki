@@ -571,6 +571,7 @@ http://www.idangero.us/sliders/swiper/
 * [jkroso/computed-style](https://github.com/jkroso/computed-style) – cross browser getComputedStyle
 * [ftlabs/ftscroller](https://github.com/ftlabs/ftscroller) – cross-browser Javascript/CSS library to allow touch, mouse or scrollwheel scrolling within specified elements, with pagination, snapping and bouncing support
 * [richthegeek/antiscroll](https://github.com/richthegeek/antiscroll) – OS X Lion style cross-browser native scrolling on the web that gets out of the way.
+* [code42day/antiscroll](https://github.com/code42day/antiscroll) – yet another fork of [antiscroll](https://github.com/learnboost/antiscroll): no jQuery needed, depends on other components only
 * [stagas/dom-lite](https://github.com/stagas/dom-lite) – Not fancy dom helper utils
 * [stagas/binder](https://github.com/stagas/binder) – High level common api for event/delegate.
 * [segmentio/on-body](https://github.com/segmentio/on-body) – calls back after document.body exists.
