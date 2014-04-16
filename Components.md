@@ -1690,6 +1690,7 @@ http://www.idangero.us/sliders/swiper/
 * [pushchris/fountain](https://github.com/pushchris/fountain) – A JavaScript parser for the screenplay format Fountain
 * [pushchris/isMobile](https://github.com/pushchris/is-mobile) – Return a boolean value determining if a device is mobile or not
 * [pushchris/post](https://github.com/pushchris/post) – Non AJAX post
+* [sindresorhus/clone-regexp](https://github.com/sindresorhus/clone-regexp) - Clone and modify a RegExp instance
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
