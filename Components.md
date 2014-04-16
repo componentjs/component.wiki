@@ -483,8 +483,8 @@ http://www.idangero.us/sliders/swiper/
 * [component/css](https://github.com/component/css) – element css manipulation helper
 * [component/filter](https://github.com/component/filter) – dynamic dom filtering via callback (inline search, etc)
 * [nbubna/trigger](https://github.com/nbubna/trigger) - Rich, declarative custom events for your elements
-* [nbubna/Eventi](https://github.com/nbubna/Eventi) - powerful,declarative event emitting and handling for all purposes
 * [nbubna/HTML](https://github.com/nbubna/HTML) - Lightweight, intuitive, powerful DOM traversal and manipulation.
+* [esha/Vista](https://github.com/esha/vista) - declarative, automatic, location-based control of element display
 * [component/event](https://github.com/component/event) – low-level event binding
 * [component/events](https://github.com/component/events) – high level event binding built on `event-manager`
 * [component/delegate](https://github.com/component/delegate) – low-level event delegation
@@ -726,6 +726,7 @@ http://www.idangero.us/sliders/swiper/
 * [bemson/salt](https://github.com/bemson/salt) - State And Logic Traversal, for today's infinite-application.
 * [component/queue](https://github.com/component/queue) – job (function) queue with concurrency and timeout support
 * [hij1nx/EventEmitter2](https://github.com/hij1nx/EventEmitter2) - A nodejs event emitter implementation with namespaces, wildcards, TTL, works in the browser
+* [esha/Eventi](https://github.com/esha/Eventi) - Feature-packed declarative event firing/handling (for DOM or pure JS)
 * [component/emitter](https://github.com/component/emitter) – an event emitter, similar to the one built into node
 * [bredele/emitter-queue](https://github.com/bredele/emitter-queue) - a plugin for Emitter-like objects to queue events
 * [anthonyshort/emitter-manager](https://github.com/anthonyshort/emitter-manager) - makes it easier to remove events from groups of emitters, useful for collections of emitters
@@ -1720,7 +1721,7 @@ http://www.idangero.us/sliders/swiper/
 * [BriteSnow/brite](https://github.com/BriteSnow/brite) - Simple but powerful DOM centric MVC (D-MVC) framework.
 * [lhorie/mithril](https://github.com/lhorie/mithril) - A Javascript framework for building brilliant applications.
 * [manuelstofer/koboldmaki](https://github.com/manuelstofer/koboldmaki) – Views inspired by backbone, built with components only.
-* [nbubna/Eventi](https://github.com/nbubna/Eventi) - Feature-packed event library (for DOM or pure JS)
+* [esha/Eventi](https://github.com/esha/Eventi) - Feature-packed event library (for DOM or pure JS)
 * [bpierre/webkit-svg-fixer](https://github.com/bpierre/webkit-svg-fixer) – Fix SVG images in WebKit browsers.
 * [tower/tower](https://github.com/tower/tower) – Small components for building apps, manipulating data, and automating a distributed infrastructure.
 * [segmentio/list](https://github.com/segmentio/list) — An abstraction for managing a list of views. Basically, List is to Collection as View is to Model.
