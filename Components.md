@@ -1049,6 +1049,7 @@ http://www.idangero.us/sliders/swiper/
 * [ripplejs/expression](https://github.com/ripplejs/expression) - Run JS expressions and pass in context
 * [sindresorhus/multiline](https://github.com/sindresorhus/multiline) - Multiline strings in JavaScript
 * [sindresorhus/strip-indent](https://github.com/sindresorhus/strip-indent) - Strip leading whitespace from every line in a string
+* [sindresorhus/string-length](https://github.com/sindresorhus/string-length) - Get the real length of a string by correctly counting astral symbols
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
