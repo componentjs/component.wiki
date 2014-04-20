@@ -394,6 +394,7 @@ layouts
 * [eivindfjeldstad/combobox](https://github.com/eivindfjeldstad/combobox) A lightweight select box replacement.
 * [yields/sortable](https://github.com/yields/sortable) - Sortable, built on top of drag and drop API.
 * [yields/sortable-table](https://github.com/yields/sortable-table) - Sortable Table.
+* [chemzqm/notice](https://github.com/chemzqm/notice) - Lightweight notice component with multiply messages and touch support.
 * [chemzqm/pull-to-refresh](https://github.com/chemzqm/pull-to-refresh) - Lightweight pull-to-refresh component works on mobile.
 * [chemzqm/movearound](https://github.com/chemzqm/movearound) - Drag and drop element in multiple containers, with dom change support.
 * [chemzqm/editable](https://github.com/chemzqm/editable) - Simple inline editing with key bindings.
