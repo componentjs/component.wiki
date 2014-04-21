@@ -497,6 +497,7 @@ http://www.idangero.us/sliders/swiper/
 * [javve/events](https://github.com/javve/events) – bind event to a collection of elements
 * [treygriffith/events](https://github.com/treygriffith/events) - Manage event binding / unbinding to allow for unbinding from all events, or all events of type. Built on `component/event`.
 * [component/dom](https://github.com/component/dom) – jQuery inspired DOM traversal / manipulation component
+* [ask11/dom4](https://github.com/ask11/dom4) - DOM Level 4 manipulation methods: append, prepend, before, after, replace, remove
 * [component/matches-selector](https://github.com/component/matches-selector) – Check if an element matches a given selector
 * [ericclemmons/unique-selector](https://github.com/ericclemmons/unique-selector) – Given a DOM node, return a unique CSS selector matching only that element
 * [timoxley/css-path](https://github.com/timoxley/css-path) – Get CSS path to an element. 
