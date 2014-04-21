@@ -35,6 +35,10 @@
 
   CSS should be written with relative `url()`s. For example if you have a file named `./images/logos/large.png`, and css within `./style.css`, you would use `url(images/logos/large.png)`. By not making assumptions of url prefixes, consumers of components such as `component-build(1)` can rewrite these as needed. Absolute urls will remain untouched.
 
+## CSS prefix
+
+  From `1.0.0` component use [autoprefixer](https://github.com/ai/autoprefixer) to add css prefix on the build process, so most of times you don't need to add css prefix by hand and cleaner css code would make it easier to maintain.
+
 ## Versioning
  
   Use the `<major>.<minor>.<patch>` convention with [semver](http://semver.org/), for example "1.2.0", not "v1.2.0" etc. Bump `<patch>` when only fixes are applied, bump `<minor>` when fixes and/or features are added, and bump `<major>` for any combination of the former and changes that break compatibility with previous releases.
