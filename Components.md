@@ -1695,6 +1695,15 @@ http://www.idangero.us/sliders/swiper/
 * [pushchris/isMobile](https://github.com/pushchris/is-mobile) – Return a boolean value determining if a device is mobile or not
 * [pushchris/post](https://github.com/pushchris/post) – Non AJAX post
 * [sindresorhus/clone-regexp](https://github.com/sindresorhus/clone-regexp) - Clone and modify a RegExp instance
+* [sindresorhus/is-png](https://github.com/sindresorhus/is-png) - Check if a Buffer/Uint8Array is a PNG image
+* [sindresorhus/is-jpg](https://github.com/sindresorhus/is-jpg) - Check if a Buffer/Uint8Array is a JPEG image
+* [sindresorhus/is-gif](https://github.com/sindresorhus/is-gif) - Check if a Buffer/Uint8Array is a GIF image
+* [sindresorhus/is-tif](https://github.com/sindresorhus/is-tif) - Check if a Buffer/Uint8Array is a TIFF image
+* [sindresorhus/is-webp](https://github.com/sindresorhus/is-webp) - Check if a Buffer/Uint8Array is a WebP image
+* [sindresorhus/is-bmp](https://github.com/sindresorhus/is-bmp) - Check if a Buffer/Uint8Array is a BMP image
+* [sindresorhus/is-jxr](https://github.com/sindresorhus/is-jxr) - Check if a Buffer/Uint8Array is a JPEG XR image
+* [sindresorhus/is-psd](https://github.com/sindresorhus/is-psd) - Check if a Buffer/Uint8Array is a PSD image
+* [sindresorhus/image-type](https://github.com/sindresorhus/image-type) - Detect the image type of a Buffer/Uint8Array
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
