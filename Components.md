@@ -1390,6 +1390,7 @@ http://www.idangero.us/sliders/swiper/
 * [yuanchuan/tiny-template](https://github.com/yuanchuan/tiny-template) - A tiny template engine without using `eval` or `new Function`
 * [tjb1982/hoquet](https://github.com/tjb1982/hoquet) - simple (client- and server-side) templating based on Clojure's hiccup
 * [cristiandouce/render](https://github.com/cristiandouce/render) - Template render utility
+* [ripplejs/ripple](https://github.com/ripplejs/ripple) - Minimal reactive views
 
 <a name="wiki-audio"></a>
 ## [Audio](#audio)
