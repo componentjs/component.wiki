@@ -487,6 +487,7 @@ http://www.idangero.us/sliders/swiper/
 * [nbubna/trigger](https://github.com/nbubna/trigger) - Rich, declarative custom events for your elements
 * [nbubna/HTML](https://github.com/nbubna/HTML) - Lightweight, intuitive, powerful DOM traversal and manipulation.
 * [esha/Vista](https://github.com/esha/vista) - declarative, automatic, location-based control of element display
+* [bredele/sewer](https://github.com/component/event) – Cross browser and device event binding with automatic touch mapping, delegation, chaining and filtering. 
 * [component/event](https://github.com/component/event) – low-level event binding
 * [component/events](https://github.com/component/events) – high level event binding built on `event-manager`
 * [component/delegate](https://github.com/component/delegate) – low-level event delegation
