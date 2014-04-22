@@ -1449,6 +1449,7 @@ http://www.idangero.us/sliders/swiper/
 
 <a name="wiki-other"></a>
 ## [Other](#other)
+* [bredele/wall](https://github.com/bredele/wall) - Express inspired client side web framework to create maintainable and scalable web applications.
 * [davidjbradshaw/iframe-resizer](https://github.com/davidjbradshaw/iframe-resizer) - Keep iFrames sized to content (Same and cross domain).
 * [davidjbradshaw/imagemap-resizer](https://github.com/davidjbradshaw/imagemap-resizer) - Keep imageMaps sized to images.
 * [HydraJS/HydraJS](https://github.com/HydraJS/HydraJS) - Modular Architecture.
