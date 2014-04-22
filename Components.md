@@ -313,7 +313,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [matthewmueller/list.css](https://github.com/MatthewMueller/list.css) – Focused, flexible CSS for creating lists, forms, etc
 * [cbou/jquery-mobile](https://github.com/cbou/jquery-mobile) – jQuery Mobile Framework
 * [danzajdband/vanilla-masonry](https://github.com/danzajdband/vanilla-masonry) – Masonry layouts without any framework
-* [jonathanong/horizontal-grid-packing](http://jonathanong.github.io/horizontal-grid-packing/) - Pack grid elements horizontally
+* [jonathanong/horizontal-grid-packing](https://github.com/jonathanong/horizontal-grid-packing) - Pack grid elements horizontally
 * [retrofox/datatable](https://github.com/RetroFOX/datatable) – Data table UI component
 * [ericgj/data-table](https://github.com/ericgj/data-table) - Minimalist data table view
 * [ForbesLindesay/clock](https://github.com/ForbesLindesay/clock) – Display the time anywhere on your web-page
