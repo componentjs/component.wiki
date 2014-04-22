@@ -830,6 +830,8 @@ http://www.idangero.us/sliders/swiper/
 * [component/per-frame](https://github.com/component/per-frame) - throttle a function once per animation frame
 * [jakutis/esdash](https://github.com/jakutis/esdash) - Functional programming helper library that is aware of (does not duplicate) the latest ECMAScript features, which are polyfillable in all ECMA-262 (even oldest browsers)
 * [timoxley/get](https://github.com/timoxley/get) – use map/reduce/etc with properties without anonymous function wrappers
+* [bredele/mapify](https://github.com/bredele/mapify) – Wrap around array map and turns any function into a map
+* [bredele/filterify](https://github.com/bredele/filterify) – Wrap around array filter and turns any function into a filter
 * [ForbesLindesay/curry](https://github.com/ForbesLindesay/curry) – Curry a function in JavaScript
 * [ForbesLindesay/to-bool-function](https://github.com/ForbesLindesay/to-bool-function) – Convert things to functions for use in some/filter/every etc
 * [timoxley/next-tick](https://github.com/timoxley/next-tick) – faster setTimeout(fn, 0)
@@ -1453,6 +1455,7 @@ http://www.idangero.us/sliders/swiper/
 * [component/xhr-image](https://github.com/component/xhr-image) - XHR driven `Image` for progress events
 * [component/object-url](https://github.com/component/object-url) - x-browser object url support
 * [component/each](https://github.com/component/each) - iteration utility
+* [bredele/looping](https://github.com/bredele/looping) - key-value iteration utility 
 * [component/timeout](https://github.com/component/timeout) - timeout function decorator
 * [component/timers](https://github.com/component/timers) - timer management for large groups of associated timers
 * [component/props](https://github.com/component/props) - parse immediate identifiers from a js expression string
