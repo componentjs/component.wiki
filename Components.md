@@ -812,6 +812,8 @@ http://www.idangero.us/sliders/swiper/
 
 <a name="wiki-function-utilities"></a>
 ## [Function Utilities](#function-utilities)
+* [bredele/many](https://github.com/bredele/many) – A utility to call a function once or many times according to the first argument.
+* [bredele/deus](https://github.com/bredele/deus) – A utility to mess with a function's arguments without changing its implementation.
 * [lodash/lodash](https://github.com/lodash/lodash) – A utility library delivering consistency, customization, performance, & extras
 * [jashkenas/underscore](https://github.com/jashkenas/underscore) — A utility function library.
 * [brighthas/strict-method](https://github.com/brighthas/strict-method) – create strict method.
