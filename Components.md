@@ -466,6 +466,7 @@ http://www.idangero.us/sliders/swiper/
 * [sloria/AreYouSure.js](https://github.com/sloria/AreYouSure.js) - Inline confirmation dialogs.
 * [abpetkov/powerange](https://github.com/abpetkov/powerange) - iOS 7 style range slider
 * [jsor/jcarousel](https://github.com/jsor/jcarousel) - jCarousel is a jQuery plugin for controlling a list of items in horizontal or vertical order. It provides a full-featured and flexible toolset for navigating any HTML based content in a carousel-like fashion.
+* [code42day/tour](https://github.com/code42day/tour) - data driven feature tour based on popover
 
 <a name="wiki-dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
