@@ -1712,6 +1712,8 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/is-jxr](https://github.com/sindresorhus/is-jxr) - Check if a Buffer/Uint8Array is a JPEG XR image
 * [sindresorhus/is-psd](https://github.com/sindresorhus/is-psd) - Check if a Buffer/Uint8Array is a PSD image
 * [sindresorhus/image-type](https://github.com/sindresorhus/image-type) - Detect the image type of a Buffer/Uint8Array
+* [sindresorhus/file-type](https://github.com/sindresorhus/file-type) - Detect the file type of a Buffer/Uint8Array
+
 
 <a name="wiki-crypto"></a>
 ## [Crypto](#crypto)
