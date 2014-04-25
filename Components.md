@@ -757,7 +757,7 @@ http://www.idangero.us/sliders/swiper/
 * [techjacker/q](https://github.com/techjacker/q) – Up to date fork of q
 * [microjs/q](https://github.com/microjs/q) – A heavyweight promise implementation, perfect for serious async work
 * [bredele/promise](https://github.com/bredele/promise) - Promise A+ implementation based on Emitter
-* [bredele/states](https://github.com/bredele/states) - Finite state machine based on Emitter
+* [bredele/mood](https://github.com/bredele/mood) - Give some mood to your code with a finite state machine based on Emitter
 * [bredele/doors](https://github.com/bredele/doors) — asynchronous operation with the door design pattern
 * [jkroso/result](//github.com/jkroso/result) – A class for reifying results
 * [jkroso/resultify](//github.com/jkroso/resultify) - teach a node API about results
@@ -1141,6 +1141,7 @@ http://www.idangero.us/sliders/swiper/
 * [ripplejs/path-observer](https://github.com/ripplejs/path-observer) - Watch an objects keypath for changes and emit events 
 * [ripplejs/keypath](https://github.com/ripplejs/keypath) - Get a value from an object using a keypath eg. 'foo.bar.baz'
 * [mikeric/sightglass](https://github.com/mikeric/sightglass) - Observable keypath engine.
+* [bredele/wedge](https://github.com/bredele/wedge) – Slice utility for objects and arrays
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
