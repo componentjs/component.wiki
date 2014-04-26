@@ -1714,6 +1714,7 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/is-psd](https://github.com/sindresorhus/is-psd) - Check if a Buffer/Uint8Array is a PSD image
 * [sindresorhus/image-type](https://github.com/sindresorhus/image-type) - Detect the image type of a Buffer/Uint8Array
 * [sindresorhus/file-type](https://github.com/sindresorhus/file-type) - Detect the file type of a Buffer/Uint8Array
+* [sindresorhus/is-epub](https://github.com/sindresorhus/is-epub) - Check if a Buffer/Uint8Array is EPUB
 
 
 <a name="wiki-crypto"></a>
