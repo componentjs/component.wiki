@@ -1380,7 +1380,7 @@ http://www.idangero.us/sliders/swiper/
 * [matthewmueller/hogan](https://github.com/MatthewMueller/hogan) – hogan.js as a component
 * [btknorr/ejs](https://github.com/btknorr/ejs) – visionmedia/ejs as a Component
 * [colinf/distal](https://github.com/colinf/distal) – distal as a component
-* [chjj/marked](https://github.com/chjj/marked) – fast markdown parser / compiler
+* [jofan/marked](https://github.com/jofan/marked) – fast markdown parser / compiler
 * [microjs/plates](https://github.com/microjs/plates) – Light-weight, logic-less, DSL-free, templates for all javascript environments!
 * [component/format-parser](https://github.com/component/format-parser) – declarative format string parser (`created_at | date:"%Y %M %d"` etc)
 * [component/create-element](https://github.com/component/create-element) – Create HTML strings programatically
