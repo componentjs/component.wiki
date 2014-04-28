@@ -1777,6 +1777,7 @@ http://www.idangero.us/sliders/swiper/
 * [smagch/backbone](https://github.com/smagch/backbone) - Backbone with no explicit dependencies specified.
 * [sonicradish/backbone.marionette](https://github.com/sonicradish/backbone.marionette) - Backbone.Marionette component
 * [vidigami/backbone-orm](https://vidigami/backbone-orm) — A polystore ORM for Node.js and the browser
+* [marionettejs/backbone.syphon](https://github.com/marionettejs/backbone.syphon) — Serialize a Backbone.View in to a JavaScript object
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
