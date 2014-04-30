@@ -1014,6 +1014,8 @@ http://www.idangero.us/sliders/swiper/
 * [TooTallNate/spotify-uri](https://github.com/TooTallNate/spotify-uri) – Parse the various Spotify URI formats into Objects
 * [mathiasbynens/jsesc](https://github.com/mathiasbynens/jsesc) – A JavaScript library for escaping JavaScript strings while generating the shortest possible valid ASCII-only output
 * [mathiasbynens/cssesc](https://github.com/mathiasbynens/cssesc) – A JavaScript library for escaping text for use in CSS string literals or identifiers while generating the shortest possible valid ASCII-only output
+* [mathiasbynens/rot](https://github.com/mathiasbynens/rot) – Perform simple rotational letter substitution (such as ROT-13) in JavaScript
+* [mathiasbynens/bacon-cipher](https://github.com/mathiasbynens/bacon-cipher) – A robust JavaScript implementation of Bacon’s cipher, a.k.a. the Baconian cipher
 * [chenglou/phone-parser](https://github.com/chenglou/phone-parser) – Parse the phone input into an output format of your choice. Good for formatting a user input.
 * [mathiasbynens/regenerate](https://github.com/mathiasbynens/regenerate) – Easily generate JavaScript-compatible regular expressions based on a given set of Unicode symbols or code points.
 * [mathiasbynens/esrever](https://github.com/mathiasbynens/esrever) – Esrever is a Unicode-aware string reverser written in JavaScript. It allows you to easily reverse any string of Unicode symbols, while handling combining marks and astral symbols just fine.
