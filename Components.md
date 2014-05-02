@@ -1717,6 +1717,7 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/image-type](https://github.com/sindresorhus/image-type) - Detect the image type of a Buffer/Uint8Array
 * [sindresorhus/file-type](https://github.com/sindresorhus/file-type) - Detect the file type of a Buffer/Uint8Array
 * [sindresorhus/is-epub](https://github.com/sindresorhus/is-epub) - Check if a Buffer/Uint8Array is EPUB
+* [sindresorhus/multi-download](https://github.com/sindresorhus/multi-download) - Download multiple files at once
 
 
 <a name="wiki-crypto"></a>
