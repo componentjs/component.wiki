@@ -1719,6 +1719,9 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/file-type](https://github.com/sindresorhus/file-type) - Detect the file type of a Buffer/Uint8Array
 * [sindresorhus/is-epub](https://github.com/sindresorhus/is-epub) - Check if a Buffer/Uint8Array is EPUB
 * [sindresorhus/multi-download](https://github.com/sindresorhus/multi-download) - Download multiple files at once
+* [code42day/distance](https://github.com/code42day/distance) - Distance from a point to a line segment
+* [code42day/geolocation](https://github.com/code42day/geolocation) - Flex API for HTML5 geolocation
+* [furkot/busola](https://github.com/furkot/busola) - Guide device along polyline in response to position changes
 
 
 <a name="wiki-crypto"></a>
