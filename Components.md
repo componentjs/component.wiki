@@ -487,6 +487,7 @@ http://www.idangero.us/sliders/swiper/
 * [component/filter](https://github.com/component/filter) – dynamic dom filtering via callback (inline search, etc)
 * [nbubna/trigger](https://github.com/nbubna/trigger) - Rich, declarative custom events for your elements
 * [nbubna/HTML](https://github.com/nbubna/HTML) - Lightweight, intuitive, powerful DOM traversal and manipulation.
+* [esha/domx](https://github.com/esha/domx) - manipulate, traverse, and extend the DOM
 * [esha/Vista](https://github.com/esha/vista) - declarative, automatic, location-based control of element display
 * [bredele/sewer](https://github.com/component/event) – Cross browser and device event binding with automatic touch mapping, delegation, chaining and filtering. 
 * [component/event](https://github.com/component/event) – low-level event binding
