@@ -1455,6 +1455,11 @@ http://www.idangero.us/sliders/swiper/
 
 <a name="wiki-other"></a>
 ## [Other](#other)
+* [hemanth/audio-type](https://github.com/hemanth/audio-type) - Detect the audio type of a Buffer/Uint8Array.
+* [hemanth/is-mp3](https://github.com/hemanth/is-mp3) - Detect if a given Buffer/Uint8Array is of MP3 type.
+* [hemanth/is-ogg](https://github.com/hemanth/is-ogg) - Detect if a given Buffer/Uint8Array is of OGG type.
+* [hemanth/is-flac](https://github.com/hemanth/is-flac) - Detect if a given Buffer/Uint8Array is of FLAC type.
+* [hemanth/is-m4a](https://github.com/hemanth/is-m4a) - Detect if a given Buffer/Uint8Array is of M4A type.
 * [bredele/wall](https://github.com/bredele/wall) - Express inspired client side web framework to create maintainable and scalable web applications.
 * [davidjbradshaw/iframe-resizer](https://github.com/davidjbradshaw/iframe-resizer) - Keep iFrames sized to content (Same and cross domain).
 * [davidjbradshaw/imagemap-resizer](https://github.com/davidjbradshaw/imagemap-resizer) - Keep imageMaps sized to images.
