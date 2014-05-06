@@ -15,7 +15,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [Algorithms](#algorithms)
 * [Browser Storage](#browser-storage)
 * [Dependency Injection](#dependency-injection)
-* [UI Elements](#ui)
+* [UI Elements](#ui-elements)
 * [DOM Interaction](#dom-interaction)
 * [Conversion Utilities](#conversion-utilities)
 * [Control Flow](#control-flow)
