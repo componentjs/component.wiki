@@ -1023,6 +1023,34 @@ http://www.idangero.us/sliders/swiper/
 * [mathiasbynens/esrever](https://github.com/mathiasbynens/esrever) – Esrever is a Unicode-aware string reverser written in JavaScript. It allows you to easily reverse any string of Unicode symbols, while handling combining marks and astral symbols just fine.
 * [bestiejs/punycode.js](https://github.com/bestiejs/punycode.js) – A robust Punycode converter that fully complies to RFC 3492 and RFC 5891, and works on nearly all JavaScript platforms. 
 * [mathiasbynens/utf8.js](https://github.com/mathiasbynens/utf8.js) – A well-tested UTF-8 encoder/decoder in JavaScript.
+* [mathiasbynens/ibm866](https://github.com/mathiasbynens/ibm866) – A robust JavaScript implementation of the ibm866 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-10](https://github.com/mathiasbynens/iso-8859-10) – A robust JavaScript implementation of the iso-8859-10 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-13](https://github.com/mathiasbynens/iso-8859-13) – A robust JavaScript implementation of the iso-8859-13 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-14](https://github.com/mathiasbynens/iso-8859-14) – A robust JavaScript implementation of the iso-8859-14 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-15](https://github.com/mathiasbynens/iso-8859-15) – A robust JavaScript implementation of the iso-8859-15 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-16](https://github.com/mathiasbynens/iso-8859-16) – A robust JavaScript implementation of the iso-8859-16 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-2](https://github.com/mathiasbynens/iso-8859-2) – A robust JavaScript implementation of the iso-8859-2 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-3](https://github.com/mathiasbynens/iso-8859-3) – A robust JavaScript implementation of the iso-8859-3 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-4](https://github.com/mathiasbynens/iso-8859-4) – A robust JavaScript implementation of the iso-8859-4 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-5](https://github.com/mathiasbynens/iso-8859-5) – A robust JavaScript implementation of the iso-8859-5 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-6](https://github.com/mathiasbynens/iso-8859-6) – A robust JavaScript implementation of the iso-8859-6 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-7](https://github.com/mathiasbynens/iso-8859-7) – A robust JavaScript implementation of the iso-8859-7 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-8](https://github.com/mathiasbynens/iso-8859-8) – A robust JavaScript implementation of the iso-8859-8 character encoding as defined by the Encoding Standard
+* [mathiasbynens/iso-8859-8-i](https://github.com/mathiasbynens/iso-8859-8-i) – A robust JavaScript implementation of the iso-8859-8-i character encoding as defined by the Encoding Standard
+* [mathiasbynens/koi8-r](https://github.com/mathiasbynens/koi8-r) – A robust JavaScript implementation of the koi8-r character encoding as defined by the Encoding Standard
+* [mathiasbynens/koi8-u](https://github.com/mathiasbynens/koi8-u) – A robust JavaScript implementation of the koi8-u character encoding as defined by the Encoding Standard
+* [mathiasbynens/macintosh](https://github.com/mathiasbynens/macintosh) – A robust JavaScript implementation of the macintosh character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1250](https://github.com/mathiasbynens/windows-1250) – A robust JavaScript implementation of the windows-1250 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1251](https://github.com/mathiasbynens/windows-1251) – A robust JavaScript implementation of the windows-1251 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1252](https://github.com/mathiasbynens/windows-1252) – A robust JavaScript implementation of the windows-1252 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1253](https://github.com/mathiasbynens/windows-1253) – A robust JavaScript implementation of the windows-1253 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1254](https://github.com/mathiasbynens/windows-1254) – A robust JavaScript implementation of the windows-1254 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1255](https://github.com/mathiasbynens/windows-1255) – A robust JavaScript implementation of the windows-1255 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1256](https://github.com/mathiasbynens/windows-1256) – A robust JavaScript implementation of the windows-1256 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1257](https://github.com/mathiasbynens/windows-1257) – A robust JavaScript implementation of the windows-1257 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-1258](https://github.com/mathiasbynens/windows-1258) – A robust JavaScript implementation of the windows-1258 character encoding as defined by the Encoding Standard
+* [mathiasbynens/windows-874](https://github.com/mathiasbynens/windows-874) – A robust JavaScript implementation of the windows-874 character encoding as defined by the Encoding Standard
+* [mathiasbynens/x-mac-cyrillic](https://github.com/mathiasbynens/x-mac-cyrillic) – A robust JavaScript implementation of the x-mac-cyrillic character encoding as defined by the Encoding Standard
 * [mathiasbynens/strip-combining-marks](https://github.com/mathiasbynens/strip-combining-marks) – Easily remove Unicode combining marks from strings.
 * [eldargab/translit](https://github.com/eldargab/translit) - Text transliteration util
 * [eldargab/print.js](https://github.com/eldargab/print.js) - Format function for printing html, urls, etc 
