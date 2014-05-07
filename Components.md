@@ -1488,6 +1488,7 @@ http://www.idangero.us/sliders/swiper/
 * [hemanth/is-ogg](https://github.com/hemanth/is-ogg) - Detect if a given Buffer/Uint8Array is of OGG type.
 * [hemanth/is-flac](https://github.com/hemanth/is-flac) - Detect if a given Buffer/Uint8Array is of FLAC type.
 * [hemanth/is-m4a](https://github.com/hemanth/is-m4a) - Detect if a given Buffer/Uint8Array is of M4A type.
+* [deepak1556/is-mp4](https://github.com/deepak1556/is-mp4) - Check if a given Buffer/Uint8Array is of MP4 type.
 * [bredele/wall](https://github.com/bredele/wall) - Express inspired client side web framework to create maintainable and scalable web applications.
 * [davidjbradshaw/iframe-resizer](https://github.com/davidjbradshaw/iframe-resizer) - Keep iFrames sized to content (Same and cross domain).
 * [davidjbradshaw/imagemap-resizer](https://github.com/davidjbradshaw/imagemap-resizer) - Keep imageMaps sized to images.
