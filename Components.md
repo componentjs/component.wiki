@@ -287,7 +287,6 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [redbadger/datepicker](https://github.com/redbadger/datepicker) – More complete Datepicker UI  forked from component/datepicker
 * [colinf/datepicker](https://github.com/colinf/datepicker) – a date picker component built on top of component/calendar and popover
 * [component/counter](https://github.com/component/counter) – a counter, great for displaying number of downloads etc
-* [tanem/tweening-counter](https://github.com/tanem/tweening-counter) - a counter that uses a timing function to move towards it's destination
 * [component/grow](https://github.com/component/grow) – grow text areas as the user types
 * [matthewmueller/grow](https://github.com/matthewmueller/grow) – grow textareas. Will work with any input, including long lines that don't have spaces
 * [yields/grow-width](https://github.com/yields/grow-width) - similiar to matt's "grow", but grows input width.
@@ -459,6 +458,8 @@ layouts
 * [chrisbuttery/gcse](https://github.com/chrisbuttery/gcse) - Google Custom Search Element tag.
 * [lepture/ed](https://github.com/lepture/ed) - A wysiwgy editor without configuration.
 * [yuehu/switch](https://github.com/yuehu/switch) - A switch UI for checkbox.
+* [tanem/tweening-counter](https://github.com/tanem/tweening-counter) - A counter that uses a timing function to move towards it's destination.
+* [tanem/funnel](https://github.com/tanem/funnel) - Track progress through a series of steps.
 * [tanemorgan/realtime-bar-graph](https://github.com/tanem/realtime-bar-graph) - A bar graph that displays information in real time using canvas.
 * [monkeecreate/jquery.simpleWeather](https://github.com/monkeecreate/jquery.simpleWeather) - A simple jQuery plugin to display the weather information for any location.
 * [dbushell/Pikaday](https://github.com/dbushell/Pikaday) - A refreshing JavaScript Datepicker — lightweight, no dependencies, modular CSS
@@ -2096,4 +2097,3 @@ http://fontawesome.io
 ## [CSS](#CSS)
 
 * [github-markdown-css](https://github.com/sindresorhus/github-markdown-css) - The minimal amount of CSS to replicate the GitHub Markdown style
-
