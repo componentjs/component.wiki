@@ -460,7 +460,7 @@ layouts
 * [yuehu/switch](https://github.com/yuehu/switch) - A switch UI for checkbox.
 * [tanem/tweening-counter](https://github.com/tanem/tweening-counter) - A counter that uses a timing function to move towards it's destination.
 * [tanem/funnel](https://github.com/tanem/funnel) - Track progress through a series of steps.
-* [tanemorgan/realtime-bar-graph](https://github.com/tanem/realtime-bar-graph) - A bar graph that displays information in real time using canvas.
+* [tanem/realtime-bar-graph](https://github.com/tanem/realtime-bar-graph) - A bar graph that displays information in real time using canvas.
 * [monkeecreate/jquery.simpleWeather](https://github.com/monkeecreate/jquery.simpleWeather) - A simple jQuery plugin to display the weather information for any location.
 * [dbushell/Pikaday](https://github.com/dbushell/Pikaday) - A refreshing JavaScript Datepicker — lightweight, no dependencies, modular CSS
 * [nolimits4web/Swiper](https://github.com/nolimits4web/Swiper) - Mobile touch slider and framework with hardware accelerated transitions 
