@@ -27,3 +27,4 @@ You might also be interested in component builder plugins - they have [their own
   - [generate](https://github.com/kewah/component-generate) - generator for component.
   - [link](https://github.com/camshaft/component-link) - symlink components between projects in development
   - [hint](https://github.com/wizcorp/component-hint) - linting tool for component projects and packages
+  - [repo](https://github.com/code42day/component-repo) - backup installed components in a format compatible with registry
