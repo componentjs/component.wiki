@@ -1176,6 +1176,7 @@ http://www.idangero.us/sliders/swiper/
 * [ripplejs/keypath](https://github.com/ripplejs/keypath) - Get a value from an object using a keypath eg. 'foo.bar.baz'
 * [mikeric/sightglass](https://github.com/mikeric/sightglass) - Observable keypath engine.
 * [bredele/wedge](https://github.com/bredele/wedge) – Slice utility for objects and arrays
+* [airportyh/getprop](https://github.com/airportyh/getprop) - Property getter for objects which supports nesting i.e. x.y.z
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
