@@ -1093,6 +1093,8 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/multiline](https://github.com/sindresorhus/multiline) - Multiline strings in JavaScript
 * [sindresorhus/strip-indent](https://github.com/sindresorhus/strip-indent) - Strip leading whitespace from every line in a string
 * [sindresorhus/string-length](https://github.com/sindresorhus/string-length) - Get the real length of a string by correctly counting astral symbols
+* [sk7/startswith](https://github.com/sk7/startswith) - Check if string starts with a certain string, optionally ignoring case
+* [sk7/endswith](https://github.com/sk7/endswith) - Check if string ends with a certain string, optionally ignoring case
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
