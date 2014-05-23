@@ -956,6 +956,7 @@ http://www.idangero.us/sliders/swiper/
 * [wilmoore/to-array.js](https://github.com/wilmoore/to-array.js) - Converts primitives and objects (plain or array-like) to a sensible array representation for Node.js and the browser.
 * [wilmoore/sum.js](https://github.com/wilmoore/sum.js) - Sum a list of number literals, nested object property values, or values returned from a custom function for Node.js and the browser.
 * [ripplejs/array-observer](https://github.com/ripplejs/array-observer) - Watch an array for changes and emit events
+* [sindresorhus/array-shuffle](https://github.com/sindresorhus/array-shuffle) - Randomize the order of items in an array
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
