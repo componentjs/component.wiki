@@ -46,6 +46,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [MVC](#mvc)
 * [Backbone](#backbone)
 * [Ember](#ember)
+* [Ractive](#ractive)
 * [Foundation](#foundation)
 * [Pure CSS](#purecss)
 * [SUIT](#suit)
@@ -1432,7 +1433,6 @@ http://www.idangero.us/sliders/swiper/
 * [component/block](https://github.com/component/block) - Replace block-replace templating
 * [tower/template](https://github.com/tower/template) - client-side reactive templates
 * [ericgj/uritemplate](https://github.com/ericgj/uritemplate) - RFC6570 URI Templates
-* [rich-harris/ractive](https://github.com/rich-harris/ractive) – Next-generation DOM manipulation
 * [components/handlebars.js](https://github.com/components/handlebars.js) - Handlebars templates
 * [scttnlsn/reactable](https://github.com/scttnlsn/reactable) - Add reactive element to an object
 * [yuanchuan/tiny-template](https://github.com/yuanchuan/tiny-template) - A tiny template engine without using `eval` or `new Function`
@@ -1838,6 +1838,12 @@ http://www.idangero.us/sliders/swiper/
 * [kelonye/ember-data](https://github.com/kelonye/ember-data) – Ember data
 * [kelonye/ember-validate](https://github.com/kelonye/ember-validate) – Ember validate
 * [joinspoton/ember-calendar](https://github.com/joinspoton/ember-calendar) - ember-calendar
+
+<a name="wiki-ractive"></a>
+## [Ractive](#ractive)
+
+* [rich-harris/ractive](https://github.com/rich-harris/ractive) – Next-generation DOM manipulation
+* [staygrimm/ractive-adaptors-modella](https://github.com/staygrimm/ractive-adaptors-modella) – Ractive adaptor for wrapping Modella models
 
 <a name="wiki-foundation"></a>
 ## [Foundation](#foundation)
