@@ -1830,6 +1830,7 @@ http://www.idangero.us/sliders/swiper/
 * [sonicradish/backbone.marionette](https://github.com/sonicradish/backbone.marionette) - Backbone.Marionette component
 * [vidigami/backbone-orm](https://vidigami/backbone-orm) — A polystore ORM for Node.js and the browser
 * [marionettejs/backbone.syphon](https://github.com/marionettejs/backbone.syphon) — Serialize a Backbone.View in to a JavaScript object
+* [darrrk/backbone.linear](https://github.com/darrrk/backbone.linear) - Easiest way to work with your Backbone.Model nested array-object attributes
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
