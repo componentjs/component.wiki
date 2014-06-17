@@ -1767,6 +1767,7 @@ http://www.idangero.us/sliders/swiper/
 * [code42day/distance](https://github.com/code42day/distance) - Distance from a point to a line segment
 * [code42day/geolocation](https://github.com/code42day/geolocation) - Flex API for HTML5 geolocation
 * [furkot/busola](https://github.com/furkot/busola) - Guide device along polyline in response to position changes
+* [ubergrape/HTML5-Desktop-Notifications](https://github.com/ubergrape/HTML5-Desktop-Notifications) - Desktop notifications for Chrome, Safari, Firefox and IE9+
 
 
 <a name="wiki-crypto"></a>
