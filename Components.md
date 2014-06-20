@@ -731,6 +731,7 @@ http://www.idangero.us/sliders/swiper/
 * [juliangruber/prefixed](https://github.com/juliangruber/prefixed) - CSS vendor prefix helpers
 * [sindresorhus/pretty-bytes](https://github.com/sindresorhus/pretty-bytes) - Convert bytes to a human readable string: `1337` → `1.34 kB`
 * [bengourley/slugg](https://github.com/bengourley/slugg) – Make strings url safe
+* [wooorm/gemoji](https://github.com/wooorm/gemoji) – Simple mapping to and from gemoji and their short codes: "cat" to "🐱", "🐶" to "dog", and "\uD83D\uDCA9" to poop.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
