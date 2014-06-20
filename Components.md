@@ -1102,6 +1102,7 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/string-length](https://github.com/sindresorhus/string-length) - Get the real length of a string by correctly counting astral symbols
 * [sk7/startswith](https://github.com/sk7/startswith) - Check if string starts with a certain string, optionally ignoring case
 * [sk7/endswith](https://github.com/sk7/endswith) - Check if string ends with a certain string, optionally ignoring case
+* [wooorm/direction](https://github.com/wooorm/direction) – RTL, LTR, and neutral language detection
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
