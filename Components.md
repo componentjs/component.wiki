@@ -1103,6 +1103,8 @@ http://www.idangero.us/sliders/swiper/
 * [sk7/startswith](https://github.com/sk7/startswith) - Check if string starts with a certain string, optionally ignoring case
 * [sk7/endswith](https://github.com/sk7/endswith) - Check if string ends with a certain string, optionally ignoring case
 * [wooorm/direction](https://github.com/wooorm/direction) – RTL, LTR, and neutral language detection
+* [wooorm/stemmer](https://github.com/wooorm/stemmer) – The Porter Stemmer algorithm
+* [wooorm/metaphone](https://github.com/wooorm/metaphone) – The Metaphone algorithm (by Lawrence Philips)
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
