@@ -60,6 +60,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [Web APIs](#web-api)
 * [Chrome APIs](#chrome-api)
 * [CSS](#CSS)
+* [WebRTC](#WEBRTC)
 
 <a name="wiki-ajax"></a>
 ## [AJAX](#ajax)
@@ -2118,3 +2119,11 @@ http://fontawesome.io
 ## [CSS](#CSS)
 
 * [github-markdown-css](https://github.com/sindresorhus/github-markdown-css) - The minimal amount of CSS to replicate the GitHub Markdown style
+
+<a name="WEBRTC"></a>
+## [WebRTC](#WEBRTC)
+
+* [peer](https://github.com/bredele/peer) - Composable and clean webrtc peer connection
+* [video](https://github.com/bredele/video) - Attach video stream to a webrtc peer connection
+* [channel](https://github.com/bredele/channel) - Send data through webrtc peer connection
+* [hangout](https://github.com/bredele/hangout) - Plugin free video application
