@@ -1107,6 +1107,7 @@ http://www.idangero.us/sliders/swiper/
 * [wooorm/direction](https://github.com/wooorm/direction) – RTL, LTR, and neutral language detection
 * [wooorm/stemmer](https://github.com/wooorm/stemmer) – The Porter Stemmer algorithm
 * [wooorm/metaphone](https://github.com/wooorm/metaphone) – The Metaphone algorithm (by Lawrence Philips)
+* [wooorm/double-metaphone](https://github.com/wooorm/double-metaphone) – The Double Metaphone algorithm (by Lawrence Philips)
 
 <a name="wiki-number-utilities"></a>
 ## [Number Utilities](#number-utilities)
