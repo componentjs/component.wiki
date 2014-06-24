@@ -103,7 +103,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [jprichardson/jsock](https://github.com/jprichardson/jsock) - easy JSON over WebSockets
 * [manuelstofer/websocket-multiplexer](https://github.com/manuelstofer/websocket-multiplexer) - Multiple channels over a single WebSocket.
 
-<a name="wiki-sse"></a>
+<a name="sse"></a>
 ## [Server Sent Events](#sse)
 
 * [rangermauve/sse](https://github.com/RangerMauve/sse) - SSE library with EventEmitter API wrapping over EventSource
