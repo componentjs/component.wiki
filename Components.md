@@ -6,6 +6,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 
 * [AJAX](#ajax)
 * [WebSocket](#websocket)
+* [Server Sent Events](#sse)
 * [Routing](#routing)
 * [CQRS](#cqrs)
 * [Huskies](#huskies)
@@ -101,6 +102,11 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [fisch42/xbmc-client](https://github.com/fisch42/xbmc-client) - XBMC Client using WebSockets
 * [jprichardson/jsock](https://github.com/jprichardson/jsock) - easy JSON over WebSockets
 * [manuelstofer/websocket-multiplexer](https://github.com/manuelstofer/websocket-multiplexer) - Multiple channels over a single WebSocket.
+
+<a name="wiki-sse"></a>
+## [Server Sent Events](#sse)
+
+* [rangermauve/sse](https://github.com/RangerMauve/sse) - SSE library with EventEmitter API wrapping over EventSource
 
 <a name="wiki-routing"></a>
 ## [Routing](#routing)
