@@ -87,7 +87,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [jasonkuhrt/uri-monitor](https://github.com/jasonkuhrt/uri-monitor) - Monitor a URI's connectivity
 * [Wizcorp/cachepuncher](https://github.com/Wizcorp/cachepuncher) - Punch browser caching straight in the cache!
 * [eivindfjeldstad/iframe-multipart](https://github.com/eivindfjeldstad/iframe-multipart) - Multipart transport for old browsers.
-* [rangermauve/xrh-promise](https://github.com/RangerMauve/xhr-promise) - Wrapper for [matthewp/xhr](https://github.com/matthewp/xhr) that uses promises instead of callbacks
+* [rangermauve/xhr-promise](https://github.com/RangerMauve/xhr-promise) - Wrapper for [matthewp/xhr](https://github.com/matthewp/xhr) that uses promises instead of callbacks
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
