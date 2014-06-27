@@ -257,7 +257,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [brighthas/graffiti](https://github.com/brighthas/graffiti) – HTML5 graffiti component.  
 * [cayasso/list](https://github.com/cayasso/list) – HTML lists and tables super flexible, searchable, sortable and filterable.
 * [cayasso/lungo](https://github.com/cayasso/lungo) – [Lungo.JS](http://lungo.tapquo.com/) as web component.
-* [cayasso/pull-to-refresh](https://github.com/cayasso/pull-to-refresh) - Pull to refresh component for Android and iOS.
+* [cayasso/pull-to-refresh](https://github.com/cayasso/pull-to-refresh) - Pull to refresh for iOS.
 * [jakiestfu/Snap.js](https://github.com/jakiestfu/Snap.js) – A Library for creating beautiful mobile shelfs in Javascript.
 * [brighthas/tree](https://github.com/brighthas/tree) – tree ui , extends brighthas/tree-data.
 * [component/selectable](https://github.com/component/selectable) – make DOM elements selectable
