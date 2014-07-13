@@ -245,6 +245,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 
 <a name="wiki-ui"></a>
 ## [UI Elements](#ui)
+* [rangermauve/highlight](https://github.com/RangerMauve/highlight) - Highlights an element by blurring surroundings
 * [jh3y/display](https://github.com/jh3y/display) - A UI component for displaying different types of content in your web applications/sites. Animated and configurable with themes.
 * [jh3y/progress](https://github.com/jh3y/progress) - Create a simple progress line to use in your applications/sites. Basic and similar to those seen in modern UIs.
 * [jh3y/draggable](https://github.com/jh3y/draggable) - Make your element draggable by simply creating a new draggable with the element passed in. Can be configured to snap to elements, be contained or show ghosting.
