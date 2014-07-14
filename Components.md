@@ -1849,6 +1849,8 @@ http://www.idangero.us/sliders/swiper/
 * [vidigami/backbone-orm](https://vidigami/backbone-orm) — A polystore ORM for Node.js and the browser
 * [marionettejs/backbone.syphon](https://github.com/marionettejs/backbone.syphon) — Serialize a Backbone.View in to a JavaScript object
 * [darrrk/backbone.linear](https://github.com/darrrk/backbone.linear) - Easiest way to work with your Backbone.Model nested array-object attributes
+* [strongview/backbone](/strongview/backbone) - A backbone fork that uses lodash instead of underscore.
+* [strongview/backbone.native](/strongview/backbone.native) - A tiny drop in replacement for jQuery.
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
