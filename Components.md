@@ -1887,6 +1887,7 @@ http://www.idangero.us/sliders/swiper/
 * [njpatel/pure-buttons](https://github.com/njpatel/pure-buttons) – Pure CSS Buttons Component (http://purecss.io/buttons)
 * [njpatel/pure-tables](https://github.com/njpatel/pure-tables) – Pure CSS Tables Component (http://purecss.io/tables)
 * [njpatel/pure-grids](https://github.com/njpatel/pure-grids) – Pure CSS Grids Component (http://purecss.io/grids). This is the responsive version.
+* [RangerMauve/pure-grids-responsive](https://github.com/RangerMauve/pure-grids-responsive) - Pure CSS Responsive-Grids Component(http://purecss.io/grids). Different from the Grid Component.
 * [njpatel/pure-forms](https://github.com/njpatel/pure-forms) – Pure CSS Forms Component (http://purecss.io/forms). This is the responsive version.
 * [njpatel/pure-menus](https://github.com/njpatel/pure-menus) – Pure CSS Menus Component (http://purecss.io/menus). This is the responsive version.
 * [njpatel/pure-grids-nr](https://github.com/njpatel/pure-grids-nr) – Pure CSS Grids Component (http://purecss.io/grids). This is the non-responsive version.
