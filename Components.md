@@ -973,6 +973,7 @@ http://www.idangero.us/sliders/swiper/
 * [wilmoore/sum.js](https://github.com/wilmoore/sum.js) - Sum a list of number literals, nested object property values, or values returned from a custom function for Node.js and the browser.
 * [ripplejs/array-observer](https://github.com/ripplejs/array-observer) - Watch an array for changes and emit events
 * [sindresorhus/array-shuffle](https://github.com/sindresorhus/array-shuffle) - Randomize the order of items in an array
+* [staygrimm/sort-by](https://github.com/staygrimm/sort-by) - Easily generate comparator functions for the native Array.sort() method. Allows for sorting by multiple properties.
 
 <a name="wiki-string-utilities"></a>
 ## [String Utilities](#string-utilities)
