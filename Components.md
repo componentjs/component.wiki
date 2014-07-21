@@ -813,6 +813,7 @@ http://www.idangero.us/sliders/swiper/
 * [jasonkuhrt/maybe](https://github.com/jasonkuhrt/maybe) - Correct implementation of the Maybe monad in JavaScript
 * [postal.js](https://github.com/postaljs/postal.js) - JavaScript messaging/eventing library loosely based on AMQP concepts.
 * [machina.js](https://github.com/ifandelse/machina.js) - JavaScript finite state machine utility library, very loosely inspired by Erlang gen_fsm behaviors.
+* [ericgj/d3-dispatch](https://github.com/ericgj/d3-dispatch) - d3's dispatch (event emitter). Defers to d3.dispatch if available.
 
 <a name="wiki-async-utilities"></a>
 ## [Async utilities](#async-utilities)
@@ -1203,6 +1204,7 @@ http://www.idangero.us/sliders/swiper/
 * [mikeric/sightglass](https://github.com/mikeric/sightglass) - Observable keypath engine.
 * [bredele/wedge](https://github.com/bredele/wedge) – Slice utility for objects and arrays
 * [airportyh/getprop](https://github.com/airportyh/getprop) - Property getter for objects which supports nesting i.e. x.y.z
+* [ericgj/d3-rebind](https://github.com/ericgj/d3-rebind) - d3's [rebind](https://github.com/mbostock/d3/wiki/Internals#rebind), used for delegation. Defers to d3.rebind if available.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
