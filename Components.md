@@ -1398,7 +1398,6 @@ http://www.idangero.us/sliders/swiper/
 * [visionmedia/css-parse](https://github.com/visionmedia/css-parse) – css parser
 * [visionmedia/css-stringify](https://github.com/visionmedia/css-stringify) – css compiler
 * [visionmedia/css](https://github.com/visionmedia/css) – css parser / stringifier
-* [component/simple-grid](https://github.com/component/simple-grid) – simple responsive css grids
 * [mattcg/css3-translate](https://github.com/mattcg/css3-translate) – A tiny, functional CSS3 translation transforms API
 * [DamonOehlman/stylar](https://github.com/DamonOehlman/stylar) – Cross browser CSS manipulation
 * [DamonOehlman/ratchet](https://github.com/DamonOehlman/ratchet) – CSS3 Transforms Parser and Manipulator
