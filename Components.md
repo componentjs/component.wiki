@@ -1207,6 +1207,7 @@ http://www.idangero.us/sliders/swiper/
 * [bredele/wedge](https://github.com/bredele/wedge) – Slice utility for objects and arrays
 * [airportyh/getprop](https://github.com/airportyh/getprop) - Property getter for objects which supports nesting i.e. x.y.z
 * [ericgj/d3-rebind](https://github.com/ericgj/d3-rebind) - d3's [rebind](https://github.com/mbostock/d3/wiki/Internals#rebind), used for delegation. Defers to d3.rebind if available.
+* [tetsuo/mengene](https://github.com/tetsuo/mengene) - mangle/unmangle property names.
 
 <a name="wiki-math-utilities"></a>
 ## [Math Utilities](#math-utilities)
