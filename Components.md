@@ -743,6 +743,7 @@ http://www.idangero.us/sliders/swiper/
 * [sindresorhus/pretty-bytes](https://github.com/sindresorhus/pretty-bytes) - Convert bytes to a human readable string: `1337` → `1.34 kB`
 * [bengourley/slugg](https://github.com/bengourley/slugg) – Make strings url safe
 * [wooorm/gemoji](https://github.com/wooorm/gemoji) – Simple mapping to and from gemoji and their short codes: "cat" to "🐱", "🐶" to "dog", and "\uD83D\uDCA9" to poop.
+* [tetsuo/mengene](https://github.com/tetsuo/mengene) - mangle/unmangle property names.
 
 <a name="wiki-control-flow"></a>
 ## [Control Flow](#control-flow)
