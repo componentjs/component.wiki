@@ -33,3 +33,6 @@ You might also be interested in some 3rd party component commands - they have [t
 - [code42day/component-autoboot](https://github.com/code42day/component-autoboot) - automatically require boot module at the end of the output script
 - [njpatel/component-react](https://github.com/njpatel/component-react) - component-builder module for transpiling React .jsx files
 - [kazupon/component-regenerator](https://github.com/kazupon/component-regenerator) - facebook/regenerator plugin for component-builder
+- [tetsuo/component-builder-hogan](https://github.com/tetsuo/component-builder-hogan) - hogan plugin for builder2
+- [tetsuo/component-builder-jed](https://github.com/tetsuo/component-builder-jed) - jed plugin for builder2
+- [tetsuo/component-builder-sass](https://github.com/tetsuo/component-builder-sass) - sass plugin for builder2
