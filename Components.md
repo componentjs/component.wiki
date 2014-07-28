@@ -925,6 +925,7 @@ http://www.idangero.us/sliders/swiper/
 <a name="wiki-array-utilities"></a>
 ## [Array Utilities](#array-utilities)
 
+* [bredele/sweep](https://github.com/bredele/sweep) - spread operator
 * [javascript/sorted-array](https://github.com/javascript/sorted-array) - An implementation of John von Neumann's sorted arrays in JavaScript. Implements insertion sort and binary search for fast insertion and deletion.
 * [jb55/last](https://github.com/jb55/last) - return the last element of an array
 * [jb55/pickrand](https://github.com/jb55/pickrand) - pick a random element
