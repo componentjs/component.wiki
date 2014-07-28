@@ -1515,6 +1515,7 @@ http://www.idangero.us/sliders/swiper/
 
 <a name="wiki-other"></a>
 ## [Other](#other)
+* [hemanth/is-keyword](https://github.com/hemanth/is-keyword) - Check if it's a ES keyword.
 * [hemanth/audio-type](https://github.com/hemanth/audio-type) - Detect the audio type of a Buffer/Uint8Array.
 * [hemanth/is-mp3](https://github.com/hemanth/is-mp3) - Detect if a given Buffer/Uint8Array is of MP3 type.
 * [hemanth/is-ogg](https://github.com/hemanth/is-ogg) - Detect if a given Buffer/Uint8Array is of OGG type.
