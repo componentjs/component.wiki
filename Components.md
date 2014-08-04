@@ -200,7 +200,6 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [bemson/panzer](https://github.com/bemson/panzer) - A comprehensive node-tree solution, for smart data.
 * [brighthas/tree-node](https://github.com/brighthas/tree-node) – Tree Node link HTML Node.
 * [component/set](https://github.com/component/set) – create sets
-* [gingkoapp/set](https://github.com/gingkoapp/set) - ES6 Set Polyfill
 * [matthewmueller/frequency-list](https://github.com/matthewmueller/frequency-list) – create frequency lists
 * [publicclass/stash](https://github.com/publicclass/stash) – a dense stash of values
 * [matthewmueller/index](https://github.com/MatthewMueller/index) – create a simple index for fuzzy search
