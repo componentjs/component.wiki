@@ -90,6 +90,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [eivindfjeldstad/iframe-multipart](https://github.com/eivindfjeldstad/iframe-multipart) - Multipart transport for old browsers.
 * [rangermauve/xhr-promise](https://github.com/RangerMauve/xhr-promise) - Wrapper for [matthewp/xhr](https://github.com/matthewp/xhr) that uses promises instead of callbacks.
 * [rangermauve/jsonp-promise](https://github.com/RangerMauve/jsonp-promise) - Wrapper for [learnboost/jsonp](https://github.com/learnboost/jsonp) that returns a promise instead of a callback.
+* [rangermauve/json-xhr](https://github.com/RangerMauve/json-xhr) Promise-based library for working with JSON HTTP APIs
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
