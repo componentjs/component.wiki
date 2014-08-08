@@ -2151,3 +2151,4 @@ http://fontawesome.io
 * [channel](https://github.com/bredele/channel) - Send data through webrtc peer connection
 * [hangout](https://github.com/bredele/hangout) - Plugin free video application
 * [webrtcsupport](RangerMauve/webrtcsupport) - Browser module to detect support for WebRTC and extract proper constructors.
+* [attachMediaStream](https://github.com/RangerMauve/attachMediaStream) - Simple abstraction for handling differences between browsers for attaching a media stream to a video element 
