@@ -2150,3 +2150,4 @@ http://fontawesome.io
 * [video](https://github.com/bredele/video) - Attach video stream to a webrtc peer connection
 * [channel](https://github.com/bredele/channel) - Send data through webrtc peer connection
 * [hangout](https://github.com/bredele/hangout) - Plugin free video application
+* [webrtcsupport](RangerMauve/webrtcsupport) - Browser module to detect support for WebRTC and extract proper constructors.
