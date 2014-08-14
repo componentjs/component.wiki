@@ -216,6 +216,7 @@ If you would like to help maintain any `component/*` components, please ping [@j
 * [wryk/hash](https://github.com/wryk/hash) - es6 like map data structure with only string-based keys
 * [smagch/simple-lru](https://github.com/smagch/simple-lru) - minimal LRU cache implementation
 * [wooorm/linked-list](https://github.com/wooorm/linked-list) - minimalistic linked lists
+* [eldargab/heap](https://github.com/eldargab/heap) - Binary heap data structure
 
 <a name="wiki-algorithms"></a>
 ## [Algorithms](#algorithms)
