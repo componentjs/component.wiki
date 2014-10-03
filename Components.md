@@ -1051,6 +1051,7 @@ http://www.idangero.us/sliders/swiper/
 * [mathiasbynens/esrever](https://github.com/mathiasbynens/esrever) – Esrever is a Unicode-aware string reverser written in JavaScript. It allows you to easily reverse any string of Unicode symbols, while handling combining marks and astral symbols just fine.
 * [bestiejs/punycode.js](https://github.com/bestiejs/punycode.js) – A robust Punycode converter that fully complies to RFC 3492 and RFC 5891, and works on nearly all JavaScript platforms. 
 * [mathiasbynens/utf8.js](https://github.com/mathiasbynens/utf8.js) – A well-tested UTF-8 encoder/decoder in JavaScript.
+* [mathiasbynens/wtf-8](https://github.com/mathiasbynens/wtf-8) – A well-tested WTF-8 encoder/decoder in JavaScript.
 * [mathiasbynens/ibm866](https://github.com/mathiasbynens/ibm866) – A robust JavaScript implementation of the ibm866 character encoding as defined by the Encoding Standard
 * [mathiasbynens/iso-8859-10](https://github.com/mathiasbynens/iso-8859-10) – A robust JavaScript implementation of the iso-8859-10 character encoding as defined by the Encoding Standard
 * [mathiasbynens/iso-8859-13](https://github.com/mathiasbynens/iso-8859-13) – A robust JavaScript implementation of the iso-8859-13 character encoding as defined by the Encoding Standard
