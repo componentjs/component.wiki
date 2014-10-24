@@ -2144,6 +2144,7 @@ http://fontawesome.io
 ## [CSS](#CSS)
 
 * [github-markdown-css](https://github.com/sindresorhus/github-markdown-css) - The minimal amount of CSS to replicate the GitHub Markdown style
+* [Han.css](https://github.com/ethantw/Han) - The CSS typography framework optimised for Hanzi
 
 <a name="WEBRTC"></a>
 ## [WebRTC](#WEBRTC)
