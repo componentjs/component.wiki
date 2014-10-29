@@ -1,8 +1,8 @@
-This page acts as our "registry". When you add a component to this list it becomes __automatically__ available to `component-search(1)` and http://component.io which are refreshed every 15 minutes.  It'll also get tweeted by [@component_js](https://twitter.com/component_js)
+This page is our old "registry". If you want to add your component to our new "registry", available via `component-search(1)` and http://component.github.io please visit [our crawler app](http://component-crawler.herokuapp.com/) and type in your username at the bottom.
 
 The eventual goal of components is that you use only the pieces that you need, not large libraries like jQuery or underscore, these should be application-level dependencies, if used at all. However if you must use them for now, design your APIs in such a way that these are merely implementation details, for example `$(selector).mylibrary(options)` is _not_ a good choice, so that they can be phased out. Try your best to create components _everyone_ may use, _then_ create `backbone-<name>` based on that code when possible, otherwise the community will remain fragmented.
 
-If you would like to help maintain any `component/*` components, please ping [@jongleberry](https://twitter.com/jongleberry)!
+If you would like to help maintain any [component/*](https://github.com/component) components, please ping [@jongleberry](https://twitter.com/jongleberry)!
 
 * [AJAX](#ajax)
 * [WebSocket](#websocket)
