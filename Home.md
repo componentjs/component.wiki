@@ -1,8 +1,9 @@
+[[Components]] - our old "registry", a listing of all existing components 
+
 ## Deprecated
 
-This wiki is deprecated. Please make PRs to http://github.com/component/guide instead!
+This wiki is deprecated. Please make PRs to http://github.com/componentjs/guide instead!
 
- - [[Components]] - our listing of all existing components (also try `component search <keyword>`)
  - [[Getting Started]] - using components in your application
  - [[Examples]] - examples of component in action
  - [[Component and npm]] - how to use components with npm or npm packages with components in the browser
