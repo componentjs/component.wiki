@@ -91,6 +91,7 @@ If you would like to help maintain any [component/*](https://github.com/componen
 * [rangermauve/xhr-promise](https://github.com/RangerMauve/xhr-promise) - Wrapper for [matthewp/xhr](https://github.com/matthewp/xhr) that uses promises instead of callbacks.
 * [rangermauve/jsonp-promise](https://github.com/RangerMauve/jsonp-promise) - Wrapper for [learnboost/jsonp](https://github.com/learnboost/jsonp) that returns a promise instead of a callback.
 * [rangermauve/json-xhr](https://github.com/RangerMauve/json-xhr) Promise-based library for working with JSON HTTP APIs
+* [ericgj/d3-upload](https://github.com/ericgj/d3-upload) Async multi file upload UI, backend-agnostic (depends on d3)
 
 <a name="wiki-websocket"></a>
 ## [WebSocket](#websocket)
