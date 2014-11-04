@@ -1327,6 +1327,7 @@ http://www.idangero.us/sliders/swiper/
 * [code42day/plumper](https://github.com/code42day/plumper) - make your polylines look fat using routeboxer
 * [lisandropodesta/polygons](https://github.com/lisandropodesta/polygons) – Polygons painting
 * [lisandropodesta/canvas-tool](https://github.com/lisandropodesta/canvas-tool) – Canvas helper and primitives serializer
+* [staygrimm/image2canvas](https://github.com/staygrimm/image2canvas) – Convert an image element to a canvas element
 
 <a name="svg"></a>
 ## [SVG](#svg)
