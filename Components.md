@@ -1864,6 +1864,7 @@ http://www.idangero.us/sliders/swiper/
 * [darrrk/backbone.linear](https://github.com/darrrk/backbone.linear) - Easiest way to work with your Backbone.Model nested array-object attributes
 * [strongview/backbone](/strongview/backbone) - A backbone fork that uses lodash instead of underscore.
 * [strongview/backbone.native](/strongview/backbone.native) - A tiny drop in replacement for jQuery.
+* [darrrk/backbone.wamp](https://github.com/darrrk/backbone.wamp) - WAMP protocol for Backbone Models and Collections (WebSocket)
 
 <a name="wiki-ember"></a>
 ## [Ember](#ember)
